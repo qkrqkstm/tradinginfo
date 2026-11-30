@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-01T06:49:16+09:00",
+ "updated_at": "2026-12-01T06:54:21+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001277902-26-000107",
+   "company": "MVB FINANCIAL CORP",
+   "ticker": "MVBF",
+   "cik": 1277902,
+   "form": "8-K",
+   "items": [],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 56,
+   "summary": "7 No Joint Venture.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1277902/000127790226000107/0001277902-26-000107-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1277902/000127790226000107/exhibit101notepurchaseag.htm",
+   "filed_at": "2026-11-30T16:51:39-05:00",
+   "filed_kst": "2026-12-01 06:51",
+   "price": 23.27,
+   "change": -0.68,
+   "price_history": [
+    {
+     "date": "2026-11-30",
+     "close": 23.27,
+     "change": -0.68
+    },
+    {
+     "date": "2026-11-27",
+     "close": 23.43,
+     "change": 1.43
+    },
+    {
+     "date": "2026-11-25",
+     "close": 23.1,
+     "change": -1.32
+    }
+   ],
+   "market_cap": 302591003.0,
+   "shares_outstanding": 13003481.0,
+   "industry": "State Commercial Banks",
+   "state_of_incorporation": "WV",
+   "hq": "FAIRMONT, WV",
+   "entity_category": [
+    "Accelerated filer"
+   ],
+   "detected_at": "2026-12-01T06:53:13+09:00"
+  },
   {
    "id": "0001193125-26-482174",
    "company": "Cheniere Energy Partners, L.P.",
@@ -15241,58 +15291,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-11-19T21:34:45+09:00"
-  },
-  {
-   "id": "0001193125-26-467737",
-   "company": "COHERENT CORP.",
-   "ticker": "COHR",
-   "cik": 820318,
-   "form": "8-K",
-   "items": [
-    "7.01"
-   ],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입"
-   ],
-   "confidence": 59,
-   "summary": "Share Repurchase Program On November 18, 2026, the Board of Directors of Coherent Corp.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/820318/000119312526467737/0001193125-26-467737-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/820318/000119312526467737/d867801d8k.htm",
-   "filed_at": "2026-11-19T06:30:06-05:00",
-   "filed_kst": "2026-11-19 20:30",
-   "price": 212.84,
-   "change": 0.0,
-   "price_history": [
-    {
-     "date": "2026-11-19",
-     "close": 212.84,
-     "change": 0.0
-    },
-    {
-     "date": "2026-11-18",
-     "close": 212.84,
-     "change": 0.94
-    },
-    {
-     "date": "2026-11-17",
-     "close": 210.86,
-     "change": 3.65
-    }
-   ],
-   "market_cap": 41920683110.0,
-   "shares_outstanding": 196958669.0,
-   "industry": "Optical Instruments & Lenses",
-   "state_of_incorporation": "PA",
-   "hq": "SAXONBURG, PA",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-11-19T21:29:17+09:00"
   }
  ]
 }
