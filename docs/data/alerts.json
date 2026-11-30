@@ -1,7 +1,60 @@
 {
- "updated_at": "2026-11-30T22:14:30+09:00",
+ "updated_at": "2026-11-30T22:19:22+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001213900-26-124696",
+   "company": "Quanome Technologies, Inc.",
+   "ticker": "QNME",
+   "cik": 1996192,
+   "form": "8-K",
+   "items": [
+    "7.01",
+    "9.01"
+   ],
+   "primary": "대형계약",
+   "primary_key": "contract",
+   "emoji": "📝",
+   "types": [
+    "대형계약"
+   ],
+   "confidence": 55,
+   "summary": "If finalized and brought into service, the proposed arrangement, together with XDT’s first enterprise customer agreement, could represent over $60 million in estimated annual service fees, and over $300 million in aggregate contract value over five years.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1996192/000121390026124696/0001213900-26-124696-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1996192/000121390026124696/ea031386501ex99-1.htm",
+   "filed_at": "2026-11-30T08:18:34-05:00",
+   "filed_kst": "2026-11-30 22:18",
+   "price": 0.27,
+   "change": 0.0,
+   "price_history": [
+    {
+     "date": "2026-11-27",
+     "close": 0.27,
+     "change": 0.0
+    },
+    {
+     "date": "2026-11-25",
+     "close": 0.27,
+     "change": 6.67
+    },
+    {
+     "date": "2026-11-24",
+     "close": 0.25,
+     "change": -5.56
+    }
+   ],
+   "market_cap": 9441742.0,
+   "shares_outstanding": 34969416.0,
+   "industry": "Arrangement of  Transportation of  Freight & Cargo",
+   "state_of_incorporation": "NV",
+   "hq": "ITASCA, IL",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-11-30T22:19:21+09:00"
+  },
   {
    "id": "0001493152-26-054585",
    "company": "Core AI Holdings, Inc.",
@@ -15276,59 +15329,6 @@
     "Non-accelerated filer"
    ],
    "detected_at": "2026-11-19T06:01:26+09:00"
-  },
-  {
-   "id": "0001140361-26-044721",
-   "company": "Tronox Holdings plc",
-   "ticker": "TROX",
-   "cik": 1530804,
-   "form": "8-K",
-   "items": [
-    "7.01",
-    "9.01"
-   ],
-   "primary": "대형계약",
-   "primary_key": "contract",
-   "emoji": "📝",
-   "types": [
-    "대형계약"
-   ],
-   "confidence": 55,
-   "summary": "EX-99.1 2 ef20085949_ex99-1.htm EXHIBIT 99.1 Exhibit 99.1 Tronox Issues Company Update STAMFORD, Conn., November 18, 2026/PRNewswire/ — Tronox Holdings plc (NYSE:TROX) (“Tronox” or the “Company”), the world’s leading integrated manufacturer of titanium dioxide (\"TiO 2 \") pigment, today issued a Comp",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1530804/000114036126044721/0001140361-26-044721-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1530804/000114036126044721/ef20085949_ex99-1.htm",
-   "filed_at": "2026-11-18T15:49:51-05:00",
-   "filed_kst": "2026-11-19 05:49",
-   "price": 1.48,
-   "change": -22.92,
-   "price_history": [
-    {
-     "date": "2026-11-18",
-     "close": 1.48,
-     "change": -22.92
-    },
-    {
-     "date": "2026-11-17",
-     "close": 1.92,
-     "change": -20.66
-    },
-    {
-     "date": "2026-11-16",
-     "close": 2.42,
-     "change": -7.63
-    }
-   ],
-   "market_cap": 236362900.0,
-   "shares_outstanding": 159704662.0,
-   "industry": "Industrial Inorganic Chemicals",
-   "state_of_incorporation": "United Kingdom",
-   "hq": "STAMFORD, CT",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-11-19T05:50:51+09:00"
   }
  ]
 }
