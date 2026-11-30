@@ -1,7 +1,59 @@
 {
- "updated_at": "2026-12-01T06:24:44+09:00",
+ "updated_at": "2026-12-01T06:29:15+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001493152-26-054661",
+   "company": "Primo Brands Corp",
+   "ticker": "PRMB",
+   "cik": 2042694,
+   "form": "8-K",
+   "items": [],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A",
+    "파트너십",
+    "배당"
+   ],
+   "confidence": 68,
+   "summary": "EX-99.1 3 ex99-1.htm EX-99.1 Exhibit 99.1 Press Release CONTACT: Traci Mangini Vice President, Investor Relations investorrelations@primobrands.com Primo Brands Corporation Announces Closing of $700 Million Senior Notes Offering and Redemption in Full of 6.250% Senior Notes due 2029 TAMPA, FL and ST",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2042694/000149315226054661/0001493152-26-054661-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2042694/000149315226054661/ex99-1.htm",
+   "filed_at": "2026-11-30T16:25:13-05:00",
+   "filed_kst": "2026-12-01 06:25",
+   "price": 22.94,
+   "change": -0.65,
+   "price_history": [
+    {
+     "date": "2026-11-30",
+     "close": 22.94,
+     "change": -0.65
+    },
+    {
+     "date": "2026-11-27",
+     "close": 23.09,
+     "change": -0.47
+    },
+    {
+     "date": "2026-11-25",
+     "close": 23.2,
+     "change": -1.28
+    }
+   ],
+   "market_cap": 8293912519.0,
+   "shares_outstanding": 361548061.0,
+   "industry": "Beverages",
+   "state_of_incorporation": "DE",
+   "hq": "TAMPA, FL",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-01T06:26:06+09:00"
+  },
   {
    "id": "0001493152-26-054657",
    "company": "Vertical Data Inc.",
@@ -15249,58 +15301,6 @@
     "Smaller reporting company"
    ],
    "detected_at": "2026-11-19T21:29:04+09:00"
-  },
-  {
-   "id": "0001648257-26-000080",
-   "company": "HUTCHMED (China) Ltd",
-   "ticker": "HCM",
-   "cik": 1648257,
-   "form": "6-K",
-   "items": [],
-   "primary": "FDA",
-   "primary_key": "fda",
-   "emoji": "🏛️",
-   "types": [
-    "파트너십",
-    "임상통과",
-    "FDA"
-   ],
-   "confidence": 91,
-   "summary": "” ​ In addition to the regulatory approvals in China, sovleplenib was granted Orphan Drug Designation by the US FDA for the treatment of primary ITP and autoimmune hemolytic anemia in October 2026.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1648257/000164825726000080/0001648257-26-000080-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1648257/000164825726000080/hcm-ex99d2.htm",
-   "filed_at": "2026-11-19T06:02:50-05:00",
-   "filed_kst": "2026-11-19 20:02",
-   "price": 13.99,
-   "change": -2.85,
-   "price_history": [
-    {
-     "date": "2026-11-18",
-     "close": 13.99,
-     "change": -2.85
-    },
-    {
-     "date": "2026-11-17",
-     "close": 14.4,
-     "change": -2.24
-    },
-    {
-     "date": "2026-11-16",
-     "close": 14.73,
-     "change": -1.14
-    }
-   ],
-   "market_cap": 12203863404.0,
-   "shares_outstanding": 872327620.0,
-   "industry": "Pharmaceutical Preparations",
-   "state_of_incorporation": "Cayman Islands",
-   "hq": "HONG KONG",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-11-19T20:05:41+09:00"
   }
  ]
 }
