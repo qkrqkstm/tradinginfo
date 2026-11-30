@@ -1,7 +1,60 @@
 {
- "updated_at": "2026-11-30T20:34:48+09:00",
+ "updated_at": "2026-11-30T20:39:26+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001564708-26-000271",
+   "company": "NEWS CORP",
+   "ticker": "NWS",
+   "cik": 1564708,
+   "form": "8-K",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 59,
+   "summary": "As previously reported, under News Corporation's (the \"Company's\") stock repurchase program (the \"Repurchase Program\"), the Company is authorized to acquire from time to time up to $1 billion in the aggregate of the Company's outstanding shares of Class A common stock and Class B common stock.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000271/0001564708-26-000271-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000271/appendix3cclassa20261127.htm",
+   "filed_at": "2026-11-30T06:34:29-05:00",
+   "filed_kst": "2026-11-30 20:34",
+   "price": 29.25,
+   "change": 1.07,
+   "price_history": [
+    {
+     "date": "2026-11-27",
+     "close": 29.25,
+     "change": 1.07
+    },
+    {
+     "date": "2026-11-25",
+     "close": 28.94,
+     "change": 0.7
+    },
+    {
+     "date": "2026-11-24",
+     "close": 28.74,
+     "change": 1.59
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Newspapers: Publishing or  Publishing & Printing",
+   "state_of_incorporation": "DE",
+   "hq": "NEW YORK, NY",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-11-30T20:35:27+09:00"
+  },
   {
    "id": "0001193125-26-480809",
    "company": "GEO GROUP INC",
@@ -15303,58 +15356,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-11-18T22:11:24+09:00"
-  },
-  {
-   "id": "0002029118-26-000134",
-   "company": "INFINITY NATURAL RESOURCES, INC.",
-   "ticker": "INR",
-   "cik": 2029118,
-   "form": "8-K",
-   "items": [],
-   "primary": "주식소각",
-   "primary_key": "retirement",
-   "emoji": "🔥",
-   "types": [
-    "주식소각",
-    "M&A"
-   ],
-   "confidence": 77,
-   "summary": "EX-2.1 2 aex21inrxmasterreorganizat.htm EX-2.1 Document Exhibit 2.1 MASTER REORGANIZATION AGREEMENT AMONG INFINITY NATURAL RESOURCES, INC., INR NEWCO, INC., INR NEWCO II, INC., AND INFINITY NATURAL RESOURCES, LLC Dated as of November 18, 2026 TABLE OF CONTENTS Page Article I THE MERGER 3 Section 1.1",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2029118/000202911826000134/0002029118-26-000134-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2029118/000202911826000134/aex21inrxmasterreorganizat.htm",
-   "filed_at": "2026-11-18T08:05:52-05:00",
-   "filed_kst": "2026-11-18 22:05",
-   "price": 12.55,
-   "change": -1.88,
-   "price_history": [
-    {
-     "date": "2026-11-17",
-     "close": 12.55,
-     "change": -1.88
-    },
-    {
-     "date": "2026-11-16",
-     "close": 12.79,
-     "change": -1.16
-    },
-    {
-     "date": "2026-11-13",
-     "close": 12.94,
-     "change": -1.9
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Crude Petroleum & Natural Gas",
-   "state_of_incorporation": "DE",
-   "hq": "MORGANTOWN, WV",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-11-18T22:07:05+09:00"
   }
  ]
 }
