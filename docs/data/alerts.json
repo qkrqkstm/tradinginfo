@@ -1,7 +1,61 @@
 {
- "updated_at": "2026-11-30T23:09:23+09:00",
+ "updated_at": "2026-11-30T23:14:25+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001599298-26-000097",
+   "company": "Summit Therapeutics Inc.",
+   "ticker": "SMMT",
+   "cik": 1599298,
+   "form": "8-K",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "primary": "임상통과",
+   "primary_key": "clinical",
+   "emoji": "🧪",
+   "types": [
+    "임상통과",
+    "탑라인결과"
+   ],
+   "confidence": 79,
+   "summary": "In the primary progression-free survival (“PFS”) analysis of the HARMONi-3 squamous cohort, ivonescimab plus chemotherapy demonstrated a statistically significant and clinically meaningful improvement in PFS compared to pembrolizumab plus chemotherapy.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1599298/000159929826000097/0001599298-26-000097-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1599298/000159929826000097/smmt-20261130.htm",
+   "filed_at": "2026-11-30T09:13:25-05:00",
+   "filed_kst": "2026-11-30 23:13",
+   "price": 10.63,
+   "change": 0.38,
+   "price_history": [
+    {
+     "date": "2026-11-27",
+     "close": 10.63,
+     "change": 0.38
+    },
+    {
+     "date": "2026-11-25",
+     "close": 10.59,
+     "change": 0.86
+    },
+    {
+     "date": "2026-11-24",
+     "close": 10.5,
+     "change": 1.74
+    }
+   ],
+   "market_cap": 8501490448.0,
+   "shares_outstanding": 799763918.0,
+   "industry": "Pharmaceutical Preparations",
+   "state_of_incorporation": null,
+   "hq": "MIAMI, FL",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-11-30T23:14:24+09:00"
+  },
   {
    "id": "0001140361-26-045964",
    "company": "Icon Energy Corp",
@@ -15278,59 +15332,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-11-19T06:11:51+09:00"
-  },
-  {
-   "id": "0001493152-26-053065",
-   "company": "INNO HOLDINGS INC.",
-   "ticker": "INHD",
-   "cik": 1961847,
-   "form": "8-K",
-   "items": [
-    "1.01",
-    "9.01"
-   ],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 63,
-   "summary": "1 AGREEMENT AND PLAN OF MERGER THIS AGREEMENT AND PLAN OF MERGER (hereinafter called this “ Agreement ”), dated as of November 13, 2026 is entered into between Inno Holdings Inc.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1961847/000149315226053065/0001493152-26-053065-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1961847/000149315226053065/ex10-1.htm",
-   "filed_at": "2026-11-18T16:10:36-05:00",
-   "filed_kst": "2026-11-19 06:10",
-   "price": 2.3,
-   "change": -2.13,
-   "price_history": [
-    {
-     "date": "2026-11-18",
-     "close": 2.3,
-     "change": -2.13
-    },
-    {
-     "date": "2026-11-17",
-     "close": 2.35,
-     "change": -2.08
-    },
-    {
-     "date": "2026-11-16",
-     "close": 2.4,
-     "change": -9.43
-    }
-   ],
-   "market_cap": 5797336.0,
-   "shares_outstanding": 2520581.0,
-   "industry": "Retail-Retail Stores, NEC",
-   "state_of_incorporation": "TX",
-   "hq": "TSIM SHA TSUI",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-11-19T06:11:47+09:00"
   }
  ]
 }
