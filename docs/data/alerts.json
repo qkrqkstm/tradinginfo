@@ -1,7 +1,60 @@
 {
- "updated_at": "2026-11-30T21:29:24+09:00",
+ "updated_at": "2026-11-30T21:34:47+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001193125-26-480871",
+   "company": "Fulgent Genetics, Inc.",
+   "ticker": "FLGT",
+   "cik": 1674930,
+   "form": "8-K",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "primary": "FDA",
+   "primary_key": "fda",
+   "emoji": "🏛️",
+   "types": [
+    "FDA"
+   ],
+   "confidence": 61,
+   "summary": "FDA Fast Track Designation for FID-007 in Combination with Cetuximab for Recurrent or Metastatic Head and Neck Cancer • Fast Track designation facilitates clinical development and may expedite regulatory review through closer interaction with the FDA • Potenti",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1674930/000119312526480871/0001193125-26-480871-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1674930/000119312526480871/flgt-ex99_1.htm",
+   "filed_at": "2026-11-30T07:31:42-05:00",
+   "filed_kst": "2026-11-30 21:31",
+   "price": 23.48,
+   "change": 0.99,
+   "price_history": [
+    {
+     "date": "2026-11-27",
+     "close": 23.48,
+     "change": 0.99
+    },
+    {
+     "date": "2026-11-25",
+     "close": 23.25,
+     "change": -5.22
+    },
+    {
+     "date": "2026-11-24",
+     "close": 24.53,
+     "change": 0.74
+    }
+   ],
+   "market_cap": 656007720.0,
+   "shares_outstanding": 27939000.0,
+   "industry": "Services-Medical Laboratories",
+   "state_of_incorporation": "DE",
+   "hq": "EL MONTE, CA",
+   "entity_category": [
+    "Accelerated filer"
+   ],
+   "detected_at": "2026-11-30T21:32:33+09:00"
+  },
   {
    "id": "0001178913-26-005422",
    "company": "ZIM Integrated Shipping Services Ltd.",
@@ -15294,59 +15347,6 @@
     "Accelerated filer"
    ],
    "detected_at": "2026-11-19T02:01:58+09:00"
-  },
-  {
-   "id": "0001829126-26-012601",
-   "company": "NEONC TECHNOLOGIES HOLDINGS, INC.",
-   "ticker": "NTHI",
-   "cik": 1979414,
-   "form": "8-K",
-   "items": [],
-   "primary": "FDA",
-   "primary_key": "fda",
-   "emoji": "🏛️",
-   "types": [
-    "파트너십",
-    "임상통과",
-    "탑라인결과",
-    "FDA"
-   ],
-   "confidence": 97,
-   "summary": "• Increased FDA approvals for novel and combination therapies.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1979414/000182912626012601/0001829126-26-012601-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1979414/000182912626012601/neonctechnologies_ex99-3.htm",
-   "filed_at": "2026-11-18T11:37:37-05:00",
-   "filed_kst": "2026-11-19 01:37",
-   "price": 4.48,
-   "change": 3.46,
-   "price_history": [
-    {
-     "date": "2026-11-18",
-     "close": 4.48,
-     "change": 3.46
-    },
-    {
-     "date": "2026-11-17",
-     "close": 4.33,
-     "change": -4.63
-    },
-    {
-     "date": "2026-11-16",
-     "close": 4.54,
-     "change": -7.54
-    }
-   ],
-   "market_cap": 129250634.0,
-   "shares_outstanding": 28850588.0,
-   "industry": "Pharmaceutical Preparations",
-   "state_of_incorporation": "DE",
-   "hq": "CALABASAS, CA",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-11-19T01:39:16+09:00"
   }
  ]
 }
