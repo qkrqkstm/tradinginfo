@@ -1,7 +1,163 @@
 {
- "updated_at": "2026-12-01T05:59:20+09:00",
+ "updated_at": "2026-12-01T06:04:41+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001728117-26-000129",
+   "company": "Gossamer Bio, Inc.",
+   "ticker": "GOSS",
+   "cik": 1728117,
+   "form": "8-K",
+   "items": [
+    "8.01"
+   ],
+   "primary": "FDA",
+   "primary_key": "fda",
+   "emoji": "🏛️",
+   "types": [
+    "FDA"
+   ],
+   "confidence": 65,
+   "summary": "Food and Drug Administration (“FDA”) has accepted the Company’s New Drug Application (“NDA”) filing for seralutinib for the treatment of pulmonary arterial hypertension and granted a standard review.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1728117/000172811726000129/0001728117-26-000129-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1728117/000172811726000129/goss-20261130.htm",
+   "filed_at": "2026-11-30T16:03:40-05:00",
+   "filed_kst": "2026-12-01 06:03",
+   "price": 11.75,
+   "change": -10.85,
+   "price_history": [
+    {
+     "date": "2026-11-30",
+     "close": 11.75,
+     "change": -10.85
+    },
+    {
+     "date": "2026-11-27",
+     "close": 13.18,
+     "change": -6.33
+    },
+    {
+     "date": "2026-11-25",
+     "close": 14.07,
+     "change": 8.15
+    }
+   ],
+   "market_cap": 71867582.0,
+   "shares_outstanding": 6116390.0,
+   "industry": "Pharmaceutical Preparations",
+   "state_of_incorporation": "DE",
+   "hq": "SAN DIEGO, CA",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Smaller reporting company"
+   ],
+   "detected_at": "2026-12-01T06:04:40+09:00"
+  },
+  {
+   "id": "0001529628-26-000120",
+   "company": "Smart Sand, Inc.",
+   "ticker": "SND",
+   "cik": 1529628,
+   "form": "8-K",
+   "items": [
+    "7.01"
+   ],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 63,
+   "summary": "The Repurchase was made under the Company’s previously announced share repurchase program authorizing the repurchase of up to $20.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1529628/000152962826000120/0001529628-26-000120-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1529628/000152962826000120/snd-20261125.htm",
+   "filed_at": "2026-11-30T16:01:58-05:00",
+   "filed_kst": "2026-12-01 06:01",
+   "price": 4.54,
+   "change": 0.44,
+   "price_history": [
+    {
+     "date": "2026-11-30",
+     "close": 4.54,
+     "change": 0.44
+    },
+    {
+     "date": "2026-11-27",
+     "close": 4.52,
+     "change": 0.22
+    },
+    {
+     "date": "2026-11-25",
+     "close": 4.51,
+     "change": -0.44
+    }
+   ],
+   "market_cap": 197536399.0,
+   "shares_outstanding": 43510220.0,
+   "industry": "Mining & Quarrying of  Nonmetallic Minerals (No Fuels)",
+   "state_of_incorporation": "DE",
+   "hq": "YARDLEY, PA",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Smaller reporting company"
+   ],
+   "detected_at": "2026-12-01T06:03:17+09:00"
+  },
+  {
+   "id": "0001104659-26-132794",
+   "company": "MATERIALISE NV",
+   "ticker": "MTLS",
+   "cik": 1091223,
+   "form": "6-K",
+   "items": [],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 59,
+   "summary": "30 November 2026 – Materialise NV (Euronext: MTLS) (Nasdaq: MTLS) (“Materialise”) (“the Company”) hereby discloses certain information in relation to its share buyback program announced on 30 October 2025, in accordance with Article 8:4 of the Royal Decree of 29 April 2019 implementing the Belgian C",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1091223/000110465926132794/0001104659-26-132794-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1091223/000110465926132794/tm2630821d1_ex99-1.htm",
+   "filed_at": "2026-11-30T16:01:05-05:00",
+   "filed_kst": "2026-12-01 06:01",
+   "price": 6.28,
+   "change": 0.16,
+   "price_history": [
+    {
+     "date": "2026-11-30",
+     "close": 6.28,
+     "change": 0.16
+    },
+    {
+     "date": "2026-11-27",
+     "close": 6.27,
+     "change": 3.29
+    },
+    {
+     "date": "2026-11-25",
+     "close": 6.07,
+     "change": 0.17
+    }
+   ],
+   "market_cap": 370941928.0,
+   "shares_outstanding": 59067186.0,
+   "industry": "Services-Prepackaged Software",
+   "state_of_incorporation": null,
+   "hq": "LEVUEN",
+   "entity_category": [
+    "Accelerated filer"
+   ],
+   "detected_at": "2026-12-01T06:01:32+09:00"
+  },
   {
    "id": "0001104659-26-132784",
    "company": "Bioceres Crop Solutions Corp.",
@@ -15157,160 +15313,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-11-19T07:22:24+09:00"
-  },
-  {
-   "id": "0000763744-26-000131",
-   "company": "LCI INDUSTRIES",
-   "ticker": "LCII",
-   "cik": 763744,
-   "form": "8-K",
-   "items": [
-    "5.07",
-    "8.01",
-    "9.01"
-   ],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 55,
-   "summary": "As previously disclosed, on June 30, 2026, LCI Industries (the “Company”), a Delaware corporation, entered into an Agreement and Plan of Merger (the “Merger Agreement”) with Patrick Industries, Inc.",
-   "deal_role": null,
-   "is_followup": true,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/763744/000076374426000131/0000763744-26-000131-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/763744/000076374426000131/lcii-20261118.htm",
-   "filed_at": "2026-11-18T17:12:09-05:00",
-   "filed_kst": "2026-11-19 07:12",
-   "price": 99.39,
-   "change": 2.62,
-   "price_history": [
-    {
-     "date": "2026-11-18",
-     "close": 99.39,
-     "change": 2.62
-    },
-    {
-     "date": "2026-11-17",
-     "close": 96.85,
-     "change": -2.21
-    },
-    {
-     "date": "2026-11-16",
-     "close": 99.04,
-     "change": 0.92
-    }
-   ],
-   "market_cap": 2416377134.0,
-   "shares_outstanding": 24312075.0,
-   "industry": "Motor Vehicle Parts & Accessories",
-   "state_of_incorporation": "DE",
-   "hq": "ELKHART, IN",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-11-19T07:13:12+09:00"
-  },
-  {
-   "id": "0001104659-26-129799",
-   "company": "Vireo Growth Inc.",
-   "ticker": "VREOF",
-   "cik": 1771706,
-   "form": "425",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 63,
-   "summary": ", a British Columbia corporation (“Vireo”), entered into an Agreement and Plan of Merger (the “Merger Agreement”) with Planet 13 Holdings Inc.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1771706/000110465926129799/0001104659-26-129799-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1771706/000110465926129799/tm2628083d5_425.htm",
-   "filed_at": "2026-11-18T17:02:40-05:00",
-   "filed_kst": "2026-11-19 07:02",
-   "price": 5.82,
-   "change": -2.23,
-   "price_history": [
-    {
-     "date": "2026-11-18",
-     "close": 5.82,
-     "change": -2.23
-    },
-    {
-     "date": "2026-11-17",
-     "close": 5.95,
-     "change": -5.36
-    },
-    {
-     "date": "2026-11-16",
-     "close": 6.29,
-     "change": 2.68
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Pharmaceutical Preparations",
-   "state_of_incorporation": "British Columbia, Canada",
-   "hq": "MINNEAPOLIS, MN",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-11-19T07:03:40+09:00"
-  },
-  {
-   "id": "0001104659-26-129799",
-   "company": "Planet 13 Holdings Inc.",
-   "ticker": "PLNH",
-   "cik": 1813452,
-   "form": "425",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 63,
-   "summary": ", a British Columbia corporation (“Vireo”), entered into an Agreement and Plan of Merger (the “Merger Agreement”) with Planet 13 Holdings Inc.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1813452/000110465926129799/0001104659-26-129799-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1813452/000110465926129799/tm2628083d5_425.htm",
-   "filed_at": "2026-11-18T17:02:40-05:00",
-   "filed_kst": "2026-11-19 07:02",
-   "price": 0.08,
-   "change": 1.23,
-   "price_history": [
-    {
-     "date": "2026-11-18",
-     "close": 0.08,
-     "change": 1.23
-    },
-    {
-     "date": "2026-11-17",
-     "close": 0.08,
-     "change": 1.25
-    },
-    {
-     "date": "2026-11-16",
-     "close": 0.08,
-     "change": -3.61
-    }
-   ],
-   "market_cap": 26825556.0,
-   "shares_outstanding": 335319455.0,
-   "industry": "Agricultural Production-Crops",
-   "state_of_incorporation": "NV",
-   "hq": "LAS VEGAS, NV",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-11-19T07:03:38+09:00"
   }
  ]
 }
