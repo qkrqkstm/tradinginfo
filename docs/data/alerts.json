@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-01T04:49:13+09:00",
+ "updated_at": "2026-12-01T04:54:23+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0000947871-26-001067",
+   "company": "STMicroelectronics N.V.",
+   "ticker": "STM",
+   "cik": 932787,
+   "form": "6-K",
+   "items": [],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 59,
+   "summary": "3428C STMicroelectronics Announces Status of Common Share Repurchase Program Disclosure of Transactions in Own Shares – Period from November 23, 2026 to November 24, 2026 AMSTERDAM – November 30, 2026 -- STMicroelectronics N.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/932787/000094787126001067/0000947871-26-001067-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/932787/000094787126001067/ss7115081_6k.htm",
+   "filed_at": "2026-11-30T14:51:46-05:00",
+   "filed_kst": "2026-12-01 04:51",
+   "price": 42.12,
+   "change": 2.72,
+   "price_history": [
+    {
+     "date": "2026-11-30",
+     "close": 42.12,
+     "change": 2.72
+    },
+    {
+     "date": "2026-11-27",
+     "close": 41.01,
+     "change": 3.22
+    },
+    {
+     "date": "2026-11-25",
+     "close": 39.73,
+     "change": 0.08
+    }
+   ],
+   "market_cap": 37434914562.0,
+   "shares_outstanding": 888768152.0,
+   "industry": "Semiconductors & Related Devices",
+   "state_of_incorporation": "Netherlands",
+   "hq": "SCHIPHOL AIRPORT, P7",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-01T04:52:36+09:00"
+  },
   {
    "id": "0001654954-26-010220",
    "company": "HSBC HOLDINGS PLC",
@@ -15264,56 +15314,6 @@
     "Smaller reporting company"
    ],
    "detected_at": "2026-11-19T07:01:12+09:00"
-  },
-  {
-   "id": "0001493152-26-053092",
-   "company": "Einride AB",
-   "ticker": "ENRD",
-   "cik": 2095096,
-   "form": "6-K",
-   "items": [],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 56,
-   "summary": "● Advanced autonomous freight commercialization through a strategic collaboration with NVIDIA and launched what the Company believes is the first cab-less SAE Level 4 truck in daily operations on a public road in Germany with Lidl.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2095096/000149315226053092/0001493152-26-053092-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2095096/000149315226053092/ex99-1.htm",
-   "filed_at": "2026-11-18T16:57:15-05:00",
-   "filed_kst": "2026-11-19 06:57",
-   "price": 1.96,
-   "change": -7.11,
-   "price_history": [
-    {
-     "date": "2026-11-18",
-     "close": 1.96,
-     "change": -7.11
-    },
-    {
-     "date": "2026-11-17",
-     "close": 2.11,
-     "change": 8.21
-    },
-    {
-     "date": "2026-11-16",
-     "close": 1.95,
-     "change": -2.01
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Services-Computer Integrated Systems Design",
-   "state_of_incorporation": "Sweden",
-   "hq": "STOCKHOLM",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-11-19T06:58:47+09:00"
   }
  ]
 }
