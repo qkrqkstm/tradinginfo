@@ -1,7 +1,219 @@
 {
- "updated_at": "2026-12-01T06:04:41+09:00",
+ "updated_at": "2026-12-01T06:09:17+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001193125-26-482025",
+   "company": "DANA Inc",
+   "ticker": "DAN",
+   "cik": 26780,
+   "form": "8-K",
+   "items": [
+    "8.01"
+   ],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A",
+    "파트너십"
+   ],
+   "confidence": 69,
+   "summary": "As previously disclosed, Dana Incorporated, a Delaware corporation (“Dana”), entered into (a) an Agreement and Plan of Merger (as may be amended from time to time, the “Merger Agreement”), dated as of June 10, 2026, by and among Dana, Eaton Corporation plc, an Irish public limited company (“Eaton”),",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/26780/000119312526482025/0001193125-26-482025-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/26780/000119312526482025/d66986d8k.htm",
+   "filed_at": "2026-11-30T16:06:28-05:00",
+   "filed_kst": "2026-12-01 06:06",
+   "price": 22.8,
+   "change": 0.2,
+   "price_history": [
+    {
+     "date": "2026-11-30",
+     "close": 22.8,
+     "change": 0.2
+    },
+    {
+     "date": "2026-11-27",
+     "close": 22.75,
+     "change": -0.52
+    },
+    {
+     "date": "2026-11-25",
+     "close": 22.87,
+     "change": -0.48
+    }
+   ],
+   "market_cap": 2223615988.0,
+   "shares_outstanding": 97527017.0,
+   "industry": "Motor Vehicle Parts & Accessories",
+   "state_of_incorporation": "DE",
+   "hq": "MAUMEE, OH",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-01T06:07:04+09:00"
+  },
+  {
+   "id": "0001213900-26-124903",
+   "company": "Protara Therapeutics, Inc.",
+   "ticker": "TARA",
+   "cik": 1359931,
+   "form": "8-K",
+   "items": [
+    "8.01"
+   ],
+   "primary": "FDA",
+   "primary_key": "fda",
+   "emoji": "🏛️",
+   "types": [
+    "FDA"
+   ],
+   "confidence": 65,
+   "summary": "TARA-002 has been granted Rare Pediatric Disease, Orphan Drug, Breakthrough Therapy and Fast Track designations by the FDA.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026124903/0001213900-26-124903-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1359931/000121390026124903/ea0313950-8k_protara.htm",
+   "filed_at": "2026-11-30T16:05:12-05:00",
+   "filed_kst": "2026-12-01 06:05",
+   "price": 3.08,
+   "change": 12.41,
+   "price_history": [
+    {
+     "date": "2026-11-30",
+     "close": 3.08,
+     "change": 12.41
+    },
+    {
+     "date": "2026-11-27",
+     "close": 2.74,
+     "change": 6.2
+    },
+    {
+     "date": "2026-11-25",
+     "close": 2.58,
+     "change": -4.09
+    }
+   ],
+   "market_cap": 189636681.0,
+   "shares_outstanding": 61570351.0,
+   "industry": "Biological Products, (No Diagnostic Substances)",
+   "state_of_incorporation": null,
+   "hq": "NEW YORK, NY",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Smaller reporting company"
+   ],
+   "detected_at": "2026-12-01T06:06:32+09:00"
+  },
+  {
+   "id": "0001758021-26-000040",
+   "company": "Karat Packaging Inc.",
+   "ticker": "KRT",
+   "cik": 1758021,
+   "form": "8-K",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 67,
+   "summary": "(the “Company”) issued a press release announcing that its Board of Directors (the “Board”) has authorized an increase in its share repurchase program (the “Share Repurchase Program”) to permit the Company to purchase up to an additional $10 million of its outstanding common shares, bringing the tot",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1758021/000175802126000040/0001758021-26-000040-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1758021/000175802126000040/krt-20261130.htm",
+   "filed_at": "2026-11-30T16:05:31-05:00",
+   "filed_kst": "2026-12-01 06:05",
+   "price": 34.1,
+   "change": 0.0,
+   "price_history": [
+    {
+     "date": "2026-11-30",
+     "close": 34.1,
+     "change": 0.0
+    },
+    {
+     "date": "2026-11-30",
+     "close": 34.1,
+     "change": 3.49
+    },
+    {
+     "date": "2026-11-27",
+     "close": 32.95,
+     "change": 2.81
+    }
+   ],
+   "market_cap": 682144175.0,
+   "shares_outstanding": 20004228.0,
+   "industry": "Plastics Products, NEC",
+   "state_of_incorporation": "DE",
+   "hq": "CHINO, CA",
+   "entity_category": [
+    "Accelerated filer",
+    "Smaller reporting company",
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-01T06:06:24+09:00"
+  },
+  {
+   "id": "0001193125-26-482014",
+   "company": "DANA Inc",
+   "ticker": "DAN",
+   "cik": 26780,
+   "form": "8-K",
+   "items": [],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A",
+    "파트너십"
+   ],
+   "confidence": 59,
+   "summary": "3 UNAUDITED PRO FORMA CONDENSED COMBINED FINANCIAL INFORMATION OF DANA AND SPINCO Introduction On June 10, 2026, Eaton, Eaton Ohio, SpinCo, Merger Sub, and Dana entered into the Merger Agreement, pursuant to which Dana will combine with the Mobility Business.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/26780/000119312526482014/0001193125-26-482014-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/26780/000119312526482014/d192234dex993.htm",
+   "filed_at": "2026-11-30T16:04:49-05:00",
+   "filed_kst": "2026-12-01 06:04",
+   "price": 22.8,
+   "change": 0.2,
+   "price_history": [
+    {
+     "date": "2026-11-30",
+     "close": 22.8,
+     "change": 0.2
+    },
+    {
+     "date": "2026-11-27",
+     "close": 22.75,
+     "change": -0.52
+    },
+    {
+     "date": "2026-11-25",
+     "close": 22.87,
+     "change": -0.48
+    }
+   ],
+   "market_cap": 2223615988.0,
+   "shares_outstanding": 97527017.0,
+   "industry": "Motor Vehicle Parts & Accessories",
+   "state_of_incorporation": "DE",
+   "hq": "MAUMEE, OH",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-01T06:05:42+09:00"
+  },
   {
    "id": "0001728117-26-000129",
    "company": "Gossamer Bio, Inc.",
@@ -15107,212 +15319,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-11-19T20:01:31+09:00"
-  },
-  {
-   "id": "0001193125-26-467305",
-   "company": "PORTLAND GENERAL ELECTRIC CO /OR/",
-   "ticker": "POR",
-   "cik": 784977,
-   "form": "8-K",
-   "items": [],
-   "primary": "대형계약",
-   "primary_key": "contract",
-   "emoji": "📝",
-   "types": [
-    "대형계약"
-   ],
-   "confidence": 55,
-   "summary": "On November 16, 2026, the Company borrowed $200 million of the additional amount, resulting in aggregate borrowings of $550 million outstanding under the Term Loan Agreement and leaving $150 million available for borrowing through December 31, 2026.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/784977/000119312526467305/0001193125-26-467305-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/784977/000119312526467305/por-ex10_1.htm",
-   "filed_at": "2026-11-18T17:39:20-05:00",
-   "filed_kst": "2026-11-19 07:39",
-   "price": 45.74,
-   "change": -0.0,
-   "price_history": [
-    {
-     "date": "2026-11-19",
-     "close": 45.74,
-     "change": -0.0
-    },
-    {
-     "date": "2026-11-18",
-     "close": 45.74,
-     "change": 0.51
-    },
-    {
-     "date": "2026-11-17",
-     "close": 45.51,
-     "change": -1.81
-    }
-   ],
-   "market_cap": 5447729871.0,
-   "shares_outstanding": 119102096.0,
-   "industry": "Electric Services",
-   "state_of_incorporation": "OR",
-   "hq": "PORTLAND, OR",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-11-19T20:00:53+09:00"
-  },
-  {
-   "id": "0001829126-26-012634",
-   "company": "Hall Chadwick Acquisition Corp",
-   "ticker": "HCAC",
-   "cik": 2079013,
-   "form": "425",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A",
-    "대형계약"
-   ],
-   "confidence": 73,
-   "summary": "2 About the Proposed Business Combination REEcycle and HCAC entered into a business combination agreement dated May 31, 2026, valuing REEcycle at $400 million of total equity consideration, of which up to $50 million is contingent consideration payable only if REEcycle achieves a commercial producti",
-   "deal_role": "target",
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2079013/000182912626012634/0001829126-26-012634-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2079013/000182912626012634/hallchadwick_ex99-1.htm",
-   "filed_at": "2026-11-18T17:28:22-05:00",
-   "filed_kst": "2026-11-19 07:28",
-   "price": 10.25,
-   "change": -0.05,
-   "price_history": [
-    {
-     "date": "2026-11-18",
-     "close": 10.25,
-     "change": -0.05
-    },
-    {
-     "date": "2026-11-17",
-     "close": 10.26,
-     "change": -0.05
-    },
-    {
-     "date": "2026-11-16",
-     "close": 10.26,
-     "change": 0.2
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Secondary Smelting & Refining of  Nonferrous Metals",
-   "state_of_incorporation": "Cayman Islands",
-   "hq": "GRAND CAYMAN",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-11-19T07:29:46+09:00"
-  },
-  {
-   "id": "0001829126-26-012633",
-   "company": "Hall Chadwick Acquisition Corp",
-   "ticker": "HCAC",
-   "cik": 2079013,
-   "form": "8-K",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A",
-    "대형계약"
-   ],
-   "confidence": 73,
-   "summary": "2 About the Proposed Business Combination REEcycle and HCAC entered into a business combination agreement dated May 31, 2026, valuing REEcycle at $400 million of total equity consideration, of which up to $50 million is contingent consideration payable only if REEcycle achieves a commercial producti",
-   "deal_role": "target",
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2079013/000182912626012633/0001829126-26-012633-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2079013/000182912626012633/hallchadwick_ex99-1.htm",
-   "filed_at": "2026-11-18T17:28:14-05:00",
-   "filed_kst": "2026-11-19 07:28",
-   "price": 10.25,
-   "change": -0.05,
-   "price_history": [
-    {
-     "date": "2026-11-18",
-     "close": 10.25,
-     "change": -0.05
-    },
-    {
-     "date": "2026-11-17",
-     "close": 10.26,
-     "change": -0.05
-    },
-    {
-     "date": "2026-11-16",
-     "close": 10.26,
-     "change": 0.2
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Secondary Smelting & Refining of  Nonferrous Metals",
-   "state_of_incorporation": "Cayman Islands",
-   "hq": "GRAND CAYMAN",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-11-19T07:29:45+09:00"
-  },
-  {
-   "id": "0000076605-26-000116",
-   "company": "PATRICK INDUSTRIES INC",
-   "ticker": "PATK",
-   "cik": 76605,
-   "form": "8-K",
-   "items": [
-    "5.07",
-    "8.01",
-    "9.01"
-   ],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 55,
-   "summary": "(the “Company” or “Patrick”) entered into an Agreement and Plan of Merger (the “Merger Agreement”) with LCI Industries (“LCI”), Planet First Merger Sub Inc.",
-   "deal_role": null,
-   "is_followup": true,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/76605/000007660526000116/0000076605-26-000116-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/76605/000007660526000116/patk-20261118.htm",
-   "filed_at": "2026-11-18T17:21:34-05:00",
-   "filed_kst": "2026-11-19 07:21",
-   "price": 82.31,
-   "change": 0.0,
-   "price_history": [
-    {
-     "date": "2026-11-18",
-     "close": 82.31,
-     "change": 0.0
-    },
-    {
-     "date": "2026-11-18",
-     "close": 82.31,
-     "change": 2.64
-    },
-    {
-     "date": "2026-11-17",
-     "close": 80.19,
-     "change": -1.91
-    }
-   ],
-   "market_cap": 2643654310.0,
-   "shares_outstanding": 32118264.0,
-   "industry": "Motor Vehicle Parts & Accessories",
-   "state_of_incorporation": "IN",
-   "hq": "ELKHART, IN",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-11-19T07:22:24+09:00"
   }
  ]
 }
