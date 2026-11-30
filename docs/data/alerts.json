@@ -1,7 +1,58 @@
 {
- "updated_at": "2026-12-01T07:24:42+09:00",
+ "updated_at": "2026-12-01T07:29:35+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001213900-26-125036",
+   "company": "Envista Holdings Corp",
+   "ticker": "NVST",
+   "cik": 1757073,
+   "form": "8-K",
+   "items": [],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A",
+    "파트너십"
+   ],
+   "confidence": 55,
+   "summary": "EX-10.1 3 ea031392101ex10-1.htm CREDIT AGREEMENT, DATED AS OF NOVEMBER 30, 2026, AMONG ENVISTA HOLDINGS CORPORATION, AS THE BORROWER, THE LENDERS AND ISSUING BANKS FROM TIME TO TIME PARTY THERETO AND WELLS FARGO BANK, NATIONAL ASSOCIATION, AS ADMINISTRATIVE AGENT Exhibit 10.1 Published CUSIP Numbers",
+   "deal_role": "acquirer",
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1757073/000121390026125036/0001213900-26-125036-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1757073/000121390026125036/ea031392101ex10-1.htm",
+   "filed_at": "2026-11-30T17:26:56-05:00",
+   "filed_kst": "2026-12-01 07:26",
+   "price": 24.59,
+   "change": -0.61,
+   "price_history": [
+    {
+     "date": "2026-11-30",
+     "close": 24.59,
+     "change": -0.61
+    },
+    {
+     "date": "2026-11-27",
+     "close": 24.74,
+     "change": 0.9
+    },
+    {
+     "date": "2026-11-25",
+     "close": 24.52,
+     "change": 0.33
+    }
+   ],
+   "market_cap": 3942882025.0,
+   "shares_outstanding": 160344938.0,
+   "industry": "Dental Equipment & Supplies",
+   "state_of_incorporation": "DE",
+   "hq": "BREA, CA",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-01T07:28:02+09:00"
+  },
   {
    "id": "0001213900-26-125023",
    "company": "Stratum Holdings Corp.",
@@ -15249,61 +15300,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-11-19T21:59:47+09:00"
-  },
-  {
-   "id": "0001032220-26-000048",
-   "company": "MAXIMUS, INC.",
-   "ticker": "MMS",
-   "cik": 1032220,
-   "form": "8-K",
-   "items": [
-    "2.02",
-    "9.01"
-   ],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A",
-    "대형계약",
-    "가이던스상향"
-   ],
-   "confidence": 68,
-   "summary": "\" Caswell continued, \"Subsequent to fiscal year-end, we completed the acquisition of Agile Defense, which significantly expands our position in defense and national security markets and enhances our portfolio of technology-enabled capabilities.",
-   "deal_role": "acquirer",
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1032220/000103222026000048/0001032220-26-000048-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1032220/000103222026000048/mms-2026x09x30x8kxex991.htm",
-   "filed_at": "2026-11-19T07:50:59-05:00",
-   "filed_kst": "2026-11-19 21:50",
-   "price": 65.26,
-   "change": -0.0,
-   "price_history": [
-    {
-     "date": "2026-11-19",
-     "close": 65.26,
-     "change": -0.0
-    },
-    {
-     "date": "2026-11-18",
-     "close": 65.26,
-     "change": 1.35
-    },
-    {
-     "date": "2026-11-17",
-     "close": 64.39,
-     "change": -1.54
-    }
-   ],
-   "market_cap": 3416867613.0,
-   "shares_outstanding": 52357763.0,
-   "industry": "Services-Business Services, NEC",
-   "state_of_incorporation": "VA",
-   "hq": "MCLEAN, VA",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-11-19T21:59:43+09:00"
   }
  ]
 }
