@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-11-30T21:59:16+09:00",
+ "updated_at": "2026-11-30T22:04:52+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001178913-26-005425",
+   "company": "monday.com Ltd.",
+   "ticker": "MNDY",
+   "cik": 1845338,
+   "form": "6-K",
+   "items": [],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 63,
+   "summary": "com Announces New $500 Million Share Repurchase Program New authorization follows completion of the $870 million program approved in September 2025 NEW YORK & TEL AVIV, Israel--(BUSINESS WIRE)--November 30, 2026--monday.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1845338/000117891326005425/0001178913-26-005425-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1845338/000117891326005425/exhibit_99-1.htm",
+   "filed_at": "2026-11-30T08:00:11-05:00",
+   "filed_kst": "2026-11-30 22:00",
+   "price": 76.72,
+   "change": -0.0,
+   "price_history": [
+    {
+     "date": "2026-11-30",
+     "close": 76.72,
+     "change": -0.0
+    },
+    {
+     "date": "2026-11-27",
+     "close": 76.72,
+     "change": -0.43
+    },
+    {
+     "date": "2026-11-25",
+     "close": 77.06,
+     "change": 2.6
+    }
+   ],
+   "market_cap": 3925058264.0,
+   "shares_outstanding": 51160822.0,
+   "industry": "Services-Prepackaged Software",
+   "state_of_incorporation": "Israel",
+   "hq": "TEL AVIV-YAFO, L3",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-11-30T22:01:36+09:00"
+  },
   {
    "id": "0001711375-26-000069",
    "company": "Loma Negra Compania Industrial Argentina Sociedad Anonima",
@@ -15295,56 +15345,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-11-19T03:27:49+09:00"
-  },
-  {
-   "id": "0000909037-26-000042",
-   "company": "CHEMICAL & MINING CO OF CHILE INC",
-   "ticker": "SQM",
-   "cik": 909037,
-   "form": "6-K",
-   "items": [],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 56,
-   "summary": "(2) Adjusted EBITDA = EBITDA – Other income – Other gains (losses) - Share of Profit of associates and joint ventures accounted for using the equity method + Other expenses by function + Net impairment gains on reversal (losses) of financial assets – Finance income – Currency differences.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/909037/000090903726000042/0000909037-26-000042-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/909037/000090903726000042/a6-ksqmx3q2026earningsrele.htm",
-   "filed_at": "2026-11-18T12:09:29-05:00",
-   "filed_kst": "2026-11-19 02:09",
-   "price": 48.55,
-   "change": -5.89,
-   "price_history": [
-    {
-     "date": "2026-11-18",
-     "close": 48.55,
-     "change": -5.89
-    },
-    {
-     "date": "2026-11-17",
-     "close": 51.59,
-     "change": 0.9
-    },
-    {
-     "date": "2026-11-16",
-     "close": 51.13,
-     "change": -4.63
-    }
-   ],
-   "market_cap": 12778191240.0,
-   "shares_outstanding": 263196524.0,
-   "industry": "Mining & Quarrying of  Nonmetallic Minerals (No Fuels)",
-   "state_of_incorporation": "Chile",
-   "hq": "SANTIAGO CHILE, F3",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-11-19T02:10:55+09:00"
   }
  ]
 }
