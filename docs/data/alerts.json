@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-01T05:44:24+09:00",
+ "updated_at": "2026-12-01T05:49:11+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001104659-26-132784",
+   "company": "Bioceres Crop Solutions Corp.",
+   "ticker": "BIOX",
+   "cik": 1769484,
+   "form": "6-K",
+   "items": [],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 56,
+   "summary": "4 ​ 16,481,770 ​ 16,228,480 Recoverable income tax ​ 3,391 — Deferred tax assets ​ 7 407,179 274,314 Investments in joint ventures and associates ​ 11 41,927,006 40,780,055 Property, plant and equipment 5.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1769484/000110465926132784/0001104659-26-132784-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1769484/000110465926132784/biox-20260930xex99d1.htm",
+   "filed_at": "2026-11-30T15:45:28-05:00",
+   "filed_kst": "2026-12-01 05:45",
+   "price": 0.17,
+   "change": -4.16,
+   "price_history": [
+    {
+     "date": "2026-11-30",
+     "close": 0.17,
+     "change": -4.16
+    },
+    {
+     "date": "2026-11-27",
+     "close": 0.18,
+     "change": 2.3
+    },
+    {
+     "date": "2026-11-25",
+     "close": 0.17,
+     "change": -0.57
+    }
+   ],
+   "market_cap": 10848701.0,
+   "shares_outstanding": 63815891.0,
+   "industry": "Agricultural Chemicals",
+   "state_of_incorporation": "Cayman Islands",
+   "hq": "GEORGE TOWN, GRAND CAYMAN, E9",
+   "entity_category": [
+    "Accelerated filer"
+   ],
+   "detected_at": "2026-12-01T05:46:14+09:00"
+  },
   {
    "id": "0000947871-26-001067",
    "company": "STMicroelectronics N.V.",
@@ -15261,59 +15311,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-11-19T07:03:38+09:00"
-  },
-  {
-   "id": "0001437749-26-037575",
-   "company": "Perma-Pipe International Holdings, Inc.",
-   "ticker": "PPIH",
-   "cik": 914122,
-   "form": "8-K",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A",
-    "파트너십",
-    "대형계약"
-   ],
-   "confidence": 79,
-   "summary": "Strategic Expansion into India In a further milestone in its international expansion strategy, Perma-Pipe, through its subsidiary Perma-Pipe Qatar, has completed the acquisition of a 51% equity interest in the newly formed Welspun Special Coating Private Limited (WSCPL) from Welspun DI Pipes Limited",
-   "deal_role": "acquirer",
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/914122/000143774926037575/0001437749-26-037575-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/914122/000143774926037575/ex_1047166.htm",
-   "filed_at": "2026-11-18T16:59:57-05:00",
-   "filed_kst": "2026-11-19 06:59",
-   "price": 27.71,
-   "change": 2.74,
-   "price_history": [
-    {
-     "date": "2026-11-18",
-     "close": 27.71,
-     "change": 2.74
-    },
-    {
-     "date": "2026-11-17",
-     "close": 26.97,
-     "change": -0.19
-    },
-    {
-     "date": "2026-11-16",
-     "close": 27.02,
-     "change": -4.42
-    }
-   ],
-   "market_cap": 227088410.0,
-   "shares_outstanding": 8195179.0,
-   "industry": "Industrial & Commercial Fans & Blowers & Air Purifing Equip",
-   "state_of_incorporation": "DE",
-   "hq": "THE WOODLANDS, TX",
-   "entity_category": [
-    "Accelerated filer",
-    "Smaller reporting company"
-   ],
-   "detected_at": "2026-11-19T07:01:12+09:00"
   }
  ]
 }
