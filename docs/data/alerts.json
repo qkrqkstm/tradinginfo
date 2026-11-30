@@ -1,7 +1,62 @@
 {
- "updated_at": "2026-12-01T02:44:21+09:00",
+ "updated_at": "2026-12-01T02:49:45+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001628280-26-076171",
+   "company": "Creatd, Inc.",
+   "ticker": "CRTD",
+   "cik": 1357671,
+   "form": "8-K",
+   "items": [
+    "1.01",
+    "7.01",
+    "9.01"
+   ],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 56,
+   "summary": "Flyte combines a direct-to-consumer booking platform, standardized pricing on select routes and strategic partnerships to deliver privacy, comfort, reliability and convenience at a competitive price.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1357671/000162828026076171/0001628280-26-076171-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1357671/000162828026076171/crtd_-xvjetxxxglobalxsettl.htm",
+   "filed_at": "2026-11-30T12:47:47-05:00",
+   "filed_kst": "2026-12-01 02:47",
+   "price": 4.8,
+   "change": -7.51,
+   "price_history": [
+    {
+     "date": "2026-11-30",
+     "close": 4.8,
+     "change": -7.51
+    },
+    {
+     "date": "2026-11-27",
+     "close": 5.19,
+     "change": 2.98
+    },
+    {
+     "date": "2026-11-25",
+     "close": 5.04,
+     "change": 1.0
+    }
+   ],
+   "market_cap": 29081726.0,
+   "shares_outstanding": 6058693.0,
+   "industry": "Air Transportation, Nonscheduled",
+   "state_of_incorporation": "NV",
+   "hq": "DOVER, DE",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Smaller reporting company"
+   ],
+   "detected_at": "2026-12-01T02:48:24+09:00"
+  },
   {
    "id": "0001648416-26-000149",
    "company": "Ferrari N.V.",
@@ -15266,63 +15321,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-11-19T06:42:42+09:00"
-  },
-  {
-   "id": "0001327567-26-000030",
-   "company": "Palo Alto Networks Inc",
-   "ticker": "PANW",
-   "cik": 1327567,
-   "form": "8-K",
-   "items": [
-    "2.02",
-    "3.02",
-    "7.01",
-    "8.01"
-   ],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입",
-    "M&A",
-    "가이던스상향"
-   ],
-   "confidence": 81,
-   "summary": "On November 17, 2026, the Board of Directors of the Company approved an extension of the Company’s current repurchase authorization of $1 billion of the Company’s common stock until December 31, 2027.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1327567/000132756726000030/0001327567-26-000030-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1327567/000132756726000030/ex991q127earningsrelease.htm",
-   "filed_at": "2026-11-18T16:37:04-05:00",
-   "filed_kst": "2026-11-19 06:37",
-   "price": 339.92,
-   "change": -0.0,
-   "price_history": [
-    {
-     "date": "2026-11-18",
-     "close": 339.92,
-     "change": -0.0
-    },
-    {
-     "date": "2026-11-18",
-     "close": 339.92,
-     "change": 9.9
-    },
-    {
-     "date": "2026-11-17",
-     "close": 309.29,
-     "change": -2.15
-    }
-   ],
-   "market_cap": 278054560000.0,
-   "shares_outstanding": 818000000.0,
-   "industry": "Computer Peripheral Equipment, NEC",
-   "state_of_incorporation": "DE",
-   "hq": "SANTA CLARA, CA",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-11-19T06:38:22+09:00"
   }
  ]
 }
