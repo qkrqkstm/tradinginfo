@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-01T03:14:44+09:00",
+ "updated_at": "2026-12-01T03:19:43+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001493152-26-054620",
+   "company": "Electrovaya Inc.",
+   "ticker": "ELVA",
+   "cik": 1844450,
+   "form": "6-K",
+   "items": [],
+   "primary": "대형계약",
+   "primary_key": "contract",
+   "emoji": "📝",
+   "types": [
+    "대형계약"
+   ],
+   "confidence": 55,
+   "summary": "The initial deployment is part of Ability Tri-Modal’s approximately US$8.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1844450/000149315226054620/0001493152-26-054620-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1844450/000149315226054620/ex99-1.htm",
+   "filed_at": "2026-11-30T13:15:03-05:00",
+   "filed_kst": "2026-12-01 03:15",
+   "price": 4.01,
+   "change": 5.66,
+   "price_history": [
+    {
+     "date": "2026-11-30",
+     "close": 4.01,
+     "change": 5.66
+    },
+    {
+     "date": "2026-11-27",
+     "close": 3.8,
+     "change": 7.95
+    },
+    {
+     "date": "2026-11-25",
+     "close": 3.52,
+     "change": 4.76
+    }
+   ],
+   "market_cap": 136892037.0,
+   "shares_outstanding": 34137665.0,
+   "industry": "Miscellaneous Electrical Machinery, Equipment & Supplies",
+   "state_of_incorporation": "Ontario, Canada",
+   "hq": "MISSISSAUGA, A6",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-01T03:15:54+09:00"
+  },
   {
    "id": "0001628280-26-076171",
    "company": "Creatd, Inc.",
@@ -15269,58 +15319,6 @@
     "Smaller reporting company"
    ],
    "detected_at": "2026-11-19T06:48:11+09:00"
-  },
-  {
-   "id": "0001096343-26-000088",
-   "company": "MARKEL GROUP INC.",
-   "ticker": "MKL",
-   "cik": 1096343,
-   "form": "8-K",
-   "items": [
-    "8.01"
-   ],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입"
-   ],
-   "confidence": 63,
-   "summary": "0 billion share repurchase authorization (the \"Existing Authorization\").",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1096343/000109634326000088/0001096343-26-000088-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1096343/000109634326000088/mkl-20261118.htm",
-   "filed_at": "2026-11-18T16:41:21-05:00",
-   "filed_kst": "2026-11-19 06:41",
-   "price": 1940.17,
-   "change": -0.0,
-   "price_history": [
-    {
-     "date": "2026-11-18",
-     "close": 1940.17,
-     "change": -0.0
-    },
-    {
-     "date": "2026-11-18",
-     "close": 1940.17,
-     "change": -0.89
-    },
-    {
-     "date": "2026-11-17",
-     "close": 1957.5,
-     "change": -1.7
-    }
-   ],
-   "market_cap": 23727047092.0,
-   "shares_outstanding": 12229365.0,
-   "industry": "Fire, Marine & Casualty Insurance",
-   "state_of_incorporation": "VA",
-   "hq": "GLEN ALLEN, VA",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-11-19T06:42:42+09:00"
   }
  ]
 }
