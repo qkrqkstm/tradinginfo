@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-01T06:29:15+09:00",
+ "updated_at": "2026-12-01T06:34:31+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001193125-26-482116",
+   "company": "Kinetik Holdings Inc.",
+   "ticker": "KNTK",
+   "cik": 1692787,
+   "form": "425",
+   "items": [],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 63,
+   "summary": "This morning, we announced that Kinetik has entered into a merger agreement to be acquired by Targa Resources, and I want you to hear what that means directly from me.",
+   "deal_role": "target",
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1692787/000119312526482116/0001193125-26-482116-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1692787/000119312526482116/d72386d425.htm",
+   "filed_at": "2026-11-30T16:29:46-05:00",
+   "filed_kst": "2026-12-01 06:29",
+   "price": 56.38,
+   "change": -0.0,
+   "price_history": [
+    {
+     "date": "2026-11-30",
+     "close": 56.38,
+     "change": -0.0
+    },
+    {
+     "date": "2026-11-30",
+     "close": 56.38,
+     "change": -5.66
+    },
+    {
+     "date": "2026-11-27",
+     "close": 59.76,
+     "change": 9.25
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Natural Gas Transmission",
+   "state_of_incorporation": "DE",
+   "hq": "HOUSTON, TX",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-01T06:30:54+09:00"
+  },
   {
    "id": "0001493152-26-054661",
    "company": "Primo Brands Corp",
@@ -15246,61 +15296,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-11-19T21:29:07+09:00"
-  },
-  {
-   "id": "0001140361-26-044811",
-   "company": "Passage BIO, Inc.",
-   "ticker": "PASG",
-   "cik": 1787297,
-   "form": "8-K",
-   "items": [
-    "7.01",
-    "9.01"
-   ],
-   "primary": "FDA",
-   "primary_key": "fda",
-   "emoji": "🏛️",
-   "types": [
-    "임상통과",
-    "FDA"
-   ],
-   "confidence": 80,
-   "summary": "Food and Drug Administration granted REM-422 Orphan Drug Designation for ACC and AML and Fast Track designation for ACC.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1787297/000114036126044811/0001140361-26-044811-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1787297/000114036126044811/ef20085895_ex99-1.htm",
-   "filed_at": "2026-11-19T07:15:58-05:00",
-   "filed_kst": "2026-11-19 21:15",
-   "price": 4.13,
-   "change": -2.01,
-   "price_history": [
-    {
-     "date": "2026-11-18",
-     "close": 4.14,
-     "change": -2.01
-    },
-    {
-     "date": "2026-11-17",
-     "close": 4.22,
-     "change": 2.18
-    },
-    {
-     "date": "2026-11-16",
-     "close": 4.13,
-     "change": -2.82
-    }
-   ],
-   "market_cap": 13289555.0,
-   "shares_outstanding": 3217810.0,
-   "industry": "Biological Products, (No Diagnostic Substances)",
-   "state_of_incorporation": "DE",
-   "hq": "PHILADELPHIA, PA",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company"
-   ],
-   "detected_at": "2026-11-19T21:29:04+09:00"
   }
  ]
 }
