@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-11-30T21:54:19+09:00",
+ "updated_at": "2026-11-30T21:59:16+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001711375-26-000069",
+   "company": "Loma Negra Compania Industrial Argentina Sociedad Anonima",
+   "ticker": "LOMA",
+   "cik": 1711375,
+   "form": "6-K",
+   "items": [],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 59,
+   "summary": "– Relevant Event Dear Sirs, We are writing in accordance with Article 3, paragraph 23, Section II, Chapter I, Title XII of the Argentine National Securities Commission (“Comisión Nacional de Valores”) Regulations (2013 revised version) regarding the share repurchase plan that was approved by the Boa",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1711375/000171137526000069/0001711375-26-000069-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1711375/000171137526000069/a301126recompradeacciones.htm",
+   "filed_at": "2026-11-30T07:56:36-05:00",
+   "filed_kst": "2026-11-30 21:56",
+   "price": 8.77,
+   "change": 2.57,
+   "price_history": [
+    {
+     "date": "2026-11-27",
+     "close": 8.77,
+     "change": 2.57
+    },
+    {
+     "date": "2026-11-25",
+     "close": 8.55,
+     "change": 3.89
+    },
+    {
+     "date": "2026-11-24",
+     "close": 8.23,
+     "change": -1.2
+    }
+   ],
+   "market_cap": 5117147234.0,
+   "shares_outstanding": 583483151.0,
+   "industry": "Cement, Hydraulic",
+   "state_of_incorporation": null,
+   "hq": "BUENOS AIRES, C1",
+   "entity_category": [
+    "Accelerated filer"
+   ],
+   "detected_at": "2026-11-30T21:57:20+09:00"
+  },
   {
    "id": "0001193125-26-480871",
    "company": "Fulgent Genetics, Inc.",
@@ -15295,58 +15345,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-11-19T02:10:55+09:00"
-  },
-  {
-   "id": "0001437749-26-037497",
-   "company": "FIRST COMMUNITY BANKSHARES INC /VA/",
-   "ticker": "FCBC",
-   "cik": 859070,
-   "form": "8-K",
-   "items": [
-    "8.01"
-   ],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입"
-   ],
-   "confidence": 59,
-   "summary": "(the “Company”) adopted a new stock repurchase plan for 3.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/859070/000143774926037497/0001437749-26-037497-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/859070/000143774926037497/fcbc20261118_8k.htm",
-   "filed_at": "2026-11-18T12:00:57-05:00",
-   "filed_kst": "2026-11-19 02:00",
-   "price": 45.13,
-   "change": 0.0,
-   "price_history": [
-    {
-     "date": "2026-11-18",
-     "close": 45.13,
-     "change": 0.0
-    },
-    {
-     "date": "2026-11-18",
-     "close": 45.13,
-     "change": -0.3
-    },
-    {
-     "date": "2026-11-17",
-     "close": 45.27,
-     "change": -0.66
-    }
-   ],
-   "market_cap": 853684315.0,
-   "shares_outstanding": 18916116.0,
-   "industry": "State Commercial Banks",
-   "state_of_incorporation": "VA",
-   "hq": "BLUEFIELD, VA",
-   "entity_category": [
-    "Accelerated filer"
-   ],
-   "detected_at": "2026-11-19T02:01:58+09:00"
   }
  ]
 }
