@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-01T00:39:36+09:00",
+ "updated_at": "2026-12-01T00:44:34+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001213900-26-124749",
+   "company": "CollPlant Biotechnologies Ltd",
+   "ticker": "OPHI",
+   "cik": 1631487,
+   "form": "6-K",
+   "items": [],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 56,
+   "summary": "The approach is also supported by funded programs: a strategic partnership with Boeing to develop a laser-based accelerator for large-scale engineering simulation, a paid collaboration with the Israel Ministry of Defense, and a grant of approximately $1.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1631487/000121390026124749/0001213900-26-124749-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1631487/000121390026124749/ea031387401ex99-1.htm",
+   "filed_at": "2026-11-30T10:41:27-05:00",
+   "filed_kst": "2026-12-01 00:41",
+   "price": 4.15,
+   "change": 13.7,
+   "price_history": [
+    {
+     "date": "2026-11-30",
+     "close": 4.15,
+     "change": 13.7
+    },
+    {
+     "date": "2026-11-27",
+     "close": 3.65,
+     "change": 21.67
+    },
+    {
+     "date": "2026-11-25",
+     "close": 3.0,
+     "change": -4.15
+    }
+   ],
+   "market_cap": 53132475.0,
+   "shares_outstanding": 12803006.0,
+   "industry": "Orthopedic, Prosthetic & Surgical Appliances & Supplies",
+   "state_of_incorporation": "Israel",
+   "hq": "REHOVOT",
+   "entity_category": [
+    "Non-accelerated filer"
+   ],
+   "detected_at": "2026-12-01T00:42:21+09:00"
+  },
   {
    "id": "0001628280-26-076147",
    "company": "ERICSSON LM TELEPHONE CO",
@@ -15281,58 +15331,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-11-19T06:22:29+09:00"
-  },
-  {
-   "id": "0001193125-26-467135",
-   "company": "Kensington Capital Acquisition Corp. VI",
-   "ticker": "KCA-UN",
-   "cik": 2102713,
-   "form": "425",
-   "items": [],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 56,
-   "summary": "“Their expertise will be invaluable as we execute our strategic partnerships, scale operations and advance our mission to onshore the critical mineral supply chains that power the global economy and safeguard national security.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2102713/000119312526467135/0001193125-26-467135-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2102713/000119312526467135/d167406d425.htm",
-   "filed_at": "2026-11-18T16:17:28-05:00",
-   "filed_kst": "2026-11-19 06:17",
-   "price": 10.2,
-   "change": 0.25,
-   "price_history": [
-    {
-     "date": "2026-11-18",
-     "close": 10.19,
-     "change": 0.25
-    },
-    {
-     "date": "2026-11-17",
-     "close": 10.17,
-     "change": -0.29
-    },
-    {
-     "date": "2026-11-16",
-     "close": 10.2,
-     "change": 0.2
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Industrial Inorganic Chemicals",
-   "state_of_incorporation": "Cayman Islands",
-   "hq": "WESTBURY, NY",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-11-19T06:19:12+09:00"
   }
  ]
 }
