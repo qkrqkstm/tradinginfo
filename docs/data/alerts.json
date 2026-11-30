@@ -1,7 +1,216 @@
 {
- "updated_at": "2026-11-30T22:29:09+09:00",
+ "updated_at": "2026-11-30T22:35:00+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001650107-26-000155",
+   "company": "COCA-COLA EUROPACIFIC PARTNERS plc",
+   "ticker": "CCEP",
+   "cik": 1650107,
+   "form": "6-K",
+   "items": [],
+   "primary": "주식소각",
+   "primary_key": "retirement",
+   "emoji": "🔥",
+   "types": [
+    "주식소각"
+   ],
+   "confidence": 59,
+   "summary": "The repurchased ordinary shares will be cancelled.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1650107/000165010726000155/0001650107-26-000155-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1650107/000165010726000155/a20261130ccepform6-kweekly.htm",
+   "filed_at": "2026-11-30T08:34:04-05:00",
+   "filed_kst": "2026-11-30 22:34",
+   "price": 118.06,
+   "change": 0.0,
+   "price_history": [
+    {
+     "date": "2026-11-30",
+     "close": 118.06,
+     "change": 0.0
+    },
+    {
+     "date": "2026-11-27",
+     "close": 118.06,
+     "change": 0.06
+    },
+    {
+     "date": "2026-11-25",
+     "close": 117.99,
+     "change": 0.57
+    }
+   ],
+   "market_cap": 53019158211.0,
+   "shares_outstanding": 449086551.0,
+   "industry": "Bottled & Canned Soft Drinks & Carbonated Waters",
+   "state_of_incorporation": "United Kingdom",
+   "hq": "UXBRIDGE",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-11-30T22:34:29+09:00"
+  },
+  {
+   "id": "0001493152-26-054587",
+   "company": "FF EAI Robotics Ecosystem Inc.",
+   "ticker": "FFR",
+   "cik": 1460702,
+   "form": "8-K",
+   "items": [
+    "7.01",
+    "9.01"
+   ],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 56,
+   "summary": "1 Overall in RoboColiseum Season II, Plans to Hold a Robot Delivery and Strategic Partnership Ceremony with a California Public School District ● FF OmniMind™, FFR’s proprietary Physical AI Brain, ranked No.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1460702/000149315226054587/0001493152-26-054587-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1460702/000149315226054587/ex99-1.htm",
+   "filed_at": "2026-11-30T08:30:32-05:00",
+   "filed_kst": "2026-11-30 22:30",
+   "price": 0.53,
+   "change": 3.11,
+   "price_history": [
+    {
+     "date": "2026-11-27",
+     "close": 0.53,
+     "change": 3.11
+    },
+    {
+     "date": "2026-11-25",
+     "close": 0.51,
+     "change": 0.0
+    },
+    {
+     "date": "2026-11-24",
+     "close": 0.51,
+     "change": -0.96
+    }
+   ],
+   "market_cap": 14667377.0,
+   "shares_outstanding": 27674296.0,
+   "industry": "Finance Services",
+   "state_of_incorporation": "DE",
+   "hq": "EL SEGUNDO, CA",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Smaller reporting company"
+   ],
+   "detected_at": "2026-11-30T22:31:33+09:00"
+  },
+  {
+   "id": "0001213900-26-124701",
+   "company": "Solmate Infrastructure PLC",
+   "ticker": "SLMT",
+   "cik": 1939965,
+   "form": "6-K",
+   "items": [],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 67,
+   "summary": "1 Solmate Infrastructure (Nasdaq: SLMT) Announces $10 Million Share Buyback Program, Subject to the Completion of a Required Capital Reduction Process Contingent Board approval of program reflects Board’s confidence in the Company’s SOL treasury, infrastructure strategy and long-term value per share",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1939965/000121390026124701/0001213900-26-124701-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1939965/000121390026124701/ea031384601ex99-1.htm",
+   "filed_at": "2026-11-30T08:30:08-05:00",
+   "filed_kst": "2026-11-30 22:30",
+   "price": 2.88,
+   "change": -4.0,
+   "price_history": [
+    {
+     "date": "2026-11-27",
+     "close": 2.88,
+     "change": -4.0
+    },
+    {
+     "date": "2026-11-25",
+     "close": 3.0,
+     "change": 6.57
+    },
+    {
+     "date": "2026-11-24",
+     "close": 2.82,
+     "change": 9.53
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Finance Services",
+   "state_of_incorporation": "Ireland",
+   "hq": "DUBLIN 4",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-11-30T22:30:59+09:00"
+  },
+  {
+   "id": "0001683168-26-009174",
+   "company": "Empery Digital Inc.",
+   "ticker": "EMPD",
+   "cik": 1829794,
+   "form": "8-K",
+   "items": [
+    "7.01",
+    "8.01",
+    "9.01"
+   ],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 63,
+   "summary": "1 Empery Digital Announces Update on Share Repurchase Program Empery Digital Has Repurchased Incremental 1,200,931 Shares Empery Digital Has Repurchased Approximately 29.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1829794/000168316826009174/0001683168-26-009174-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1829794/000168316826009174/empery_ex9901.htm",
+   "filed_at": "2026-11-30T08:30:13-05:00",
+   "filed_kst": "2026-11-30 22:30",
+   "price": 2.42,
+   "change": 10.73,
+   "price_history": [
+    {
+     "date": "2026-11-27",
+     "close": 2.42,
+     "change": 10.73
+    },
+    {
+     "date": "2026-11-25",
+     "close": 2.19,
+     "change": 2.82
+    },
+    {
+     "date": "2026-11-24",
+     "close": 2.13,
+     "change": 12.11
+    }
+   ],
+   "market_cap": 67153771.0,
+   "shares_outstanding": 27749492.0,
+   "industry": "Finance Services",
+   "state_of_incorporation": "DE",
+   "hq": "PFLUGERVILLE, TX",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-11-30T22:30:58+09:00"
+  },
   {
    "id": "0001213900-26-124699",
    "company": "NEUROONE MEDICAL TECHNOLOGIES Corp",
@@ -15122,216 +15331,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-11-19T06:10:49+09:00"
-  },
-  {
-   "id": "0001709164-26-000189",
-   "company": "Hamilton Beach Brands Holding Co",
-   "ticker": "HBB",
-   "cik": 1709164,
-   "form": "8-K",
-   "items": [
-    "5.02",
-    "7.01",
-    "9.01"
-   ],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 56,
-   "summary": "The Company has multiyear agreements to design, sell, market, and distribute Numilk ® plant-based milk makers and Sunkist ® commercial juicers and sectionizers.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1709164/000170916426000189/0001709164-26-000189-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1709164/000170916426000189/hbb-20261118.htm",
-   "filed_at": "2026-11-18T16:08:24-05:00",
-   "filed_kst": "2026-11-19 06:08",
-   "price": 30.29,
-   "change": 3.59,
-   "price_history": [
-    {
-     "date": "2026-11-18",
-     "close": 30.29,
-     "change": 3.59
-    },
-    {
-     "date": "2026-11-17",
-     "close": 29.24,
-     "change": -2.21
-    },
-    {
-     "date": "2026-11-16",
-     "close": 29.9,
-     "change": -4.04
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Electric Housewares & Fans",
-   "state_of_incorporation": "DE",
-   "hq": "GLEN ALLEN, VA",
-   "entity_category": [
-    "Accelerated filer",
-    "Smaller reporting company"
-   ],
-   "detected_at": "2026-11-19T06:09:42+09:00"
-  },
-  {
-   "id": "0001474432-26-000110",
-   "company": "Everpure, Inc.",
-   "ticker": "P",
-   "cik": 1474432,
-   "form": "8-K",
-   "items": [
-    "2.02",
-    "9.01"
-   ],
-   "primary": "가이던스상향",
-   "primary_key": "guidance",
-   "emoji": "⬆️",
-   "types": [
-    "가이던스상향"
-   ],
-   "confidence": 58,
-   "summary": "“Q3 marked another outstanding quarter of execution for Everpure, where we delivered record revenue and operating income, exceeding the high end of our guidance,” said Everpure CFO Tarek Robbiati.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1474432/000147443226000110/0001474432-26-000110-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1474432/000147443226000110/everpure-ex991q3fy2027xpre.htm",
-   "filed_at": "2026-11-18T16:06:52-05:00",
-   "filed_kst": "2026-11-19 06:06",
-   "price": 101.0,
-   "change": -0.78,
-   "price_history": [
-    {
-     "date": "2026-11-18",
-     "close": 101.0,
-     "change": -0.78
-    },
-    {
-     "date": "2026-11-17",
-     "close": 101.79,
-     "change": -1.82
-    },
-    {
-     "date": "2026-11-16",
-     "close": 103.68,
-     "change": -3.99
-    }
-   ],
-   "market_cap": 33655952351.0,
-   "shares_outstanding": 333227251.0,
-   "industry": "Computer Storage Devices",
-   "state_of_incorporation": "DE",
-   "hq": "SANTA CLARA, CA",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-11-19T06:08:02+09:00"
-  },
-  {
-   "id": "0001213900-26-121813",
-   "company": "Sizzle Acquisition Corp. II",
-   "ticker": "SZZL",
-   "cik": 2030663,
-   "form": "425",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 59,
-   "summary": "(“ Pubco ”), a newly formed Luxembourg holding company, in connection with the business combination agreement dated April 13, 2026, as amended on September 29, 2026 (the “ Business Combination Agreement ”, press release), among Sizzle II, Trasteel, Pubco and the other parties thereto.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2030663/000121390026121813/0001213900-26-121813-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2030663/000121390026121813/ea0312818-425_sizzle2.htm",
-   "filed_at": "2026-11-18T16:05:14-05:00",
-   "filed_kst": "2026-11-19 06:05",
-   "price": 10.55,
-   "change": 0.05,
-   "price_history": [
-    {
-     "date": "2026-11-18",
-     "close": 10.56,
-     "change": 0.05
-    },
-    {
-     "date": "2026-11-17",
-     "close": 10.55,
-     "change": 0.0
-    },
-    {
-     "date": "2026-11-16",
-     "close": 10.55,
-     "change": 0.09
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Blank Checks",
-   "state_of_incorporation": "Cayman Islands",
-   "hq": "WASHINGTON, DC",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-11-19T06:06:30+09:00"
-  },
-  {
-   "id": "0001104659-26-129692",
-   "company": "NERVGEN PHARMA CORP.",
-   "ticker": "NGEN",
-   "cik": 1751912,
-   "form": "6-K",
-   "items": [],
-   "primary": "FDA",
-   "primary_key": "fda",
-   "emoji": "🏛️",
-   "types": [
-    "FDA"
-   ],
-   "confidence": 73,
-   "summary": "Jackson brings expertise in innovative neuroscience trial design, leading pivotal Phase 3 studies and supporting FDA approval · He will lead execution of the ongoing Phase 3 RESTORE study and support clinical expansion of NVG - 291 as a potential pipeline-in-a-product MIAMI – November 18, 2026 – Ner",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1751912/000110465926129692/0001104659-26-129692-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1751912/000110465926129692/tm2630103d1_ex99-1.htm",
-   "filed_at": "2026-11-18T16:01:07-05:00",
-   "filed_kst": "2026-11-19 06:01",
-   "price": 1.9,
-   "change": -3.06,
-   "price_history": [
-    {
-     "date": "2026-11-18",
-     "close": 1.9,
-     "change": -3.06
-    },
-    {
-     "date": "2026-11-17",
-     "close": 1.96,
-     "change": 7.69
-    },
-    {
-     "date": "2026-11-16",
-     "close": 1.82,
-     "change": -3.19
-    }
-   ],
-   "market_cap": 151333588.0,
-   "shares_outstanding": 79649257.0,
-   "industry": "Pharmaceutical Preparations",
-   "state_of_incorporation": null,
-   "hq": "MIAMI, FL",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-11-19T06:02:17+09:00"
   }
  ]
 }
