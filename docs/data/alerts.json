@@ -1,7 +1,61 @@
 {
- "updated_at": "2026-11-30T22:24:19+09:00",
+ "updated_at": "2026-11-30T22:29:09+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001213900-26-124699",
+   "company": "NEUROONE MEDICAL TECHNOLOGIES Corp",
+   "ticker": "NMTC",
+   "cik": 1500198,
+   "form": "8-K",
+   "items": [
+    "1.01",
+    "9.01"
+   ],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 56,
+   "summary": "htm SECOND AMENDMENT TO AMENDED AND RESTATED EXCLUSIVE DEVELOPMENT AND DISTRIBUTION AGREEMENT, DATED NOVEMBER 23, 2026, BY AND BETWEEN NEUROONE MEDICAL TECHNOLOGIES CORPORATION AND ZIMMER, INC Exhibit 10.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1500198/000121390026124699/0001213900-26-124699-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1500198/000121390026124699/ea031325801ex10-1.htm",
+   "filed_at": "2026-11-30T08:25:12-05:00",
+   "filed_kst": "2026-11-30 22:25",
+   "price": 0.73,
+   "change": -0.01,
+   "price_history": [
+    {
+     "date": "2026-11-30",
+     "close": 0.73,
+     "change": -0.01
+    },
+    {
+     "date": "2026-11-27",
+     "close": 0.73,
+     "change": -0.14
+    },
+    {
+     "date": "2026-11-25",
+     "close": 0.73,
+     "change": 9.45
+    }
+   ],
+   "market_cap": 6647207.0,
+   "shares_outstanding": 9105763.0,
+   "industry": "Surgical & Medical Instruments & Apparatus",
+   "state_of_incorporation": "DE",
+   "hq": "EDEN PRAIRIE, MN",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Smaller reporting company"
+   ],
+   "detected_at": "2026-11-30T22:26:07+09:00"
+  },
   {
    "id": "0001213900-26-124696",
    "company": "Quanome Technologies, Inc.",
@@ -15278,57 +15332,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-11-19T06:02:17+09:00"
-  },
-  {
-   "id": "0001213900-26-121803",
-   "company": "XTL BIOPHARMACEUTICALS LTD",
-   "ticker": "XTLB",
-   "cik": 1023549,
-   "form": "6-K",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A",
-    "파트너십"
-   ],
-   "confidence": 69,
-   "summary": "On June 30, 2026, the Company completed the acquisition of 83.",
-   "deal_role": "acquirer",
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1023549/000121390026121803/0001213900-26-121803-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1023549/000121390026121803/ea0312791-6k_xtlbio.htm",
-   "filed_at": "2026-11-18T16:00:08-05:00",
-   "filed_kst": "2026-11-19 06:00",
-   "price": 1.57,
-   "change": -3.09,
-   "price_history": [
-    {
-     "date": "2026-11-18",
-     "close": 1.57,
-     "change": -3.09
-    },
-    {
-     "date": "2026-11-17",
-     "close": 1.62,
-     "change": 5.19
-    },
-    {
-     "date": "2026-11-16",
-     "close": 1.54,
-     "change": -3.75
-    }
-   ],
-   "market_cap": 1485602069.0,
-   "shares_outstanding": 946243356.0,
-   "industry": "Pharmaceutical Preparations",
-   "state_of_incorporation": "Israel",
-   "hq": "NEW YORK, NY",
-   "entity_category": [
-    "Non-accelerated filer"
-   ],
-   "detected_at": "2026-11-19T06:01:26+09:00"
   }
  ]
 }
