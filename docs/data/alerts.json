@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-01T00:04:51+09:00",
+ "updated_at": "2026-12-01T00:09:24+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001628280-26-076147",
+   "company": "ERICSSON LM TELEPHONE CO",
+   "ticker": "ERIC",
+   "cik": 717826,
+   "form": "6-K",
+   "items": [],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 59,
+   "summary": "04 The share repurchases are a part of the share buyback program of up to SEK 15,000,000,000 which Ericsson announced on April 16, 2026 and which runs between April 23, 2026 and March 31, 2027, at the latest.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/717826/000162828026076147/0001628280-26-076147-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/717826/000162828026076147/sharebuybacksinericssondur.htm",
+   "filed_at": "2026-11-30T10:08:31-05:00",
+   "filed_kst": "2026-12-01 00:08",
+   "price": 10.44,
+   "change": -0.29,
+   "price_history": [
+    {
+     "date": "2026-11-30",
+     "close": 10.44,
+     "change": -0.29
+    },
+    {
+     "date": "2026-11-27",
+     "close": 10.47,
+     "change": 1.26
+    },
+    {
+     "date": "2026-11-25",
+     "close": 10.34,
+     "change": 1.17
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Radio & Tv Broadcasting & Communications Equipment",
+   "state_of_incorporation": "Sweden",
+   "hq": "STOCKHOLM SWEDEN, V7",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-01T00:09:23+09:00"
+  },
   {
    "id": "0001193125-26-481022",
    "company": "Kinetik Holdings Inc.",
@@ -15283,57 +15333,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-11-19T06:19:12+09:00"
-  },
-  {
-   "id": "0001104659-26-129714",
-   "company": "Nyxoah SA",
-   "ticker": "NYXH",
-   "cik": 1857190,
-   "form": "6-K",
-   "items": [],
-   "primary": "FDA",
-   "primary_key": "fda",
-   "emoji": "🏛️",
-   "types": [
-    "FDA"
-   ],
-   "confidence": 65,
-   "summary": "Following the positive outcomes of the BETTER SLEEP study, Nyxoah received CE mark approval for the expansion of its therapeutic indications to Complete Concentric Collapse (CCC) patients, currently contraindicated in competitors’ therapy.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1857190/000110465926129714/0001104659-26-129714-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1857190/000110465926129714/tm2630094d1_ex99-1.htm",
-   "filed_at": "2026-11-18T16:15:28-05:00",
-   "filed_kst": "2026-11-19 06:15",
-   "price": 0.86,
-   "change": -4.11,
-   "price_history": [
-    {
-     "date": "2026-11-18",
-     "close": 0.86,
-     "change": -4.11
-    },
-    {
-     "date": "2026-11-17",
-     "close": 0.9,
-     "change": 0.67
-    },
-    {
-     "date": "2026-11-16",
-     "close": 0.89,
-     "change": -0.67
-    }
-   ],
-   "market_cap": 37002756.0,
-   "shares_outstanding": 43026460.0,
-   "industry": "Surgical & Medical Instruments & Apparatus",
-   "state_of_incorporation": "Belgium",
-   "hq": "MONT-SAINT-GUIBERT",
-   "entity_category": [
-    "Accelerated filer",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-11-19T06:17:35+09:00"
   }
  ]
 }
