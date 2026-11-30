@@ -1,7 +1,58 @@
 {
- "updated_at": "2026-11-30T22:39:41+09:00",
+ "updated_at": "2026-11-30T22:44:40+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001140361-26-045964",
+   "company": "Icon Energy Corp",
+   "ticker": "ICON",
+   "cik": 1995574,
+   "form": "6-K",
+   "items": [],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 59,
+   "summary": "Renews its Share Repurchase Program Athens, Greece, November 30, 2026 (GLOBE NEWSWIRE) - Icon Energy Corp.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1995574/000114036126045964/0001140361-26-045964-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1995574/000114036126045964/ef20086690_ex99-1.htm",
+   "filed_at": "2026-11-30T08:40:08-05:00",
+   "filed_kst": "2026-11-30 22:40",
+   "price": 1.12,
+   "change": 24.44,
+   "price_history": [
+    {
+     "date": "2026-11-27",
+     "close": 1.12,
+     "change": 24.44
+    },
+    {
+     "date": "2026-11-25",
+     "close": 0.9,
+     "change": 0.0
+    },
+    {
+     "date": "2026-11-24",
+     "close": 0.9,
+     "change": 13.21
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Deep Sea Foreign Transportation of  Freight",
+   "state_of_incorporation": "Marshall Islands",
+   "hq": "NEA KIFISSIA, ATHENS",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-11-30T22:40:39+09:00"
+  },
   {
    "id": "0001650107-26-000155",
    "company": "COCA-COLA EUROPACIFIC PARTNERS plc",
@@ -15280,57 +15331,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-11-19T06:11:47+09:00"
-  },
-  {
-   "id": "0001178913-26-005279",
-   "company": "IM Cannabis Corp.",
-   "ticker": "IMCC",
-   "cik": 1792030,
-   "form": "6-K",
-   "items": [],
-   "primary": "주식소각",
-   "primary_key": "retirement",
-   "emoji": "🔥",
-   "types": [
-    "주식소각"
-   ],
-   "confidence": 59,
-   "summary": "Instead, all fractional Common Shares equal to or greater than one-half resulting from the Consolidation will be rounded to the next whole number, otherwise, the fractional Common Share will be cancelled.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326005279/0001178913-26-005279-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326005279/exhibit_99-1.htm",
-   "filed_at": "2026-11-18T16:10:21-05:00",
-   "filed_kst": "2026-11-19 06:10",
-   "price": 0.54,
-   "change": 8.42,
-   "price_history": [
-    {
-     "date": "2026-11-18",
-     "close": 0.54,
-     "change": 8.42
-    },
-    {
-     "date": "2026-11-17",
-     "close": 0.49,
-     "change": -0.2
-    },
-    {
-     "date": "2026-11-16",
-     "close": 0.5,
-     "change": -12.85
-    }
-   ],
-   "market_cap": 3183198.0,
-   "shares_outstanding": 5894812.0,
-   "industry": "Medicinal Chemicals & Botanical Products",
-   "state_of_incorporation": "British Columbia, Canada",
-   "hq": "CENTRAL DISTRICT, L3",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-11-19T06:10:49+09:00"
   }
  ]
 }
