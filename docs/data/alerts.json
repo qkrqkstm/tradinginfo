@@ -1,7 +1,58 @@
 {
- "updated_at": "2026-12-01T21:24:42+09:00",
+ "updated_at": "2026-12-01T21:29:17+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001654954-26-010250",
+   "company": "Wise Group plc",
+   "ticker": "WSE",
+   "cik": 2099039,
+   "form": "6-K",
+   "items": [],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입",
+    "대형계약"
+   ],
+   "confidence": 69,
+   "summary": "6450 NASDAQ The repurchases form part of the Company's share buyback program announced on July 21, 2026 (the \"Buyback\").",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2099039/000165495426010250/0001654954-26-010250-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2099039/000165495426010250/a2742f.htm",
+   "filed_at": "2026-12-01T07:24:30-05:00",
+   "filed_kst": "2026-12-01 21:24",
+   "price": 11.73,
+   "change": -0.68,
+   "price_history": [
+    {
+     "date": "2026-11-30",
+     "close": 11.73,
+     "change": -0.68
+    },
+    {
+     "date": "2026-11-27",
+     "close": 11.81,
+     "change": 1.11
+    },
+    {
+     "date": "2026-11-25",
+     "close": 11.68,
+     "change": 2.64
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Services-Business Services, NEC",
+   "state_of_incorporation": "Jersey",
+   "hq": "LONDON",
+   "entity_category": [
+    "Non-accelerated filer"
+   ],
+   "detected_at": "2026-12-01T21:25:31+09:00"
+  },
   {
    "id": "0001654954-26-010248",
    "company": "RENTOKIL INITIAL PLC /FI",
@@ -15265,56 +15316,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-11-20T06:08:58+09:00"
-  },
-  {
-   "id": "0001104659-26-130127",
-   "company": "Avalanche Treasury Corp",
-   "ticker": "AVAT",
-   "cik": 2092446,
-   "form": "8-K",
-   "items": [],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 56,
-   "summary": "Nothing contained in this Agreement shall be deemed or construed by the parties, or by any third party, to create the relationship of partnership or joint venture between the parties hereto, it being understood and agreed that no provision contained herein shall be deemed to create any relationship ",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2092446/000110465926130127/0001104659-26-130127-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2092446/000110465926130127/tm2630198d1_ex10-1.htm",
-   "filed_at": "2026-11-19T16:05:24-05:00",
-   "filed_kst": "2026-11-20 06:05",
-   "price": 0.87,
-   "change": -1.11,
-   "price_history": [
-    {
-     "date": "2026-11-19",
-     "close": 0.87,
-     "change": -1.11
-    },
-    {
-     "date": "2026-11-18",
-     "close": 0.88,
-     "change": 4.76
-    },
-    {
-     "date": "2026-11-17",
-     "close": 0.84,
-     "change": -20.0
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Finance Services",
-   "state_of_incorporation": "DE",
-   "hq": "WILMINGTON, DE",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-11-20T06:06:44+09:00"
   }
  ]
 }
