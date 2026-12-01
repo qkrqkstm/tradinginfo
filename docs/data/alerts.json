@@ -1,7 +1,60 @@
 {
- "updated_at": "2026-12-01T21:54:19+09:00",
+ "updated_at": "2026-12-01T21:59:21+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001213900-26-125191",
+   "company": "Iron Horse Acquisition II Corp.",
+   "ticker": "IRHO",
+   "cik": 2051985,
+   "form": "8-K",
+   "items": [
+    "7.01",
+    "9.01"
+   ],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 63,
+   "summary": "ELECTRA AI has entered into the Merger Agreement with Iron Horse Acquisition II Corp.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2051985/000121390026125191/0001213900-26-125191-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2051985/000121390026125191/ea031379001ex99-1.htm",
+   "filed_at": "2026-12-01T07:56:26-05:00",
+   "filed_kst": "2026-12-01 21:56",
+   "price": 10.13,
+   "change": 0.0,
+   "price_history": [
+    {
+     "date": "2026-11-30",
+     "close": 10.13,
+     "change": 0.0
+    },
+    {
+     "date": "2026-11-27",
+     "close": 10.13,
+     "change": 0.1
+    },
+    {
+     "date": "2026-11-25",
+     "close": 10.12,
+     "change": 0.0
+    }
+   ],
+   "market_cap": 297011600.0,
+   "shares_outstanding": 29320000.0,
+   "industry": "Services-Business Services, NEC",
+   "state_of_incorporation": null,
+   "hq": "BOCA RATON, FL",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-01T21:57:39+09:00"
+  },
   {
    "id": "0001104659-26-133083",
    "company": "Organon & Co.",
@@ -15270,55 +15323,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-11-20T06:16:50+09:00"
-  },
-  {
-   "id": "0002004711-26-000026",
-   "company": "Bending Spoons S.p.A.",
-   "ticker": "BSP",
-   "cik": 2004711,
-   "form": "6-K",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A",
-    "파트너십"
-   ],
-   "confidence": 74,
-   "summary": "In connection with the all-cash transaction, Intuit will invest $368 million of its proceeds into newly issued Bending Spoons equity.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2004711/000200471126000026/0002004711-26-000026-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2004711/000200471126000026/bsp_ex99-1.htm",
-   "filed_at": "2026-11-19T16:15:15-05:00",
-   "filed_kst": "2026-11-20 06:15",
-   "price": 41.7,
-   "change": -2.55,
-   "price_history": [
-    {
-     "date": "2026-11-19",
-     "close": 41.7,
-     "change": -2.55
-    },
-    {
-     "date": "2026-11-18",
-     "close": 42.79,
-     "change": 1.09
-    },
-    {
-     "date": "2026-11-17",
-     "close": 42.33,
-     "change": 3.29
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Services-Computer Programming, Data Processing, Etc.",
-   "state_of_incorporation": "Italy",
-   "hq": "MILAN",
-   "entity_category": null,
-   "detected_at": "2026-11-20T06:16:12+09:00"
   }
  ]
 }
