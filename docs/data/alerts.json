@@ -1,7 +1,55 @@
 {
- "updated_at": "2026-12-02T01:29:21+09:00",
+ "updated_at": "2026-12-02T01:34:53+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0000950103-26-018551",
+   "company": "AKZO NOBEL NV",
+   "ticker": "AKZOY",
+   "cik": 3124,
+   "form": "6-K",
+   "items": [],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 56,
+   "summary": "Media release December 1, 2026 AkzoNobel completes sale of Indonesia Decorative Paints business to Nippon Paint (AKZA; AKZOY) AkzoNobel has completed the sale of its interest in the Indonesia Decorative Paints joint venture to Nippon Paint, marking the first closing under the broader South East Asia",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/3124/000095010326018551/0000950103-26-018551-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/3124/000095010326018551/dp257907_ex9901.htm",
+   "filed_at": "2026-12-01T11:33:33-05:00",
+   "filed_kst": "2026-12-02 01:33",
+   "price": 23.44,
+   "change": 0.3,
+   "price_history": [
+    {
+     "date": "2026-12-01",
+     "close": 23.44,
+     "change": 0.3
+    },
+    {
+     "date": "2026-11-30",
+     "close": 23.37,
+     "change": 1.3
+    },
+    {
+     "date": "2026-11-27",
+     "close": 23.07,
+     "change": 1.41
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Chemicals & Allied Products",
+   "state_of_incorporation": null,
+   "hq": "AMSTERDAM",
+   "entity_category": null,
+   "detected_at": "2026-12-02T01:34:01+09:00"
+  },
   {
    "id": "0000771992-26-000082",
    "company": "PAN AMERICAN SILVER CORP",
@@ -15243,57 +15291,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-11-20T20:08:53+09:00"
-  },
-  {
-   "id": "0001213900-26-122372",
-   "company": "INLIF Ltd",
-   "ticker": "INLF",
-   "cik": 1991592,
-   "form": "6-K",
-   "items": [],
-   "primary": "대형계약",
-   "primary_key": "contract",
-   "emoji": "📝",
-   "types": [
-    "대형계약"
-   ],
-   "confidence": 55,
-   "summary": "1 Inlif (INLF) Advances Commercialization of Its Next-Generation Six-Axis Industrial Robots, Securing More Than US$10 Million in Partner Purchase and Sales Agreements QUANZHOU, China, Nov.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026122372/0001213900-26-122372-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1991592/000121390026122372/ea031307001ex99-1.htm",
-   "filed_at": "2026-11-20T06:03:48-05:00",
-   "filed_kst": "2026-11-20 20:03",
-   "price": 0.28,
-   "change": 23.79,
-   "price_history": [
-    {
-     "date": "2026-11-19",
-     "close": 0.28,
-     "change": 23.79
-    },
-    {
-     "date": "2026-11-18",
-     "close": 0.23,
-     "change": -36.94
-    },
-    {
-     "date": "2026-11-17",
-     "close": 0.36,
-     "change": -7.69
-    }
-   ],
-   "market_cap": 1792000.0,
-   "shares_outstanding": 6400000.0,
-   "industry": "General Industrial Machinery & Equipment, NEC",
-   "state_of_incorporation": "Virgin Islands, British",
-   "hq": "NAN'AN CITY",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-11-20T20:05:45+09:00"
   }
  ]
 }
