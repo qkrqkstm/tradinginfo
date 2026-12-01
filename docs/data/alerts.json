@@ -1,7 +1,111 @@
 {
- "updated_at": "2026-12-02T06:19:33+09:00",
+ "updated_at": "2026-12-02T06:24:16+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001193125-26-483748",
+   "company": "EAGLE FINANCIAL SERVICES INC",
+   "ticker": "EFSI",
+   "cik": 880641,
+   "form": "8-K",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 59,
+   "summary": "John Marshall and EFSI announced the signing of a definitive merger agreement on September 8, 2026.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/880641/000119312526483748/0001193125-26-483748-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/880641/000119312526483748/d196434dex991.htm",
+   "filed_at": "2026-12-01T16:20:50-05:00",
+   "filed_kst": "2026-12-02 06:20",
+   "price": 44.6,
+   "change": 0.0,
+   "price_history": [
+    {
+     "date": "2026-12-01",
+     "close": 44.6,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-01",
+     "close": 44.6,
+     "change": -0.4
+    },
+    {
+     "date": "2026-11-30",
+     "close": 44.78,
+     "change": -0.18
+    }
+   ],
+   "market_cap": 241431485.0,
+   "shares_outstanding": 5413262.0,
+   "industry": "State Commercial Banks",
+   "state_of_incorporation": "VA",
+   "hq": "BERRYVILLE, VA",
+   "entity_category": [
+    "Accelerated filer",
+    "Smaller reporting company"
+   ],
+   "detected_at": "2026-12-02T06:21:50+09:00"
+  },
+  {
+   "id": "0000885725-26-000079",
+   "company": "BOSTON SCIENTIFIC CORP",
+   "ticker": "BSX",
+   "cik": 885725,
+   "form": "8-K",
+   "items": [],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 63,
+   "summary": "If (i) the Penumbra Acquisition (as defined below) is not completed on or before the later of (x) January 14, 2027 (as such date may be extended in accordance with the Merger Agreement (as defined below) to no later than January 14, 2028) or (y) if applicable, the date that is five Business Days aft",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/885725/000088572526000079/0000885725-26-000079-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/885725/000088572526000079/exhibit42-formoffloatingra.htm",
+   "filed_at": "2026-12-01T16:18:57-05:00",
+   "filed_kst": "2026-12-02 06:18",
+   "price": 44.32,
+   "change": -1.07,
+   "price_history": [
+    {
+     "date": "2026-12-01",
+     "close": 44.32,
+     "change": -1.07
+    },
+    {
+     "date": "2026-11-30",
+     "close": 44.8,
+     "change": -0.99
+    },
+    {
+     "date": "2026-11-27",
+     "close": 45.25,
+     "change": 0.29
+    }
+   ],
+   "market_cap": 64240653199.0,
+   "shares_outstanding": 1449473222.0,
+   "industry": "Surgical & Medical Instruments & Apparatus",
+   "state_of_incorporation": "DE",
+   "hq": "MARLBOROUGH, MA",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-02T06:20:40+09:00"
+  },
   {
    "id": "0001213900-26-125486",
    "company": "Foodverse Holding Ltd",
@@ -15242,108 +15346,6 @@
     "Smaller reporting company"
    ],
    "detected_at": "2026-11-21T03:21:17+09:00"
-  },
-  {
-   "id": "0001654954-26-010032",
-   "company": "HSBC HOLDINGS PLC",
-   "ticker": "HSBC",
-   "cik": 1089113,
-   "form": "6-K",
-   "items": [],
-   "primary": "주식소각",
-   "primary_key": "retirement",
-   "emoji": "🔥",
-   "types": [
-    "주식소각"
-   ],
-   "confidence": 59,
-   "summary": "pdf *This represents the Company's issued ordinary share capital and total voting rights following the cancellation of the shares referred to above which have been repurchased today on the UK Venues.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426010032/0001654954-26-010032-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426010032/a1415e.htm",
-   "filed_at": "2026-11-20T13:16:41-05:00",
-   "filed_kst": "2026-11-21 03:16",
-   "price": 80.75,
-   "change": 0.0,
-   "price_history": [
-    {
-     "date": "2026-11-20",
-     "close": 80.75,
-     "change": 0.0
-    },
-    {
-     "date": "2026-11-20",
-     "close": 80.75,
-     "change": -3.11
-    },
-    {
-     "date": "2026-11-19",
-     "close": 83.35,
-     "change": -1.55
-    }
-   ],
-   "market_cap": 1386900618856.0,
-   "shares_outstanding": 17175239862.0,
-   "industry": "Savings Institution, Federally Chartered",
-   "state_of_incorporation": null,
-   "hq": "LONDON, X0",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-11-21T03:17:20+09:00"
-  },
-  {
-   "id": "0001104659-26-130449",
-   "company": "Lanvin Group Holdings Ltd",
-   "ticker": "LANV",
-   "cik": 1922097,
-   "form": "6-K",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A",
-    "파트너십"
-   ],
-   "confidence": 70,
-   "summary": "“ Business Combination Closing ” means the closing of the business combination pursuant to the Business Combination Agreement, dated March 23, 2022, by and among the Company and certain other parties thereto, as may be amended, supplemented or otherwise modified from time to time.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1922097/000110465926130449/0001104659-26-130449-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1922097/000110465926130449/tm2630137d2_ex99-2.htm",
-   "filed_at": "2026-11-20T09:05:46-05:00",
-   "filed_kst": "2026-11-20 23:05",
-   "price": 0.54,
-   "change": -7.8,
-   "price_history": [
-    {
-     "date": "2026-11-19",
-     "close": 0.54,
-     "change": -7.8
-    },
-    {
-     "date": "2026-11-18",
-     "close": 0.59,
-     "change": 1.37
-    },
-    {
-     "date": "2026-11-17",
-     "close": 0.58,
-     "change": -8.35
-    }
-   ],
-   "market_cap": 67821794.0,
-   "shares_outstanding": 125595914.0,
-   "industry": "Apparel & Other Finishd Prods of  Fabrics & Similar Matl",
-   "state_of_incorporation": "Cayman Islands",
-   "hq": "SHANGHAI",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-11-20T23:06:14+09:00"
   }
  ]
 }
