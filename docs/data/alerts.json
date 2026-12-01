@@ -1,7 +1,59 @@
 {
- "updated_at": "2026-12-01T22:09:16+09:00",
+ "updated_at": "2026-12-01T22:14:12+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001599298-26-000099",
+   "company": "Summit Therapeutics Inc.",
+   "ticker": "SMMT",
+   "cik": 1599298,
+   "form": "8-K",
+   "items": [
+    "8.01"
+   ],
+   "primary": "탑라인결과",
+   "primary_key": "topline",
+   "emoji": "📊",
+   "types": [
+    "탑라인결과"
+   ],
+   "confidence": 60,
+   "summary": "announced positive topline results for ivonescimab from the squamous cohort of the global Phase III HARMONi-3 clinical trial (“HARMONi-3”).",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1599298/000159929826000099/0001599298-26-000099-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1599298/000159929826000099/smmt-20261130.htm",
+   "filed_at": "2026-12-01T08:11:59-05:00",
+   "filed_kst": "2026-12-01 22:11",
+   "price": 20.41,
+   "change": 92.0,
+   "price_history": [
+    {
+     "date": "2026-11-30",
+     "close": 20.41,
+     "change": 92.0
+    },
+    {
+     "date": "2026-11-27",
+     "close": 10.63,
+     "change": 0.38
+    },
+    {
+     "date": "2026-11-25",
+     "close": 10.59,
+     "change": 0.86
+    }
+   ],
+   "market_cap": 16323181566.0,
+   "shares_outstanding": 799763918.0,
+   "industry": "Pharmaceutical Preparations",
+   "state_of_incorporation": null,
+   "hq": "MIAMI, FL",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-01T22:13:03+09:00"
+  },
   {
    "id": "0001193125-26-482987",
    "company": "Lyell Immunopharma, Inc.",
@@ -15269,61 +15321,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-11-20T06:33:21+09:00"
-  },
-  {
-   "id": "0001193125-26-468675",
-   "company": "EAGLE FINANCIAL SERVICES INC",
-   "ticker": "EFSI",
-   "cik": 880641,
-   "form": "425",
-   "items": [
-    "5.07",
-    "8.01",
-    "9.01"
-   ],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 55,
-   "summary": "a proposal (the “ EFSI Merger Proposal ”) to approve the Agreement and Plan of Merger, dated as of September 7, 2026 (as it may be amended from time to time, the “ Merger Agreement ”), by and among John Marshall Bancorp, Inc.",
-   "deal_role": null,
-   "is_followup": true,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/880641/000119312526468675/0001193125-26-468675-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/880641/000119312526468675/d172187d425.htm",
-   "filed_at": "2026-11-19T16:31:40-05:00",
-   "filed_kst": "2026-11-20 06:31",
-   "price": 44.4,
-   "change": -0.0,
-   "price_history": [
-    {
-     "date": "2026-11-19",
-     "close": 44.4,
-     "change": -0.0
-    },
-    {
-     "date": "2026-11-19",
-     "close": 44.4,
-     "change": -1.29
-    },
-    {
-     "date": "2026-11-18",
-     "close": 44.98,
-     "change": -0.99
-    }
-   ],
-   "market_cap": 240348833.0,
-   "shares_outstanding": 5413262.0,
-   "industry": "State Commercial Banks",
-   "state_of_incorporation": "VA",
-   "hq": "BERRYVILLE, VA",
-   "entity_category": [
-    "Accelerated filer",
-    "Smaller reporting company"
-   ],
-   "detected_at": "2026-11-20T06:33:19+09:00"
   }
  ]
 }
