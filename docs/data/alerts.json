@@ -1,7 +1,62 @@
 {
- "updated_at": "2026-12-01T22:34:50+09:00",
+ "updated_at": "2026-12-01T22:39:55+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001193125-26-483013",
+   "company": "ASP Isotopes Inc.",
+   "ticker": "ASPI",
+   "cik": 1921865,
+   "form": "8-K",
+   "items": [
+    "7.01",
+    "9.01"
+   ],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 56,
+   "summary": "Earlier in his career, he was a Financial Analyst at Tengizchevroil, the Chevron-led joint venture operating the Tengiz oil field in Kazakhstan, and held senior finance roles in Australia and the United Kingdom, including Chief Financial Officer and Company Secretary of Retravision (WA) Ltd.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1921865/000119312526483013/0001193125-26-483013-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1921865/000119312526483013/aspi-ex99_1.htm",
+   "filed_at": "2026-12-01T08:34:37-05:00",
+   "filed_kst": "2026-12-01 22:34",
+   "price": 1.72,
+   "change": 20.28,
+   "price_history": [
+    {
+     "date": "2026-11-30",
+     "close": 1.72,
+     "change": 20.28
+    },
+    {
+     "date": "2026-11-27",
+     "close": 1.43,
+     "change": 10.0
+    },
+    {
+     "date": "2026-11-25",
+     "close": 1.3,
+     "change": 19.27
+    }
+   ],
+   "market_cap": 268035220.0,
+   "shares_outstanding": 155834430.0,
+   "industry": "Miscellaneous Chemical Products",
+   "state_of_incorporation": "DE",
+   "hq": "DALLAS, TX",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Smaller reporting company",
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-01T22:35:41+09:00"
+  },
   {
    "id": "0000874396-26-000062",
    "company": "LIFETIME BRANDS, INC",
@@ -15249,58 +15304,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-11-20T07:22:55+09:00"
-  },
-  {
-   "id": "0001171843-26-007609",
-   "company": "Foremost Clean Energy Ltd.",
-   "ticker": "FMST",
-   "cik": 1935418,
-   "form": "6-K",
-   "items": [],
-   "primary": "지수편입",
-   "primary_key": "index",
-   "emoji": "📈",
-   "types": [
-    "파트너십",
-    "지수편입"
-   ],
-   "confidence": 68,
-   "summary": ", from inception through its listing on Nasdaq and inclusion in the Russell Microcap Index and was on its board through the merger with American Bitcoin Corp.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1935418/000117184326007609/0001171843-26-007609-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1935418/000117184326007609/exh_991.htm",
-   "filed_at": "2026-11-19T17:00:03-05:00",
-   "filed_kst": "2026-11-20 07:00",
-   "price": 0.61,
-   "change": 0.0,
-   "price_history": [
-    {
-     "date": "2026-11-19",
-     "close": 0.61,
-     "change": 0.0
-    },
-    {
-     "date": "2026-11-18",
-     "close": 0.61,
-     "change": -4.11
-    },
-    {
-     "date": "2026-11-17",
-     "close": 0.63,
-     "change": 8.97
-    }
-   ],
-   "market_cap": 9931154.0,
-   "shares_outstanding": 16280580.0,
-   "industry": "Miscellaneous Metal Ores",
-   "state_of_incorporation": "British Columbia, Canada",
-   "hq": "VANCOUVER",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-11-20T07:01:36+09:00"
   }
  ]
 }
