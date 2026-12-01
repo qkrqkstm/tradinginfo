@@ -1,7 +1,317 @@
 {
- "updated_at": "2026-12-01T19:59:36+09:00",
+ "updated_at": "2026-12-01T20:05:02+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001213900-26-125091",
+   "company": "Immuron Ltd",
+   "ticker": "IMRN",
+   "cik": 1660046,
+   "form": "6-K",
+   "items": [],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 56,
+   "summary": "ProIBS® Immuron has an exclusive distribution agreement with Calmino goup AB for the territories of Australia and New Zealand for ProIBS®.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1660046/000121390026125091/0001213900-26-125091-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1660046/000121390026125091/ea031401601ex99-1.htm",
+   "filed_at": "2026-11-30T20:12:58-05:00",
+   "filed_kst": "2026-12-01 10:12",
+   "price": 0.85,
+   "change": -8.11,
+   "price_history": [
+    {
+     "date": "2026-11-30",
+     "close": 0.85,
+     "change": -8.11
+    },
+    {
+     "date": "2026-11-27",
+     "close": 0.93,
+     "change": 4.28
+    },
+    {
+     "date": "2026-11-25",
+     "close": 0.89,
+     "change": -6.63
+    }
+   ],
+   "market_cap": 274420869.0,
+   "shares_outstanding": 322848081.0,
+   "industry": "Pharmaceutical Preparations",
+   "state_of_incorporation": "Australia",
+   "hq": "CARLTON, VICTORIA, C3",
+   "entity_category": [
+    "Non-accelerated filer"
+   ],
+   "detected_at": "2026-12-01T20:05:01+09:00"
+  },
+  {
+   "id": "0001213900-26-125095",
+   "company": "ASCENTAGE PHARMA GROUP INTERNATIONAL",
+   "ticker": "AAPG",
+   "cik": 2023311,
+   "form": "6-K",
+   "items": [],
+   "primary": "FDA",
+   "primary_key": "fda",
+   "emoji": "🏛️",
+   "types": [
+    "FDA"
+   ],
+   "confidence": 61,
+   "summary": "1 Ascentage Pharma Granted Orphan Drug Designations from U.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2023311/000121390026125095/0001213900-26-125095-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2023311/000121390026125095/ea031401301ex99-1.htm",
+   "filed_at": "2026-11-30T20:25:12-05:00",
+   "filed_kst": "2026-12-01 10:25",
+   "price": 15.97,
+   "change": 17.43,
+   "price_history": [
+    {
+     "date": "2026-11-30",
+     "close": 15.97,
+     "change": 17.43
+    },
+    {
+     "date": "2026-11-27",
+     "close": 13.6,
+     "change": 12.68
+    },
+    {
+     "date": "2026-11-25",
+     "close": 12.07,
+     "change": -2.11
+    }
+   ],
+   "market_cap": 5961955406.0,
+   "shares_outstanding": 373322192.0,
+   "industry": "Pharmaceutical Preparations",
+   "state_of_incorporation": "Cayman Islands",
+   "hq": "SUZHOU , JIANGSU",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-01T20:04:59+09:00"
+  },
+  {
+   "id": "0001628280-26-076317",
+   "company": "Telix Pharmaceuticals Ltd",
+   "ticker": "TLX",
+   "cik": 2007191,
+   "form": "6-K",
+   "items": [],
+   "primary": "FDA",
+   "primary_key": "fda",
+   "emoji": "🏛️",
+   "types": [
+    "파트너십",
+    "FDA"
+   ],
+   "confidence": 67,
+   "summary": "Subject to FDA approval, ITM-11 would also accelerate our entry into commercial therapeutics.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2007191/000162828026076317/0001628280-26-076317-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2007191/000162828026076317/a20261201gmchairandceoad.htm",
+   "filed_at": "2026-11-30T19:39:20-05:00",
+   "filed_kst": "2026-12-01 09:39",
+   "price": 8.93,
+   "change": -0.56,
+   "price_history": [
+    {
+     "date": "2026-11-30",
+     "close": 8.93,
+     "change": -0.56
+    },
+    {
+     "date": "2026-11-27",
+     "close": 8.98,
+     "change": 0.79
+    },
+    {
+     "date": "2026-11-25",
+     "close": 8.91,
+     "change": 2.3
+    }
+   ],
+   "market_cap": 3025279048.0,
+   "shares_outstanding": 338777049.0,
+   "industry": "Pharmaceutical Preparations",
+   "state_of_incorporation": "Australia",
+   "hq": "NORTH MELBOURNE, C3",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-01T20:03:55+09:00"
+  },
+  {
+   "id": "0001564708-26-000272",
+   "company": "NEWS CORP",
+   "ticker": "NWS",
+   "cik": 1564708,
+   "form": "8-K",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 59,
+   "summary": "As previously reported, under News Corporation's (the \"Company's\") stock repurchase program (the \"Repurchase Program\"), the Company is authorized to acquire from time to time up to $1 billion in the aggregate of the Company's outstanding shares of Class A common stock and Class B common stock.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000272/0001564708-26-000272-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000272/appendix3cclassa20261130.htm",
+   "filed_at": "2026-11-30T18:59:09-05:00",
+   "filed_kst": "2026-12-01 08:59",
+   "price": 28.43,
+   "change": -2.8,
+   "price_history": [
+    {
+     "date": "2026-11-30",
+     "close": 28.43,
+     "change": -2.8
+    },
+    {
+     "date": "2026-11-27",
+     "close": 29.25,
+     "change": 1.07
+    },
+    {
+     "date": "2026-11-25",
+     "close": 28.94,
+     "change": 0.7
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Newspapers: Publishing or  Publishing & Printing",
+   "state_of_incorporation": "DE",
+   "hq": "NEW YORK, NY",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-01T20:03:53+09:00"
+  },
+  {
+   "id": "0001104659-26-132901",
+   "company": "SOUTHEAST AIRPORT GROUP",
+   "ticker": "ASR",
+   "cik": 1123452,
+   "form": "6-K",
+   "items": [],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 59,
+   "summary": "(NYSE: ASR; BMV: ASUR), ASUR, a leading airport operator across the Americas, announces that it has signed a merger agreement with its strategic partner, Inversiones y Técnicas Aeroportuarias, S.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1123452/000110465926132901/0001104659-26-132901-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1123452/000110465926132901/tm2630920d1_ex99-1.htm",
+   "filed_at": "2026-11-30T17:45:49-05:00",
+   "filed_kst": "2026-12-01 07:45",
+   "price": 271.32,
+   "change": -0.0,
+   "price_history": [
+    {
+     "date": "2026-12-01",
+     "close": 271.32,
+     "change": -0.0
+    },
+    {
+     "date": "2026-11-30",
+     "close": 271.32,
+     "change": -1.17
+    },
+    {
+     "date": "2026-11-27",
+     "close": 274.52,
+     "change": -2.42
+    }
+   ],
+   "market_cap": 81396000000.0,
+   "shares_outstanding": 300000000.0,
+   "industry": "Airports, Flying Fields & Airport Terminal Services",
+   "state_of_incorporation": null,
+   "hq": "BOSQUES DE LAS LOMAS",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-01T20:02:03+09:00"
+  },
+  {
+   "id": "0001654954-26-010232",
+   "company": "VISIUM TECHNOLOGIES, INC.",
+   "ticker": "VISM",
+   "cik": 1082733,
+   "form": "8-K",
+   "items": [
+    "4.02",
+    "8.01",
+    "9.01"
+   ],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 59,
+   "summary": "No acquisition of either of those entities, or of any other business in Indonesia, has been completed, and the Company has not invested in, acquired or agreed to acquire any business in Indonesia.",
+   "deal_role": "acquirer",
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1082733/000165495426010232/0001654954-26-010232-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1082733/000165495426010232/vism_8k.htm",
+   "filed_at": "2026-11-30T17:54:43-05:00",
+   "filed_kst": "2026-12-01 07:54",
+   "price": 0.0,
+   "change": 9.89,
+   "price_history": [
+    {
+     "date": "2026-12-01",
+     "close": 0.0,
+     "change": 9.89
+    },
+    {
+     "date": "2026-11-30",
+     "close": 0.0,
+     "change": -17.27
+    },
+    {
+     "date": "2026-11-27",
+     "close": 0.0,
+     "change": 10.0
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": 1269509667.0,
+   "industry": "Services-Computer Programming Services",
+   "state_of_incorporation": "FL",
+   "hq": "FORT LAUDERDALE, FL",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Smaller reporting company"
+   ],
+   "detected_at": "2026-12-01T20:01:59+09:00"
+  },
   {
    "id": "0001213900-26-125036",
    "company": "Envista Holdings Corp",
@@ -14988,318 +15298,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-11-19T23:02:18+09:00"
-  },
-  {
-   "id": "0001213900-26-122031",
-   "company": "Allarity Therapeutics, Inc.",
-   "ticker": "ALLR",
-   "cik": 1860657,
-   "form": "8-K",
-   "items": [
-    "8.01",
-    "9.01"
-   ],
-   "primary": "FDA",
-   "primary_key": "fda",
-   "emoji": "🏛️",
-   "types": [
-    "FDA"
-   ],
-   "confidence": 61,
-   "summary": "“A protection period extending into 2045 strengthens the foundation for continued investment in stenoparib and fuels future partnering discussions as we generate the clinical data needed to support FDA approval”.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1860657/000121390026122031/0001213900-26-122031-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1860657/000121390026122031/ea031278201ex99-1.htm",
-   "filed_at": "2026-11-19T08:39:40-05:00",
-   "filed_kst": "2026-11-19 22:39",
-   "price": 0.87,
-   "change": 3.69,
-   "price_history": [
-    {
-     "date": "2026-11-18",
-     "close": 0.87,
-     "change": 3.69
-    },
-    {
-     "date": "2026-11-17",
-     "close": 0.84,
-     "change": -3.89
-    },
-    {
-     "date": "2026-11-16",
-     "close": 0.88,
-     "change": -8.28
-    }
-   ],
-   "market_cap": 13917484.0,
-   "shares_outstanding": 15997108.0,
-   "industry": "Pharmaceutical Preparations",
-   "state_of_incorporation": "DE",
-   "hq": "BOSTON, MA",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-11-19T22:50:57+09:00"
-  },
-  {
-   "id": "0001493152-26-053158",
-   "company": "Fusion Fuel Green PLC",
-   "ticker": "HTOO",
-   "cik": 1819794,
-   "form": "6-K",
-   "items": [],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 56,
-   "summary": "1 Fusion Fuel to Evaluate Investment Opportunities in Venezuela’s Energy and Natural Resources Sectors ● Company in preliminary discussions with multiple parties regarding potential royalty interests, joint ventures or other commercial arrangements, and acquisitions in energy and natural resources i",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1819794/000149315226053158/0001493152-26-053158-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1819794/000149315226053158/ex99-1.htm",
-   "filed_at": "2026-11-19T07:45:24-05:00",
-   "filed_kst": "2026-11-19 21:45",
-   "price": 0.9,
-   "change": -8.35,
-   "price_history": [
-    {
-     "date": "2026-11-18",
-     "close": 0.9,
-     "change": -8.35
-    },
-    {
-     "date": "2026-11-17",
-     "close": 0.98,
-     "change": -0.81
-    },
-    {
-     "date": "2026-11-16",
-     "close": 0.99,
-     "change": -17.5
-    }
-   ],
-   "market_cap": 2059462.0,
-   "shares_outstanding": 2288291.0,
-   "industry": "Misc Industrial & Commercial Machinery & Equipment",
-   "state_of_incorporation": "Ireland",
-   "hq": "DUBLIN",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-11-19T22:06:31+09:00"
-  },
-  {
-   "id": "0001213900-26-122007",
-   "company": "Clearmind Medicine Inc.",
-   "ticker": "CMND",
-   "cik": 1892500,
-   "form": "6-K",
-   "items": [],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 56,
-   "summary": "The patent application is part of the Company’s exclusive worldwide licensing agreement with Yissum Research Development Company of the Hebrew University of Jerusalem (“Yissum”).",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1892500/000121390026122007/0001213900-26-122007-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1892500/000121390026122007/ea031290401ex99-1.htm",
-   "filed_at": "2026-11-19T07:50:42-05:00",
-   "filed_kst": "2026-11-19 21:50",
-   "price": 3.06,
-   "change": -11.16,
-   "price_history": [
-    {
-     "date": "2026-11-18",
-     "close": 3.07,
-     "change": -11.16
-    },
-    {
-     "date": "2026-11-17",
-     "close": 3.45,
-     "change": -17.52
-    },
-    {
-     "date": "2026-11-16",
-     "close": 4.18,
-     "change": -7.66
-    }
-   ],
-   "market_cap": 483713.0,
-   "shares_outstanding": 158076.0,
-   "industry": "Pharmaceutical Preparations",
-   "state_of_incorporation": "Canada (Federal Level)",
-   "hq": "VANCOUVER, BRITISH COLUMBIA, Z4",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-11-19T22:06:29+09:00"
-  },
-  {
-   "id": "0001178913-26-005292",
-   "company": "Chemomab Therapeutics Ltd.",
-   "ticker": "CMMB",
-   "cik": 1534248,
-   "form": "6-K",
-   "items": [],
-   "primary": "탑라인결과",
-   "primary_key": "topline",
-   "emoji": "📊",
-   "types": [
-    "M&A",
-    "탑라인결과"
-   ],
-   "confidence": 69,
-   "summary": "Assuming the closing of the proposed merger in the first quarter of 2027, the combined company plans to initiate a Phase 2 trial of nebokitug in RA in the first half of 2027, with topline results projected in the first half of 2028.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1534248/000117891326005292/0001178913-26-005292-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1534248/000117891326005292/exhibit_99-1.htm",
-   "filed_at": "2026-11-19T07:59:53-05:00",
-   "filed_kst": "2026-11-19 21:59",
-   "price": 1.55,
-   "change": -5.49,
-   "price_history": [
-    {
-     "date": "2026-11-18",
-     "close": 1.55,
-     "change": -5.49
-    },
-    {
-     "date": "2026-11-17",
-     "close": 1.64,
-     "change": 1.23
-    },
-    {
-     "date": "2026-11-16",
-     "close": 1.62,
-     "change": 5.88
-    }
-   ],
-   "market_cap": 891841046.0,
-   "shares_outstanding": 575381320.0,
-   "industry": "Pharmaceutical Preparations",
-   "state_of_incorporation": "Israel",
-   "hq": "TEL AVIV",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company"
-   ],
-   "detected_at": "2026-11-19T22:06:26+09:00"
-  },
-  {
-   "id": "0001104659-26-129945",
-   "company": "GDEV Inc.",
-   "ticker": "GDEV",
-   "cik": 1848739,
-   "form": "6-K",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 59,
-   "summary": "Recent developments On August 31, 2026, the Company launched a tender offer to purchase for cash up to $20 million in value of its shares at a purchase price of $11.",
-   "deal_role": "acquirer",
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1848739/000110465926129945/0001104659-26-129945-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1848739/000110465926129945/gdev-ex99d1.htm",
-   "filed_at": "2026-11-19T08:02:01-05:00",
-   "filed_kst": "2026-11-19 22:02",
-   "price": 8.3,
-   "change": -5.09,
-   "price_history": [
-    {
-     "date": "2026-11-18",
-     "close": 8.3,
-     "change": -5.09
-    },
-    {
-     "date": "2026-11-17",
-     "close": 8.74,
-     "change": -3.8
-    },
-    {
-     "date": "2026-11-16",
-     "close": 9.09,
-     "change": 8.99
-    }
-   ],
-   "market_cap": 150649059.0,
-   "shares_outstanding": 18150489.0,
-   "industry": "Services-Computer Programming Services",
-   "state_of_incorporation": "Virgin Islands, British",
-   "hq": "ROAD TOWN, TORTOLA",
-   "entity_category": [
-    "Accelerated filer",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-11-19T22:06:22+09:00"
-  },
-  {
-   "id": "0001213900-26-122000",
-   "company": "SunPower Inc.",
-   "ticker": "SPWR",
-   "cik": 1838987,
-   "form": "8-K",
-   "items": [
-    "2.02",
-    "7.01",
-    "9.01"
-   ],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 56,
-   "summary": "SunPower Expands in Texas with SOLRITE Virtual Power Plant (VPP) Partnership SunPower announced an expansion in Texas through the acquisition of prime project assets from Houston installer Greenlight Solar, as well as a strategic partnership with Fort Worth financier SOLRITE Energy to expand its res",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1838987/000121390026122000/0001213900-26-122000-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1838987/000121390026122000/ea031290001ex99-1.htm",
-   "filed_at": "2026-11-19T07:37:56-05:00",
-   "filed_kst": "2026-11-19 21:37",
-   "price": 4.19,
-   "change": 4219.59,
-   "price_history": [
-    {
-     "date": "2026-11-18",
-     "close": 4.19,
-     "change": 4219.59
-    },
-    {
-     "date": "2026-11-17",
-     "close": 0.1,
-     "change": -21.14
-    },
-    {
-     "date": "2026-11-16",
-     "close": 0.12,
-     "change": -23.12
-    }
-   ],
-   "market_cap": 874859166.0,
-   "shares_outstanding": 208796937.0,
-   "industry": "Construction - Special Trade Contractors",
-   "state_of_incorporation": "DE",
-   "hq": "OREM, UT",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-11-19T21:59:47+09:00"
   }
  ]
 }
