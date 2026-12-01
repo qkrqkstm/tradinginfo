@@ -1,7 +1,60 @@
 {
- "updated_at": "2026-12-01T22:04:38+09:00",
+ "updated_at": "2026-12-01T22:09:16+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001193125-26-482987",
+   "company": "Lyell Immunopharma, Inc.",
+   "ticker": "LYEL",
+   "cik": 1806952,
+   "form": "8-K",
+   "items": [
+    "8.01"
+   ],
+   "primary": "FDA",
+   "primary_key": "fda",
+   "emoji": "🏛️",
+   "types": [
+    "FDA"
+   ],
+   "confidence": 61,
+   "summary": "Food and Drug Administration has granted Breakthrough Therapy Designation to rondecabtagene autoleucel (ronde-cel), the Company’s investigational, next-generation CAR T-cell product candidate for the treatment of adult patients with relapsed or refractory large B-cell lymphoma.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1806952/000119312526482987/0001193125-26-482987-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1806952/000119312526482987/d352261d8k.htm",
+   "filed_at": "2026-12-01T08:05:08-05:00",
+   "filed_kst": "2026-12-01 22:05",
+   "price": 16.43,
+   "change": 6.62,
+   "price_history": [
+    {
+     "date": "2026-11-30",
+     "close": 16.43,
+     "change": 6.62
+    },
+    {
+     "date": "2026-11-27",
+     "close": 15.41,
+     "change": -0.45
+    },
+    {
+     "date": "2026-11-25",
+     "close": 15.48,
+     "change": -2.58
+    }
+   ],
+   "market_cap": 403940833.0,
+   "shares_outstanding": 24585565.0,
+   "industry": "Pharmaceutical Preparations",
+   "state_of_incorporation": "DE",
+   "hq": "SOUTH SAN FRANCISCO, CA",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Smaller reporting company"
+   ],
+   "detected_at": "2026-12-01T22:06:05+09:00"
+  },
   {
    "id": "0001193125-26-482980",
    "company": "Vaxcyte, Inc.",
@@ -15271,58 +15324,6 @@
     "Smaller reporting company"
    ],
    "detected_at": "2026-11-20T06:33:19+09:00"
-  },
-  {
-   "id": "0001213900-26-122261",
-   "company": "Webull Corp",
-   "ticker": "BULL",
-   "cik": 1866364,
-   "form": "6-K",
-   "items": [],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입",
-    "M&A"
-   ],
-   "confidence": 68,
-   "summary": "● Share Repurchase Program – During the quarter, the Company did not repurchase any Class A ordinary shares.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1866364/000121390026122261/0001213900-26-122261-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1866364/000121390026122261/ea031291401ex99-1.htm",
-   "filed_at": "2026-11-19T16:30:37-05:00",
-   "filed_kst": "2026-11-20 06:30",
-   "price": 4.57,
-   "change": -2.14,
-   "price_history": [
-    {
-     "date": "2026-11-19",
-     "close": 4.57,
-     "change": -2.14
-    },
-    {
-     "date": "2026-11-18",
-     "close": 4.67,
-     "change": -1.27
-    },
-    {
-     "date": "2026-11-17",
-     "close": 4.73,
-     "change": -3.47
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Security Brokers, Dealers & Flotation Companies",
-   "state_of_incorporation": "Cayman Islands",
-   "hq": "ST. PETERSBURG, FL",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-11-20T06:33:16+09:00"
   }
  ]
 }
