@@ -1,7 +1,271 @@
 {
- "updated_at": "2026-12-02T05:59:27+09:00",
+ "updated_at": "2026-12-02T06:04:44+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001428336-26-000048",
+   "company": "HEALTHEQUITY, INC.",
+   "ticker": "HQY",
+   "cik": 1428336,
+   "form": "8-K",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입",
+    "가이던스상향"
+   ],
+   "confidence": 63,
+   "summary": "New HSAs from sales grew 27% year over year, and we raised our fiscal 2027 outlook as we enter our peak season with strong momentum,\" said Scott Cutler, President and CEO of HealthEquity.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1428336/000142833626000048/0001428336-26-000048-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1428336/000142833626000048/hqyearningsrelease-fy27q3.htm",
+   "filed_at": "2026-12-01T16:02:33-05:00",
+   "filed_kst": "2026-12-02 06:02",
+   "price": 94.27,
+   "change": 0.0,
+   "price_history": [
+    {
+     "date": "2026-12-01",
+     "close": 94.27,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-01",
+     "close": 94.27,
+     "change": -0.38
+    },
+    {
+     "date": "2026-11-30",
+     "close": 94.63,
+     "change": -2.23
+    }
+   ],
+   "market_cap": 7797570954.0,
+   "shares_outstanding": 82715296.0,
+   "industry": "Services-Business Services, NEC",
+   "state_of_incorporation": "DE",
+   "hq": "DRAPER, UT",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-02T06:03:33+09:00"
+  },
+  {
+   "id": "0000950103-26-018575",
+   "company": "Helus Pharma Inc.",
+   "ticker": "HELP",
+   "cik": 1833141,
+   "form": "6-K",
+   "items": [],
+   "primary": "FDA",
+   "primary_key": "fda",
+   "emoji": "🏛️",
+   "types": [
+    "FDA"
+   ],
+   "confidence": 61,
+   "summary": "Helus Pharma is currently developing HLP003, a proprietary NSA in Phase 3 clinical development for the adjunctive treatment of major depressive disorder, which has received Breakthrough Therapy Designation from the U.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1833141/000095010326018575/0000950103-26-018575-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1833141/000095010326018575/dp256922_ex9901.htm",
+   "filed_at": "2026-12-01T16:02:01-05:00",
+   "filed_kst": "2026-12-02 06:02",
+   "price": 9.04,
+   "change": -0.77,
+   "price_history": [
+    {
+     "date": "2026-12-01",
+     "close": 9.04,
+     "change": -0.77
+    },
+    {
+     "date": "2026-11-30",
+     "close": 9.11,
+     "change": -0.22
+    },
+    {
+     "date": "2026-11-27",
+     "close": 9.13,
+     "change": 12.3
+    }
+   ],
+   "market_cap": 195274920.0,
+   "shares_outstanding": 21601208.0,
+   "industry": "Pharmaceutical Preparations",
+   "state_of_incorporation": "British Columbia, Canada",
+   "hq": "TORONTO",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-02T06:02:18+09:00"
+  },
+  {
+   "id": "0001493152-26-054838",
+   "company": "MIRA PHARMACEUTICALS, INC.",
+   "ticker": "MIRA",
+   "cik": 1904286,
+   "form": "8-K",
+   "items": [
+    "7.01",
+    "9.01"
+   ],
+   "primary": "임상통과",
+   "primary_key": "clinical",
+   "emoji": "🧪",
+   "types": [
+    "파트너십",
+    "임상통과"
+   ],
+   "confidence": 75,
+   "summary": "Ketamir-2 has successfully completed Phase 1 clinical testing and is advancing toward Phase 2a under an active IND.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1904286/000149315226054838/0001493152-26-054838-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1904286/000149315226054838/ex99-1.htm",
+   "filed_at": "2026-12-01T16:01:12-05:00",
+   "filed_kst": "2026-12-02 06:01",
+   "price": 0.21,
+   "change": -0.09,
+   "price_history": [
+    {
+     "date": "2026-12-01",
+     "close": 0.21,
+     "change": -0.09
+    },
+    {
+     "date": "2026-12-01",
+     "close": 0.21,
+     "change": -3.56
+    },
+    {
+     "date": "2026-11-30",
+     "close": 0.22,
+     "change": 3.79
+    }
+   ],
+   "market_cap": 8824638.0,
+   "shares_outstanding": 42022087.0,
+   "industry": "Pharmaceutical Preparations",
+   "state_of_incorporation": "FL",
+   "hq": "MIAMI, FL",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Smaller reporting company",
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-02T06:02:16+09:00"
+  },
+  {
+   "id": "0001104659-26-133326",
+   "company": "Midland States Bancorp, Inc.",
+   "ticker": "MSBI",
+   "cik": 1466026,
+   "form": "8-K",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 63,
+   "summary": "ANNOUNCES AUTHORIZATION OF NEW $45 MILLION STOCK REPURCHASE PROGRAM Effingham, IL, December 1, 2026 – Midland States Bancorp, Inc.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1466026/000110465926133326/0001104659-26-133326-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1466026/000110465926133326/tm2631025d1_ex99-1.htm",
+   "filed_at": "2026-12-01T16:01:14-05:00",
+   "filed_kst": "2026-12-02 06:01",
+   "price": 28.69,
+   "change": -1.91,
+   "price_history": [
+    {
+     "date": "2026-12-01",
+     "close": 28.69,
+     "change": -1.91
+    },
+    {
+     "date": "2026-11-30",
+     "close": 29.25,
+     "change": -0.98
+    },
+    {
+     "date": "2026-11-27",
+     "close": 29.54,
+     "change": 1.41
+    }
+   ],
+   "market_cap": 596819335.0,
+   "shares_outstanding": 20802347.0,
+   "industry": "State Commercial Banks",
+   "state_of_incorporation": "IL",
+   "hq": "EFFINGHAM, IL",
+   "entity_category": [
+    "Accelerated filer"
+   ],
+   "detected_at": "2026-12-02T06:02:14+09:00"
+  },
+  {
+   "id": "0001493152-26-054837",
+   "company": "GrowHub Ltd",
+   "ticker": "TGHL",
+   "cik": 2024114,
+   "form": "6-K",
+   "items": [],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 59,
+   "summary": "The closing (the “Closing”) of the purchase and sale of the Class A Ordinary Shares to be acquired by such Purchasers from the Company under this Agreement shall take place remotely at such time as the parties hereto have executed this Agreement and all of the conditions set forth in Section 1.",
+   "deal_role": "target",
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2024114/000149315226054837/0001493152-26-054837-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2024114/000149315226054837/ex10-1.htm",
+   "filed_at": "2026-12-01T16:00:29-05:00",
+   "filed_kst": "2026-12-02 06:00",
+   "price": 0.17,
+   "change": -0.06,
+   "price_history": [
+    {
+     "date": "2026-12-01",
+     "close": 0.17,
+     "change": -0.06
+    },
+    {
+     "date": "2026-12-01",
+     "close": 0.17,
+     "change": 7.56
+    },
+    {
+     "date": "2026-11-30",
+     "close": 0.16,
+     "change": -42.03
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Services-Computer Processing & Data Preparation",
+   "state_of_incorporation": null,
+   "hq": "SINGAPORE",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-02T06:00:57+09:00"
+  },
   {
    "id": "0001654954-26-010279",
    "company": "HSBC HOLDINGS PLC",
@@ -15030,266 +15294,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-11-20T21:31:19+09:00"
-  },
-  {
-   "id": "0001213900-26-122402",
-   "company": "Inflection Point Acquisition Corp. VII",
-   "ticker": "IPXG",
-   "cik": 2088805,
-   "form": "425",
-   "items": [],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십",
-    "대형계약"
-   ],
-   "confidence": 70,
-   "summary": "7 The more exciting part of our work with the Barq Group, I would say, is that we previously announced we had signed a framework agreement with them toward a $200 million joint venture.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2088805/000121390026122402/0001213900-26-122402-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2088805/000121390026122402/ea0313011-425_inflection7.htm",
-   "filed_at": "2026-11-20T07:09:52-05:00",
-   "filed_kst": "2026-11-20 21:09",
-   "price": 10.22,
-   "change": 0.2,
-   "price_history": [
-    {
-     "date": "2026-11-19",
-     "close": 10.22,
-     "change": 0.2
-    },
-    {
-     "date": "2026-11-18",
-     "close": 10.2,
-     "change": 0.0
-    },
-    {
-     "date": "2026-11-17",
-     "close": 10.2,
-     "change": -0.1
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Services-Computer Integrated Systems Design",
-   "state_of_incorporation": "Cayman Islands",
-   "hq": "NEW YORK, NY",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-11-20T21:10:42+09:00"
-  },
-  {
-   "id": "0001628280-26-075166",
-   "company": "Vanda Pharmaceuticals Inc.",
-   "ticker": "VNDA",
-   "cik": 1347178,
-   "form": "8-K",
-   "items": [
-    "1.01"
-   ],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 56,
-   "summary": "(“Vanda”) entered into a Confidential Settlement and License Agreement (the “Settlement Agreement”) with MSN Pharmaceuticals Inc.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1347178/000162828026075166/0001628280-26-075166-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1347178/000162828026075166/vnda-20261116.htm",
-   "filed_at": "2026-11-20T07:05:49-05:00",
-   "filed_kst": "2026-11-20 21:05",
-   "price": 3.67,
-   "change": -2.13,
-   "price_history": [
-    {
-     "date": "2026-11-19",
-     "close": 3.67,
-     "change": -2.13
-    },
-    {
-     "date": "2026-11-18",
-     "close": 3.75,
-     "change": -1.57
-    },
-    {
-     "date": "2026-11-17",
-     "close": 3.81,
-     "change": 0.0
-    }
-   ],
-   "market_cap": 221923751.0,
-   "shares_outstanding": 60469687.0,
-   "industry": "Pharmaceutical Preparations",
-   "state_of_incorporation": "DE",
-   "hq": "WASHINGTON, DC",
-   "entity_category": [
-    "Accelerated filer"
-   ],
-   "detected_at": "2026-11-20T21:06:37+09:00"
-  },
-  {
-   "id": "0001531152-26-000083",
-   "company": "BJ's Wholesale Club Holdings, Inc.",
-   "ticker": "BJ",
-   "cik": 1531152,
-   "form": "8-K",
-   "items": [
-    "2.02",
-    "9.01"
-   ],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입",
-    "가이던스상향"
-   ],
-   "confidence": 63,
-   "summary": "• Under its existing share repurchase program, the Company repurchased 376,942 shares of common stock, totaling $35.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1531152/000153115226000083/0001531152-26-000083-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1531152/000153115226000083/bj-2026103126x8kex991.htm",
-   "filed_at": "2026-11-20T07:01:48-05:00",
-   "filed_kst": "2026-11-20 21:01",
-   "price": 110.75,
-   "change": -0.12,
-   "price_history": [
-    {
-     "date": "2026-11-19",
-     "close": 110.75,
-     "change": -0.12
-    },
-    {
-     "date": "2026-11-18",
-     "close": 110.88,
-     "change": -0.49
-    },
-    {
-     "date": "2026-11-17",
-     "close": 111.43,
-     "change": -0.4
-    }
-   ],
-   "market_cap": 13989352139.0,
-   "shares_outstanding": 126314692.0,
-   "industry": "Retail-Variety Stores",
-   "state_of_incorporation": "DE",
-   "hq": "MARLBOROUGH, MA",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-11-20T21:02:46+09:00"
-  },
-  {
-   "id": "0001731122-26-001470",
-   "company": "VisionWave Holdings, Inc.",
-   "ticker": "VWAV",
-   "cik": 2038439,
-   "form": "8-K",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A",
-    "파트너십",
-    "대형계약"
-   ],
-   "confidence": 83,
-   "summary": "Acquisition Terms and Strategic Commercial Support Under the acquisition agreement, VisionWave has agreed to acquire CMIP from Litial Ltd for $11 million in deferred consideration , to be evidenced by an unsecured, subordinated, non-interest-bearing promissory note to be delivered at closing.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2038439/000173112226001470/0001731122-26-001470-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2038439/000173112226001470/e8076_ex99-1.htm",
-   "filed_at": "2026-11-20T07:00:29-05:00",
-   "filed_kst": "2026-11-20 21:00",
-   "price": 0.66,
-   "change": -0.06,
-   "price_history": [
-    {
-     "date": "2026-11-20",
-     "close": 0.66,
-     "change": -0.06
-    },
-    {
-     "date": "2026-11-19",
-     "close": 0.66,
-     "change": -15.24
-    },
-    {
-     "date": "2026-11-18",
-     "close": 0.78,
-     "change": 57.14
-    }
-   ],
-   "market_cap": 19035766.0,
-   "shares_outstanding": 28842069.0,
-   "industry": "Services-Prepackaged Software",
-   "state_of_incorporation": "DE",
-   "hq": "WEST HOLLYWOOD, CA",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-11-20T21:01:30+09:00"
-  },
-  {
-   "id": "0001140361-26-044994",
-   "company": "Borr Drilling Ltd",
-   "ticker": "BORR",
-   "cik": 1715497,
-   "form": "6-K",
-   "items": [],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십",
-    "대형계약"
-   ],
-   "confidence": 66,
-   "summary": "EX-99.3 4 ef20085971_ex99-3.htm EXHIBIT 99.3 Exhibit 99.3 1 1 Borr Drilling Fleet Status Report - 18 November 2026 New Contracts / Extensions / Amendments Ran • Contract extension: October 2026 to December 2027, Eni (Mexico) Vali • Contract extension: October 2026 to September 2027, Mellitah Oil and",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1715497/000114036126044994/0001140361-26-044994-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1715497/000114036126044994/ef20085971_ex99-3.htm",
-   "filed_at": "2026-11-20T06:25:42-05:00",
-   "filed_kst": "2026-11-20 20:25",
-   "price": 3.27,
-   "change": 0.93,
-   "price_history": [
-    {
-     "date": "2026-11-19",
-     "close": 3.27,
-     "change": 0.93
-    },
-    {
-     "date": "2026-11-18",
-     "close": 3.24,
-     "change": 1.89
-    },
-    {
-     "date": "2026-11-17",
-     "close": 3.18,
-     "change": -0.31
-    }
-   ],
-   "market_cap": 1004594420.0,
-   "shares_outstanding": 307215419.0,
-   "industry": "Drilling Oil & Gas Wells",
-   "state_of_incorporation": "Bermuda",
-   "hq": "HAMILTON, D0",
-   "entity_category": [
-    "Accelerated filer"
-   ],
-   "detected_at": "2026-11-20T20:26:27+09:00"
   }
  ]
 }
