@@ -1,7 +1,110 @@
 {
- "updated_at": "2026-12-01T21:39:20+09:00",
+ "updated_at": "2026-12-01T21:44:12+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001104659-26-133083",
+   "company": "Organon & Co.",
+   "ticker": "OGN",
+   "cik": 1821825,
+   "form": "8-K",
+   "items": [
+    "8.01"
+   ],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 63,
+   "summary": "The Notices are expected to provide for the redemption of all Notes outstanding on the date of the closing of the transactions contemplated by the Agreement and Plan of Merger, dated April 26, 2026 (the “ Merger Agreement ”), by and among the Company, Sun Pharmaceutical Holdings USA, Inc.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1821825/000110465926133083/0001104659-26-133083-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1821825/000110465926133083/tm2630939d1_8k.htm",
+   "filed_at": "2026-12-01T07:42:50-05:00",
+   "filed_kst": "2026-12-01 21:42",
+   "price": 13.92,
+   "change": 0.51,
+   "price_history": [
+    {
+     "date": "2026-11-30",
+     "close": 13.92,
+     "change": 0.51
+    },
+    {
+     "date": "2026-11-27",
+     "close": 13.85,
+     "change": -0.07
+    },
+    {
+     "date": "2026-11-25",
+     "close": 13.86,
+     "change": -0.43
+    }
+   ],
+   "market_cap": 3655692449.0,
+   "shares_outstanding": 262621584.0,
+   "industry": "Pharmaceutical Preparations",
+   "state_of_incorporation": null,
+   "hq": "JERSEY CITY, NJ",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-01T21:43:41+09:00"
+  },
+  {
+   "id": "0001104659-26-133082",
+   "company": "Amber International Holding Ltd",
+   "ticker": "AMBR",
+   "cik": 1697818,
+   "form": "6-K",
+   "items": [],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입",
+    "파트너십"
+   ],
+   "confidence": 65,
+   "summary": "0 Million Share Repurchase Program - The Company advanced its specialized AI agent portfolio under two lines - AMBR Agents for Enterprise (starting from MIA) and AMBR Agents for Finance (Ambre and TIA).",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1697818/000110465926133082/0001104659-26-133082-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1697818/000110465926133082/tm2630983d1_ex99-1.htm",
+   "filed_at": "2026-12-01T07:40:47-05:00",
+   "filed_kst": "2026-12-01 21:40",
+   "price": 0.64,
+   "change": -0.06,
+   "price_history": [
+    {
+     "date": "2026-12-01",
+     "close": 0.64,
+     "change": -0.06
+    },
+    {
+     "date": "2026-11-30",
+     "close": 0.64,
+     "change": -10.69
+    },
+    {
+     "date": "2026-11-27",
+     "close": 0.72,
+     "change": 11.8
+    }
+   ],
+   "market_cap": 301680804.0,
+   "shares_outstanding": 471376257.0,
+   "industry": "Finance Services",
+   "state_of_incorporation": null,
+   "hq": "SINGAPORE",
+   "entity_category": [
+    "Accelerated filer"
+   ],
+   "detected_at": "2026-12-01T21:41:34+09:00"
+  },
   {
    "id": "0001534120-26-000059",
    "company": "Avalo Therapeutics, Inc.",
@@ -15216,111 +15319,6 @@
    "hq": "MILAN",
    "entity_category": null,
    "detected_at": "2026-11-20T06:16:12+09:00"
-  },
-  {
-   "id": "0001193125-26-468605",
-   "company": "GEO GROUP INC",
-   "ticker": "GEO",
-   "cik": 923796,
-   "form": "8-K",
-   "items": [],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입",
-    "대형계약"
-   ],
-   "confidence": 77,
-   "summary": "com CR-26-19 THE GEO GROUP SELLS NORTHWEST ICE PROCESSING CENTER FOR $453 MILLION AND ANNOUNCES PLANS TO ENTER INTO $500 MILLION ACCELERATED SHARE REPURCHASE AGREEMENT Boca Raton, Fla.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/923796/000119312526468605/0001193125-26-468605-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/923796/000119312526468605/d167150dex991.htm",
-   "filed_at": "2026-11-19T16:15:16-05:00",
-   "filed_kst": "2026-11-20 06:15",
-   "price": 31.49,
-   "change": -1.16,
-   "price_history": [
-    {
-     "date": "2026-11-19",
-     "close": 31.49,
-     "change": -1.16
-    },
-    {
-     "date": "2026-11-18",
-     "close": 31.86,
-     "change": -2.87
-    },
-    {
-     "date": "2026-11-17",
-     "close": 32.8,
-     "change": 0.43
-    }
-   ],
-   "market_cap": 4168319586.0,
-   "shares_outstanding": 132369628.0,
-   "industry": "General Bldg Contractors - Residential Bldgs",
-   "state_of_incorporation": "FL",
-   "hq": "BOCA RATON, FL",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-11-20T06:16:10+09:00"
-  },
-  {
-   "id": "0001437749-26-037728",
-   "company": "AMES NATIONAL CORP",
-   "ticker": "ATLO",
-   "cik": 1132651,
-   "form": "8-K",
-   "items": [
-    "8.01",
-    "9.01"
-   ],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입"
-   ],
-   "confidence": 63,
-   "summary": "01 Other Events On November 18, 2026, the Company announced a stock repurchase program commencing November 19, 2026.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1132651/000143774926037728/0001437749-26-037728-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1132651/000143774926037728/atlo20261118_8k.htm",
-   "filed_at": "2026-11-19T16:11:50-05:00",
-   "filed_kst": "2026-11-20 06:11",
-   "price": 32.72,
-   "change": -0.0,
-   "price_history": [
-    {
-     "date": "2026-11-19",
-     "close": 32.72,
-     "change": -0.0
-    },
-    {
-     "date": "2026-11-19",
-     "close": 32.72,
-     "change": -1.27
-    },
-    {
-     "date": "2026-11-18",
-     "close": 33.14,
-     "change": -0.51
-    }
-   ],
-   "market_cap": 289808238.0,
-   "shares_outstanding": 8857220.0,
-   "industry": "National Commercial Banks",
-   "state_of_incorporation": "United States",
-   "hq": "AMES, IA",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company"
-   ],
-   "detected_at": "2026-11-20T06:12:36+09:00"
   }
  ]
 }
