@@ -1,7 +1,117 @@
 {
- "updated_at": "2026-12-02T06:59:25+09:00",
+ "updated_at": "2026-12-02T07:04:31+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001280058-26-000035",
+   "company": "BLACKBAUD INC",
+   "ticker": "BLKB",
+   "cik": 1280058,
+   "form": "8-K",
+   "items": [
+    "1.01",
+    "2.03",
+    "7.01",
+    "9.01"
+   ],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 59,
+   "summary": "• Continuation of aggressive buyback program: Year to date in 2026, including net share settlement of employee stock compensation and excluding this transaction, the Company has already repurchased approximately 8% of the common shares outstanding as of December 31, 2025, at an average pr",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1280058/000128005826000035/0001280058-26-000035-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1280058/000128005826000035/blkbexhibit101dec2026.htm",
+   "filed_at": "2026-12-01T17:02:59-05:00",
+   "filed_kst": "2026-12-02 07:02",
+   "price": 51.83,
+   "change": -0.0,
+   "price_history": [
+    {
+     "date": "2026-12-01",
+     "close": 51.83,
+     "change": -0.0
+    },
+    {
+     "date": "2026-12-01",
+     "close": 51.83,
+     "change": -0.88
+    },
+    {
+     "date": "2026-11-30",
+     "close": 52.29,
+     "change": -3.52
+    }
+   ],
+   "market_cap": 2331255091.0,
+   "shares_outstanding": 44978875.0,
+   "industry": "Services-Prepackaged Software",
+   "state_of_incorporation": "DE",
+   "hq": "CHARLESTON, SC",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-02T07:03:56+09:00"
+  },
+  {
+   "id": "0001539497-26-003139",
+   "company": "NIOCORP DEVELOPMENTS LTD",
+   "ticker": "NB",
+   "cik": 1512228,
+   "form": "8-K",
+   "items": [
+    "5.02",
+    "7.01",
+    "9.01"
+   ],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 60,
+   "summary": "Since joining NioCorp in 2025, he has played an instrumental role in establishing NioCorp Advanced Metals and Alloys (“ NAMA ”), the Company's scandium alloy business, and advancing the Company's commercial offtake agreements and strategic partnerships.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1512228/000153949726003139/0001539497-26-003139-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1512228/000153949726003139/n2574_x332-8k.htm",
+   "filed_at": "2026-12-01T17:00:30-05:00",
+   "filed_kst": "2026-12-02 07:00",
+   "price": 2.82,
+   "change": 13.25,
+   "price_history": [
+    {
+     "date": "2026-12-01",
+     "close": 2.82,
+     "change": 13.25
+    },
+    {
+     "date": "2026-11-30",
+     "close": 2.49,
+     "change": 4.18
+    },
+    {
+     "date": "2026-11-27",
+     "close": 2.39,
+     "change": 3.91
+    }
+   ],
+   "market_cap": 413053265.0,
+   "shares_outstanding": 146472789.0,
+   "industry": "Metal Mining",
+   "state_of_incorporation": "British Columbia, Canada",
+   "hq": "CENTENNIAL, CO",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Smaller reporting company"
+   ],
+   "detected_at": "2026-12-02T07:01:36+09:00"
+  },
   {
    "id": "0001570585-26-000167",
    "company": "Liberty Global Ltd.",
@@ -15275,110 +15385,6 @@
     "Smaller reporting company"
    ],
    "detected_at": "2026-11-21T06:27:38+09:00"
-  },
-  {
-   "id": "0001104659-26-130620",
-   "company": "NextCure, Inc.",
-   "ticker": "NXTC",
-   "cik": 1661059,
-   "form": "8-K",
-   "items": [
-    "7.01",
-    "9.01"
-   ],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 63,
-   "summary": ", a Delaware corporation (the “Company”), entered into an Agreement and Plan of Merger and Reorganization (the “Merger Agreement”) by and among the Company, Avere Therapeutics, Inc.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1661059/000110465926130620/0001104659-26-130620-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1661059/000110465926130620/tm2630341d1_8k.htm",
-   "filed_at": "2026-11-20T16:20:44-05:00",
-   "filed_kst": "2026-11-21 06:20",
-   "price": 6.45,
-   "change": -4.87,
-   "price_history": [
-    {
-     "date": "2026-11-20",
-     "close": 6.45,
-     "change": -4.87
-    },
-    {
-     "date": "2026-11-19",
-     "close": 6.78,
-     "change": -1.53
-    },
-    {
-     "date": "2026-11-18",
-     "close": 6.89,
-     "change": 2.76
-    }
-   ],
-   "market_cap": 29534698.0,
-   "shares_outstanding": 4579023.0,
-   "industry": "Pharmaceutical Preparations",
-   "state_of_incorporation": "DE",
-   "hq": "BALTIMORE, MD",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company"
-   ],
-   "detected_at": "2026-11-21T06:21:48+09:00"
-  },
-  {
-   "id": "0001193125-26-470295",
-   "company": "Evergy, Inc.",
-   "ticker": "EVRG",
-   "cik": 1711269,
-   "form": "8-K",
-   "items": [],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 56,
-   "summary": "EX-1.1 2 d114993dex11.htm EX-1.1 EX-1.1 Exhibit 1.1 Evergy Metro, Inc. $300,000,000 6.000% Mortgage Bonds, Series 2026 due 2036 UNDERWRITING AGREEMENT dated November 16, 2026 Citigroup Global Markets Inc. TD Securities (USA) LLC Truist Securities, Inc. Wells Fargo Securities, LLC Underwriting Agreem",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1711269/000119312526470295/0001193125-26-470295-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1711269/000119312526470295/d114993dex11.htm",
-   "filed_at": "2026-11-20T16:18:53-05:00",
-   "filed_kst": "2026-11-21 06:18",
-   "price": 85.93,
-   "change": -0.62,
-   "price_history": [
-    {
-     "date": "2026-11-20",
-     "close": 85.93,
-     "change": -0.62
-    },
-    {
-     "date": "2026-11-19",
-     "close": 86.47,
-     "change": -0.83
-    },
-    {
-     "date": "2026-11-18",
-     "close": 87.19,
-     "change": 0.17
-    }
-   ],
-   "market_cap": 19807984238.0,
-   "shares_outstanding": 230513025.0,
-   "industry": "Electric & Other Services Combined",
-   "state_of_incorporation": null,
-   "hq": "KANSAS CITY, MO",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-11-21T06:20:36+09:00"
   }
  ]
 }
