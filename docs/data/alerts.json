@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-01T22:54:16+09:00",
+ "updated_at": "2026-12-01T22:59:20+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001104659-26-133118",
+   "company": "TELECOM ARGENTINA SA",
+   "ticker": "TEO",
+   "cik": 932470,
+   "form": "6-K",
+   "items": [],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 59,
+   "summary": "Lastly, the Company hereby informs that, following receipt of the relevant regulatory approvals, the Board of Directors of the Company and the Board of Directors of TMA, at their respective meetings held on the date hereof, approved the Framework Merger Agreement entered into by the Company and TMA,",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/932470/000110465926133118/0001104659-26-133118-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/932470/000110465926133118/tm2630945d1_6k.htm",
+   "filed_at": "2026-12-01T08:56:37-05:00",
+   "filed_kst": "2026-12-01 22:56",
+   "price": 10.63,
+   "change": 1.33,
+   "price_history": [
+    {
+     "date": "2026-11-30",
+     "close": 10.63,
+     "change": 1.33
+    },
+    {
+     "date": "2026-11-27",
+     "close": 10.49,
+     "change": 1.94
+    },
+    {
+     "date": "2026-11-25",
+     "close": 10.29,
+     "change": 5.65
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Telephone Communications (No Radiotelephone)",
+   "state_of_incorporation": null,
+   "hq": "BUENOS AIRES",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-01T22:57:34+09:00"
+  },
   {
    "id": "0001493152-26-054787",
    "company": "REGENTIS BIOMATERIALS LTD.",
@@ -15248,56 +15298,6 @@
     "Accelerated filer"
    ],
    "detected_at": "2026-11-20T20:01:34+09:00"
-  },
-  {
-   "id": "0001193125-26-468834",
-   "company": "INTUIT INC.",
-   "ticker": "INTU",
-   "cik": 896878,
-   "form": "8-K",
-   "items": [],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 60,
-   "summary": "15 Interpretation; Certain Definitions 99 EXHIBITS Exhibit A Form of Bills of Sale Exhibit B Form of Intellectual Property Assignment Agreement Exhibit C Form of Transition Services Agreement Exhibit D Form of Intellectual Property License Agreement Exhibit E Atlanta Sublease Term Sheet SCHEDULES Di",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/896878/000119312526468834/0001193125-26-468834-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/896878/000119312526468834/d182669dex201.htm",
-   "filed_at": "2026-11-19T17:26:43-05:00",
-   "filed_kst": "2026-11-20 07:26",
-   "price": 310.02,
-   "change": 0.0,
-   "price_history": [
-    {
-     "date": "2026-11-19",
-     "close": 310.02,
-     "change": 0.0
-    },
-    {
-     "date": "2026-11-19",
-     "close": 310.02,
-     "change": -1.03
-    },
-    {
-     "date": "2026-11-18",
-     "close": 313.24,
-     "change": -2.35
-    }
-   ],
-   "market_cap": 81849930300.0,
-   "shares_outstanding": 264015000.0,
-   "industry": "Services-Prepackaged Software",
-   "state_of_incorporation": "DE",
-   "hq": "MOUNTAIN VIEW, CA",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-11-20T07:27:37+09:00"
   }
  ]
 }
