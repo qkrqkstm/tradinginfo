@@ -1,7 +1,60 @@
 {
- "updated_at": "2026-12-02T22:09:43+09:00",
+ "updated_at": "2026-12-02T22:14:45+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001178913-26-005458",
+   "company": "Silexion Therapeutics Corp",
+   "ticker": "SLXN",
+   "cik": 2022416,
+   "form": "8-K",
+   "items": [
+    "7.01",
+    "9.01"
+   ],
+   "primary": "FDA",
+   "primary_key": "fda",
+   "emoji": "🏛️",
+   "types": [
+    "FDA"
+   ],
+   "confidence": 61,
+   "summary": "Golan, lead author of the Phase 3 POLO trial that supported the FDA approval of the first PARP inhibitor for pancreatic cancer, leads the trial at Sheba Grand Cayman, Cayman Islands and Ramat Gan, Israel, December 2, 2026 -- Silexion Therapeutics Corp.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2022416/000117891326005458/0001178913-26-005458-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2022416/000117891326005458/zk2636531.htm",
+   "filed_at": "2026-12-02T08:09:40-05:00",
+   "filed_kst": "2026-12-02 22:09",
+   "price": 2.24,
+   "change": 40.0,
+   "price_history": [
+    {
+     "date": "2026-12-01",
+     "close": 2.24,
+     "change": 40.0
+    },
+    {
+     "date": "2026-11-30",
+     "close": 1.6,
+     "change": 1.91
+    },
+    {
+     "date": "2026-11-27",
+     "close": 1.57,
+     "change": 5.37
+    }
+   ],
+   "market_cap": 1454943.0,
+   "shares_outstanding": 649528.0,
+   "industry": "Biological Products, (No Diagnostic Substances)",
+   "state_of_incorporation": "Cayman Islands",
+   "hq": "RAMAT GAN, L3",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-02T22:10:37+09:00"
+  },
   {
    "id": "0001493152-26-054910",
    "company": "EXOZYMES INC.",
@@ -15393,59 +15446,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-11-23T21:07:19+09:00"
-  },
-  {
-   "id": "0001493152-26-053633",
-   "company": "SOAR AI, Inc.",
-   "ticker": "SOAR",
-   "cik": 1853070,
-   "form": "8-K",
-   "items": [
-    "2.02",
-    "9.01"
-   ],
-   "primary": "대형계약",
-   "primary_key": "contract",
-   "emoji": "📝",
-   "types": [
-    "대형계약"
-   ],
-   "confidence": 55,
-   "summary": "1 SOAR AI Reports Third Quarter 2026 Results with $41.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1853070/000149315226053633/0001493152-26-053633-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1853070/000149315226053633/ex99-1.htm",
-   "filed_at": "2026-11-23T07:05:18-05:00",
-   "filed_kst": "2026-11-23 21:05",
-   "price": 0.17,
-   "change": -12.23,
-   "price_history": [
-    {
-     "date": "2026-11-20",
-     "close": 0.17,
-     "change": -12.23
-    },
-    {
-     "date": "2026-11-19",
-     "close": 0.19,
-     "change": 13.94
-    },
-    {
-     "date": "2026-11-18",
-     "close": 0.17,
-     "change": -7.3
-    }
-   ],
-   "market_cap": 9763103.0,
-   "shares_outstanding": 57430018.0,
-   "industry": "Air Transportation, Nonscheduled",
-   "state_of_incorporation": "DE",
-   "hq": "NORTH CANTON, OH",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-11-23T21:06:00+09:00"
   }
  ]
 }
