@@ -1,7 +1,59 @@
 {
- "updated_at": "2026-12-03T06:59:40+09:00",
+ "updated_at": "2026-12-03T07:05:02+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0000314489-26-000079",
+   "company": "FIRST BUSEY CORP /NV/",
+   "ticker": "BUSE",
+   "cik": 314489,
+   "form": "8-K",
+   "items": [
+    "8.01"
+   ],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 63,
+   "summary": "Other Events Amendment to Share Repurchase Program On December 2, 2026, the First Busey Corporation (“Busey”) board of directors approved an amendment to Busey’s previously adopted share repurchase program to increase the number of shares of Busey’s common stock available for repurch",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/314489/000031448926000079/0000314489-26-000079-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/314489/000031448926000079/buse-20261202.htm",
+   "filed_at": "2026-12-02T17:04:06-05:00",
+   "filed_kst": "2026-12-03 07:04",
+   "price": 27.03,
+   "change": -1.31,
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "close": 27.03,
+     "change": -1.31
+    },
+    {
+     "date": "2026-12-01",
+     "close": 27.39,
+     "change": -0.8
+    },
+    {
+     "date": "2026-11-30",
+     "close": 27.61,
+     "change": -1.71
+    }
+   ],
+   "market_cap": 2169343196.0,
+   "shares_outstanding": 80256870.0,
+   "industry": "State Commercial Banks",
+   "state_of_incorporation": "NV",
+   "hq": "LEAWOOD, KS",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-03T07:05:02+09:00"
+  },
   {
    "id": "0001185185-26-005741",
    "company": "Blockfusion Digital Infrastructure, Inc.",
@@ -15342,56 +15394,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-11-25T00:28:07+09:00"
-  },
-  {
-   "id": "0001493152-26-053713",
-   "company": "Draganfly Inc.",
-   "ticker": "DPRO",
-   "cik": 1786286,
-   "form": "6-K",
-   "items": [],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 60,
-   "summary": "2 Draganfly and TAF Industries Announce Strategic Collaboration to Advance Canada–Ukraine Defence Manufacturing Capabilities Collaboration to explore Canadian manufacturing, technology integration and joint development of advanced Ukrainian unmanned systems KYIV, Ukraine – November 23, 2026 – Dr",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1786286/000149315226053713/0001493152-26-053713-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1786286/000149315226053713/ex99-2.htm",
-   "filed_at": "2026-11-23T13:33:41-05:00",
-   "filed_kst": "2026-11-24 03:33",
-   "price": 2.08,
-   "change": 10.96,
-   "price_history": [
-    {
-     "date": "2026-11-23",
-     "close": 2.08,
-     "change": 10.96
-    },
-    {
-     "date": "2026-11-20",
-     "close": 1.87,
-     "change": -6.5
-    },
-    {
-     "date": "2026-11-19",
-     "close": 2.0,
-     "change": -17.01
-    }
-   ],
-   "market_cap": 61037132.0,
-   "shares_outstanding": 29344775.0,
-   "industry": "Aircraft",
-   "state_of_incorporation": "British Columbia, Canada",
-   "hq": "SASKATOON, A9",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-11-24T03:34:48+09:00"
   }
  ]
 }
