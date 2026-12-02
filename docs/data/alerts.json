@@ -1,7 +1,162 @@
 {
- "updated_at": "2026-12-03T06:14:59+09:00",
+ "updated_at": "2026-12-03T06:19:31+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001193125-26-485229",
+   "company": "DIODES INC /DEL/",
+   "ticker": "DIOD",
+   "cik": 29002,
+   "form": "8-K",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 63,
+   "summary": "1 Diodes Incorporated Announces Additional $100 Million Stock Repurchase Program Three-Year Share Repurchase Program Reflects Company’s Continued Commitment to Delivering Shareholder Value PLANO, Texas – December 2, 2026 – Diodes Incorporated (Diodes) (Nasdaq: DIOD) today announced that its Board of",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/29002/000119312526485229/0001193125-26-485229-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/29002/000119312526485229/diod-ex99_1.htm",
+   "filed_at": "2026-12-02T16:17:48-05:00",
+   "filed_kst": "2026-12-03 06:17",
+   "price": 84.15,
+   "change": -0.0,
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "close": 84.15,
+     "change": -0.0
+    },
+    {
+     "date": "2026-12-02",
+     "close": 84.15,
+     "change": -6.86
+    },
+    {
+     "date": "2026-12-01",
+     "close": 90.35,
+     "change": 8.49
+    }
+   ],
+   "market_cap": 3845680497.0,
+   "shares_outstanding": 45700303.0,
+   "industry": "Semiconductors & Related Devices",
+   "state_of_incorporation": "DE",
+   "hq": "PLANO, TX",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-03T06:18:58+09:00"
+  },
+  {
+   "id": "0001171843-26-007856",
+   "company": "Nanobiotix S.A.",
+   "ticker": "NBTX",
+   "cik": 1760854,
+   "form": "6-K",
+   "items": [],
+   "primary": "FDA",
+   "primary_key": "fda",
+   "emoji": "🏛️",
+   "types": [
+    "파트너십",
+    "임상통과",
+    "FDA"
+   ],
+   "confidence": 87,
+   "summary": "1 JNJ-1900 Granted Fast Track Designation in Locally Advanced, Unresectable Lung Cancer PARIS and CAMBRIDGE, Mass.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1760854/000117184326007856/0001171843-26-007856-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1760854/000117184326007856/exh_991.htm",
+   "filed_at": "2026-12-02T16:15:03-05:00",
+   "filed_kst": "2026-12-03 06:15",
+   "price": 31.02,
+   "change": 0.42,
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "close": 31.02,
+     "change": 0.42
+    },
+    {
+     "date": "2026-12-01",
+     "close": 30.89,
+     "change": 1.18
+    },
+    {
+     "date": "2026-11-30",
+     "close": 30.53,
+     "change": 1.7
+    }
+   ],
+   "market_cap": 1501680309.0,
+   "shares_outstanding": 48410068.0,
+   "industry": "Pharmaceutical Preparations",
+   "state_of_incorporation": "France",
+   "hq": "PARIS, I0",
+   "entity_category": [
+    "Accelerated filer"
+   ],
+   "detected_at": "2026-12-03T06:16:17+09:00"
+  },
+  {
+   "id": "0001493152-26-055010",
+   "company": "Forafric Global PLC",
+   "ticker": "AFRI",
+   "cik": 1903870,
+   "form": "6-K",
+   "items": [],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 56,
+   "summary": "MoU Signed with IAI to Establish an Industrial Joint Venture AL NASR Industries & Systems and IAI have signed a memorandum of understanding to establish an industrial joint venture focused on advancing local strategic defense capabilities in Morocco.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1903870/000149315226055010/0001493152-26-055010-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1903870/000149315226055010/ex99-1.htm",
+   "filed_at": "2026-12-02T16:15:17-05:00",
+   "filed_kst": "2026-12-03 06:15",
+   "price": 13.12,
+   "change": -0.23,
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "close": 13.12,
+     "change": -0.23
+    },
+    {
+     "date": "2026-12-01",
+     "close": 13.15,
+     "change": 2.81
+    },
+    {
+     "date": "2026-11-30",
+     "close": 12.79,
+     "change": -1.77
+    }
+   ],
+   "market_cap": 353158873.0,
+   "shares_outstanding": 26917597.0,
+   "industry": "Grain Mill Products",
+   "state_of_incorporation": "Gibraltar",
+   "hq": "GIBRALTAR, J1",
+   "entity_category": [
+    "Non-accelerated filer"
+   ],
+   "detected_at": "2026-12-03T06:16:14+09:00"
+  },
   {
    "id": "0001997711-26-000199",
    "company": "Logistic Properties of the Americas",
@@ -15238,169 +15393,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-11-23T23:06:39+09:00"
-  },
-  {
-   "id": "0001628280-26-075381",
-   "company": "Standard Nuclear, Inc.",
-   "ticker": "STDN",
-   "cik": 2086716,
-   "form": "8-K",
-   "items": [
-    "8.01",
-    "9.01"
-   ],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 56,
-   "summary": "The Company already conducts DOE-authorized HALEU TRISO fuel production at its SN-0 facility in Oak Ridge, Tennessee, and has secured Nuclear Regulatory Commission (\"NRC\") approval for TRISO fuel production in Richland, Washington, through its joint venture with Framatome.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2086716/000162828026075381/0001628280-26-075381-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2086716/000162828026075381/stdn-20261112.htm",
-   "filed_at": "2026-11-23T09:05:27-05:00",
-   "filed_kst": "2026-11-23 23:05",
-   "price": 8.14,
-   "change": -9.66,
-   "price_history": [
-    {
-     "date": "2026-11-20",
-     "close": 8.14,
-     "change": -9.66
-    },
-    {
-     "date": "2026-11-19",
-     "close": 9.01,
-     "change": -5.36
-    },
-    {
-     "date": "2026-11-18",
-     "close": 9.52,
-     "change": 2.04
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Industrial Inorganic Chemicals",
-   "state_of_incorporation": "DE",
-   "hq": "OAK RIDGE, TN",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-11-23T23:06:05+09:00"
-  },
-  {
-   "id": "0001683168-26-009032",
-   "company": "NOCERA, INC.",
-   "ticker": "NCRA",
-   "cik": 1756180,
-   "form": "8-K",
-   "items": [
-    "1.01",
-    "7.01",
-    "9.01"
-   ],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 56,
-   "summary": "On July 8, Nocera announced a binding agreement to acquire an equity interest in INERGX, an integrated energy storage and power platform built to serve AI data centers and other mission-critical users, and followed in August with a 50/50 joint venture, Nocera-INERGX Energy Ventures.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1756180/000168316826009032/0001683168-26-009032-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1756180/000168316826009032/nocera_ex9901.htm",
-   "filed_at": "2026-11-23T09:00:14-05:00",
-   "filed_kst": "2026-11-23 23:00",
-   "price": 1.28,
-   "change": 0.03,
-   "price_history": [
-    {
-     "date": "2026-11-23",
-     "close": 1.28,
-     "change": 0.03
-    },
-    {
-     "date": "2026-11-20",
-     "close": 1.28,
-     "change": -9.29
-    },
-    {
-     "date": "2026-11-19",
-     "close": 1.41,
-     "change": 0.0
-    }
-   ],
-   "market_cap": 3330063.0,
-   "shares_outstanding": 2601612.0,
-   "industry": "Agricultural Prod-Livestock & Animal Specialties",
-   "state_of_incorporation": "NV",
-   "hq": "MONTGOMERY, AL",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-11-23T23:00:53+09:00"
-  },
-  {
-   "id": "0001213900-26-122950",
-   "company": "Ondas Inc.",
-   "ticker": "ONDS",
-   "cik": 1646188,
-   "form": "8-K",
-   "items": [
-    "7.01",
-    "9.01"
-   ],
-   "primary": "대형계약",
-   "primary_key": "contract",
-   "emoji": "📝",
-   "types": [
-    "대형계약"
-   ],
-   "confidence": 55,
-   "summary": "1 We secured approximately $214 million in new orders during the third quarter and ended September with $835 million in backlog.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1646188/000121390026122950/0001213900-26-122950-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1646188/000121390026122950/ea031321601ex99-1.htm",
-   "filed_at": "2026-11-23T08:52:13-05:00",
-   "filed_kst": "2026-11-23 22:52",
-   "price": 3.76,
-   "change": -11.11,
-   "price_history": [
-    {
-     "date": "2026-11-20",
-     "close": 3.76,
-     "change": -11.11
-    },
-    {
-     "date": "2026-11-19",
-     "close": 4.23,
-     "change": -4.3
-    },
-    {
-     "date": "2026-11-18",
-     "close": 4.42,
-     "change": 0.68
-    }
-   ],
-   "market_cap": 2145276802.0,
-   "shares_outstanding": 570552341.0,
-   "industry": "Radio & Tv Broadcasting & Communications Equipment",
-   "state_of_incorporation": "NV",
-   "hq": "WEST PALM BEACH, FL",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company"
-   ],
-   "detected_at": "2026-11-23T22:53:22+09:00"
   }
  ]
 }
