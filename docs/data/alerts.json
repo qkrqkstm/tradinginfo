@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-02T20:04:29+09:00",
+ "updated_at": "2026-12-02T20:09:15+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001171843-26-007841",
+   "company": "AEGON LTD.",
+   "ticker": "AEG",
+   "cik": 769218,
+   "form": "6-K",
+   "items": [],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 56,
+   "summary": "Aegon combines its international expertise with that of local partners through insurance joint ventures in Spain and Portugal, China and Brazil, and asset management partnerships in France and China.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/769218/000117184326007841/0001171843-26-007841-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/769218/000117184326007841/f6k_120226.htm",
+   "filed_at": "2026-12-02T06:05:05-05:00",
+   "filed_kst": "2026-12-02 20:05",
+   "price": 8.72,
+   "change": 1.63,
+   "price_history": [
+    {
+     "date": "2026-12-01",
+     "close": 8.72,
+     "change": 1.63
+    },
+    {
+     "date": "2026-11-30",
+     "close": 8.58,
+     "change": 0.0
+    },
+    {
+     "date": "2026-11-27",
+     "close": 8.58,
+     "change": 2.51
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Life Insurance",
+   "state_of_incorporation": "Bermuda",
+   "hq": "SCHIPHOL",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-02T20:06:59+09:00"
+  },
   {
    "id": "0001628280-26-076568",
    "company": "TPG Mortgage Investment Trust, Inc.",
@@ -15391,45 +15441,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-11-23T20:05:30+09:00"
-  },
-  {
-   "id": "0001104659-26-130763",
-   "company": "Net Power Inc.",
-   "ticker": "NPWR",
-   "cik": 1845437,
-   "form": "8-K",
-   "items": [
-    "1.01",
-    "9.01"
-   ],
-   "primary": "대형계약",
-   "primary_key": "contract",
-   "emoji": "📝",
-   "types": [
-    "대형계약"
-   ],
-   "confidence": 55,
-   "summary": "2 extends from November 20, 2026 to December 4, 2026 the date by which the Fourth Amendment and the LNTP must be executed, and the payments required under the LNTP made, for the $3.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1845437/000110465926130763/0001104659-26-130763-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1845437/000110465926130763/tm2630455d1_8k.htm",
-   "filed_at": "2026-11-23T06:03:37-05:00",
-   "filed_kst": "2026-11-23 20:03",
-   "price": null,
-   "change": null,
-   "price_history": [],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Electrical Industrial Apparatus",
-   "state_of_incorporation": "DE",
-   "hq": "HOUSTON, TX",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-11-23T20:04:49+09:00"
   }
  ]
 }
