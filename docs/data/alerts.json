@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-02T23:44:24+09:00",
+ "updated_at": "2026-12-02T23:49:41+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001213900-26-125764",
+   "company": "CollPlant Biotechnologies Ltd",
+   "ticker": "OPHI",
+   "cik": 1631487,
+   "form": "6-K",
+   "items": [],
+   "primary": "주식소각",
+   "primary_key": "retirement",
+   "emoji": "🔥",
+   "types": [
+    "주식소각"
+   ],
+   "confidence": 59,
+   "summary": "8 (d) Reduce shares in the issued capital of the Company in such manner that these shares will be canceled and all consideration paid in respect thereof will be recorded in the books of the Company as a capital fund that shall be deemed for all intents and purposes as a premium that was paid on the ",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1631487/000121390026125764/0001213900-26-125764-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1631487/000121390026125764/ea031424901ex99-2.htm",
+   "filed_at": "2026-12-02T09:47:30-05:00",
+   "filed_kst": "2026-12-02 23:47",
+   "price": 4.98,
+   "change": 11.73,
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "close": 4.98,
+     "change": 11.73
+    },
+    {
+     "date": "2026-12-01",
+     "close": 4.46,
+     "change": 10.95
+    },
+    {
+     "date": "2026-11-30",
+     "close": 4.02,
+     "change": 10.14
+    }
+   ],
+   "market_cap": 63758970.0,
+   "shares_outstanding": 12803006.0,
+   "industry": "Orthopedic, Prosthetic & Surgical Appliances & Supplies",
+   "state_of_incorporation": "Israel",
+   "hq": "REHOVOT",
+   "entity_category": [
+    "Non-accelerated filer"
+   ],
+   "detected_at": "2026-12-02T23:48:35+09:00"
+  },
   {
    "id": "0001213900-26-125744",
    "company": "BRENX LTD.",
@@ -15377,58 +15427,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-11-23T22:02:21+09:00"
-  },
-  {
-   "id": "0001213900-26-122905",
-   "company": "Enlivex Ltd.",
-   "ticker": "ENLV",
-   "cik": 1596812,
-   "form": "6-K",
-   "items": [],
-   "primary": "FDA",
-   "primary_key": "fda",
-   "emoji": "🏛️",
-   "types": [
-    "임상통과",
-    "탑라인결과",
-    "FDA"
-   ],
-   "confidence": 97,
-   "summary": "● RMAT designation, supported by statistically significant and clinically meaningful three- and six-month Phase I/IIa data in patients with primary age-related knee osteoarthritis, provides all the benefits of the Fast Track and Breakthrough Therapy designation programs.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1596812/000121390026122905/0001213900-26-122905-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1596812/000121390026122905/ea031320401ex99-1.htm",
-   "filed_at": "2026-11-23T08:00:01-05:00",
-   "filed_kst": "2026-11-23 22:00",
-   "price": 1.05,
-   "change": -10.26,
-   "price_history": [
-    {
-     "date": "2026-11-20",
-     "close": 1.05,
-     "change": -10.26
-    },
-    {
-     "date": "2026-11-19",
-     "close": 1.17,
-     "change": -2.5
-    },
-    {
-     "date": "2026-11-18",
-     "close": 1.2,
-     "change": 4.35
-    }
-   ],
-   "market_cap": 249250573.0,
-   "shares_outstanding": 237381498.0,
-   "industry": "Finance Services",
-   "state_of_incorporation": "Israel",
-   "hq": "TEL AVIV",
-   "entity_category": [
-    "Non-accelerated filer"
-   ],
-   "detected_at": "2026-11-23T22:00:59+09:00"
   }
  ]
 }
