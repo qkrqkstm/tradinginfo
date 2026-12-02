@@ -1,7 +1,280 @@
 {
- "updated_at": "2026-12-03T06:04:47+09:00",
+ "updated_at": "2026-12-03T06:09:20+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001108524-26-000258",
+   "company": "Salesforce, Inc.",
+   "ticker": "CRM",
+   "cik": 1108524,
+   "form": "8-K",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입",
+    "가이던스상향"
+   ],
+   "confidence": 67,
+   "summary": "5 billion, down (33%) Y/Y • Returned $366 million in dividends to shareholders • Completed the final settlement of $25 billion accelerated share repurchase (“ASR”), bringing the total shares repurchased under the ASR to 133 million shares, representing a 14% reduction in shares outstanding “We deliv",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/0001108524-26-000258-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm",
+   "filed_at": "2026-12-02T16:06:37-05:00",
+   "filed_kst": "2026-12-03 06:06",
+   "price": 192.14,
+   "change": -1.21,
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "close": 192.14,
+     "change": -1.21
+    },
+    {
+     "date": "2026-12-01",
+     "close": 194.49,
+     "change": 0.48
+    },
+    {
+     "date": "2026-11-30",
+     "close": 193.56,
+     "change": -2.35
+    }
+   ],
+   "market_cap": 158131220000.0,
+   "shares_outstanding": 823000000.0,
+   "industry": "Services-Prepackaged Software",
+   "state_of_incorporation": "DE",
+   "hq": "SAN FRANCISCO, CA",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-03T06:07:41+09:00"
+  },
+  {
+   "id": "0001193125-26-485192",
+   "company": "GigCapital8 Corp.",
+   "ticker": "GIW",
+   "cik": 2080019,
+   "form": "425",
+   "items": [
+    "1.01",
+    "9.01"
+   ],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 63,
+   "summary": "1 First Amendment to Agreement and Plan of Merger This First Amendment to Agreement and Plan of Merger (this “ Amendment ”) is entered into as of November 25, 2026, by and among (i) Quantisimo Holdings Corp.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2080019/000119312526485192/0001193125-26-485192-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2080019/000119312526485192/giwwu-ex2_1.htm",
+   "filed_at": "2026-12-02T16:06:16-05:00",
+   "filed_kst": "2026-12-03 06:06",
+   "price": 10.24,
+   "change": 0.0,
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "close": 10.24,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-01",
+     "close": 10.24,
+     "change": 0.0
+    },
+    {
+     "date": "2026-11-30",
+     "close": 10.24,
+     "change": 0.1
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Blank Checks",
+   "state_of_incorporation": "Cayman Islands",
+   "hq": "PALO ALTO, CA",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Smaller reporting company",
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-03T06:07:07+09:00"
+  },
+  {
+   "id": "0001193125-26-485189",
+   "company": "GigCapital8 Corp.",
+   "ticker": "GIW",
+   "cik": 2080019,
+   "form": "8-K",
+   "items": [
+    "1.01",
+    "9.01"
+   ],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 63,
+   "summary": "1 First Amendment to Agreement and Plan of Merger This First Amendment to Agreement and Plan of Merger (this “ Amendment ”) is entered into as of November 25, 2026, by and among (i) Quantisimo Holdings Corp.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2080019/000119312526485189/0001193125-26-485189-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2080019/000119312526485189/giwwu-ex2_1.htm",
+   "filed_at": "2026-12-02T16:06:03-05:00",
+   "filed_kst": "2026-12-03 06:06",
+   "price": 10.24,
+   "change": 0.0,
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "close": 10.24,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-01",
+     "close": 10.24,
+     "change": 0.0
+    },
+    {
+     "date": "2026-11-30",
+     "close": 10.24,
+     "change": 0.1
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Blank Checks",
+   "state_of_incorporation": "Cayman Islands",
+   "hq": "PALO ALTO, CA",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Smaller reporting company",
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-03T06:07:06+09:00"
+  },
+  {
+   "id": "0001193125-26-485185",
+   "company": "Zeta Global Holdings Corp.",
+   "ticker": "ZETA",
+   "cik": 1851003,
+   "form": "8-K",
+   "items": [
+    "3.02",
+    "7.01",
+    "8.01",
+    "9.01"
+   ],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A",
+    "가이던스상향"
+   ],
+   "confidence": 72,
+   "summary": "(“Zeta”) issued a press release announcing that it had entered into the Merger Agreement (as defined below), is updating its guidance for the quarter ending December 31, 2026 and fiscal year 2026 and is providing initial guidance for the quarter ending March 31, 2027 and fiscal year 2027.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1851003/000119312526485185/0001193125-26-485185-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1851003/000119312526485185/zeta-ex99_1.htm",
+   "filed_at": "2026-12-02T16:05:14-05:00",
+   "filed_kst": "2026-12-03 06:05",
+   "price": 37.03,
+   "change": 1.08,
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "close": 37.03,
+     "change": 1.08
+    },
+    {
+     "date": "2026-12-01",
+     "close": 36.64,
+     "change": 6.67
+    },
+    {
+     "date": "2026-11-30",
+     "close": 34.35,
+     "change": 2.81
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Services-Prepackaged Software",
+   "state_of_incorporation": "DE",
+   "hq": "NEW YORK, NY",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-03T06:06:33+09:00"
+  },
+  {
+   "id": "0001493152-26-054990",
+   "company": "UMH PROPERTIES, INC.",
+   "ticker": "UMH",
+   "cik": 752642,
+   "form": "8-K",
+   "items": [
+    "7.01",
+    "9.01"
+   ],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 56,
+   "summary": "Included in the 145 communities are two communities in Florida, containing 363 sites, and one community in Pennsylvania, containing 113 sites, that UMH has an ownership interest in and operates through its joint ventures with Nuveen Real Estate.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/752642/000149315226054990/0001493152-26-054990-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/752642/000149315226054990/ex99.htm",
+   "filed_at": "2026-12-02T16:05:32-05:00",
+   "filed_kst": "2026-12-03 06:05",
+   "price": 14.32,
+   "change": 0.1,
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "close": 14.32,
+     "change": 0.1
+    },
+    {
+     "date": "2026-12-01",
+     "close": 14.31,
+     "change": -2.05
+    },
+    {
+     "date": "2026-11-30",
+     "close": 14.61,
+     "change": 0.27
+    }
+   ],
+   "market_cap": 1227652053.0,
+   "shares_outstanding": 85729892.0,
+   "industry": "Real Estate Investment Trusts",
+   "state_of_incorporation": "MD",
+   "hq": "FREEHOLD, NJ",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-03T06:06:28+09:00"
+  },
   {
    "id": "0001713683-26-000252",
    "company": "Zscaler, Inc.",
@@ -15128,276 +15401,6 @@
     "Smaller reporting company"
    ],
    "detected_at": "2026-11-23T22:37:34+09:00"
-  },
-  {
-   "id": "0001178913-26-005319",
-   "company": "RedHill Biopharma Ltd.",
-   "ticker": "RDHL",
-   "cik": 1553846,
-   "form": "6-K",
-   "items": [],
-   "primary": "FDA",
-   "primary_key": "fda",
-   "emoji": "🏛️",
-   "types": [
-    "M&A",
-    "임상통과",
-    "FDA"
-   ],
-   "confidence": 97,
-   "summary": "REBYOTA generated approximately $17 million in 2025 net sales and has received FDA Breakthrough Therapy and Orphan Drug designations.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1553846/000117891326005319/0001178913-26-005319-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1553846/000117891326005319/exhibit_99-1.htm",
-   "filed_at": "2026-11-23T08:35:47-05:00",
-   "filed_kst": "2026-11-23 22:35",
-   "price": 0.28,
-   "change": -13.0,
-   "price_history": [
-    {
-     "date": "2026-11-20",
-     "close": 0.28,
-     "change": -13.0
-    },
-    {
-     "date": "2026-11-19",
-     "close": 0.32,
-     "change": -7.71
-    },
-    {
-     "date": "2026-11-18",
-     "close": 0.35,
-     "change": 0.0
-    }
-   ],
-   "market_cap": 14258513080.0,
-   "shares_outstanding": 50923261000.0,
-   "industry": "Pharmaceutical Preparations",
-   "state_of_incorporation": "Israel",
-   "hq": "TEL AVIV, L3",
-   "entity_category": [
-    "Non-accelerated filer"
-   ],
-   "detected_at": "2026-11-23T22:36:53+09:00"
-  },
-  {
-   "id": "0001193125-26-471002",
-   "company": "Invivyd, Inc.",
-   "ticker": "IVVD",
-   "cik": 1832038,
-   "form": "8-K",
-   "items": [
-    "8.01",
-    "9.01"
-   ],
-   "primary": "FDA",
-   "primary_key": "fda",
-   "emoji": "🏛️",
-   "types": [
-    "탑라인결과",
-    "FDA"
-   ],
-   "confidence": 76,
-   "summary": "VYD2311 leverages the same antibody backbone as pemivibart, Invivyd’s investigational mAb granted emergency use authorization in the U.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1832038/000119312526471002/0001193125-26-471002-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1832038/000119312526471002/ivvd-ex99_1.htm",
-   "filed_at": "2026-11-23T08:32:45-05:00",
-   "filed_kst": "2026-11-23 22:32",
-   "price": 0.41,
-   "change": -0.07,
-   "price_history": [
-    {
-     "date": "2026-11-23",
-     "close": 0.41,
-     "change": -0.07
-    },
-    {
-     "date": "2026-11-20",
-     "close": 0.41,
-     "change": -7.4
-    },
-    {
-     "date": "2026-11-19",
-     "close": 0.45,
-     "change": -5.31
-    }
-   ],
-   "market_cap": 121209180.0,
-   "shares_outstanding": 295632147.0,
-   "industry": "Biological Products, (No Diagnostic Substances)",
-   "state_of_incorporation": "DE",
-   "hq": "NEW HAVEN, CT",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-11-23T22:34:32+09:00"
-  },
-  {
-   "id": "0001193125-26-471000",
-   "company": "Personalis, Inc.",
-   "ticker": "PSNL",
-   "cik": 1527753,
-   "form": "425",
-   "items": [
-    "8.01",
-    "9.01"
-   ],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 63,
-   "summary": ", each recommended that Personalis stockholders vote in favor of the Company’s proposal to adopt the Agreement and Plan of Merger dated as of July 20, 2026 by and among the Company, Tempus AI, Inc.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1527753/000119312526471000/0001193125-26-471000-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1527753/000119312526471000/d126024d425.htm",
-   "filed_at": "2026-11-23T08:31:59-05:00",
-   "filed_kst": "2026-11-23 22:31",
-   "price": 14.27,
-   "change": -3.06,
-   "price_history": [
-    {
-     "date": "2026-11-20",
-     "close": 14.27,
-     "change": -3.06
-    },
-    {
-     "date": "2026-11-19",
-     "close": 14.72,
-     "change": -1.74
-    },
-    {
-     "date": "2026-11-18",
-     "close": 14.98,
-     "change": 1.22
-    }
-   ],
-   "market_cap": 1546922426.0,
-   "shares_outstanding": 108403814.0,
-   "industry": "Services-Medical Laboratories",
-   "state_of_incorporation": "DE",
-   "hq": "FREMONT, CA",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company"
-   ],
-   "detected_at": "2026-11-23T22:32:53+09:00"
-  },
-  {
-   "id": "0001683168-26-009031",
-   "company": "Empery Digital Inc.",
-   "ticker": "EMPD",
-   "cik": 1829794,
-   "form": "8-K",
-   "items": [
-    "7.01",
-    "8.01",
-    "9.01"
-   ],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입"
-   ],
-   "confidence": 63,
-   "summary": "1 Empery Digital Announces Update on Share Repurchase Program Empery Digital Has Repurchased Incremental 1,196,193 Shares Empery Digital Has Repurchased Approximately 28.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1829794/000168316826009031/0001683168-26-009031-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1829794/000168316826009031/empery_ex9901.htm",
-   "filed_at": "2026-11-23T08:30:31-05:00",
-   "filed_kst": "2026-11-23 22:30",
-   "price": 1.75,
-   "change": -10.91,
-   "price_history": [
-    {
-     "date": "2026-11-20",
-     "close": 1.75,
-     "change": -10.91
-    },
-    {
-     "date": "2026-11-19",
-     "close": 1.97,
-     "change": -1.01
-    },
-    {
-     "date": "2026-11-18",
-     "close": 1.99,
-     "change": 1.02
-    }
-   ],
-   "market_cap": 48561611.0,
-   "shares_outstanding": 27749492.0,
-   "industry": "Finance Services",
-   "state_of_incorporation": "DE",
-   "hq": "PFLUGERVILLE, TX",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-11-23T22:31:33+09:00"
-  },
-  {
-   "id": "0001213900-26-122933",
-   "company": "Niki BioSolutions, Inc.",
-   "ticker": "NIKI",
-   "cik": 1734005,
-   "form": "8-K",
-   "items": [
-    "2.02",
-    "9.01"
-   ],
-   "primary": "탑라인결과",
-   "primary_key": "topline",
-   "emoji": "📊",
-   "types": [
-    "탑라인결과"
-   ],
-   "confidence": 60,
-   "summary": "We anticipate beginning clinical validation in the first half of 2027 and are targeting top-line results in the fourth quarter of 2027.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1734005/000121390026122933/0001213900-26-122933-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1734005/000121390026122933/ea031301501ex99-1.htm",
-   "filed_at": "2026-11-23T08:24:30-05:00",
-   "filed_kst": "2026-11-23 22:24",
-   "price": 1.57,
-   "change": -6.55,
-   "price_history": [
-    {
-     "date": "2026-11-20",
-     "close": 1.57,
-     "change": -6.55
-    },
-    {
-     "date": "2026-11-19",
-     "close": 1.68,
-     "change": 5.0
-    },
-    {
-     "date": "2026-11-18",
-     "close": 1.6,
-     "change": 6.67
-    }
-   ],
-   "market_cap": 4645041.0,
-   "shares_outstanding": 2958625.0,
-   "industry": "Measuring & Controlling Devices, NEC",
-   "state_of_incorporation": "Cayman Islands",
-   "hq": "PRINCETON, NJ",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company"
-   ],
-   "detected_at": "2026-11-23T22:25:33+09:00"
   }
  ]
 }
