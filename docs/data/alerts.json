@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-02T20:24:39+09:00",
+ "updated_at": "2026-12-02T20:29:37+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001828316-26-000055",
+   "company": "Pharming Group N.V.",
+   "ticker": "PHAR",
+   "cik": 1828316,
+   "form": "6-K",
+   "items": [],
+   "primary": "탑라인결과",
+   "primary_key": "topline",
+   "emoji": "📊",
+   "types": [
+    "탑라인결과"
+   ],
+   "confidence": 60,
+   "summary": "1 Pharming reports positive Phase II topline data for leniolisib in common variable immunodeficiency (CVID) with immune dysregulation SIGNATURE Pursuant to the requirements of the Securities Exchange Act of 1934, the registrant has duly caused this report to be signed on its behalf by the und",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1828316/000182831626000055/0001828316-26-000055-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1828316/000182831626000055/pharmingreportspositivepha.htm",
+   "filed_at": "2026-12-02T06:24:55-05:00",
+   "filed_kst": "2026-12-02 20:24",
+   "price": 11.97,
+   "change": 3.73,
+   "price_history": [
+    {
+     "date": "2026-12-01",
+     "close": 11.97,
+     "change": 3.73
+    },
+    {
+     "date": "2026-11-30",
+     "close": 11.54,
+     "change": -1.79
+    },
+    {
+     "date": "2026-11-27",
+     "close": 11.75,
+     "change": 16.92
+    }
+   ],
+   "market_cap": 8399114867.0,
+   "shares_outstanding": 701680440.0,
+   "industry": "Pharmaceutical Preparations",
+   "state_of_incorporation": "Netherlands",
+   "hq": "LEIDEN, P7",
+   "entity_category": [
+    "Accelerated filer"
+   ],
+   "detected_at": "2026-12-02T20:26:17+09:00"
+  },
   {
    "id": "0000045012-26-000077",
    "company": "HALLIBURTON CO",
@@ -15385,61 +15435,6 @@
    "hq": "NORWICH, NORFOLK",
    "entity_category": null,
    "detected_at": "2026-11-23T20:22:54+09:00"
-  },
-  {
-   "id": "0001493152-26-053617",
-   "company": "Lion Copper Corp.",
-   "ticker": "LCU",
-   "cik": 1339688,
-   "form": "8-K",
-   "items": [
-    "1.01",
-    "5.05",
-    "8.01",
-    "9.01"
-   ],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 56,
-   "summary": "Confidential information acquired from third parties pursuant to a confidentiality agreement (such as joint venture partners, landowners, or potential acquisition targets) must be used for authorized purposes only.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1339688/000149315226053617/0001493152-26-053617-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1339688/000149315226053617/ex14-1.htm",
-   "filed_at": "2026-11-23T06:12:11-05:00",
-   "filed_kst": "2026-11-23 20:12",
-   "price": 3.21,
-   "change": -21.71,
-   "price_history": [
-    {
-     "date": "2026-11-20",
-     "close": 3.21,
-     "change": -21.71
-    },
-    {
-     "date": "2026-11-19",
-     "close": 4.1,
-     "change": -1.2
-    },
-    {
-     "date": "2026-11-18",
-     "close": 4.15,
-     "change": 0.48
-    }
-   ],
-   "market_cap": 51329913.0,
-   "shares_outstanding": 15990627.0,
-   "industry": "Metal Mining",
-   "state_of_incorporation": "British Columbia, Canada",
-   "hq": "YERINGTON",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-11-23T20:13:15+09:00"
   }
  ]
 }
