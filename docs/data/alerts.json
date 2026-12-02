@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-03T06:39:28+09:00",
+ "updated_at": "2026-12-03T06:44:23+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001713683-26-000255",
+   "company": "Zscaler, Inc.",
+   "ticker": "ZS",
+   "cik": 1713683,
+   "form": "425",
+   "items": [],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 59,
+   "summary": "Dear Team, Following the recent announcement regarding Zscaler entering into a definitive Merger Agreement, we understand that you may have questions regarding your employee benefits; specifically the status of our Employee Stock Purchase Plan (ESPP).",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000255/0001713683-26-000255-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000255/stockadmineml12226.htm",
+   "filed_at": "2026-12-02T16:40:09-05:00",
+   "filed_kst": "2026-12-03 06:40",
+   "price": 264.94,
+   "change": -0.0,
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "close": 264.94,
+     "change": -0.0
+    },
+    {
+     "date": "2026-12-02",
+     "close": 264.94,
+     "change": 2.73
+    },
+    {
+     "date": "2026-12-01",
+     "close": 257.89,
+     "change": -0.99
+    }
+   ],
+   "market_cap": 43199711688.0,
+   "shares_outstanding": 163054698.0,
+   "industry": "Services-Computer Programming Services",
+   "state_of_incorporation": "DE",
+   "hq": "SANTA CLARA, CA",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-03T06:40:42+09:00"
+  },
   {
    "id": "0001213900-26-126029",
    "company": "Meshflow Acquisition Corp",
@@ -15348,59 +15398,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-11-24T03:08:14+09:00"
-  },
-  {
-   "id": "0001437749-26-038014",
-   "company": "LCNB CORP",
-   "ticker": "LCNB",
-   "cik": 1074902,
-   "form": "8-K",
-   "items": [
-    "8.01",
-    "9.01"
-   ],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입"
-   ],
-   "confidence": 63,
-   "summary": "01 Other Events LCNB issued a press release on November 23, 2026, announcing that its Board of Directors authorized a share repurchase program (the “Program”).",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1074902/000143774926038014/0001437749-26-038014-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1074902/000143774926038014/lcnb20261118_8k.htm",
-   "filed_at": "2026-11-23T13:00:51-05:00",
-   "filed_kst": "2026-11-24 03:00",
-   "price": 19.32,
-   "change": 0.89,
-   "price_history": [
-    {
-     "date": "2026-11-23",
-     "close": 19.32,
-     "change": 0.89
-    },
-    {
-     "date": "2026-11-20",
-     "close": 19.15,
-     "change": 0.16
-    },
-    {
-     "date": "2026-11-19",
-     "close": 19.12,
-     "change": -1.09
-    }
-   ],
-   "market_cap": 275406368.0,
-   "shares_outstanding": 14254988.0,
-   "industry": "National Commercial Banks",
-   "state_of_incorporation": "OH",
-   "hq": "LEBANON, OH",
-   "entity_category": [
-    "Accelerated filer"
-   ],
-   "detected_at": "2026-11-24T03:01:58+09:00"
   }
  ]
 }
