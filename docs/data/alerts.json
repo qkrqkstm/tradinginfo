@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-03T05:59:36+09:00",
+ "updated_at": "2026-12-03T06:04:47+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001713683-26-000252",
+   "company": "Zscaler, Inc.",
+   "ticker": "ZS",
+   "cik": 1713683,
+   "form": "425",
+   "items": [],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 59,
+   "summary": "Just weeks later, you've agreed to be acquired by CrowdStrike.",
+   "deal_role": "target",
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000252/0001713683-26-000252-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000252/jconmarketclosetranscript1.htm",
+   "filed_at": "2026-12-02T16:03:34-05:00",
+   "filed_kst": "2026-12-03 06:03",
+   "price": 264.94,
+   "change": -0.0,
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "close": 264.94,
+     "change": -0.0
+    },
+    {
+     "date": "2026-12-02",
+     "close": 264.94,
+     "change": 2.73
+    },
+    {
+     "date": "2026-12-01",
+     "close": 257.89,
+     "change": -0.99
+    }
+   ],
+   "market_cap": 43199711688.0,
+   "shares_outstanding": 163054698.0,
+   "industry": "Services-Computer Programming Services",
+   "state_of_incorporation": "DE",
+   "hq": "SANTA CLARA, CA",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-03T06:04:46+09:00"
+  },
   {
    "id": "0001104659-26-133756",
    "company": "CrowdStrike Holdings, Inc.",
@@ -15348,61 +15398,6 @@
     "Smaller reporting company"
    ],
    "detected_at": "2026-11-23T22:25:33+09:00"
-  },
-  {
-   "id": "0001493152-26-053652",
-   "company": "Sharplink, Inc.",
-   "ticker": "SBET",
-   "cik": 1981535,
-   "form": "8-K",
-   "items": [
-    "7.01",
-    "8.01",
-    "9.01"
-   ],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입"
-   ],
-   "confidence": 63,
-   "summary": "1 Sharplink Repurchases $10 Million of Common Stock Under Share Repurchase Program Buyback reinforces Company’s disciplined capital allocation strategy and commitment to increasing ETH per share MIAMI, FL – November 23, 2026 – Sharplink, Inc.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1981535/000149315226053652/0001493152-26-053652-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1981535/000149315226053652/ex99-1.htm",
-   "filed_at": "2026-11-23T08:15:14-05:00",
-   "filed_kst": "2026-11-23 22:15",
-   "price": 4.48,
-   "change": -9.13,
-   "price_history": [
-    {
-     "date": "2026-11-20",
-     "close": 4.48,
-     "change": -9.13
-    },
-    {
-     "date": "2026-11-19",
-     "close": 4.93,
-     "change": 1.23
-    },
-    {
-     "date": "2026-11-18",
-     "close": 4.87,
-     "change": -4.88
-    }
-   ],
-   "market_cap": 973710976.0,
-   "shares_outstanding": 217346200.0,
-   "industry": "Finance Services",
-   "state_of_incorporation": "DE",
-   "hq": "MIAMI, FL",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company"
-   ],
-   "detected_at": "2026-11-23T22:16:04+09:00"
   }
  ]
 }
