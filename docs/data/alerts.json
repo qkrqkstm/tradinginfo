@@ -1,7 +1,59 @@
 {
- "updated_at": "2026-12-02T21:19:49+09:00",
+ "updated_at": "2026-12-02T21:24:34+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001104659-26-133603",
+   "company": "Sotera Health Co",
+   "ticker": "SHC",
+   "cik": 1822479,
+   "form": "8-K",
+   "items": [
+    "8.01"
+   ],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 59,
+   "summary": "On December 1, 2026, the Board of Directors of Sotera Health Company (the “Company”) authorized a share repurchase program whereby the Company may repurchase up to $250 million of the Company’s common stock, $0.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1822479/000110465926133603/0001104659-26-133603-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1822479/000110465926133603/tm2630930d1_8k.htm",
+   "filed_at": "2026-12-02T07:19:32-05:00",
+   "filed_kst": "2026-12-02 21:19",
+   "price": 16.06,
+   "change": -0.31,
+   "price_history": [
+    {
+     "date": "2026-12-01",
+     "close": 16.06,
+     "change": -0.31
+    },
+    {
+     "date": "2026-11-30",
+     "close": 16.11,
+     "change": -1.47
+    },
+    {
+     "date": "2026-11-27",
+     "close": 16.35,
+     "change": 1.43
+    }
+   ],
+   "market_cap": 4587231387.0,
+   "shares_outstanding": 285630846.0,
+   "industry": "Services-Misc Health & Allied Services, NEC",
+   "state_of_incorporation": "DE",
+   "hq": "BROADVIEW HEIGHTS, OH",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-02T21:20:36+09:00"
+  },
   {
    "id": "0001493152-26-054900",
    "company": "NIP Group Inc.",
@@ -15389,62 +15441,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-11-23T20:45:31+09:00"
-  },
-  {
-   "id": "0001193125-26-470902",
-   "company": "EagleRock Land, LLC",
-   "ticker": "EROK",
-   "cik": 2104882,
-   "form": "8-K",
-   "items": [
-    "7.01",
-    "9.01"
-   ],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입",
-    "M&A"
-   ],
-   "confidence": 80,
-   "summary": "In connection with the transaction, TPL’s Board of Directors approved an increase in the company’s share repurchase authorization to $500 million.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2104882/000119312526470902/0001193125-26-470902-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2104882/000119312526470902/d179845dex991.htm",
-   "filed_at": "2026-11-23T06:41:15-05:00",
-   "filed_kst": "2026-11-23 20:41",
-   "price": 19.7,
-   "change": -2.91,
-   "price_history": [
-    {
-     "date": "2026-11-20",
-     "close": 19.7,
-     "change": -2.91
-    },
-    {
-     "date": "2026-11-19",
-     "close": 20.29,
-     "change": -0.34
-    },
-    {
-     "date": "2026-11-18",
-     "close": 20.36,
-     "change": 0.59
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Oil Royalty Traders",
-   "state_of_incorporation": "TX",
-   "hq": "MIDLAND, TX",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-11-23T20:41:53+09:00"
   }
  ]
 }
