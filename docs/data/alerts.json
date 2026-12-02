@@ -1,7 +1,58 @@
 {
- "updated_at": "2026-12-03T07:05:02+09:00",
+ "updated_at": "2026-12-03T07:09:37+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001213900-26-126069",
+   "company": "SEALSQ Corp",
+   "ticker": "LAES",
+   "cik": 1951222,
+   "form": "6-K",
+   "items": [],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 63,
+   "summary": "htm FIRST AMENDMENT TO AGREEMENT AND PLAN OF MERGER, DATED AS OF NOVEMBER 24, 2026, BY AND AMONG QUANTISIMO HOLDINGS CORP.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1951222/000121390026126069/0001213900-26-126069-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1951222/000121390026126069/ea031427001ex99-1.htm",
+   "filed_at": "2026-12-02T17:05:56-05:00",
+   "filed_kst": "2026-12-03 07:05",
+   "price": 3.01,
+   "change": 35.59,
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "close": 3.01,
+     "change": 35.59
+    },
+    {
+     "date": "2026-12-01",
+     "close": 2.22,
+     "change": 27.59
+    },
+    {
+     "date": "2026-11-30",
+     "close": 1.74,
+     "change": 27.01
+    }
+   ],
+   "market_cap": 576490638.0,
+   "shares_outstanding": 191525129.0,
+   "industry": "Semiconductors & Related Devices",
+   "state_of_incorporation": "Virgin Islands, British",
+   "hq": "GRAND-LANCY",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-03T07:06:33+09:00"
+  },
   {
    "id": "0000314489-26-000079",
    "company": "FIRST BUSEY CORP /NV/",
@@ -15344,56 +15395,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-11-25T01:20:32+09:00"
-  },
-  {
-   "id": "0001114700-26-000087",
-   "company": "GRUPO FINANCIERO GALICIA SA",
-   "ticker": "GGAL",
-   "cik": 1114700,
-   "form": "6-K",
-   "items": [],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 56,
-   "summary": "EX-99.1 2 pressreleasegrupogalicia.htm EX-99.1 pressreleasegrupogalicia Financial Report Grupo Financiero Galicia S.A. 20263rd. quarter Grupo Galicia Galicia Naranja X Galicia Seguros GlosaryRelevant information ESG Regulatory changesGalicia Asset Management This report is a non-audited summary anal",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1114700/000111470026000087/0001114700-26-000087-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1114700/000111470026000087/pressreleasegrupogalicia.htm",
-   "filed_at": "2026-11-24T10:27:04-05:00",
-   "filed_kst": "2026-11-25 00:27",
-   "price": 26.01,
-   "change": -2.29,
-   "price_history": [
-    {
-     "date": "2026-11-24",
-     "close": 26.01,
-     "change": -2.29
-    },
-    {
-     "date": "2026-11-23",
-     "close": 26.62,
-     "change": 5.26
-    },
-    {
-     "date": "2026-11-20",
-     "close": 25.29,
-     "change": -2.99
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Commercial Banks, NEC",
-   "state_of_incorporation": "Argentina",
-   "hq": "BUENOS AIRES, C1",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-11-25T00:28:07+09:00"
   }
  ]
 }
