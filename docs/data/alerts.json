@@ -1,7 +1,61 @@
 {
- "updated_at": "2026-12-02T21:34:23+09:00",
+ "updated_at": "2026-12-02T21:39:27+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001140361-26-046463",
+   "company": "SIGA TECHNOLOGIES INC",
+   "ticker": "SIGA",
+   "cik": 1010086,
+   "form": "8-K",
+   "items": [
+    "1.01",
+    "7.01",
+    "9.01"
+   ],
+   "primary": "대형계약",
+   "primary_key": "contract",
+   "emoji": "📝",
+   "types": [
+    "대형계약"
+   ],
+   "confidence": 59,
+   "summary": "This contract is separate and incremental to the contract for up to approximately $15 million of oral TPOXX ® awarded to SIGA by PSPC on behalf of the Canadian Department of National Defence in October.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1010086/000114036126046463/0001140361-26-046463-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1010086/000114036126046463/ef20086917_ex99-1.htm",
+   "filed_at": "2026-12-02T07:35:36-05:00",
+   "filed_kst": "2026-12-02 21:35",
+   "price": 2.64,
+   "change": -2.22,
+   "price_history": [
+    {
+     "date": "2026-12-01",
+     "close": 2.64,
+     "change": -2.22
+    },
+    {
+     "date": "2026-11-30",
+     "close": 2.7,
+     "change": 0.37
+    },
+    {
+     "date": "2026-11-27",
+     "close": 2.69,
+     "change": 2.67
+    }
+   ],
+   "market_cap": 189697240.0,
+   "shares_outstanding": 71855015.0,
+   "industry": "Pharmaceutical Preparations",
+   "state_of_incorporation": "DE",
+   "hq": "NEW YORK, NY",
+   "entity_category": [
+    "Accelerated filer"
+   ],
+   "detected_at": "2026-12-02T21:36:06+09:00"
+  },
   {
    "id": "0000950103-26-018633",
    "company": "Helus Pharma Inc.",
@@ -15386,56 +15440,6 @@
    "hq": "EDMONTON, A0",
    "entity_category": null,
    "detected_at": "2026-11-23T21:01:03+09:00"
-  },
-  {
-   "id": "0001171843-26-007628",
-   "company": "SNDL Inc.",
-   "ticker": "SNDL",
-   "cik": 1766600,
-   "form": "6-K",
-   "items": [],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입"
-   ],
-   "confidence": 59,
-   "summary": "1 SNDL Announces Renewal of Share Repurchase Program EDMONTON, Alberta, Nov.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1766600/000117184326007628/0001171843-26-007628-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1766600/000117184326007628/exh_991.htm",
-   "filed_at": "2026-11-23T07:00:09-05:00",
-   "filed_kst": "2026-11-23 21:00",
-   "price": 1.17,
-   "change": -5.65,
-   "price_history": [
-    {
-     "date": "2026-11-20",
-     "close": 1.17,
-     "change": -5.65
-    },
-    {
-     "date": "2026-11-19",
-     "close": 1.24,
-     "change": -7.46
-    },
-    {
-     "date": "2026-11-18",
-     "close": 1.34,
-     "change": 0.0
-    }
-   ],
-   "market_cap": 308130174.0,
-   "shares_outstanding": 263359123.0,
-   "industry": "Medicinal Chemicals & Botanical Products",
-   "state_of_incorporation": "Alberta, Canada",
-   "hq": "EDMONTON",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-11-23T21:01:02+09:00"
   }
  ]
 }
