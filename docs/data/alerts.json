@@ -1,7 +1,58 @@
 {
- "updated_at": "2026-12-02T22:14:45+09:00",
+ "updated_at": "2026-12-02T22:19:48+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001035443-26-000084",
+   "company": "ALEXANDRIA REAL ESTATE EQUITIES, INC.",
+   "ticker": "ARE",
+   "cik": 1035443,
+   "form": "8-K",
+   "items": [],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십",
+    "가이던스상향"
+   ],
+   "confidence": 60,
+   "summary": "5 billion as of October 26, 2026, to smaller joint ventures in fewer assets within a single market, the most advanced of which has expected proceeds of $600 million to $700 million.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1035443/000103544326000084/0001035443-26-000084-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1035443/000103544326000084/ex992-2027guidance.htm",
+   "filed_at": "2026-12-02T08:14:47-05:00",
+   "filed_kst": "2026-12-02 22:14",
+   "price": 43.95,
+   "change": 2.02,
+   "price_history": [
+    {
+     "date": "2026-12-01",
+     "close": 43.95,
+     "change": 2.02
+    },
+    {
+     "date": "2026-11-30",
+     "close": 43.08,
+     "change": -0.67
+    },
+    {
+     "date": "2026-11-27",
+     "close": 43.37,
+     "change": 0.65
+    }
+   ],
+   "market_cap": 7654360348.0,
+   "shares_outstanding": 174160645.0,
+   "industry": "Real Estate Investment Trusts",
+   "state_of_incorporation": "MD",
+   "hq": "PASADENA, CA",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-02T22:16:21+09:00"
+  },
   {
    "id": "0001178913-26-005458",
    "company": "Silexion Therapeutics Corp",
@@ -15390,62 +15441,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-11-23T21:11:17+09:00"
-  },
-  {
-   "id": "0001193125-26-470926",
-   "company": "Kymera Therapeutics, Inc.",
-   "ticker": "KYMR",
-   "cik": 1815442,
-   "form": "8-K",
-   "items": [
-    "7.01",
-    "8.01",
-    "9.01"
-   ],
-   "primary": "임상통과",
-   "primary_key": "clinical",
-   "emoji": "🧪",
-   "types": [
-    "임상통과",
-    "탑라인결과",
-    "가이던스상향"
-   ],
-   "confidence": 92,
-   "summary": "1 Kymera Therapeutics Announces Positive Results from BROADEN2 Phase 2b Clinical Trial of KT-621, a First-in-Class, Oral STAT6 Degrader, in Patients with Moderate to Severe Atopic Dermatitis BROADEN2 met primary and secondary endpoints with statistically significant improvements versus pla",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526470926/0001193125-26-470926-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1815442/000119312526470926/d188151dex991.htm",
-   "filed_at": "2026-11-23T07:06:49-05:00",
-   "filed_kst": "2026-11-23 21:06",
-   "price": 115.31,
-   "change": 0.0,
-   "price_history": [
-    {
-     "date": "2026-11-23",
-     "close": 115.31,
-     "change": 0.0
-    },
-    {
-     "date": "2026-11-20",
-     "close": 115.31,
-     "change": -3.42
-    },
-    {
-     "date": "2026-11-19",
-     "close": 119.39,
-     "change": -1.44
-    }
-   ],
-   "market_cap": 9844175788.0,
-   "shares_outstanding": 85371397.0,
-   "industry": "Biological Products, (No Diagnostic Substances)",
-   "state_of_incorporation": "DE",
-   "hq": "WATERTOWN, MA",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-11-23T21:07:19+09:00"
   }
  ]
 }
