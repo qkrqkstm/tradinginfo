@@ -1,7 +1,41 @@
 {
- "updated_at": "2026-12-02T23:14:21+09:00",
+ "updated_at": "2026-12-02T23:19:23+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001213900-26-125741",
+   "company": "Scinai Immunotherapeutics Ltd.",
+   "ticker": "SCNI",
+   "cik": 1611747,
+   "form": "6-K",
+   "items": [],
+   "primary": "대형계약",
+   "primary_key": "contract",
+   "emoji": "📝",
+   "types": [
+    "대형계약"
+   ],
+   "confidence": 55,
+   "summary": "1 Scinai Biopharma Services Adds $2.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1611747/000121390026125741/0001213900-26-125741-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1611747/000121390026125741/ea031425601ex99-1.htm",
+   "filed_at": "2026-12-02T09:17:35-05:00",
+   "filed_kst": "2026-12-02 23:17",
+   "price": 1.66,
+   "change": -8.5,
+   "price_history": [],
+   "market_cap": 23029013309.0,
+   "shares_outstanding": 13872899584.0,
+   "industry": "Biological Products, (No Diagnostic Substances)",
+   "state_of_incorporation": "Israel",
+   "hq": "JERUSALEM, L3",
+   "entity_category": [
+    "Non-accelerated filer"
+   ],
+   "detected_at": "2026-12-02T23:18:17+09:00"
+  },
   {
    "id": "0001477932-26-007361",
    "company": "UMeWorld Inc.",
@@ -15397,61 +15431,6 @@
     "Smaller reporting company"
    ],
    "detected_at": "2026-11-23T21:34:20+09:00"
-  },
-  {
-   "id": "0001437749-26-037971",
-   "company": "Loop Industries, Inc.",
-   "ticker": "LOOP",
-   "cik": 1504678,
-   "form": "8-K",
-   "items": [
-    "8.01",
-    "9.01"
-   ],
-   "primary": "주식소각",
-   "primary_key": "retirement",
-   "emoji": "🔥",
-   "types": [
-    "주식소각",
-    "파트너십"
-   ],
-   "confidence": 60,
-   "summary": "In connection with that resignation, Daniel agrees that the Company’s Series A Preferred Share will be cancelled, in accordance with the Company’s constating documents.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1504678/000143774926037971/0001437749-26-037971-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1504678/000143774926037971/ex_1049980.htm",
-   "filed_at": "2026-11-23T07:30:18-05:00",
-   "filed_kst": "2026-11-23 21:30",
-   "price": 0.24,
-   "change": -0.83,
-   "price_history": [
-    {
-     "date": "2026-11-20",
-     "close": 0.24,
-     "change": -0.83
-    },
-    {
-     "date": "2026-11-19",
-     "close": 0.24,
-     "change": 14.69
-    },
-    {
-     "date": "2026-11-18",
-     "close": 0.21,
-     "change": -1.4
-    }
-   ],
-   "market_cap": 11715018.0,
-   "shares_outstanding": 48812574.0,
-   "industry": "Chemicals & Allied Products",
-   "state_of_incorporation": "NV",
-   "hq": "TERREBONNE, A8",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company"
-   ],
-   "detected_at": "2026-11-23T21:31:15+09:00"
   }
  ]
 }
