@@ -1,7 +1,61 @@
 {
- "updated_at": "2026-12-02T20:14:21+09:00",
+ "updated_at": "2026-12-02T20:19:11+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0000045012-26-000077",
+   "company": "HALLIBURTON CO",
+   "ticker": "HAL",
+   "cik": 45012,
+   "form": "8-K",
+   "items": [
+    "5.02",
+    "7.01",
+    "8.01"
+   ],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 56,
+   "summary": "EX-10.1 2 executiveagreementasofjanu.htm EX-10.1 Document EXHIBIT 10.1 EXECUTIVE AGREEMENT This Executive Agreement (“ Agreement ”) is entered into by and between J. Shannon Slocum (“ Employee ”) and Halliburton Company, for and on behalf of itself, its subsidiaries, and its affiliated companies (co",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/45012/000004501226000077/0000045012-26-000077-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/45012/000004501226000077/executiveagreementasofjanu.htm",
+   "filed_at": "2026-12-02T06:14:00-05:00",
+   "filed_kst": "2026-12-02 20:14",
+   "price": 32.96,
+   "change": 1.6,
+   "price_history": [
+    {
+     "date": "2026-12-01",
+     "close": 32.96,
+     "change": 1.6
+    },
+    {
+     "date": "2026-11-30",
+     "close": 32.44,
+     "change": 0.15
+    },
+    {
+     "date": "2026-11-27",
+     "close": 32.39,
+     "change": 2.47
+    }
+   ],
+   "market_cap": 27262084232.0,
+   "shares_outstanding": 827126342.0,
+   "industry": "Oil & Gas Field Services, NEC",
+   "state_of_incorporation": "DE",
+   "hq": "HOUSTON, TX",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-02T20:15:32+09:00"
+  },
   {
    "id": "0001171843-26-007841",
    "company": "AEGON LTD.",
@@ -15386,61 +15440,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-11-23T20:13:15+09:00"
-  },
-  {
-   "id": "0001535527-26-000035",
-   "company": "CrowdStrike Holdings, Inc.",
-   "ticker": "CRWD",
-   "cik": 1535527,
-   "form": "8-K",
-   "items": [
-    "2.02",
-    "9.01"
-   ],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A",
-    "파트너십",
-    "가이던스상향"
-   ],
-   "confidence": 78,
-   "summary": "• Agreed to acquire Fiddler, a leader in AI observability and explainability, and acquired Dreadnode, a leader in automated AI security testing.",
-   "deal_role": "acquirer",
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1535527/000153552726000035/0001535527-26-000035-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1535527/000153552726000035/crwd-20261123xex991.htm",
-   "filed_at": "2026-11-23T06:04:51-05:00",
-   "filed_kst": "2026-11-23 20:04",
-   "price": 229.44,
-   "change": -0.0,
-   "price_history": [
-    {
-     "date": "2026-11-23",
-     "close": 229.44,
-     "change": -0.0
-    },
-    {
-     "date": "2026-11-20",
-     "close": 229.44,
-     "change": -5.76
-    },
-    {
-     "date": "2026-11-19",
-     "close": 243.46,
-     "change": 2.71
-    }
-   ],
-   "market_cap": 234931610148.0,
-   "shares_outstanding": 1023934842.0,
-   "industry": "Services-Prepackaged Software",
-   "state_of_incorporation": "DE",
-   "hq": "AUSTIN, TX",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-11-23T20:05:30+09:00"
   }
  ]
 }
