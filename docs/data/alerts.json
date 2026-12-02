@@ -1,7 +1,162 @@
 {
- "updated_at": "2026-12-02T22:59:09+09:00",
+ "updated_at": "2026-12-02T23:04:42+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001477932-26-007361",
+   "company": "UMeWorld Inc.",
+   "ticker": "UMEW",
+   "cik": 1114936,
+   "form": "8-K",
+   "items": [
+    "1.01",
+    "9.01"
+   ],
+   "primary": "대형계약",
+   "primary_key": "contract",
+   "emoji": "📝",
+   "types": [
+    "대형계약"
+   ],
+   "confidence": 55,
+   "summary": "In certain circumstances, the Company would owe SeaOwl a fee of up to US$1.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1114936/000147793226007361/0001477932-26-007361-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1114936/000147793226007361/umewf_8k.htm",
+   "filed_at": "2026-12-02T09:02:29-05:00",
+   "filed_kst": "2026-12-02 23:02",
+   "price": 0.84,
+   "change": 0.0,
+   "price_history": [
+    {
+     "date": "2026-12-01",
+     "close": 0.84,
+     "change": 0.0
+    },
+    {
+     "date": "2026-11-30",
+     "close": 0.84,
+     "change": 0.0
+    },
+    {
+     "date": "2026-11-27",
+     "close": 0.84,
+     "change": 0.0
+    }
+   ],
+   "market_cap": 97523658.0,
+   "shares_outstanding": 116099593.0,
+   "industry": "Services-Prepackaged Software",
+   "state_of_incorporation": "DE",
+   "hq": "CAUSEWAY BAY",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Smaller reporting company"
+   ],
+   "detected_at": "2026-12-02T23:03:32+09:00"
+  },
+  {
+   "id": "0001213900-26-125731",
+   "company": "Tiziana Life Sciences Ltd",
+   "ticker": "TLSA",
+   "cik": 1723069,
+   "form": "6-K",
+   "items": [],
+   "primary": "임상통과",
+   "primary_key": "clinical",
+   "emoji": "🧪",
+   "types": [
+    "임상통과"
+   ],
+   "confidence": 60,
+   "summary": "The recently announced INFORM-MS Phase 2a, placebo controlled, double blind trial met its dual primary endpoints for (1) statistically significant reduction (p=0.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1723069/000121390026125731/0001213900-26-125731-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1723069/000121390026125731/ea031411701ex99-1.htm",
+   "filed_at": "2026-12-02T09:00:12-05:00",
+   "filed_kst": "2026-12-02 23:00",
+   "price": 0.96,
+   "change": 0.1,
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "close": 0.96,
+     "change": 0.1
+    },
+    {
+     "date": "2026-12-01",
+     "close": 0.96,
+     "change": -11.93
+    },
+    {
+     "date": "2026-11-30",
+     "close": 1.09,
+     "change": 37.97
+    }
+   ],
+   "market_cap": 115687105.0,
+   "shares_outstanding": 120507401.0,
+   "industry": "Pharmaceutical Preparations",
+   "state_of_incorporation": "Bermuda",
+   "hq": "LONDON, ENGLAND, X0",
+   "entity_category": [
+    "Non-accelerated filer"
+   ],
+   "detected_at": "2026-12-02T23:01:04+09:00"
+  },
+  {
+   "id": "0001104659-26-133626",
+   "company": "Waterdrop Inc.",
+   "ticker": "WDH",
+   "cik": 1823986,
+   "form": "6-K",
+   "items": [],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 59,
+   "summary": "Share Repurchase Programs Pursuant to the share repurchase programs launched in September 2021, September 2022, September 2023, September 2024, September 2025, and September 2026, respectively, we had cumulatively repurchased approximately 65.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1823986/000110465926133626/0001104659-26-133626-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1823986/000110465926133626/tm2630964d1_ex99-1.htm",
+   "filed_at": "2026-12-02T09:00:20-05:00",
+   "filed_kst": "2026-12-02 23:00",
+   "price": 1.0,
+   "change": -0.99,
+   "price_history": [
+    {
+     "date": "2026-12-01",
+     "close": 1.0,
+     "change": -0.99
+    },
+    {
+     "date": "2026-11-30",
+     "close": 1.01,
+     "change": -0.98
+    },
+    {
+     "date": "2026-11-27",
+     "close": 1.02,
+     "change": 0.0
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Insurance Agents, Brokers & Service",
+   "state_of_incorporation": "Cayman Islands",
+   "hq": "BEIJING",
+   "entity_category": [
+    "Accelerated filer",
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-02T23:01:02+09:00"
+  },
   {
    "id": "0001035443-26-000084",
    "company": "ALEXANDRIA REAL ESTATE EQUITIES, INC.",
@@ -15297,150 +15452,6 @@
     "Smaller reporting company"
    ],
    "detected_at": "2026-11-23T21:31:15+09:00"
-  },
-  {
-   "id": "0001104659-26-130837",
-   "company": "BEACON TOPCO, INC.",
-   "ticker": "CLYD",
-   "cik": 2094256,
-   "form": "8-K",
-   "items": [
-    "7.01",
-    "9.01"
-   ],
-   "primary": "탑라인결과",
-   "primary_key": "topline",
-   "emoji": "📊",
-   "types": [
-    "M&A",
-    "탑라인결과"
-   ],
-   "confidence": 69,
-   "summary": "Topline data from the multiple-ascending-dose portion, which includes a controlled gluten challenge after three doses, are expected in the fourth quarter of 2026.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2094256/000110465926130837/0001104659-26-130837-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2094256/000110465926130837/tm2628797d6_ex99-1.htm",
-   "filed_at": "2026-11-23T07:30:31-05:00",
-   "filed_kst": "2026-11-23 21:30",
-   "price": null,
-   "change": null,
-   "price_history": [],
-   "market_cap": null,
-   "shares_outstanding": 3618160.0,
-   "industry": "Pharmaceutical Preparations",
-   "state_of_incorporation": "DE",
-   "hq": "DOVER, DE",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-11-23T21:31:12+09:00"
-  },
-  {
-   "id": "0001564708-26-000267",
-   "company": "NEWS CORP",
-   "ticker": "NWS",
-   "cik": 1564708,
-   "form": "8-K",
-   "items": [
-    "8.01",
-    "9.01"
-   ],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입"
-   ],
-   "confidence": 59,
-   "summary": "As previously reported, under News Corporation's (the \"Company's\") stock repurchase program (the \"Repurchase Program\"), the Company is authorized to acquire from time to time up to $1 billion in the aggregate of the Company's outstanding shares of Class A common stock and Class B common stock.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000267/0001564708-26-000267-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000267/appendix3cclassa20261120.htm",
-   "filed_at": "2026-11-23T07:18:00-05:00",
-   "filed_kst": "2026-11-23 21:18",
-   "price": 27.87,
-   "change": -0.78,
-   "price_history": [
-    {
-     "date": "2026-11-20",
-     "close": 27.87,
-     "change": -0.78
-    },
-    {
-     "date": "2026-11-19",
-     "close": 28.09,
-     "change": -3.7
-    },
-    {
-     "date": "2026-11-18",
-     "close": 29.17,
-     "change": 0.17
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Newspapers: Publishing or  Publishing & Printing",
-   "state_of_incorporation": "DE",
-   "hq": "NEW YORK, NY",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-11-23T21:19:04+09:00"
-  },
-  {
-   "id": "0001104659-26-130823",
-   "company": "CITY THERAPEUTICS, INC.",
-   "ticker": "CTY",
-   "cik": 2143850,
-   "form": "8-K",
-   "items": [
-    "2.02",
-    "9.01"
-   ],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 60,
-   "summary": "0 million was primarily due to higher revenue recognized under City’s research collaboration and license agreement with Biogen, partially offset by lower revenue recognized under its research collaboration and license agreement with Bausch + Lomb.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2143850/000110465926130823/0001104659-26-130823-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2143850/000110465926130823/tm2630160d1_ex99-1.htm",
-   "filed_at": "2026-11-23T07:10:25-05:00",
-   "filed_kst": "2026-11-23 21:10",
-   "price": 19.32,
-   "change": 5.29,
-   "price_history": [
-    {
-     "date": "2026-11-20",
-     "close": 19.32,
-     "change": 5.29
-    },
-    {
-     "date": "2026-11-19",
-     "close": 18.35,
-     "change": 10.28
-    },
-    {
-     "date": "2026-11-18",
-     "close": 16.64,
-     "change": -4.91
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Pharmaceutical Preparations",
-   "state_of_incorporation": "DE",
-   "hq": "CAMBRIDGE, MA",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-11-23T21:11:17+09:00"
   }
  ]
 }
