@@ -1,7 +1,63 @@
 {
- "updated_at": "2026-12-04T04:59:48+09:00",
+ "updated_at": "2026-12-04T05:04:41+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001493152-26-055231",
+   "company": "AMERICAN REBEL HOLDINGS INC",
+   "ticker": "AREB",
+   "cik": 1648087,
+   "form": "8-K",
+   "items": [
+    "1.01",
+    "3.02",
+    "8.01",
+    "9.01"
+   ],
+   "primary": "주식소각",
+   "primary_key": "retirement",
+   "emoji": "🔥",
+   "types": [
+    "주식소각"
+   ],
+   "confidence": 59,
+   "summary": "On the Issuance Date, the Preferred Shares will be cancelled and all obligations of Company under the Preferred Shares shall be deemed fulfilled.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1648087/000149315226055231/0001493152-26-055231-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1648087/000149315226055231/form8-k.htm",
+   "filed_at": "2026-12-03T14:59:14-05:00",
+   "filed_kst": "2026-12-04 04:59",
+   "price": 0.02,
+   "change": -20.0,
+   "price_history": [
+    {
+     "date": "2026-12-03",
+     "close": 0.02,
+     "change": -20.0
+    },
+    {
+     "date": "2026-12-02",
+     "close": 0.03,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-01",
+     "close": 0.03,
+     "change": 7.14
+    }
+   ],
+   "market_cap": 1026816.0,
+   "shares_outstanding": 51340795.0,
+   "industry": "Miscellaneous Fabricated Metal Products",
+   "state_of_incorporation": "NV",
+   "hq": "NASHVILLE, TN",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Smaller reporting company"
+   ],
+   "detected_at": "2026-12-04T05:00:56+09:00"
+  },
   {
    "id": "0001654954-26-010335",
    "company": "HSBC HOLDINGS PLC",
@@ -15388,57 +15444,6 @@
    "hq": "ICHEON-SI",
    "entity_category": null,
    "detected_at": "2026-11-25T21:57:11+09:00"
-  },
-  {
-   "id": "0001493152-26-054112",
-   "company": "POWERBANK Corp",
-   "ticker": "PBK",
-   "cik": 2011053,
-   "form": "6-K",
-   "items": [],
-   "primary": "대형계약",
-   "primary_key": "contract",
-   "emoji": "📝",
-   "types": [
-    "대형계약"
-   ],
-   "confidence": 59,
-   "summary": "On September 3, 2026, it was awarded a contract through a competitive solicitation administered by the New York Power Authority to develop, build, own and operate a 1.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2011053/000149315226054112/0001493152-26-054112-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2011053/000149315226054112/ex99-1.htm",
-   "filed_at": "2026-11-25T07:05:21-05:00",
-   "filed_kst": "2026-11-25 21:05",
-   "price": 0.1,
-   "change": -0.39,
-   "price_history": [
-    {
-     "date": "2026-11-25",
-     "close": 0.1,
-     "change": -0.39
-    },
-    {
-     "date": "2026-11-24",
-     "close": 0.1,
-     "change": 8.51
-    },
-    {
-     "date": "2026-11-23",
-     "close": 0.09,
-     "change": -2.08
-    }
-   ],
-   "market_cap": 4769728.0,
-   "shares_outstanding": 47697277.0,
-   "industry": "Construction - Special Trade Contractors",
-   "state_of_incorporation": "Ontario, Canada",
-   "hq": "TORONTO",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-11-25T21:06:04+09:00"
   }
  ]
 }
