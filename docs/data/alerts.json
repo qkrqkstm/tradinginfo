@@ -1,7 +1,111 @@
 {
- "updated_at": "2026-12-03T20:54:30+09:00",
+ "updated_at": "2026-12-03T20:59:11+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001193125-26-485908",
+   "company": "TOYOTA MOTOR CORP/",
+   "ticker": "TM",
+   "cik": 1094517,
+   "form": "6-K",
+   "items": [],
+   "primary": "주식소각",
+   "primary_key": "retirement",
+   "emoji": "🔥",
+   "types": [
+    "주식소각"
+   ],
+   "confidence": 63,
+   "summary": "EX-99.1 2 d61385dex991.htm NOTICE CONCERNING THE STATUS OF THE REPURCHASE OF SHARES NOTICE CONCERNING THE STATUS OF THE REPURCHASE OF SHARES [Reference Translation] December 3, 2026 Company name: TOYOTA MOTOR CORPORATION Representative: Kenta Kon, President (Code number: 7203; TSE Prime/NSE Premier)",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1094517/000119312526485908/0001193125-26-485908-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1094517/000119312526485908/d61385dex991.htm",
+   "filed_at": "2026-12-03T06:57:54-05:00",
+   "filed_kst": "2026-12-03 20:57",
+   "price": 212.03,
+   "change": 0.0,
+   "price_history": [
+    {
+     "date": "2026-12-03",
+     "close": 212.03,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-02",
+     "close": 212.03,
+     "change": -0.76
+    },
+    {
+     "date": "2026-12-01",
+     "close": 213.65,
+     "change": 0.54
+    }
+   ],
+   "market_cap": 2763584596447.0,
+   "shares_outstanding": 13033931974.0,
+   "industry": "Motor Vehicles & Passenger Car Bodies",
+   "state_of_incorporation": "Japan",
+   "hq": "JAPAN, M0",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-03T20:59:11+09:00"
+  },
+  {
+   "id": "0001571123-26-000154",
+   "company": "Science Applications International Corp",
+   "ticker": "SAIC",
+   "cik": 1571123,
+   "form": "8-K",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "primary": "대형계약",
+   "primary_key": "contract",
+   "emoji": "📝",
+   "types": [
+    "대형계약",
+    "가이던스상향"
+   ],
+   "confidence": 67,
+   "summary": "Navy: During the quarter, SAIC was awarded a five-year contract (one-year base, plus four, one-year option periods) of approximately $100 million subcontract award to provide Command, Control, Communications, and Intelligence (C3I) and cyber support for the Expeditionary C3 and Cyber Division w",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1571123/000157112326000154/0001571123-26-000154-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1571123/000157112326000154/saic12032026ex991earningsr.htm",
+   "filed_at": "2026-12-03T06:55:17-05:00",
+   "filed_kst": "2026-12-03 20:55",
+   "price": 150.01,
+   "change": 0.0,
+   "price_history": [
+    {
+     "date": "2026-12-03",
+     "close": 150.01,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-02",
+     "close": 150.01,
+     "change": 1.5
+    },
+    {
+     "date": "2026-12-01",
+     "close": 147.79,
+     "change": 0.38
+    }
+   ],
+   "market_cap": 6285064226.0,
+   "shares_outstanding": 41897635.0,
+   "industry": "Services-Computer Integrated Systems Design",
+   "state_of_incorporation": "DE",
+   "hq": "RESTON, VA",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-03T20:56:35+09:00"
+  },
   {
    "id": "0001193125-26-485898",
    "company": "LANDS' END, INC.",
@@ -15282,107 +15386,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-11-25T06:27:13+09:00"
-  },
-  {
-   "id": "0001713683-26-000230",
-   "company": "Zscaler, Inc.",
-   "ticker": "ZS",
-   "cik": 1713683,
-   "form": "425",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A",
-    "파트너십"
-   ],
-   "confidence": 70,
-   "summary": "Template: To All Customers Subject: Exciting news regarding Zscaler and your partnership with us Hi [Client First Name], I am writing to share exciting news that we announced publicly earlier today: Zscaler has entered into a definitive agreement to be acquired by CrowdStrike.",
-   "deal_role": "target",
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000230/0001713683-26-000230-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000230/customerpartnerenablementg.htm",
-   "filed_at": "2026-11-24T16:24:54-05:00",
-   "filed_kst": "2026-11-25 06:24",
-   "price": 231.62,
-   "change": 0.0,
-   "price_history": [
-    {
-     "date": "2026-11-24",
-     "close": 231.62,
-     "change": 0.0
-    },
-    {
-     "date": "2026-11-24",
-     "close": 231.62,
-     "change": 1.04
-    },
-    {
-     "date": "2026-11-23",
-     "close": 229.24,
-     "change": 17.67
-    }
-   ],
-   "market_cap": 37766729151.0,
-   "shares_outstanding": 163054698.0,
-   "industry": "Services-Computer Programming Services",
-   "state_of_incorporation": "DE",
-   "hq": "SANTA CLARA, CA",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-11-25T06:26:08+09:00"
-  },
-  {
-   "id": "0001193125-26-475827",
-   "company": "MindWalk Holdings Corp.",
-   "ticker": "HYFT",
-   "cik": 1715925,
-   "form": "6-K",
-   "items": [],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 56,
-   "summary": "In November 2026, Teva Pharmaceuticals Australia signed a multi-year agreement for ReefIQ with specified LensAI capabilities.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1715925/000119312526475827/0001193125-26-475827-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1715925/000119312526475827/hyft-ex99_1.htm",
-   "filed_at": "2026-11-24T16:23:52-05:00",
-   "filed_kst": "2026-11-25 06:23",
-   "price": 0.66,
-   "change": 1.38,
-   "price_history": [
-    {
-     "date": "2026-11-24",
-     "close": 0.66,
-     "change": 1.38
-    },
-    {
-     "date": "2026-11-23",
-     "close": 0.65,
-     "change": -4.97
-    },
-    {
-     "date": "2026-11-20",
-     "close": 0.68,
-     "change": -14.29
-    }
-   ],
-   "market_cap": 30829832.0,
-   "shares_outstanding": 46711866.0,
-   "industry": "Pharmaceutical Preparations",
-   "state_of_incorporation": "British Columbia, Canada",
-   "hq": "VICTORIA",
-   "entity_category": [
-    "Non-accelerated filer"
-   ],
-   "detected_at": "2026-11-25T06:25:31+09:00"
   }
  ]
 }
