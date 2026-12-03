@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-04T05:24:44+09:00",
+ "updated_at": "2026-12-04T05:29:36+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0000933267-26-000090",
+   "company": "IRSA INVESTMENTS & REPRESENTATIONS INC",
+   "ticker": "IRS",
+   "cik": 933267,
+   "form": "6-K",
+   "items": [],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 59,
+   "summary": "htm SHARE REPURCHASE PLAN form6k SECURITIES AND EXCHANGE COMMISSION Washington, D.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/933267/000093326726000090/0000933267-26-000090-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/933267/000093326726000090/form6k.htm",
+   "filed_at": "2026-12-03T15:27:52-05:00",
+   "filed_kst": "2026-12-04 05:27",
+   "price": 10.84,
+   "change": -0.96,
+   "price_history": [
+    {
+     "date": "2026-12-03",
+     "close": 10.84,
+     "change": -0.96
+    },
+    {
+     "date": "2026-12-02",
+     "close": 10.94,
+     "change": -1.35
+    },
+    {
+     "date": "2026-12-01",
+     "close": 11.09,
+     "change": -2.2
+    }
+   ],
+   "market_cap": 9171896594.0,
+   "shares_outstanding": 846115922.0,
+   "industry": "Land Subdividers & Developers (No Cemeteries)",
+   "state_of_incorporation": null,
+   "hq": "BUENOS AIRES, C1",
+   "entity_category": [
+    "Accelerated filer"
+   ],
+   "detected_at": "2026-12-04T05:28:31+09:00"
+  },
   {
    "id": "0001493152-26-055231",
    "company": "AMERICAN REBEL HOLDINGS INC",
@@ -15395,55 +15445,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-11-25T22:00:55+09:00"
-  },
-  {
-   "id": "0001193125-26-476869",
-   "company": "SK hynix Inc.",
-   "ticker": "SKHY",
-   "cik": 2120882,
-   "form": "6-K",
-   "items": [],
-   "primary": "주식소각",
-   "primary_key": "retirement",
-   "emoji": "🔥",
-   "types": [
-    "주식소각",
-    "배당"
-   ],
-   "confidence": 67,
-   "summary": "- Acquisition and cancellation of treasury shares of Won 60 trillion or more.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2120882/000119312526476869/0001193125-26-476869-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2120882/000119312526476869/d135553dex991.htm",
-   "filed_at": "2026-11-25T07:56:07-05:00",
-   "filed_kst": "2026-11-25 21:56",
-   "price": 111.98,
-   "change": -0.0,
-   "price_history": [
-    {
-     "date": "2026-11-25",
-     "close": 111.98,
-     "change": -0.0
-    },
-    {
-     "date": "2026-11-24",
-     "close": 111.98,
-     "change": -9.9
-    },
-    {
-     "date": "2026-11-23",
-     "close": 124.28,
-     "change": 20.0
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Semiconductors & Related Devices",
-   "state_of_incorporation": "Korea, Republic of",
-   "hq": "ICHEON-SI",
-   "entity_category": null,
-   "detected_at": "2026-11-25T21:57:11+09:00"
   }
  ]
 }
