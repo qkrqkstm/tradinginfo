@@ -1,7 +1,55 @@
 {
- "updated_at": "2026-12-03T22:09:34+09:00",
+ "updated_at": "2026-12-03T22:14:30+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001493152-26-055160",
+   "company": "Nuran Wireless Inc.",
+   "ticker": "NUR",
+   "cik": 1680637,
+   "form": "6-K",
+   "items": [],
+   "primary": "대형계약",
+   "primary_key": "contract",
+   "emoji": "📝",
+   "types": [
+    "대형계약"
+   ],
+   "confidence": 55,
+   "summary": "EX-99.1 2 ex99-1.htm EX-99.1 Exhibit 99.1 PRESS RELEASE For immediate release Powering Rural Connectivity: NuRAN Integrates Renewable Energy and Next-Generation Backhaul Into Africa’s Telecom Infrastructure Ahead of a Projected $90 Billion Mobile Market With 731 million people in rural Sub-Saharan A",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1680637/000149315226055160/0001493152-26-055160-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1680637/000149315226055160/ex99-1.htm",
+   "filed_at": "2026-12-03T08:13:23-05:00",
+   "filed_kst": "2026-12-03 22:13",
+   "price": 0.28,
+   "change": -0.71,
+   "price_history": [
+    {
+     "date": "2026-12-03",
+     "close": 0.28,
+     "change": -0.71
+    },
+    {
+     "date": "2026-12-02",
+     "close": 0.28,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-01",
+     "close": 0.28,
+     "change": 16.67
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Computer Communications Equipment",
+   "state_of_incorporation": "British Columbia, Canada",
+   "hq": "QUEBEC",
+   "entity_category": null,
+   "detected_at": "2026-12-03T22:14:30+09:00"
+  },
   {
    "id": "0000927653-26-000295",
    "company": "MCKESSON CORP",
@@ -15412,58 +15460,6 @@
     "Accelerated filer"
    ],
    "detected_at": "2026-11-25T06:51:57+09:00"
-  },
-  {
-   "id": "0001482981-26-000193",
-   "company": "Vita Coco Company, Inc.",
-   "ticker": "COCO",
-   "cik": 1482981,
-   "form": "8-K",
-   "items": [
-    "8.01"
-   ],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입"
-   ],
-   "confidence": 67,
-   "summary": "01 per share (the “Common Stock”), increasing the total available authorization to $150 million, which includes $105 million of remaining availability under the Company’s previously announced share repurchase authorizations.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1482981/000148298126000193/0001482981-26-000193-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1482981/000148298126000193/coco-20261123.htm",
-   "filed_at": "2026-11-24T16:49:03-05:00",
-   "filed_kst": "2026-11-25 06:49",
-   "price": 59.29,
-   "change": -6.35,
-   "price_history": [
-    {
-     "date": "2026-11-24",
-     "close": 59.29,
-     "change": -6.35
-    },
-    {
-     "date": "2026-11-23",
-     "close": 63.31,
-     "change": -1.65
-    },
-    {
-     "date": "2026-11-20",
-     "close": 64.37,
-     "change": -1.24
-    }
-   ],
-   "market_cap": 3383316319.0,
-   "shares_outstanding": 57063861.0,
-   "industry": "Beverages",
-   "state_of_incorporation": "DE",
-   "hq": "NEW YORK, NY",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-11-25T06:50:49+09:00"
   }
  ]
 }
