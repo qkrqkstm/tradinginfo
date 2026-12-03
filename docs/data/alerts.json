@@ -1,7 +1,60 @@
 {
- "updated_at": "2026-12-04T07:24:36+09:00",
+ "updated_at": "2026-12-04T07:29:29+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0000950103-26-018828",
+   "company": "CINTAS CORP",
+   "ticker": "CTAS",
+   "cik": 723254,
+   "form": "8-K",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 63,
+   "summary": "”) and Bruin Merger Sub II, LLC (“ Merger Sub LLC ”) entered into an Agreement and Plan of Merger (the “ Merger Agreement ”), pursuant to which (i) Merger Sub Inc.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/723254/000095010326018828/0000950103-26-018828-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/723254/000095010326018828/dp258150_ex9901.htm",
+   "filed_at": "2026-12-03T17:28:47-05:00",
+   "filed_kst": "2026-12-04 07:28",
+   "price": 218.39,
+   "change": -2.35,
+   "price_history": [
+    {
+     "date": "2026-12-03",
+     "close": 218.39,
+     "change": -2.35
+    },
+    {
+     "date": "2026-12-02",
+     "close": 223.65,
+     "change": -0.22
+    },
+    {
+     "date": "2026-12-01",
+     "close": 224.15,
+     "change": -0.73
+    }
+   ],
+   "market_cap": 86717229560.0,
+   "shares_outstanding": 397075093.0,
+   "industry": "Men's & Boys' Furnishgs, Work Clothg, & Allied Garments",
+   "state_of_incorporation": "WA",
+   "hq": "CINCINNATI, OH",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-04T07:29:28+09:00"
+  },
   {
    "id": "0001140361-26-046843",
    "company": "Maplebear Inc.",
@@ -15423,57 +15476,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-11-27T20:04:29+09:00"
-  },
-  {
-   "id": "0001213900-26-124275",
-   "company": "Inflection Point Acquisition Corp. VII",
-   "ticker": "IPXG",
-   "cik": 2088805,
-   "form": "425",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A",
-    "대형계약"
-   ],
-   "confidence": 69,
-   "summary": "In June 2026, the company announced that it had entered into a definitive business combination agreement (as amended, the “Business Combination Agreement”) with Inflection Point, under which Elroy Air is expected to become a publicly traded company.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2088805/000121390026124275/0001213900-26-124275-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2088805/000121390026124275/ea0313665-425_inflection7.htm",
-   "filed_at": "2026-11-25T21:34:25-05:00",
-   "filed_kst": "2026-11-26 11:34",
-   "price": 9.87,
-   "change": -5.0,
-   "price_history": [
-    {
-     "date": "2026-11-25",
-     "close": 9.87,
-     "change": -5.0
-    },
-    {
-     "date": "2026-11-24",
-     "close": 10.39,
-     "change": 6.67
-    },
-    {
-     "date": "2026-11-23",
-     "close": 9.74,
-     "change": -4.79
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Services-Computer Integrated Systems Design",
-   "state_of_incorporation": "Cayman Islands",
-   "hq": "NEW YORK, NY",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-11-27T20:03:54+09:00"
   }
  ]
 }
