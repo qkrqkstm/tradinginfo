@@ -1,7 +1,61 @@
 {
- "updated_at": "2026-12-03T23:49:44+09:00",
+ "updated_at": "2026-12-03T23:54:21+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001079973-26-001582",
+   "company": "BION ENVIRONMENTAL TECHNOLOGIES INC",
+   "ticker": "BNET",
+   "cik": 875729,
+   "form": "8-K",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 56,
+   "summary": "EX-99.1 2 ex99x1.htm EXTENSION OF MEMORANDUM OF UNDERSTANDING Exhibit 99.1 EXTENSION OF MEMORANDUM OF UNDERSTANDING This Extension of Memorandum of Understanding (this \"Extension\" ) is entered into as of December 2, 2026 (the \"Extension Effective Date\" ), by and between: Bion Environmental Technolog",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/875729/000107997326001582/0001079973-26-001582-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/875729/000107997326001582/ex99x1.htm",
+   "filed_at": "2026-12-03T09:51:10-05:00",
+   "filed_kst": "2026-12-03 23:51",
+   "price": 0.13,
+   "change": -18.75,
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "close": 0.13,
+     "change": -18.75
+    },
+    {
+     "date": "2026-12-01",
+     "close": 0.16,
+     "change": 0.0
+    },
+    {
+     "date": "2026-11-30",
+     "close": 0.16,
+     "change": 0.0
+    }
+   ],
+   "market_cap": 7463600.0,
+   "shares_outstanding": 57412311.0,
+   "industry": "Agricultural Chemicals",
+   "state_of_incorporation": "CO",
+   "hq": "OLD BETHPAGE, NY",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Smaller reporting company"
+   ],
+   "detected_at": "2026-12-03T23:51:53+09:00"
+  },
   {
    "id": "0001213900-26-126247",
    "company": "Iron Horse Acquisition II Corp.",
@@ -15403,59 +15457,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-11-25T20:05:36+09:00"
-  },
-  {
-   "id": "0000939057-26-000316",
-   "company": "FS Bancorp, Inc.",
-   "ticker": "FSBW",
-   "cik": 1530249,
-   "form": "8-K",
-   "items": [
-    "8.01",
-    "9.01"
-   ],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입"
-   ],
-   "confidence": 59,
-   "summary": "(“Company”), the holding company for 1st Security Bank of Washington (“Bank”), announced that the Company’s Board of Directors authorized a share repurchase program of up to $15.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1530249/000093905726000316/0000939057-26-000316-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1530249/000093905726000316/fsbw-20261124.htm",
-   "filed_at": "2026-11-24T17:52:13-05:00",
-   "filed_kst": "2026-11-25 07:52",
-   "price": 41.26,
-   "change": 0.0,
-   "price_history": [
-    {
-     "date": "2026-11-25",
-     "close": 41.26,
-     "change": 0.0
-    },
-    {
-     "date": "2026-11-24",
-     "close": 41.26,
-     "change": 1.43
-    },
-    {
-     "date": "2026-11-23",
-     "close": 40.68,
-     "change": -0.46
-    }
-   ],
-   "market_cap": 324952785.0,
-   "shares_outstanding": 7875734.0,
-   "industry": "Savings Institutions, Not Federally Chartered",
-   "state_of_incorporation": "WA",
-   "hq": "MOUNTLAKE TERRACE, WA",
-   "entity_category": [
-    "Accelerated filer"
-   ],
-   "detected_at": "2026-11-25T20:03:45+09:00"
   }
  ]
 }
