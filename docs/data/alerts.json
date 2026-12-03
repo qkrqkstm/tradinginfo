@@ -1,7 +1,159 @@
 {
- "updated_at": "2026-12-04T07:04:43+09:00",
+ "updated_at": "2026-12-04T07:09:34+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001140361-26-046840",
+   "company": "Maplebear Inc.",
+   "ticker": "CART",
+   "cik": 1579091,
+   "form": "425",
+   "items": [],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 59,
+   "summary": ", a Delaware corporation (“Instacart”), pursuant to the terms of that certain Agreement and Plan of Merger, dated as of October 28, 2026, among DoorDash, Ibiza Merger Sub, Inc.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1579091/000114036126046840/0001140361-26-046840-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1579091/000114036126046840/ef20087097_425.htm",
+   "filed_at": "2026-12-03T17:08:10-05:00",
+   "filed_kst": "2026-12-04 07:08",
+   "price": 56.82,
+   "change": -0.51,
+   "price_history": [
+    {
+     "date": "2026-12-03",
+     "close": 56.82,
+     "change": -0.51
+    },
+    {
+     "date": "2026-12-02",
+     "close": 57.11,
+     "change": -0.1
+    },
+    {
+     "date": "2026-12-01",
+     "close": 57.17,
+     "change": 0.26
+    }
+   ],
+   "market_cap": 13445321714.0,
+   "shares_outstanding": 236630090.0,
+   "industry": "Services-Business Services, NEC",
+   "state_of_incorporation": "DE",
+   "hq": "SAN FRANCISCO, CA",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-04T07:08:56+09:00"
+  },
+  {
+   "id": "0001140361-26-046840",
+   "company": "DoorDash, Inc.",
+   "ticker": "DASH",
+   "cik": 1792789,
+   "form": "425",
+   "items": [],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 59,
+   "summary": ", a Delaware corporation (“Instacart”), pursuant to the terms of that certain Agreement and Plan of Merger, dated as of October 28, 2026, among DoorDash, Ibiza Merger Sub, Inc.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1792789/000114036126046840/0001140361-26-046840-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1792789/000114036126046840/ef20087097_425.htm",
+   "filed_at": "2026-12-03T17:08:10-05:00",
+   "filed_kst": "2026-12-04 07:08",
+   "price": 174.53,
+   "change": 0.0,
+   "price_history": [
+    {
+     "date": "2026-12-03",
+     "close": 174.53,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-03",
+     "close": 174.53,
+     "change": -0.66
+    },
+    {
+     "date": "2026-12-02",
+     "close": 175.69,
+     "change": 3.86
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Services-Business Services, NEC",
+   "state_of_incorporation": "NV",
+   "hq": "SAN FRANCISCO, CA",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-04T07:08:54+09:00"
+  },
+  {
+   "id": "0000045012-26-000080",
+   "company": "HALLIBURTON CO",
+   "ticker": "HAL",
+   "cik": 45012,
+   "form": "8-K",
+   "items": [
+    "8.01"
+   ],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 59,
+   "summary": "7 billion of shares of its common stock under its existing share repurchase program.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/45012/000004501226000080/0000045012-26-000080-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/45012/000004501226000080/hal-20261202.htm",
+   "filed_at": "2026-12-03T17:06:39-05:00",
+   "filed_kst": "2026-12-04 07:06",
+   "price": 31.57,
+   "change": -2.14,
+   "price_history": [
+    {
+     "date": "2026-12-03",
+     "close": 31.57,
+     "change": -2.14
+    },
+    {
+     "date": "2026-12-02",
+     "close": 32.26,
+     "change": -2.12
+    },
+    {
+     "date": "2026-12-01",
+     "close": 32.96,
+     "change": 1.6
+    }
+   ],
+   "market_cap": 26112378617.0,
+   "shares_outstanding": 827126342.0,
+   "industry": "Oil & Gas Field Services, NEC",
+   "state_of_incorporation": "DE",
+   "hq": "HOUSTON, TX",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-04T07:07:29+09:00"
+  },
   {
    "id": "0001554855-26-002462",
    "company": "Blue Moon Metals Inc.",
@@ -15328,165 +15480,6 @@
     "Smaller reporting company"
    ],
    "detected_at": "2026-11-26T07:26:42+09:00"
-  },
-  {
-   "id": "0001437749-26-038312",
-   "company": "CATHAY GENERAL BANCORP",
-   "ticker": "CATY",
-   "cik": 861842,
-   "form": "8-K",
-   "items": [
-    "8.01",
-    "9.01"
-   ],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입"
-   ],
-   "confidence": 63,
-   "summary": "On November 25, 2026, Cathay General Bancorp (the “Company”, Nasdaq: CATY) issued a press release announcing that the Company has received regulatory approval for an increase to its existing share repurchase program by $50 million, which increase was previously approved by the Board of Directors, au",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/861842/000143774926038312/0001437749-26-038312-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/861842/000143774926038312/caty20261125_8k.htm",
-   "filed_at": "2026-11-25T17:05:29-05:00",
-   "filed_kst": "2026-11-26 07:05",
-   "price": 62.78,
-   "change": 0.0,
-   "price_history": [
-    {
-     "date": "2026-11-25",
-     "close": 62.78,
-     "change": 0.0
-    },
-    {
-     "date": "2026-11-25",
-     "close": 62.78,
-     "change": -0.24
-    },
-    {
-     "date": "2026-11-24",
-     "close": 62.93,
-     "change": 0.32
-    }
-   ],
-   "market_cap": 4137218511.0,
-   "shares_outstanding": 65900263.0,
-   "industry": "State Commercial Banks",
-   "state_of_incorporation": "DE",
-   "hq": "LOS ANGELES, CA",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-11-26T07:06:59+09:00"
-  },
-  {
-   "id": "0001213900-26-124223",
-   "company": "Cantor Equity Partners I, Inc.",
-   "ticker": "CEPO",
-   "cik": 2027708,
-   "form": "8-K",
-   "items": [
-    "1.01",
-    "8.01",
-    "9.01"
-   ],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 59,
-   "summary": "EX-2.1 2 ea031322301ex2-1.htm SPONSOR SUPPORT AND FEE AGREEMENT, DATED AS OF NOVEMBER 24, 2026, BY AND BETWEEN CANTOR EQUITY PARTNERS I, INC. AND CANTOR EP HOLDINGS I, LLC Exhibit 2.1 SPONSOR SUPPORT AND FEE AGREEMENT THIS SPONSOR SUPPORT AND FEE AGREEMENT, dated as of November 24, 2026 (this “ Agre",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2027708/000121390026124223/0001213900-26-124223-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2027708/000121390026124223/ea031322301ex2-1.htm",
-   "filed_at": "2026-11-25T17:00:14-05:00",
-   "filed_kst": "2026-11-26 07:00",
-   "price": 10.84,
-   "change": 0.0,
-   "price_history": [
-    {
-     "date": "2026-11-25",
-     "close": 10.84,
-     "change": 0.0
-    },
-    {
-     "date": "2026-11-24",
-     "close": 10.84,
-     "change": 0.0
-    },
-    {
-     "date": "2026-11-23",
-     "close": 10.84,
-     "change": 0.09
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Blank Checks",
-   "state_of_incorporation": "Cayman Islands",
-   "hq": "NEW YORK, NY",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-11-26T07:01:36+09:00"
-  },
-  {
-   "id": "0001292814-26-005404",
-   "company": "Afya Ltd",
-   "ticker": "AFYA",
-   "cik": 1771007,
-   "form": "6-K",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 59,
-   "summary": "EX-99.1 2 ex99-1.htm EX-99.1 AFYA LIMITED ANNOUNCES RESULTS OF EXTRAORDINARY GENERAL MEETING HELD ON NOVEMBER 25, 2026 Belo Horizonte, Minas Gerais, Brazil, November 25, 2026 – Afya Limited, or “Afya” (Nasdaq: AFYA; B3: A2FY34) announced today that the following resolutions set out in its Notice of ",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1771007/000129281426005404/0001292814-26-005404-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1771007/000129281426005404/ex99-1.htm",
-   "filed_at": "2026-11-25T16:52:04-05:00",
-   "filed_kst": "2026-11-26 06:52",
-   "price": 10.16,
-   "change": 4.31,
-   "price_history": [
-    {
-     "date": "2026-11-25",
-     "close": 10.16,
-     "change": 4.31
-    },
-    {
-     "date": "2026-11-24",
-     "close": 9.74,
-     "change": 0.41
-    },
-    {
-     "date": "2026-11-23",
-     "close": 9.7,
-     "change": 1.78
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": 0.0,
-   "industry": "Services-Educational Services",
-   "state_of_incorporation": "Cayman Islands",
-   "hq": "BELO HORIZONTE, MINAS GERAIS",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-11-26T06:52:59+09:00"
   }
  ]
 }
