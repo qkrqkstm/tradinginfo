@@ -1,7 +1,58 @@
 {
- "updated_at": "2026-12-03T22:04:38+09:00",
+ "updated_at": "2026-12-03T22:09:34+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0000927653-26-000295",
+   "company": "MCKESSON CORP",
+   "ticker": "MCK",
+   "cik": 927653,
+   "form": "8-K",
+   "items": [],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입",
+    "파트너십"
+   ],
+   "confidence": 60,
+   "summary": "“ Eligible ASR ” shall mean any accelerated share repurchase documented under a Master Agreement.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/927653/000092765326000295/0000927653-26-000295-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/927653/000092765326000295/mck_exx101xcreditagreement.htm",
+   "filed_at": "2026-12-03T08:04:21-05:00",
+   "filed_kst": "2026-12-03 22:04",
+   "price": 1055.26,
+   "change": -0.0,
+   "price_history": [
+    {
+     "date": "2026-12-03",
+     "close": 1055.26,
+     "change": -0.0
+    },
+    {
+     "date": "2026-12-02",
+     "close": 1055.26,
+     "change": 1.01
+    },
+    {
+     "date": "2026-12-01",
+     "close": 1044.68,
+     "change": -2.97
+    }
+   ],
+   "market_cap": 121836799253.0,
+   "shares_outstanding": 115456664.0,
+   "industry": "Wholesale-Drugs, Proprietaries & Druggists' Sundries",
+   "state_of_incorporation": "DE",
+   "hq": "IRVING, TX",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-03T22:05:53+09:00"
+  },
   {
    "id": "0001213900-26-126197",
    "company": "Ramaco Resources, Inc.",
@@ -15413,40 +15464,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-11-25T06:50:49+09:00"
-  },
-  {
-   "id": "0001213900-26-123721",
-   "company": "Crown PropTech Acquisitions",
-   "ticker": "CPTKW",
-   "cik": 1827899,
-   "form": "425",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 59,
-   "summary": "EX-99.1 2 ea031332301ex99-1.htm INVESTOR PRESENTATION, NOVEMBER 2026 Exhibit 99.1 Investor Presentation November 2026 Vertically Integrated Rare Earth Platform Securing the Global Critical Minerals Supply Chain This Presentation includes information relating to the proposed business combination betw",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1827899/000121390026123721/0001213900-26-123721-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1827899/000121390026123721/ea031332301ex99-1.htm",
-   "filed_at": "2026-11-24T16:42:52-05:00",
-   "filed_kst": "2026-11-25 06:42",
-   "price": null,
-   "change": null,
-   "price_history": [],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Wholesale-Hardware",
-   "state_of_incorporation": "Cayman Islands",
-   "hq": "NEW YORK, NY",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-11-25T06:44:12+09:00"
   }
  ]
 }
