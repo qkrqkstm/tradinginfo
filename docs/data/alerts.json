@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-04T06:19:13+09:00",
+ "updated_at": "2026-12-04T06:24:35+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001104659-26-134352",
+   "company": "KNOT Offshore Partners LP",
+   "ticker": "KNOP",
+   "cik": 1564180,
+   "form": "6-K",
+   "items": [],
+   "primary": "대형계약",
+   "primary_key": "contract",
+   "emoji": "📝",
+   "types": [
+    "대형계약"
+   ],
+   "confidence": 55,
+   "summary": "As of September 30, 2026, the Partnership’s net exposure to floating interest rate fluctuations was approximately $355.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1564180/000110465926134352/0001104659-26-134352-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1564180/000110465926134352/knop-ex99d1.htm",
+   "filed_at": "2026-12-03T16:21:40-05:00",
+   "filed_kst": "2026-12-04 06:21",
+   "price": 9.29,
+   "change": -2.62,
+   "price_history": [
+    {
+     "date": "2026-12-03",
+     "close": 9.29,
+     "change": -2.62
+    },
+    {
+     "date": "2026-12-02",
+     "close": 9.54,
+     "change": -0.93
+    },
+    {
+     "date": "2026-12-01",
+     "close": 9.63,
+     "change": 5.94
+    }
+   ],
+   "market_cap": 316278802.0,
+   "shares_outstanding": 34045081.0,
+   "industry": "Water Transportation",
+   "state_of_incorporation": "Marshall Islands",
+   "hq": "ABERDEEN",
+   "entity_category": [
+    "Accelerated filer"
+   ],
+   "detected_at": "2026-12-04T06:22:24+09:00"
+  },
   {
    "id": "0001104659-26-134335",
    "company": "REDWOOD TRUST INC",
@@ -15411,60 +15461,6 @@
     "Smaller reporting company"
    ],
    "detected_at": "2026-11-26T06:17:34+09:00"
-  },
-  {
-   "id": "0001929980-26-000608",
-   "company": "Lakeshore Acquisition III Corp.",
-   "ticker": "LCCC",
-   "cik": 2049248,
-   "form": "8-K",
-   "items": [
-    "8.01"
-   ],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 59,
-   "summary": "(the “Company”) pursuant to the merger agreement dated May 22, 2026 by and among the Company, CPRO Korea, and certain other parties thereto.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2049248/000192998026000608/0001929980-26-000608-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2049248/000192998026000608/lccc_8k.htm",
-   "filed_at": "2026-11-25T16:15:33-05:00",
-   "filed_kst": "2026-11-26 06:15",
-   "price": 10.68,
-   "change": 1.18,
-   "price_history": [
-    {
-     "date": "2026-11-25",
-     "close": 10.68,
-     "change": 1.18
-    },
-    {
-     "date": "2026-11-24",
-     "close": 10.55,
-     "change": 0.0
-    },
-    {
-     "date": "2026-11-23",
-     "close": 10.55,
-     "change": 0.0
-    }
-   ],
-   "market_cap": 40827365.0,
-   "shares_outstanding": 3822787.0,
-   "industry": "Blank Checks",
-   "state_of_incorporation": null,
-   "hq": "NEW YORK, NY",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-11-26T06:17:32+09:00"
   }
  ]
 }
