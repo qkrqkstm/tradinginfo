@@ -1,7 +1,59 @@
 {
- "updated_at": "2026-12-04T02:14:55+09:00",
+ "updated_at": "2026-12-04T02:19:26+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001171843-26-007884",
+   "company": "FIRST MID BANCSHARES, INC.",
+   "ticker": "FMBH",
+   "cik": 700565,
+   "form": "425",
+   "items": [
+    "8.01"
+   ],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 67,
+   "summary": "(“First Mid”) and Raven Sub LLC, a Missouri limited liability company and wholly owned subsidiary of First Mid (“Merger Sub”), entered into an Agreement and Plan of Merger (the “Merger Agreement”) with Evergreen Bancshares, Inc.",
+   "deal_role": "acquirer",
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/700565/000117184326007884/0001171843-26-007884-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/700565/000117184326007884/f425_120326.htm",
+   "filed_at": "2026-12-03T12:16:16-05:00",
+   "filed_kst": "2026-12-04 02:16",
+   "price": 46.64,
+   "change": -2.43,
+   "price_history": [
+    {
+     "date": "2026-12-03",
+     "close": 46.64,
+     "change": -2.43
+    },
+    {
+     "date": "2026-12-02",
+     "close": 47.8,
+     "change": -0.56
+    },
+    {
+     "date": "2026-12-01",
+     "close": 48.07,
+     "change": -0.85
+    }
+   ],
+   "market_cap": 1240959668.0,
+   "shares_outstanding": 26607197.0,
+   "industry": "State Commercial Banks",
+   "state_of_incorporation": "DE",
+   "hq": "MATTOON, IL",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-04T02:16:54+09:00"
+  },
   {
    "id": "0001171843-26-007883",
    "company": "FIRST MID BANCSHARES, INC.",
@@ -15403,58 +15455,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-11-25T20:07:27+09:00"
-  },
-  {
-   "id": "0001104659-26-131732",
-   "company": "Surgery Partners, Inc.",
-   "ticker": "SGRY",
-   "cik": 1638833,
-   "form": "8-K",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A",
-    "파트너십",
-    "배당"
-   ],
-   "confidence": 76,
-   "summary": "EX-10.1 3 tm2628254d11_ex10-1.htm EXHIBIT 10.1 Exhibit 10.1 Execution Version CONFIDENTIAL Certain confidential information contained in this document, marked by [**], has been omitted pursuant to Item 601(b)(10)(iv) of Regulation S-K because it is both (i) not material and (ii) the type of informat",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1638833/000110465926131732/0001104659-26-131732-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1638833/000110465926131732/tm2628254d11_ex10-1.htm",
-   "filed_at": "2026-11-24T21:01:27-05:00",
-   "filed_kst": "2026-11-25 11:01",
-   "price": 26.83,
-   "change": 1.02,
-   "price_history": [
-    {
-     "date": "2026-11-24",
-     "close": 26.83,
-     "change": 1.02
-    },
-    {
-     "date": "2026-11-23",
-     "close": 26.56,
-     "change": -0.82
-    },
-    {
-     "date": "2026-11-20",
-     "close": 26.78,
-     "change": 0.34
-    }
-   ],
-   "market_cap": 3511543213.0,
-   "shares_outstanding": 130881223.0,
-   "industry": "Services-General Medical & Surgical Hospitals, NEC",
-   "state_of_incorporation": "DE",
-   "hq": "BRENTWOOD, TN",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-11-25T20:07:15+09:00"
   }
  ]
 }
