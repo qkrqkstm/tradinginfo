@@ -1,7 +1,163 @@
 {
- "updated_at": "2026-12-03T19:59:23+09:00",
+ "updated_at": "2026-12-03T20:04:56+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001564708-26-000274",
+   "company": "NEWS CORP",
+   "ticker": "NWS",
+   "cik": 1564708,
+   "form": "8-K",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 59,
+   "summary": "As previously reported, under News Corporation's (the \"Company's\") stock repurchase program (the \"Repurchase Program\"), the Company is authorized to acquire from time to time up to $1 billion in the aggregate of the Company's outstanding shares of Class A common stock and Class B common stock.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000274/0001564708-26-000274-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000274/appendix3cclassa20261202.htm",
+   "filed_at": "2026-12-02T20:40:41-05:00",
+   "filed_kst": "2026-12-03 10:40",
+   "price": 28.79,
+   "change": 0.91,
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "close": 28.79,
+     "change": 0.91
+    },
+    {
+     "date": "2026-12-01",
+     "close": 28.53,
+     "change": 0.35
+    },
+    {
+     "date": "2026-11-30",
+     "close": 28.43,
+     "change": -2.8
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Newspapers: Publishing or  Publishing & Printing",
+   "state_of_incorporation": "DE",
+   "hq": "NEW YORK, NY",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-03T20:04:10+09:00"
+  },
+  {
+   "id": "0001140361-26-046695",
+   "company": "Cherry Hill Mortgage Investment Corp",
+   "ticker": "CHMI",
+   "cik": 1571776,
+   "form": "425",
+   "items": [],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 59,
+   "summary": "We continue to expect that the closing of the merger will occur by the end of the year, subject to satisfaction of the closing conditions in the merger agreement, including obtaining the required CHMI and MITT stockholder approvals.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1571776/000114036126046695/0001140361-26-046695-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1571776/000114036126046695/ef20087029_425.htm",
+   "filed_at": "2026-12-02T18:55:37-05:00",
+   "filed_kst": "2026-12-03 08:55",
+   "price": 2.11,
+   "change": -3.65,
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "close": 2.11,
+     "change": -3.65
+    },
+    {
+     "date": "2026-12-01",
+     "close": 2.19,
+     "change": -0.9
+    },
+    {
+     "date": "2026-11-30",
+     "close": 2.21,
+     "change": 0.45
+    }
+   ],
+   "market_cap": 77959001.0,
+   "shares_outstanding": 36947394.0,
+   "industry": "Real Estate Investment Trusts",
+   "state_of_incorporation": "MD",
+   "hq": "TINTON FALLS, NJ",
+   "entity_category": [
+    "Accelerated filer",
+    "Smaller reporting company"
+   ],
+   "detected_at": "2026-12-03T20:03:35+09:00"
+  },
+  {
+   "id": "0001140361-26-046688",
+   "company": "BRINKS CO",
+   "ticker": "BCO",
+   "cik": 78890,
+   "form": "8-K",
+   "items": [
+    "8.01"
+   ],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 63,
+   "summary": "UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 Date of Report (Date of Earliest Event Reported): December 2, 2026 THE BRINK’S COMPANY (Exact name of registrant as specified in its ",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/78890/000114036126046688/0001140361-26-046688-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/78890/000114036126046688/ef20086998_8k.htm",
+   "filed_at": "2026-12-02T18:16:02-05:00",
+   "filed_kst": "2026-12-03 08:16",
+   "price": 124.47,
+   "change": -0.0,
+   "price_history": [
+    {
+     "date": "2026-12-03",
+     "close": 124.47,
+     "change": -0.0
+    },
+    {
+     "date": "2026-12-02",
+     "close": 124.47,
+     "change": 0.8
+    },
+    {
+     "date": "2026-12-01",
+     "close": 123.48,
+     "change": -1.25
+    }
+   ],
+   "market_cap": 5128263452.0,
+   "shares_outstanding": 41200799.0,
+   "industry": "Arrangement of  Transportation of  Freight & Cargo",
+   "state_of_incorporation": "VA",
+   "hq": "RICHMOND, VA",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-03T20:02:36+09:00"
+  },
   {
    "id": "0001213900-26-126102",
    "company": "Ramaco Resources, Inc.",
@@ -15232,157 +15388,6 @@
     "Smaller reporting company"
    ],
    "detected_at": "2026-11-25T06:07:02+09:00"
-  },
-  {
-   "id": "0001193125-26-475641",
-   "company": "Personalis, Inc.",
-   "ticker": "PSNL",
-   "cik": 1527753,
-   "form": "425",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 59,
-   "summary": "001-38943) Date: November 24, 2026 Employee Equity FAQ This FAQ summarizes the treatment of employee equity awards under the merger agreement and is intended for current Personalis employees.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1527753/000119312526475641/0001193125-26-475641-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1527753/000119312526475641/d352007d425.htm",
-   "filed_at": "2026-11-24T16:05:15-05:00",
-   "filed_kst": "2026-11-25 06:05",
-   "price": 14.53,
-   "change": -1.49,
-   "price_history": [
-    {
-     "date": "2026-11-24",
-     "close": 14.53,
-     "change": -1.49
-    },
-    {
-     "date": "2026-11-23",
-     "close": 14.75,
-     "change": 3.36
-    },
-    {
-     "date": "2026-11-20",
-     "close": 14.27,
-     "change": -3.06
-    }
-   ],
-   "market_cap": 1575107417.0,
-   "shares_outstanding": 108403814.0,
-   "industry": "Services-Medical Laboratories",
-   "state_of_incorporation": "DE",
-   "hq": "FREMONT, CA",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company"
-   ],
-   "detected_at": "2026-11-25T06:06:27+09:00"
-  },
-  {
-   "id": "0001193125-26-475639",
-   "company": "Maplebear Inc.",
-   "ticker": "CART",
-   "cik": 1579091,
-   "form": "425",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 59,
-   "summary": ", a Delaware corporation (“Instacart”), pursuant to the terms of that certain Agreement and Plan of Merger, dated as of October 28, 2026, among DoorDash, Ibiza Merger Sub, Inc.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1579091/000119312526475639/0001193125-26-475639-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1579091/000119312526475639/d363307d425.htm",
-   "filed_at": "2026-11-24T16:05:09-05:00",
-   "filed_kst": "2026-11-25 06:05",
-   "price": 57.35,
-   "change": 0.0,
-   "price_history": [
-    {
-     "date": "2026-11-24",
-     "close": 57.35,
-     "change": 0.0
-    },
-    {
-     "date": "2026-11-24",
-     "close": 57.35,
-     "change": 0.72
-    },
-    {
-     "date": "2026-11-23",
-     "close": 56.94,
-     "change": -0.65
-    }
-   ],
-   "market_cap": 13570735662.0,
-   "shares_outstanding": 236630090.0,
-   "industry": "Services-Business Services, NEC",
-   "state_of_incorporation": "DE",
-   "hq": "SAN FRANCISCO, CA",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-11-25T06:05:49+09:00"
-  },
-  {
-   "id": "0001104659-26-131562",
-   "company": "Vireo Growth Inc.",
-   "ticker": "VREOF",
-   "cik": 1771706,
-   "form": "425",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 63,
-   "summary": ", a British Columbia corporation (“Vireo”), entered into an Agreement and Plan of Merger (the “Merger Agreement”) with Planet 13 Holdings Inc.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1771706/000110465926131562/0001104659-26-131562-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1771706/000110465926131562/tm2628083d6_425.htm",
-   "filed_at": "2026-11-24T16:01:24-05:00",
-   "filed_kst": "2026-11-25 06:01",
-   "price": 5.0,
-   "change": -4.76,
-   "price_history": [
-    {
-     "date": "2026-11-24",
-     "close": 5.0,
-     "change": -4.76
-    },
-    {
-     "date": "2026-11-23",
-     "close": 5.25,
-     "change": 0.38
-    },
-    {
-     "date": "2026-11-20",
-     "close": 5.23,
-     "change": -2.24
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Pharmaceutical Preparations",
-   "state_of_incorporation": "British Columbia, Canada",
-   "hq": "MINNEAPOLIS, MN",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-11-25T06:02:13+09:00"
   }
  ]
 }
