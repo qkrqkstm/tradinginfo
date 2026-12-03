@@ -1,7 +1,326 @@
 {
- "updated_at": "2026-12-04T06:29:29+09:00",
+ "updated_at": "2026-12-04T06:34:19+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0002064953-26-000102",
+   "company": "Solstice Advanced Materials Inc.",
+   "ticker": "SOLS",
+   "cik": 2064953,
+   "form": "8-K",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 71,
+   "summary": "0 billion to Solstice’s share repurchase program (the “Repurchase Program”), bringing the total amount authorized for repurchases under the Repurchase Program up to $1.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2064953/000206495326000102/0002064953-26-000102-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2064953/000206495326000102/sols-20261203.htm",
+   "filed_at": "2026-12-03T16:33:24-05:00",
+   "filed_kst": "2026-12-04 06:33",
+   "price": 71.64,
+   "change": 3.54,
+   "price_history": [
+    {
+     "date": "2026-12-03",
+     "close": 71.64,
+     "change": 3.54
+    },
+    {
+     "date": "2026-12-02",
+     "close": 69.19,
+     "change": 0.74
+    },
+    {
+     "date": "2026-12-01",
+     "close": 68.68,
+     "change": 4.71
+    }
+   ],
+   "market_cap": 11262598332.0,
+   "shares_outstanding": 157211032.0,
+   "industry": "Chemicals & Allied Products",
+   "state_of_incorporation": "DE",
+   "hq": "MORRIS PLAINS, NJ",
+   "entity_category": [
+    "Non-accelerated filer"
+   ],
+   "detected_at": "2026-12-04T06:34:18+09:00"
+  },
+  {
+   "id": "0000874716-26-000154",
+   "company": "IDEXX LABORATORIES INC /DE",
+   "ticker": "IDXX",
+   "cik": 874716,
+   "form": "8-K",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 67,
+   "summary": "1 IDEXX Laboratories Announces Increase in Share Repurchase Program Authorization WESTBROOK, Maine, December 3, 2026—IDEXX Laboratories, Inc.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/874716/000087471626000154/0000874716-26-000154-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/874716/000087471626000154/ex991-2026idxxsharerepurch.htm",
+   "filed_at": "2026-12-03T16:32:51-05:00",
+   "filed_kst": "2026-12-04 06:32",
+   "price": 712.04,
+   "change": 0.0,
+   "price_history": [
+    {
+     "date": "2026-12-03",
+     "close": 712.04,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-03",
+     "close": 712.04,
+     "change": -1.23
+    },
+    {
+     "date": "2026-12-02",
+     "close": 720.92,
+     "change": 1.56
+    }
+   ],
+   "market_cap": 56098972131.0,
+   "shares_outstanding": 78786265.0,
+   "industry": "In Vitro & In Vivo Diagnostic Substances",
+   "state_of_incorporation": "DE",
+   "hq": "WESTBROOK, ME",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-04T06:33:28+09:00"
+  },
+  {
+   "id": "0001104659-26-134363",
+   "company": "Humacyte, Inc.",
+   "ticker": "HUMA",
+   "cik": 1818382,
+   "form": "8-K",
+   "items": [],
+   "primary": "FDA",
+   "primary_key": "fda",
+   "emoji": "🏛️",
+   "types": [
+    "FDA"
+   ],
+   "confidence": 64,
+   "summary": "Humacyte’s 6mm ATEV for AV access in hemodialysis was the first product candidate to receive the FDA’s Regenerative Medicine Advanced Therapy (RMAT) designation and has also received FDA Fast Track designation.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1818382/000110465926134363/0001104659-26-134363-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1818382/000110465926134363/tm2631171d1_ex99-3.htm",
+   "filed_at": "2026-12-03T16:30:24-05:00",
+   "filed_kst": "2026-12-04 06:30",
+   "price": 0.55,
+   "change": 2.37,
+   "price_history": [
+    {
+     "date": "2026-12-03",
+     "close": 0.55,
+     "change": 2.37
+    },
+    {
+     "date": "2026-12-02",
+     "close": 0.54,
+     "change": 6.35
+    },
+    {
+     "date": "2026-12-01",
+     "close": 0.5,
+     "change": -4.91
+    }
+   ],
+   "market_cap": 152788958.0,
+   "shares_outstanding": 277798105.0,
+   "industry": "Biological Products, (No Diagnostic Substances)",
+   "state_of_incorporation": "DE",
+   "hq": "DURHAM, NC",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Smaller reporting company"
+   ],
+   "detected_at": "2026-12-04T06:32:15+09:00"
+  },
+  {
+   "id": "0001213900-26-126486",
+   "company": "Future FinTech Group Inc.",
+   "ticker": "FTFT",
+   "cik": 1066923,
+   "form": "8-K",
+   "items": [
+    "2.01",
+    "3.02",
+    "9.01"
+   ],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 59,
+   "summary": "false 0001066923 0001066923 2026-11-30 2026-11-30 iso4217:USD xbrli:shares iso4217:USD xbrli:shares UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, DC 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 Date of Report (Date of earliest ev",
+   "deal_role": "acquirer",
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1066923/000121390026126486/0001213900-26-126486-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1066923/000121390026126486/ea0314283-8k_future.htm",
+   "filed_at": "2026-12-03T16:30:14-05:00",
+   "filed_kst": "2026-12-04 06:30",
+   "price": 3.31,
+   "change": -4.61,
+   "price_history": [
+    {
+     "date": "2026-12-03",
+     "close": 3.31,
+     "change": -4.61
+    },
+    {
+     "date": "2026-12-02",
+     "close": 3.47,
+     "change": 2.66
+    },
+    {
+     "date": "2026-12-01",
+     "close": 3.38,
+     "change": 1.2
+    }
+   ],
+   "market_cap": 28713356.0,
+   "shares_outstanding": 8674730.0,
+   "industry": "Services-Business Services, NEC",
+   "state_of_incorporation": "FL",
+   "hq": "NEW YORK, NY",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Smaller reporting company"
+   ],
+   "detected_at": "2026-12-04T06:31:39+09:00"
+  },
+  {
+   "id": "0001213900-26-126487",
+   "company": "Citius Pharmaceuticals, Inc.",
+   "ticker": "CTXR",
+   "cik": 1506251,
+   "form": "8-K",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "primary": "FDA",
+   "primary_key": "fda",
+   "emoji": "🏛️",
+   "types": [
+    "FDA"
+   ],
+   "confidence": 61,
+   "summary": "Robust intellectual property protections that span orphan drug designation, complex technology, trade secrets, and pending patents for immuno-oncology use as a combination therapy with checkpoint inhibitors would further support Citius Oncology’s competitive positioning.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1506251/000121390026126487/0001213900-26-126487-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1506251/000121390026126487/ea031442401ex99-1.htm",
+   "filed_at": "2026-12-03T16:30:14-05:00",
+   "filed_kst": "2026-12-04 06:30",
+   "price": 0.57,
+   "change": 3.82,
+   "price_history": [
+    {
+     "date": "2026-12-03",
+     "close": 0.57,
+     "change": 3.82
+    },
+    {
+     "date": "2026-12-02",
+     "close": 0.55,
+     "change": -1.08
+    },
+    {
+     "date": "2026-12-01",
+     "close": 0.56,
+     "change": -4.14
+    }
+   ],
+   "market_cap": 15647965.0,
+   "shares_outstanding": 27452570.0,
+   "industry": "Pharmaceutical Preparations",
+   "state_of_incorporation": "NV",
+   "hq": "CRANFORD, NJ",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Smaller reporting company"
+   ],
+   "detected_at": "2026-12-04T06:31:37+09:00"
+  },
+  {
+   "id": "0001213900-26-126483",
+   "company": "CITIUS ONCOLOGY, INC.",
+   "ticker": "CTOR",
+   "cik": 1851484,
+   "form": "8-K",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "primary": "FDA",
+   "primary_key": "fda",
+   "emoji": "🏛️",
+   "types": [
+    "FDA"
+   ],
+   "confidence": 61,
+   "summary": "Robust intellectual property protections that span orphan drug designation, complex technology, trade secrets, and pending patents for immuno-oncology use as a combination therapy with checkpoint inhibitors would further support Citius Oncology’s competitive positioning.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1851484/000121390026126483/0001213900-26-126483-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1851484/000121390026126483/ea031442301ex99-1.htm",
+   "filed_at": "2026-12-03T16:30:14-05:00",
+   "filed_kst": "2026-12-04 06:30",
+   "price": 0.59,
+   "change": -2.97,
+   "price_history": [
+    {
+     "date": "2026-12-03",
+     "close": 0.59,
+     "change": -2.97
+    },
+    {
+     "date": "2026-12-02",
+     "close": 0.61,
+     "change": 20.2
+    },
+    {
+     "date": "2026-12-01",
+     "close": 0.5,
+     "change": -5.78
+    }
+   ],
+   "market_cap": 54858910.0,
+   "shares_outstanding": 92981204.0,
+   "industry": "Pharmaceutical Preparations",
+   "state_of_incorporation": "DE",
+   "hq": "CRANFORD, NJ",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-04T06:31:35+09:00"
+  },
   {
    "id": "0001104659-26-134352",
    "company": "KNOT Offshore Partners LP",
@@ -15180,287 +15499,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-11-26T06:32:37+09:00"
-  },
-  {
-   "id": "0001213900-26-124196",
-   "company": "Inflection Point Acquisition Corp. VII",
-   "ticker": "IPXG",
-   "cik": 2088805,
-   "form": "8-K",
-   "items": [
-    "5.07",
-    "7.01",
-    "9.01"
-   ],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A",
-    "대형계약"
-   ],
-   "confidence": 61,
-   "summary": "In June 2026, the company announced that it had entered into a definitive business combination agreement (as amended, the “Business Combination Agreement”) with Inflection Point, under which Elroy Air is expected to become a publicly traded company.",
-   "deal_role": null,
-   "is_followup": true,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2088805/000121390026124196/0001213900-26-124196-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2088805/000121390026124196/ea031360101ex99-1.htm",
-   "filed_at": "2026-11-25T16:30:58-05:00",
-   "filed_kst": "2026-11-26 06:30",
-   "price": 9.87,
-   "change": -5.0,
-   "price_history": [
-    {
-     "date": "2026-11-25",
-     "close": 9.87,
-     "change": -5.0
-    },
-    {
-     "date": "2026-11-24",
-     "close": 10.39,
-     "change": 6.67
-    },
-    {
-     "date": "2026-11-23",
-     "close": 9.74,
-     "change": -4.79
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Services-Computer Integrated Systems Design",
-   "state_of_incorporation": "Cayman Islands",
-   "hq": "NEW YORK, NY",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-11-26T06:32:01+09:00"
-  },
-  {
-   "id": "0001213900-26-124186",
-   "company": "Crown PropTech Acquisitions",
-   "ticker": "CPTKW",
-   "cik": 1827899,
-   "form": "425",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A",
-    "파트너십"
-   ],
-   "confidence": 70,
-   "summary": "Securities and Exchange Commission (the “SEC”) in connection with the proposed business combination (the “Proposed Business Combination”) contemplated by the business combination agreement dated 2 July 2025 (as amended and restated, the “Business Combination Agreement”) among MKAR, certain other who",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1827899/000121390026124186/0001213900-26-124186-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1827899/000121390026124186/ea0313626-425_mkango.htm",
-   "filed_at": "2026-11-25T16:27:21-05:00",
-   "filed_kst": "2026-11-26 06:27",
-   "price": null,
-   "change": null,
-   "price_history": [],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Wholesale-Hardware",
-   "state_of_incorporation": "Cayman Islands",
-   "hq": "NEW YORK, NY",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-11-26T06:27:58+09:00"
-  },
-  {
-   "id": "0001213900-26-124186",
-   "company": "Mkango Rare Earths Ltd",
-   "ticker": "MKAR",
-   "cik": 2052373,
-   "form": "425",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A",
-    "파트너십"
-   ],
-   "confidence": 70,
-   "summary": "Securities and Exchange Commission (the “SEC”) in connection with the proposed business combination (the “Proposed Business Combination”) contemplated by the business combination agreement dated 2 July 2025 (as amended and restated, the “Business Combination Agreement”) among MKAR, certain other who",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2052373/000121390026124186/0001213900-26-124186-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2052373/000121390026124186/ea0313626-425_mkango.htm",
-   "filed_at": "2026-11-25T16:27:21-05:00",
-   "filed_kst": "2026-11-26 06:27",
-   "price": null,
-   "change": null,
-   "price_history": [],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Gold and Silver Ores",
-   "state_of_incorporation": "Virgin Islands, British",
-   "hq": "ROAD TOWN",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-11-26T06:27:57+09:00"
-  },
-  {
-   "id": "0001289419-26-000058",
-   "company": "Morningstar, Inc.",
-   "ticker": "MORN",
-   "cik": 1289419,
-   "form": "8-K",
-   "items": [
-    "7.01",
-    "9.01"
-   ],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입"
-   ],
-   "confidence": 63,
-   "summary": "Morningstar has almost exhausted its current share repurchase authorization.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1289419/000128941926000058/0001289419-26-000058-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1289419/000128941926000058/morn-20261125.htm",
-   "filed_at": "2026-11-25T16:23:42-05:00",
-   "filed_kst": "2026-11-26 06:23",
-   "price": 239.24,
-   "change": -0.0,
-   "price_history": [
-    {
-     "date": "2026-11-25",
-     "close": 239.24,
-     "change": -0.0
-    },
-    {
-     "date": "2026-11-25",
-     "close": 239.24,
-     "change": 1.01
-    },
-    {
-     "date": "2026-11-24",
-     "close": 236.85,
-     "change": 1.2
-    }
-   ],
-   "market_cap": 8876835364.0,
-   "shares_outstanding": 37104311.0,
-   "industry": "Investment Advice",
-   "state_of_incorporation": "IL",
-   "hq": "CHICAGO, IL",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-11-26T06:25:25+09:00"
-  },
-  {
-   "id": "0001376139-26-000049",
-   "company": "CVR ENERGY INC",
-   "ticker": "CVI",
-   "cik": 1376139,
-   "form": "8-K",
-   "items": [],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십",
-    "배당"
-   ],
-   "confidence": 59,
-   "summary": "EX-4.1 2 exhibit41-2032notesindentu.htm EX-4.1 Document Exhibit 4.1 CVR ENERGY, INC. AND EACH OF THE GUARANTORS PARTY HERETO 9.250% SENIOR SECURED NOTES DUE 2032 INDENTURE Dated as of November 25, 2026 U.S. BANK TRUST COMPANY, NATIONAL ASSOCIATION, as Trustee and Notes Collateral Agent BARCLAYS BANK",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1376139/000137613926000049/0001376139-26-000049-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1376139/000137613926000049/exhibit41-2032notesindentu.htm",
-   "filed_at": "2026-11-25T16:20:41-05:00",
-   "filed_kst": "2026-11-26 06:20",
-   "price": 30.43,
-   "change": -3.34,
-   "price_history": [
-    {
-     "date": "2026-11-25",
-     "close": 30.43,
-     "change": -3.34
-    },
-    {
-     "date": "2026-11-24",
-     "close": 31.48,
-     "change": -2.63
-    },
-    {
-     "date": "2026-11-23",
-     "close": 32.33,
-     "change": -1.58
-    }
-   ],
-   "market_cap": 3059146128.0,
-   "shares_outstanding": 100530599.0,
-   "industry": "Petroleum Refining",
-   "state_of_incorporation": "DE",
-   "hq": "SUGAR LAND, TX",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-11-26T06:22:08+09:00"
-  },
-  {
-   "id": "0001193125-26-478520",
-   "company": "Atea Pharmaceuticals, Inc.",
-   "ticker": "AVIR",
-   "cik": 1593899,
-   "form": "8-K",
-   "items": [],
-   "primary": "임상통과",
-   "primary_key": "clinical",
-   "emoji": "🧪",
-   "types": [
-    "파트너십",
-    "임상통과"
-   ],
-   "confidence": 71,
-   "summary": "Tenant further covenants and agrees that no Successor shall have any personal liability for Landlord obligations under the Lease (it being agreed that Tenant shall look solely to the Successor’s equity in Phase 1 to satisfy any such claim) and that no Successor shall be (a) liable for any action or ",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1593899/000119312526478520/0001193125-26-478520-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1593899/000119312526478520/d908486dex101.htm",
-   "filed_at": "2026-11-25T16:15:33-05:00",
-   "filed_kst": "2026-11-26 06:15",
-   "price": 3.88,
-   "change": -5.37,
-   "price_history": [
-    {
-     "date": "2026-11-25",
-     "close": 3.88,
-     "change": -5.37
-    },
-    {
-     "date": "2026-11-24",
-     "close": 4.1,
-     "change": 0.74
-    },
-    {
-     "date": "2026-11-23",
-     "close": 4.07,
-     "change": 2.78
-    }
-   ],
-   "market_cap": 311580083.0,
-   "shares_outstanding": 80304145.0,
-   "industry": "Pharmaceutical Preparations",
-   "state_of_incorporation": "MA",
-   "hq": "BOSTON, MA",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company"
-   ],
-   "detected_at": "2026-11-26T06:17:34+09:00"
   }
  ]
 }
