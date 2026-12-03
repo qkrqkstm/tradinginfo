@@ -1,7 +1,60 @@
 {
- "updated_at": "2026-12-04T05:59:49+09:00",
+ "updated_at": "2026-12-04T06:05:02+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001493152-26-055248",
+   "company": "MIRA PHARMACEUTICALS, INC.",
+   "ticker": "MIRA",
+   "cik": 1904286,
+   "form": "8-K",
+   "items": [
+    "7.01",
+    "9.01"
+   ],
+   "primary": "임상통과",
+   "primary_key": "clinical",
+   "emoji": "🧪",
+   "types": [
+    "임상통과"
+   ],
+   "confidence": 60,
+   "summary": "Ketamir-2 has successfully completed Phase 1 clinical testing and is advancing toward Phase 2a under an active IND.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1904286/000149315226055248/0001493152-26-055248-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1904286/000149315226055248/ex99-1.htm",
+   "filed_at": "2026-12-03T16:01:43-05:00",
+   "filed_kst": "2026-12-04 06:01",
+   "price": 0.15,
+   "change": -18.14,
+   "price_history": [
+    {
+     "date": "2026-12-03",
+     "close": 0.15,
+     "change": -18.14
+    },
+    {
+     "date": "2026-12-02",
+     "close": 0.18,
+     "change": -13.27
+    },
+    {
+     "date": "2026-12-01",
+     "close": 0.21,
+     "change": -3.65
+    }
+   ],
+   "market_cap": 6303313.0,
+   "shares_outstanding": 42022087.0,
+   "industry": "Pharmaceutical Preparations",
+   "state_of_incorporation": "FL",
+   "hq": "MIAMI, FL",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-04T06:02:53+09:00"
+  },
   {
    "id": "0000933267-26-000090",
    "company": "IRSA INVESTMENTS & REPRESENTATIONS INC",
@@ -15394,57 +15447,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-11-25T22:32:57+09:00"
-  },
-  {
-   "id": "0001104659-26-131890",
-   "company": "Swvl Holdings Corp",
-   "ticker": "SWVL",
-   "cik": 1875609,
-   "form": "6-K",
-   "items": [],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 56,
-   "summary": "Previously, he worked with Pepsi as President, North Africa, and Chairman and Chief Executive Officer, with approximately 10,000 employees where he established the joint venture with El Maraay to enter the dairy market.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1875609/000110465926131890/0001104659-26-131890-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1875609/000110465926131890/tm2630532d1_ex99-1.htm",
-   "filed_at": "2026-11-25T08:00:11-05:00",
-   "filed_kst": "2026-11-25 22:00",
-   "price": 4.29,
-   "change": 4.63,
-   "price_history": [
-    {
-     "date": "2026-11-24",
-     "close": 4.29,
-     "change": 4.63
-    },
-    {
-     "date": "2026-11-23",
-     "close": 4.1,
-     "change": 8.75
-    },
-    {
-     "date": "2026-11-20",
-     "close": 3.77,
-     "change": 0.94
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Services-Business Services, NEC",
-   "state_of_incorporation": "Virgin Islands, British",
-   "hq": "DUBAI, C0",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-11-25T22:00:55+09:00"
   }
  ]
 }
