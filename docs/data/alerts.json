@@ -1,7 +1,55 @@
 {
- "updated_at": "2026-12-04T06:44:56+09:00",
+ "updated_at": "2026-12-04T06:49:41+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001554855-26-002462",
+   "company": "Blue Moon Metals Inc.",
+   "ticker": "BMM",
+   "cik": 1732379,
+   "form": "6-K",
+   "items": [],
+   "primary": "임상통과",
+   "primary_key": "clinical",
+   "emoji": "🧪",
+   "types": [
+    "임상통과"
+   ],
+   "confidence": 60,
+   "summary": "Ore Sorting Program Blue Moon is pleased to announce positive results from the first phase of a sensor-based material sorting test program.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1732379/000155485526002462/0001554855-26-002462-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1732379/000155485526002462/ex991_1.htm",
+   "filed_at": "2026-12-03T16:47:18-05:00",
+   "filed_kst": "2026-12-04 06:47",
+   "price": 2.84,
+   "change": -0.18,
+   "price_history": [
+    {
+     "date": "2026-12-03",
+     "close": 2.84,
+     "change": -0.18
+    },
+    {
+     "date": "2026-12-02",
+     "close": 2.85,
+     "change": 1.97
+    },
+    {
+     "date": "2026-12-01",
+     "close": 2.79,
+     "change": 4.49
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Metal Mining",
+   "state_of_incorporation": "British Columbia, Canada",
+   "hq": "TORONTO",
+   "entity_category": null,
+   "detected_at": "2026-12-04T06:48:02+09:00"
+  },
   {
    "id": "0001104659-26-134372",
    "company": "Jefferson Capital, Inc. / DE",
@@ -15439,60 +15487,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-11-26T06:52:59+09:00"
-  },
-  {
-   "id": "0001193125-26-478570",
-   "company": "Tempus AI, Inc.",
-   "ticker": "TEM",
-   "cik": 1717115,
-   "form": "425",
-   "items": [
-    "1.01",
-    "2.03",
-    "8.01"
-   ],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 63,
-   "summary": "(“Personalis”) pursuant to the Agreement and Plan of Merger dated July 20, 2026.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1717115/000119312526478570/0001193125-26-478570-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1717115/000119312526478570/d51820d425.htm",
-   "filed_at": "2026-11-25T16:32:54-05:00",
-   "filed_kst": "2026-11-26 06:32",
-   "price": 54.74,
-   "change": -0.0,
-   "price_history": [
-    {
-     "date": "2026-11-25",
-     "close": 54.74,
-     "change": -0.0
-    },
-    {
-     "date": "2026-11-25",
-     "close": 54.74,
-     "change": -0.16
-    },
-    {
-     "date": "2026-11-24",
-     "close": 54.83,
-     "change": -3.87
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Services-Computer Programming, Data Processing, Etc.",
-   "state_of_incorporation": "NV",
-   "hq": "CHICAGO, IL",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-11-26T06:33:44+09:00"
   }
  ]
 }
