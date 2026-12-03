@@ -1,7 +1,59 @@
 {
- "updated_at": "2026-12-03T22:59:38+09:00",
+ "updated_at": "2026-12-03T23:04:52+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001493152-26-055177",
+   "company": "Pyxis Tankers Inc.",
+   "ticker": "PXS",
+   "cik": 1640043,
+   "form": "6-K",
+   "items": [],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입",
+    "M&A",
+    "파트너십"
+   ],
+   "confidence": 87,
+   "summary": "5 million diluted in the third quarter of 2025, due to the common share buyback program, which commenced in December 2025.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1640043/000149315226055177/0001493152-26-055177-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1640043/000149315226055177/ex99-5.htm",
+   "filed_at": "2026-12-03T09:00:15-05:00",
+   "filed_kst": "2026-12-03 23:00",
+   "price": 5.63,
+   "change": 3.97,
+   "price_history": [
+    {
+     "date": "2026-12-02",
+     "close": 5.63,
+     "change": 3.97
+    },
+    {
+     "date": "2026-12-01",
+     "close": 5.41,
+     "change": 7.65
+    },
+    {
+     "date": "2026-11-30",
+     "close": 5.03,
+     "change": 2.03
+    }
+   ],
+   "market_cap": 58658176.0,
+   "shares_outstanding": 10418859.0,
+   "industry": "Deep Sea Foreign Transportation of  Freight",
+   "state_of_incorporation": "Marshall Islands",
+   "hq": "ATHENS, J3",
+   "entity_category": [
+    "Non-accelerated filer"
+   ],
+   "detected_at": "2026-12-03T23:01:05+09:00"
+  },
   {
    "id": "0001493152-26-055160",
    "company": "Nuran Wireless Inc.",
@@ -15406,60 +15458,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-11-25T06:56:19+09:00"
-  },
-  {
-   "id": "0001140361-26-045518",
-   "company": "Mistras Group, Inc.",
-   "ticker": "MG",
-   "cik": 1436126,
-   "form": "8-K",
-   "items": [
-    "5.07",
-    "7.01",
-    "9.01"
-   ],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 55,
-   "summary": "(NYSE: MG) (“MISTRAS” or the “Company”) announced that, at its special meeting of stockholders held today, the Company’s stockholders voted to adopt the previously announced Agreement and Plan of Merger, dated September 17, 2026 (the “Merger Agreement ”), pursuant to which affiliates of H.",
-   "deal_role": null,
-   "is_followup": true,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1436126/000114036126045518/0001140361-26-045518-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1436126/000114036126045518/ef20086431_ex99-1.htm",
-   "filed_at": "2026-11-24T16:51:11-05:00",
-   "filed_kst": "2026-11-25 06:51",
-   "price": 20.26,
-   "change": 0.1,
-   "price_history": [
-    {
-     "date": "2026-11-24",
-     "close": 20.26,
-     "change": 0.1
-    },
-    {
-     "date": "2026-11-23",
-     "close": 20.24,
-     "change": 0.25
-    },
-    {
-     "date": "2026-11-20",
-     "close": 20.19,
-     "change": 0.0
-    }
-   ],
-   "market_cap": 645626919.0,
-   "shares_outstanding": 31867074.0,
-   "industry": "Services-Engineering Services",
-   "state_of_incorporation": "DE",
-   "hq": "PRINCETON JUNCTION, NJ",
-   "entity_category": [
-    "Accelerated filer"
-   ],
-   "detected_at": "2026-11-25T06:51:57+09:00"
   }
  ]
 }
