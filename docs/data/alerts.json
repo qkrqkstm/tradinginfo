@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-05T03:49:18+09:00",
+ "updated_at": "2026-12-05T03:54:47+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001654954-26-010371",
+   "company": "HSBC HOLDINGS PLC",
+   "ticker": "HSBC",
+   "cik": 1089113,
+   "form": "6-K",
+   "items": [],
+   "primary": "주식소각",
+   "primary_key": "retirement",
+   "emoji": "🔥",
+   "types": [
+    "주식소각"
+   ],
+   "confidence": 59,
+   "summary": "pdf *This represents the Company's issued ordinary share capital and total voting rights following the cancellation of the shares referred to above which have been repurchased today on the UK Venues.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426010371/0001654954-26-010371-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426010371/a0680g.htm",
+   "filed_at": "2026-12-04T13:50:39-05:00",
+   "filed_kst": "2026-12-05 03:50",
+   "price": 82.98,
+   "change": -0.0,
+   "price_history": [
+    {
+     "date": "2026-12-04",
+     "close": 82.98,
+     "change": -0.0
+    },
+    {
+     "date": "2026-12-04",
+     "close": 82.98,
+     "change": -0.93
+    },
+    {
+     "date": "2026-12-03",
+     "close": 83.76,
+     "change": -0.24
+    }
+   ],
+   "market_cap": 1425201403749.0,
+   "shares_outstanding": 17175239862.0,
+   "industry": "Savings Institution, Federally Chartered",
+   "state_of_incorporation": null,
+   "hq": "LONDON, X0",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-05T03:51:21+09:00"
+  },
   {
    "id": "0001279569-26-001121",
    "company": "TORONTO DOMINION BANK",
@@ -15436,62 +15486,6 @@
     "Smaller reporting company"
    ],
    "detected_at": "2026-11-28T03:43:48+09:00"
-  },
-  {
-   "id": "0001193125-26-479975",
-   "company": "Fulcrum Therapeutics, Inc.",
-   "ticker": "FULC",
-   "cik": 1680581,
-   "form": "8-K",
-   "items": [
-    "7.01",
-    "8.01",
-    "9.01"
-   ],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A",
-    "배당"
-   ],
-   "confidence": 71,
-   "summary": "(“Slate”) pursuant to the Agreement and Plan of Merger, dated August 16, 2026 (the “Merger Agreement”).",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1680581/000119312526479975/0001193125-26-479975-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1680581/000119312526479975/d150924dex991.htm",
-   "filed_at": "2026-11-27T13:40:04-05:00",
-   "filed_kst": "2026-11-28 03:40",
-   "price": 3.78,
-   "change": 0.0,
-   "price_history": [
-    {
-     "date": "2026-11-27",
-     "close": 3.78,
-     "change": 0.0
-    },
-    {
-     "date": "2026-11-25",
-     "close": 3.78,
-     "change": 0.53
-    },
-    {
-     "date": "2026-11-24",
-     "close": 3.76,
-     "change": 0.94
-    }
-   ],
-   "market_cap": 288723763.0,
-   "shares_outstanding": 76381948.0,
-   "industry": "Pharmaceutical Preparations",
-   "state_of_incorporation": "DE",
-   "hq": "CAMBRIDGE, MA",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company"
-   ],
-   "detected_at": "2026-11-28T03:41:07+09:00"
   }
  ]
 }
