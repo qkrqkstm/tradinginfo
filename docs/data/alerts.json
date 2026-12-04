@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-04T23:24:38+09:00",
+ "updated_at": "2026-12-04T23:29:08+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001493152-26-055350",
+   "company": "Core AI Holdings, Inc.",
+   "ticker": "CHAI",
+   "cik": 1649009,
+   "form": "6-K",
+   "items": [],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 60,
+   "summary": "Michael Keidar as Chief Scientific Advisor of Sapir Space, the Company’s joint venture with Radiant Space LLC, to lead the scientific direction and technological development of the venture’s next-generation space infrastructure initiatives.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1649009/000149315226055350/0001493152-26-055350-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1649009/000149315226055350/ex99-1.htm",
+   "filed_at": "2026-12-04T09:24:48-05:00",
+   "filed_kst": "2026-12-04 23:24",
+   "price": 1.77,
+   "change": -2.21,
+   "price_history": [
+    {
+     "date": "2026-12-03",
+     "close": 1.77,
+     "change": -2.21
+    },
+    {
+     "date": "2026-12-02",
+     "close": 1.81,
+     "change": 1.12
+    },
+    {
+     "date": "2026-12-01",
+     "close": 1.79,
+     "change": -2.72
+    }
+   ],
+   "market_cap": 35262652.0,
+   "shares_outstanding": 19922402.0,
+   "industry": "Radiotelephone Communications",
+   "state_of_incorporation": "British Columbia, Canada",
+   "hq": "SURREY",
+   "entity_category": [
+    "Non-accelerated filer"
+   ],
+   "detected_at": "2026-12-04T23:25:57+09:00"
+  },
   {
    "id": "0001493152-26-055345",
    "company": "Peace Acquisition Corp.",
@@ -15444,59 +15494,6 @@
     "Non-accelerated filer"
    ],
    "detected_at": "2026-11-28T00:00:52+09:00"
-  },
-  {
-   "id": "0001104659-26-132343",
-   "company": "Navitas Semiconductor Corp",
-   "ticker": "NVTS",
-   "cik": 1821769,
-   "form": "8-K",
-   "items": [
-    "1.01",
-    "9.01"
-   ],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 60,
-   "summary": "EX-10.1 2 tm2630712d1_ex10-1.htm EXHIBIT 10.1 Exhibit 10.1 PATENT ASSIGNMENT AGREEMENT THIS PATENT ASSIGNMENT AGREEMENT (this \"Agreement\"), dated as of the latest execution date below (the \"Effective Date\"), is entered into by Navitas Semiconductor USA, Inc., a Delaware corporation, having a place o",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1821769/000110465926132343/0001104659-26-132343-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1821769/000110465926132343/tm2630712d1_ex10-1.htm",
-   "filed_at": "2026-11-27T09:00:41-05:00",
-   "filed_kst": "2026-11-27 23:00",
-   "price": 6.8,
-   "change": 4.45,
-   "price_history": [
-    {
-     "date": "2026-11-25",
-     "close": 6.8,
-     "change": 4.45
-    },
-    {
-     "date": "2026-11-24",
-     "close": 6.51,
-     "change": -11.19
-    },
-    {
-     "date": "2026-11-23",
-     "close": 7.33,
-     "change": 20.56
-    }
-   ],
-   "market_cap": 1247512265.0,
-   "shares_outstanding": 183457686.0,
-   "industry": "Semiconductors & Related Devices",
-   "state_of_incorporation": "DE",
-   "hq": "TORRANCE, CA",
-   "entity_category": [
-    "Non-accelerated filer"
-   ],
-   "detected_at": "2026-11-27T23:01:24+09:00"
   }
  ]
 }
