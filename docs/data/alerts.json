@@ -1,7 +1,60 @@
 {
- "updated_at": "2026-12-05T02:59:19+09:00",
+ "updated_at": "2026-12-05T03:04:46+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001104659-26-134715",
+   "company": "Cohen & Co Inc.",
+   "ticker": "COHN",
+   "cik": 1270436,
+   "form": "8-K",
+   "items": [
+    "8.01"
+   ],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 59,
+   "summary": "false 0001270436 0001270436 2026-12-02 2026-12-02 iso4217:USD xbrli:shares iso4217:USD xbrli:shares Registrant Name Cohen & Co Inc. UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 OR 15(d) of The Securities Exchange Act of 1934 D",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1270436/000110465926134715/0001104659-26-134715-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1270436/000110465926134715/tm2631309d1_8k.htm",
+   "filed_at": "2026-12-04T12:59:51-05:00",
+   "filed_kst": "2026-12-05 02:59",
+   "price": 8.8,
+   "change": -0.11,
+   "price_history": [
+    {
+     "date": "2026-12-04",
+     "close": 8.8,
+     "change": -0.11
+    },
+    {
+     "date": "2026-12-03",
+     "close": 8.81,
+     "change": -1.01
+    },
+    {
+     "date": "2026-12-02",
+     "close": 8.9,
+     "change": 1.14
+    }
+   ],
+   "market_cap": 29626837.0,
+   "shares_outstanding": 3366686.0,
+   "industry": "Security Brokers, Dealers & Flotation Companies",
+   "state_of_incorporation": "MD",
+   "hq": "PHILADELPHIA, PA",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Smaller reporting company"
+   ],
+   "detected_at": "2026-12-05T03:00:48+09:00"
+  },
   {
    "id": "0001171843-26-007905",
    "company": "Alvotech",
@@ -15441,59 +15494,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-11-28T03:23:53+09:00"
-  },
-  {
-   "id": "0001564708-26-000270",
-   "company": "NEWS CORP",
-   "ticker": "NWS",
-   "cik": 1564708,
-   "form": "8-K",
-   "items": [
-    "8.01",
-    "9.01"
-   ],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입"
-   ],
-   "confidence": 59,
-   "summary": "As previously reported, under News Corporation's (the \"Company's\") stock repurchase program (the \"Repurchase Program\"), the Company is authorized to acquire from time to time up to $1 billion in the aggregate of the Company's outstanding shares of Class A common stock and Class B common stock.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000270/0001564708-26-000270-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000270/appendix3cclassa20261125.htm",
-   "filed_at": "2026-11-27T10:20:40-05:00",
-   "filed_kst": "2026-11-28 00:20",
-   "price": 28.95,
-   "change": 0.05,
-   "price_history": [
-    {
-     "date": "2026-11-27",
-     "close": 28.95,
-     "change": 0.05
-    },
-    {
-     "date": "2026-11-25",
-     "close": 28.94,
-     "change": 0.7
-    },
-    {
-     "date": "2026-11-24",
-     "close": 28.74,
-     "change": 1.59
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Newspapers: Publishing or  Publishing & Printing",
-   "state_of_incorporation": "DE",
-   "hq": "NEW YORK, NY",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-11-28T00:21:49+09:00"
   }
  ]
 }
