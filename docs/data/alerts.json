@@ -1,7 +1,60 @@
 {
- "updated_at": "2026-12-04T23:05:01+09:00",
+ "updated_at": "2026-12-04T23:09:34+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001493152-26-055345",
+   "company": "Peace Acquisition Corp.",
+   "ticker": "PECE",
+   "cik": 2088626,
+   "form": "425",
+   "items": [],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A",
+    "파트너십"
+   ],
+   "confidence": 73,
+   "summary": "1 Peace Acquisition Corp Announces Business Combination Agreement with Lumivance Technologies Inc New York, NY, December 3, 2026 — Peace Acquisition Corp (NASDAQ: PECE) (“Peace”), a special purpose acquisition company, today announced the execution of a Business Combination Agreement (the “",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2088626/000149315226055345/0001493152-26-055345-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2088626/000149315226055345/ex99-1.htm",
+   "filed_at": "2026-12-04T09:05:03-05:00",
+   "filed_kst": "2026-12-04 23:05",
+   "price": 10.09,
+   "change": -0.05,
+   "price_history": [
+    {
+     "date": "2026-12-04",
+     "close": 10.09,
+     "change": -0.05
+    },
+    {
+     "date": "2026-12-03",
+     "close": 10.09,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-02",
+     "close": 10.09,
+     "change": 0.1
+    }
+   ],
+   "market_cap": 85134375.0,
+   "shares_outstanding": 8437500.0,
+   "industry": "Blank Checks",
+   "state_of_incorporation": "Cayman Islands",
+   "hq": "NEW YORK, NY",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Smaller reporting company",
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-04T23:05:57+09:00"
+  },
   {
    "id": "0001178913-26-005512",
    "company": "Chemomab Therapeutics Ltd.",
@@ -15444,61 +15497,6 @@
     "Non-accelerated filer"
    ],
    "detected_at": "2026-11-27T23:01:24+09:00"
-  },
-  {
-   "id": "0001477932-26-007329",
-   "company": "BioNexus Gene Lab Corp",
-   "ticker": "BGLC",
-   "cik": 1737523,
-   "form": "8-K",
-   "items": [
-    "8.01",
-    "9.01"
-   ],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입"
-   ],
-   "confidence": 59,
-   "summary": "| Nasdaq: BGLC BioNexus Authorizes $2 Million Share Repurchase Program Purchases depend on available cash and Nasdaq continued listing requirements KUALA LUMPUR, Malaysia, November 25, 2026 — BioNexus Gene Lab Corp.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1737523/000147793226007329/0001477932-26-007329-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1737523/000147793226007329/bglc_ex991.htm",
-   "filed_at": "2026-11-27T09:00:47-05:00",
-   "filed_kst": "2026-11-27 23:00",
-   "price": 1.26,
-   "change": 113.56,
-   "price_history": [
-    {
-     "date": "2026-11-25",
-     "close": 1.26,
-     "change": 113.56
-    },
-    {
-     "date": "2026-11-24",
-     "close": 0.59,
-     "change": 1.55
-    },
-    {
-     "date": "2026-11-23",
-     "close": 0.58,
-     "change": -14.56
-    }
-   ],
-   "market_cap": 4401737.0,
-   "shares_outstanding": 3493442.0,
-   "industry": "Services-Medical Laboratories",
-   "state_of_incorporation": "WY",
-   "hq": "KUALA LUMPUR",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-11-27T23:01:22+09:00"
   }
  ]
 }
