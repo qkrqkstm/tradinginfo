@@ -1,7 +1,59 @@
 {
- "updated_at": "2026-12-04T20:24:24+09:00",
+ "updated_at": "2026-12-04T20:29:21+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001477932-26-007400",
+   "company": "Euroholdings Ltd.",
+   "ticker": "EHLD",
+   "cik": 2032779,
+   "form": "6-K",
+   "items": [],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A",
+    "배당"
+   ],
+   "confidence": 62,
+   "summary": "As announced in May 2026, the Company agreed to acquire a medium-range (MR) product tanker vessel, M/T “Hellas Fighter”, with capacity of 49,997 dwt, built in 2015 in South Korea, from a related party of Marla Investments Inc.",
+   "deal_role": "acquirer",
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2032779/000147793226007400/0001477932-26-007400-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2032779/000147793226007400/ehld_6k.htm",
+   "filed_at": "2026-12-04T06:26:35-05:00",
+   "filed_kst": "2026-12-04 20:26",
+   "price": 11.6,
+   "change": 5.45,
+   "price_history": [
+    {
+     "date": "2026-12-03",
+     "close": 11.6,
+     "change": 5.45
+    },
+    {
+     "date": "2026-12-02",
+     "close": 11.0,
+     "change": -9.84
+    },
+    {
+     "date": "2026-12-01",
+     "close": 12.2,
+     "change": 9.66
+    }
+   ],
+   "market_cap": 32672734.0,
+   "shares_outstanding": 2816615.0,
+   "industry": "Deep Sea Foreign Transportation of  Freight",
+   "state_of_incorporation": null,
+   "hq": "MAROUSSI, J3",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-04T20:27:49+09:00"
+  },
   {
    "id": "0001213900-26-126630",
    "company": "Hotel101 Global Holdings Corp.",
@@ -15433,56 +15485,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-11-27T20:08:33+09:00"
-  },
-  {
-   "id": "0001213900-26-124284",
-   "company": "RANGE RESOURCES CORP",
-   "ticker": "RRC",
-   "cik": 315852,
-   "form": "425",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 67,
-   "summary": "Rice, President and Chief Executive Officer of EQT Corporation (“EQT”), regarding EQT’s proposed acquisition (the “proposed transaction”) of Range Resources Corporation (“Range”) pursuant to the Agreement and Plan of Merger, dated as of October 25, 2026 (the “Merger Agreement”), by and among EQT, EQ",
-   "deal_role": "acquirer",
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/315852/000121390026124284/0001213900-26-124284-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/315852/000121390026124284/ea0313687-425_eqtcorp.htm",
-   "filed_at": "2026-11-27T06:07:16-05:00",
-   "filed_kst": "2026-11-27 20:07",
-   "price": 50.63,
-   "change": -0.0,
-   "price_history": [
-    {
-     "date": "2026-11-27",
-     "close": 50.63,
-     "change": -0.0
-    },
-    {
-     "date": "2026-11-25",
-     "close": 50.63,
-     "change": 4.33
-    },
-    {
-     "date": "2026-11-24",
-     "close": 48.53,
-     "change": 1.8
-    }
-   ],
-   "market_cap": 11831765660.0,
-   "shares_outstanding": 233690809.0,
-   "industry": "Crude Petroleum & Natural Gas",
-   "state_of_incorporation": "DE",
-   "hq": "FT WORTH, TX",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-11-27T20:08:29+09:00"
   }
  ]
 }
