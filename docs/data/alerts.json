@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-05T06:29:33+09:00",
+ "updated_at": "2026-12-05T06:34:52+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001104659-26-134823",
+   "company": "FG Imperii Acquisition Corp.",
+   "ticker": "FGII",
+   "cik": 2090452,
+   "form": "425",
+   "items": [],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 59,
+   "summary": "(Nasdaq: FGII) announced a definitive business combination agreement valuing tZERO at $350 million on a pre-money equity basis, including up to $25 million contingent on specified milestones.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2090452/000110465926134823/0001104659-26-134823-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2090452/000110465926134823/tm2629956d4_425.htm",
+   "filed_at": "2026-12-04T16:31:00-05:00",
+   "filed_kst": "2026-12-05 06:31",
+   "price": 10.11,
+   "change": -0.1,
+   "price_history": [
+    {
+     "date": "2026-12-04",
+     "close": 10.11,
+     "change": -0.1
+    },
+    {
+     "date": "2026-12-03",
+     "close": 10.12,
+     "change": 0.1
+    },
+    {
+     "date": "2026-12-02",
+     "close": 10.11,
+     "change": -0.1
+    }
+   ],
+   "market_cap": 292583400.0,
+   "shares_outstanding": 28940000.0,
+   "industry": "Security & Commodity Brokers, Dealers, Exchanges & Services",
+   "state_of_incorporation": "Cayman Islands",
+   "hq": "ITASCA, IL",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-05T06:31:41+09:00"
+  },
   {
    "id": "0001213900-26-126879",
    "company": "FG Imperii Acquisition Corp.",
@@ -15459,54 +15509,6 @@
     "Smaller reporting company"
    ],
    "detected_at": "2026-11-28T06:46:27+09:00"
-  },
-  {
-   "id": "0000950103-26-018410",
-   "company": "vVARDIS Holding AG",
-   "ticker": "VVVV",
-   "cik": 1907709,
-   "form": "6-K",
-   "items": [],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 56,
-   "summary": "Henry Schein One, LLC, is a joint venture between Henry Schein, Inc.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1907709/000095010326018410/0000950103-26-018410-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1907709/000095010326018410/dp247738_ex9901.htm",
-   "filed_at": "2026-11-27T16:44:34-05:00",
-   "filed_kst": "2026-11-28 06:44",
-   "price": 15.38,
-   "change": 9.86,
-   "price_history": [
-    {
-     "date": "2026-11-27",
-     "close": 15.38,
-     "change": 9.86
-    },
-    {
-     "date": "2026-11-25",
-     "close": 14.0,
-     "change": 0.57
-    },
-    {
-     "date": "2026-11-24",
-     "close": 13.92,
-     "change": 0.51
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Surgical & Medical Instruments & Apparatus",
-   "state_of_incorporation": "Switzerland",
-   "hq": "ZUG",
-   "entity_category": null,
-   "detected_at": "2026-11-28T06:45:30+09:00"
   }
  ]
 }
