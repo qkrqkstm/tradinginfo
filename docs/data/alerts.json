@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-05T04:04:36+09:00",
+ "updated_at": "2026-12-05T04:09:08+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001104659-26-134744",
+   "company": "BANCO BILBAO VIZCAYA ARGENTARIA, S.A.",
+   "ticker": "BBVA",
+   "cik": 842180,
+   "form": "6-K",
+   "items": [],
+   "primary": "주식소각",
+   "primary_key": "retirement",
+   "emoji": "🔥",
+   "types": [
+    "주식소각"
+   ],
+   "confidence": 59,
+   "summary": "60 euros, by means of the cancellation of 40,204,840 own shares of 0.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/842180/000110465926134744/0001104659-26-134744-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/842180/000110465926134744/tm2630783d2_6k.htm",
+   "filed_at": "2026-12-04T14:06:30-05:00",
+   "filed_kst": "2026-12-05 04:06",
+   "price": 23.5,
+   "change": -1.8,
+   "price_history": [
+    {
+     "date": "2026-12-04",
+     "close": 23.5,
+     "change": -1.8
+    },
+    {
+     "date": "2026-12-03",
+     "close": 23.93,
+     "change": -1.28
+    },
+    {
+     "date": "2026-12-02",
+     "close": 24.24,
+     "change": 0.5
+    }
+   ],
+   "market_cap": 134160764450.0,
+   "shares_outstanding": 5708968700.0,
+   "industry": "Commercial Banks, NEC",
+   "state_of_incorporation": null,
+   "hq": "MADRID, U3",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-05T04:07:36+09:00"
+  },
   {
    "id": "0001654954-26-010371",
    "company": "HSBC HOLDINGS PLC",
@@ -15430,62 +15480,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-11-28T06:17:25+09:00"
-  },
-  {
-   "id": "0001193125-26-479977",
-   "company": "Fulcrum Therapeutics, Inc.",
-   "ticker": "FULC",
-   "cik": 1680581,
-   "form": "425",
-   "items": [
-    "7.01",
-    "8.01",
-    "9.01"
-   ],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A",
-    "배당"
-   ],
-   "confidence": 71,
-   "summary": "On August 16, 2026, Fulcrum entered into an Agreement and Plan of Merger (the “Merger Agreement”) with Fusion Merger Sub I, Inc.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1680581/000119312526479977/0001193125-26-479977-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1680581/000119312526479977/d150924d425.htm",
-   "filed_at": "2026-11-27T13:42:44-05:00",
-   "filed_kst": "2026-11-28 03:42",
-   "price": 3.78,
-   "change": 0.0,
-   "price_history": [
-    {
-     "date": "2026-11-27",
-     "close": 3.78,
-     "change": 0.0
-    },
-    {
-     "date": "2026-11-25",
-     "close": 3.78,
-     "change": 0.53
-    },
-    {
-     "date": "2026-11-24",
-     "close": 3.76,
-     "change": 0.94
-    }
-   ],
-   "market_cap": 288723763.0,
-   "shares_outstanding": 76381948.0,
-   "industry": "Pharmaceutical Preparations",
-   "state_of_incorporation": "DE",
-   "hq": "CAMBRIDGE, MA",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company"
-   ],
-   "detected_at": "2026-11-28T03:43:48+09:00"
   }
  ]
 }
