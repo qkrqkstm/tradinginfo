@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-05T06:04:49+09:00",
+ "updated_at": "2026-12-05T06:09:22+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001178913-26-005519",
+   "company": "BioLineRx Ltd.",
+   "ticker": "BLRX",
+   "cik": 1498403,
+   "form": "6-K",
+   "items": [],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 56,
+   "summary": "(the “Purchaser”), pursuant to which the Company agreed to sell to the Purchaser a portion of its right to receive future royalty payments on net sales of APHEXDA® (motixafortide) under the Company’s License Agreement with Ayrmid Pharma Ltd.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1498403/000117891326005519/0001178913-26-005519-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1498403/000117891326005519/zk2636532.htm",
+   "filed_at": "2026-12-04T16:05:06-05:00",
+   "filed_kst": "2026-12-05 06:05",
+   "price": 0.94,
+   "change": -9.13,
+   "price_history": [
+    {
+     "date": "2026-12-04",
+     "close": 0.94,
+     "change": -9.13
+    },
+    {
+     "date": "2026-12-03",
+     "close": 1.04,
+     "change": 7.22
+    },
+    {
+     "date": "2026-12-02",
+     "close": 0.97,
+     "change": 3.19
+    }
+   ],
+   "market_cap": 2454165527.0,
+   "shares_outstanding": 2610814390.0,
+   "industry": "Pharmaceutical Preparations",
+   "state_of_incorporation": "Israel",
+   "hq": "MODI-IN",
+   "entity_category": [
+    "Non-accelerated filer"
+   ],
+   "detected_at": "2026-12-05T06:06:01+09:00"
+  },
   {
    "id": "0001171843-26-007910",
    "company": "Alvotech",
@@ -15459,57 +15509,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-11-28T06:21:12+09:00"
-  },
-  {
-   "id": "0001376474-26-000740",
-   "company": "ZenaTech, Inc.",
-   "ticker": "ZENA",
-   "cik": 1997403,
-   "form": "6-K",
-   "items": [],
-   "primary": "대형계약",
-   "primary_key": "contract",
-   "emoji": "📝",
-   "types": [
-    "대형계약"
-   ],
-   "confidence": 55,
-   "summary": "3 ZenaTech Highlights Commercial Momentum Across Its Drone as a Service Business with US$1.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1997403/000137647426000740/0001376474-26-000740-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1997403/000137647426000740/zt_ex99z3.htm",
-   "filed_at": "2026-11-27T16:18:25-05:00",
-   "filed_kst": "2026-11-28 06:18",
-   "price": 0.5,
-   "change": 5.57,
-   "price_history": [
-    {
-     "date": "2026-11-27",
-     "close": 0.5,
-     "change": 5.57
-    },
-    {
-     "date": "2026-11-25",
-     "close": 0.47,
-     "change": -0.85
-    },
-    {
-     "date": "2026-11-24",
-     "close": 0.47,
-     "change": -1.05
-    }
-   ],
-   "market_cap": 24010442.0,
-   "shares_outstanding": 48020885.0,
-   "industry": "Services-Prepackaged Software",
-   "state_of_incorporation": "Canada (Federal Level)",
-   "hq": "VANCOUVER, A1",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-11-28T06:19:16+09:00"
   }
  ]
 }
