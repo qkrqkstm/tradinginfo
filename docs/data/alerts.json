@@ -1,7 +1,161 @@
 {
- "updated_at": "2026-12-05T07:19:43+09:00",
+ "updated_at": "2026-12-05T07:24:26+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0000950103-26-018875",
+   "company": "CHARLES RIVER LABORATORIES INTERNATIONAL, INC.",
+   "ticker": "CRL",
+   "cik": 1100682,
+   "form": "8-K",
+   "items": [],
+   "primary": "주식소각",
+   "primary_key": "retirement",
+   "emoji": "🔥",
+   "types": [
+    "주식소각"
+   ],
+   "confidence": 59,
+   "summary": "(New York City time) on the date on which the Target becomes a direct or indirect wholly-owned Subsidiary of Bidco and Bidco has paid all sums due pursuant to or in connection with the Target Acquisition and any surrender or cancellation of options or awards over the shares of the Target; (b) 11:59 ",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1100682/000095010326018875/0000950103-26-018875-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1100682/000095010326018875/dp258188_ex1001.htm",
+   "filed_at": "2026-12-04T17:23:20-05:00",
+   "filed_kst": "2026-12-05 07:23",
+   "price": 363.49,
+   "change": 0.0,
+   "price_history": [
+    {
+     "date": "2026-12-04",
+     "close": 363.49,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-04",
+     "close": 363.49,
+     "change": 1.1
+    },
+    {
+     "date": "2026-12-03",
+     "close": 359.54,
+     "change": -0.83
+    }
+   ],
+   "market_cap": 17417520080.0,
+   "shares_outstanding": 47917467.0,
+   "industry": "Services-Commercial Physical & Biological Research",
+   "state_of_incorporation": null,
+   "hq": "WILMINGTON, MA",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-05T07:24:25+09:00"
+  },
+  {
+   "id": "0001140361-26-047063",
+   "company": "Cherry Hill Mortgage Investment Corp",
+   "ticker": "CHMI",
+   "cik": 1571776,
+   "form": "425",
+   "items": [],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 63,
+   "summary": "The amount of the dividend is subject to proration in accordance with the terms of the merger agreement with MITT if the proposed merger closes during the fourth quarter of 2026.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1571776/000114036126047063/0001140361-26-047063-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1571776/000114036126047063/ef20087168_425.htm",
+   "filed_at": "2026-12-04T17:22:39-05:00",
+   "filed_kst": "2026-12-05 07:22",
+   "price": 2.03,
+   "change": -0.49,
+   "price_history": [
+    {
+     "date": "2026-12-04",
+     "close": 2.03,
+     "change": -0.49
+    },
+    {
+     "date": "2026-12-03",
+     "close": 2.04,
+     "change": -3.32
+    },
+    {
+     "date": "2026-12-02",
+     "close": 2.11,
+     "change": -3.65
+    }
+   ],
+   "market_cap": 75003210.0,
+   "shares_outstanding": 36947394.0,
+   "industry": "Real Estate Investment Trusts",
+   "state_of_incorporation": "MD",
+   "hq": "TINTON FALLS, NJ",
+   "entity_category": [
+    "Accelerated filer",
+    "Smaller reporting company"
+   ],
+   "detected_at": "2026-12-05T07:23:22+09:00"
+  },
+  {
+   "id": "0001581760-26-000200",
+   "company": "Life360, Inc.",
+   "ticker": "LIF",
+   "cik": 1581760,
+   "form": "8-K",
+   "items": [
+    "1.01",
+    "1.02"
+   ],
+   "primary": "대형계약",
+   "primary_key": "contract",
+   "emoji": "📝",
+   "types": [
+    "대형계약"
+   ],
+   "confidence": 55,
+   "summary": "The Company is required to make a $23.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1581760/000158176026000200/0001581760-26-000200-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1581760/000158176026000200/lifx-20261130.htm",
+   "filed_at": "2026-12-04T17:22:01-05:00",
+   "filed_kst": "2026-12-05 07:22",
+   "price": 39.91,
+   "change": -4.13,
+   "price_history": [
+    {
+     "date": "2026-12-04",
+     "close": 39.91,
+     "change": -4.13
+    },
+    {
+     "date": "2026-12-03",
+     "close": 41.63,
+     "change": -0.72
+    },
+    {
+     "date": "2026-12-02",
+     "close": 41.93,
+     "change": 2.06
+    }
+   ],
+   "market_cap": 3262854821.0,
+   "shares_outstanding": 81755320.0,
+   "industry": "Services-Computer Processing & Data Preparation",
+   "state_of_incorporation": "DE",
+   "hq": "SAN MATEO, CA",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-05T07:22:36+09:00"
+  },
   {
    "id": "0001628280-26-077505",
    "company": "ADT Inc.",
@@ -15373,164 +15527,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-11-30T20:53:11+09:00"
-  },
-  {
-   "id": "0001193125-26-480825",
-   "company": "SPIRE INC",
-   "ticker": "SR",
-   "cik": 1126956,
-   "form": "8-K",
-   "items": [
-    "8.01",
-    "9.01"
-   ],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A",
-    "대형계약"
-   ],
-   "confidence": 64,
-   "summary": "(“Piedmont”), a North Carolina corporation and wholly owned subsidiary of Duke Energy Corporation, pursuant to which Spire agreed to acquire 100% of Piedmont’s Tennessee natural gas local distribution company business (the “Acquired Business”) for cash consideration of $2.",
-   "deal_role": "acquirer",
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1126956/000119312526480825/0001193125-26-480825-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1126956/000119312526480825/sr-ex99_1.htm",
-   "filed_at": "2026-11-30T06:52:34-05:00",
-   "filed_kst": "2026-11-30 20:52",
-   "price": 87.59,
-   "change": 0.0,
-   "price_history": [
-    {
-     "date": "2026-11-30",
-     "close": 87.59,
-     "change": 0.0
-    },
-    {
-     "date": "2026-11-27",
-     "close": 87.59,
-     "change": -0.25
-    },
-    {
-     "date": "2026-11-25",
-     "close": 87.81,
-     "change": 1.12
-    }
-   ],
-   "market_cap": 5178039811.0,
-   "shares_outstanding": 59116792.0,
-   "industry": "Natural Gas Distribution",
-   "state_of_incorporation": "MO",
-   "hq": "ST LOUIS, MO",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-11-30T20:53:09+09:00"
-  },
-  {
-   "id": "0001816590-26-000085",
-   "company": "COMPASS Pathways plc",
-   "ticker": "CMPS",
-   "cik": 1816590,
-   "form": "8-K",
-   "items": [],
-   "primary": "FDA",
-   "primary_key": "fda",
-   "emoji": "🏛️",
-   "types": [
-    "FDA"
-   ],
-   "confidence": 65,
-   "summary": "commercial launch of COMP360 psilocybin for treatment-resistant depression (TRD) in the first half of 2027, subject to FDA approval.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1816590/000181659026000085/0001816590-26-000085-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1816590/000181659026000085/exhibit101employmentagreem.htm",
-   "filed_at": "2026-11-30T06:42:49-05:00",
-   "filed_kst": "2026-11-30 20:42",
-   "price": 9.57,
-   "change": 7.29,
-   "price_history": [
-    {
-     "date": "2026-11-27",
-     "close": 9.57,
-     "change": 7.29
-    },
-    {
-     "date": "2026-11-25",
-     "close": 8.92,
-     "change": -0.56
-    },
-    {
-     "date": "2026-11-24",
-     "close": 8.97,
-     "change": 5.04
-    }
-   ],
-   "market_cap": 1356168078.0,
-   "shares_outstanding": 141710353.0,
-   "industry": "Pharmaceutical Preparations",
-   "state_of_incorporation": "United Kingdom",
-   "hq": "CHESIRE, X0",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company"
-   ],
-   "detected_at": "2026-11-30T20:43:18+09:00"
-  },
-  {
-   "id": "0001564708-26-000271",
-   "company": "NEWS CORP",
-   "ticker": "NWS",
-   "cik": 1564708,
-   "form": "8-K",
-   "items": [
-    "8.01",
-    "9.01"
-   ],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입"
-   ],
-   "confidence": 59,
-   "summary": "As previously reported, under News Corporation's (the \"Company's\") stock repurchase program (the \"Repurchase Program\"), the Company is authorized to acquire from time to time up to $1 billion in the aggregate of the Company's outstanding shares of Class A common stock and Class B common stock.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000271/0001564708-26-000271-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000271/appendix3cclassa20261127.htm",
-   "filed_at": "2026-11-30T06:34:29-05:00",
-   "filed_kst": "2026-11-30 20:34",
-   "price": 29.25,
-   "change": 1.07,
-   "price_history": [
-    {
-     "date": "2026-11-27",
-     "close": 29.25,
-     "change": 1.07
-    },
-    {
-     "date": "2026-11-25",
-     "close": 28.94,
-     "change": 0.7
-    },
-    {
-     "date": "2026-11-24",
-     "close": 28.74,
-     "change": 1.59
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Newspapers: Publishing or  Publishing & Printing",
-   "state_of_incorporation": "DE",
-   "hq": "NEW YORK, NY",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-11-30T20:35:27+09:00"
   }
  ]
 }
