@@ -1,7 +1,60 @@
 {
- "updated_at": "2026-12-04T20:44:31+09:00",
+ "updated_at": "2026-12-04T20:49:34+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001104659-26-134564",
+   "company": "BrightView Holdings, Inc.",
+   "ticker": "BV",
+   "cik": 1734713,
+   "form": "8-K",
+   "items": [
+    "7.01",
+    "8.01"
+   ],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 71,
+   "summary": "The free writing prospectus disclosed that on December 3, 2026, the Company’s Board of Directors approved an increase to its existing stock repurchase program (the “Stock Repurchase Program”), which authorizes the repurchase of the Company’s common stock, par value $0.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1734713/000110465926134564/0001104659-26-134564-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1734713/000110465926134564/tm2631229d2_8k.htm",
+   "filed_at": "2026-12-04T06:45:52-05:00",
+   "filed_kst": "2026-12-04 20:45",
+   "price": 9.37,
+   "change": -0.32,
+   "price_history": [
+    {
+     "date": "2026-12-03",
+     "close": 9.37,
+     "change": -0.32
+    },
+    {
+     "date": "2026-12-02",
+     "close": 9.4,
+     "change": 4.79
+    },
+    {
+     "date": "2026-12-01",
+     "close": 8.97,
+     "change": 0.67
+    }
+   ],
+   "market_cap": 854544000.0,
+   "shares_outstanding": 91200000.0,
+   "industry": "Agricultural Services",
+   "state_of_incorporation": "DE",
+   "hq": "BLUE BELL, PA",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-04T20:46:44+09:00"
+  },
   {
    "id": "0001477932-26-007400",
    "company": "Euroholdings Ltd.",
@@ -15435,56 +15488,6 @@
     "Smaller reporting company"
    ],
    "detected_at": "2026-11-27T20:11:22+09:00"
-  },
-  {
-   "id": "0001213900-26-124284",
-   "company": "EQT Corp",
-   "ticker": "EQT",
-   "cik": 33213,
-   "form": "425",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 67,
-   "summary": "Rice, President and Chief Executive Officer of EQT Corporation (“EQT”), regarding EQT’s proposed acquisition (the “proposed transaction”) of Range Resources Corporation (“Range”) pursuant to the Agreement and Plan of Merger, dated as of October 25, 2026 (the “Merger Agreement”), by and among EQT, EQ",
-   "deal_role": "acquirer",
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/33213/000121390026124284/0001213900-26-124284-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/33213/000121390026124284/ea0313687-425_eqtcorp.htm",
-   "filed_at": "2026-11-27T06:07:16-05:00",
-   "filed_kst": "2026-11-27 20:07",
-   "price": 51.53,
-   "change": 0.0,
-   "price_history": [
-    {
-     "date": "2026-11-27",
-     "close": 51.53,
-     "change": 0.0
-    },
-    {
-     "date": "2026-11-25",
-     "close": 51.53,
-     "change": 4.38
-    },
-    {
-     "date": "2026-11-24",
-     "close": 49.37,
-     "change": 1.96
-    }
-   ],
-   "market_cap": 32234539970.0,
-   "shares_outstanding": 625549000.0,
-   "industry": "Crude Petroleum & Natural Gas",
-   "state_of_incorporation": "PA",
-   "hq": "CANONSBURG, PA",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-11-27T20:08:33+09:00"
   }
  ]
 }
