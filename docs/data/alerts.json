@@ -1,7 +1,325 @@
 {
- "updated_at": "2026-12-05T06:34:52+09:00",
+ "updated_at": "2026-12-05T06:39:11+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001289419-26-000060",
+   "company": "Morningstar, Inc.",
+   "ticker": "MORN",
+   "cik": 1289419,
+   "form": "8-K",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입",
+    "배당"
+   ],
+   "confidence": 71,
+   "summary": "Additionally, the Company's Board of Directors has also approved a new three-year share repurchase program that authorizes the Company to repurchase up to $1 billion in shares of the Company's outstanding common stock, effective December 7, 2026.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1289419/000128941926000060/0001289419-26-000060-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1289419/000128941926000060/morn-20261204.htm",
+   "filed_at": "2026-12-04T16:38:13-05:00",
+   "filed_kst": "2026-12-05 06:38",
+   "price": 236.11,
+   "change": 1.15,
+   "price_history": [
+    {
+     "date": "2026-12-04",
+     "close": 236.11,
+     "change": 1.15
+    },
+    {
+     "date": "2026-12-03",
+     "close": 233.42,
+     "change": -2.8
+    },
+    {
+     "date": "2026-12-02",
+     "close": 240.14,
+     "change": 3.4
+    }
+   ],
+   "market_cap": 8760698870.0,
+   "shares_outstanding": 37104311.0,
+   "industry": "Investment Advice",
+   "state_of_incorporation": "IL",
+   "hq": "CHICAGO, IL",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-05T06:39:11+09:00"
+  },
+  {
+   "id": "0001062993-26-006399",
+   "company": "Starfighters Space, Inc.",
+   "ticker": "FJET",
+   "cik": 1947016,
+   "form": "8-K",
+   "items": [],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 56,
+   "summary": "EX-10.1 2 exhibit10-1.htm EXHIBIT 10.1 Starfighters Space, Inc.: Exhibit 10.1 - Filed by newsfilecorp.com CERTAIN INDENTIFIED INFORMATION HAS BEEN EXCLUDED FROM THIS EXHIBIT BECAUSE IT IS BOTH NOT MATERIAL AND IS THE TYPE THAT THE REGISTRANT TREATS AS PRIVATE OR CONFIDENTIAL EXECUTIVE EMPLOYMENT SER",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1947016/000106299326006399/0001062993-26-006399-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1947016/000106299326006399/exhibit10-1.htm",
+   "filed_at": "2026-12-04T16:37:36-05:00",
+   "filed_kst": "2026-12-05 06:37",
+   "price": 0.76,
+   "change": -0.04,
+   "price_history": [
+    {
+     "date": "2026-12-04",
+     "close": 0.76,
+     "change": -0.04
+    },
+    {
+     "date": "2026-12-04",
+     "close": 0.76,
+     "change": -4.85
+    },
+    {
+     "date": "2026-12-03",
+     "close": 0.8,
+     "change": -3.86
+    }
+   ],
+   "market_cap": 41796974.0,
+   "shares_outstanding": 54996019.0,
+   "industry": "Air Transportation, Scheduled",
+   "state_of_incorporation": "DE",
+   "hq": "KENNEDY SPACE CENTER, FL",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Smaller reporting company",
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-05T06:38:39+09:00"
+  },
+  {
+   "id": "0001628280-26-077482",
+   "company": "TPG Mortgage Investment Trust, Inc.",
+   "ticker": "MITT",
+   "cik": 1514281,
+   "form": "425",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 59,
+   "summary": "The amount of the dividend is subject to proration in accordance with the terms of the previously announced merger agreement with Cherry Hill Mortgage Investment Corporation (“CHMI”) if the proposed merger closes during the fourth quarter of 2026.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1514281/000162828026077482/0001628280-26-077482-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1514281/000162828026077482/a8k-12426pr.htm",
+   "filed_at": "2026-12-04T16:37:38-05:00",
+   "filed_kst": "2026-12-05 06:37",
+   "price": 3.76,
+   "change": -0.79,
+   "price_history": [
+    {
+     "date": "2026-12-04",
+     "close": 3.76,
+     "change": -0.79
+    },
+    {
+     "date": "2026-12-03",
+     "close": 3.79,
+     "change": -4.29
+    },
+    {
+     "date": "2026-12-02",
+     "close": 3.96,
+     "change": -7.48
+    }
+   ],
+   "market_cap": 119581066.0,
+   "shares_outstanding": 31803475.0,
+   "industry": "Real Estate Investment Trusts",
+   "state_of_incorporation": null,
+   "hq": "NEW YORK, NY",
+   "entity_category": [
+    "Accelerated filer",
+    "Smaller reporting company"
+   ],
+   "detected_at": "2026-12-05T06:38:07+09:00"
+  },
+  {
+   "id": "0001628280-26-077482",
+   "company": "Cherry Hill Mortgage Investment Corp",
+   "ticker": "CHMI",
+   "cik": 1571776,
+   "form": "425",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 59,
+   "summary": "The amount of the dividend is subject to proration in accordance with the terms of the previously announced merger agreement with Cherry Hill Mortgage Investment Corporation (“CHMI”) if the proposed merger closes during the fourth quarter of 2026.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1571776/000162828026077482/0001628280-26-077482-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1571776/000162828026077482/a8k-12426pr.htm",
+   "filed_at": "2026-12-04T16:37:38-05:00",
+   "filed_kst": "2026-12-05 06:37",
+   "price": 2.03,
+   "change": -0.49,
+   "price_history": [
+    {
+     "date": "2026-12-04",
+     "close": 2.03,
+     "change": -0.49
+    },
+    {
+     "date": "2026-12-03",
+     "close": 2.04,
+     "change": -3.32
+    },
+    {
+     "date": "2026-12-02",
+     "close": 2.11,
+     "change": -3.65
+    }
+   ],
+   "market_cap": 75003210.0,
+   "shares_outstanding": 36947394.0,
+   "industry": "Real Estate Investment Trusts",
+   "state_of_incorporation": "MD",
+   "hq": "TINTON FALLS, NJ",
+   "entity_category": [
+    "Accelerated filer",
+    "Smaller reporting company"
+   ],
+   "detected_at": "2026-12-05T06:38:06+09:00"
+  },
+  {
+   "id": "0001193125-26-488431",
+   "company": "Endava plc",
+   "ticker": "DAVA",
+   "cik": 1656081,
+   "form": "6-K",
+   "items": [],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 56,
+   "summary": "Prior to that, from April 2014 until September 2017, she served as the Senior Vice President of Strategic Partnerships at Orange.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1656081/000119312526488431/0001193125-26-488431-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1656081/000119312526488431/d179658dex991.htm",
+   "filed_at": "2026-12-04T16:36:29-05:00",
+   "filed_kst": "2026-12-05 06:36",
+   "price": 1.43,
+   "change": 1.42,
+   "price_history": [
+    {
+     "date": "2026-12-04",
+     "close": 1.43,
+     "change": 1.42
+    },
+    {
+     "date": "2026-12-03",
+     "close": 1.41,
+     "change": -7.84
+    },
+    {
+     "date": "2026-12-02",
+     "close": 1.53,
+     "change": -4.38
+    }
+   ],
+   "market_cap": 79677392.0,
+   "shares_outstanding": 55718456.0,
+   "industry": "Services-Computer Programming Services",
+   "state_of_incorporation": "United Kingdom",
+   "hq": "LONDON, X0",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-05T06:37:32+09:00"
+  },
+  {
+   "id": "0001628280-26-077480",
+   "company": "TPG Mortgage Investment Trust, Inc.",
+   "ticker": "MITT",
+   "cik": 1514281,
+   "form": "8-K",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 59,
+   "summary": "The amount of the dividend is subject to proration in accordance with the terms of the previously announced merger agreement with Cherry Hill Mortgage Investment Corporation (“CHMI”) if the proposed merger closes during the fourth quarter of 2026.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1514281/000162828026077480/0001628280-26-077480-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1514281/000162828026077480/mitt-20261204.htm",
+   "filed_at": "2026-12-04T16:36:27-05:00",
+   "filed_kst": "2026-12-05 06:36",
+   "price": 3.76,
+   "change": -0.79,
+   "price_history": [
+    {
+     "date": "2026-12-04",
+     "close": 3.76,
+     "change": -0.79
+    },
+    {
+     "date": "2026-12-03",
+     "close": 3.79,
+     "change": -4.29
+    },
+    {
+     "date": "2026-12-02",
+     "close": 3.96,
+     "change": -7.48
+    }
+   ],
+   "market_cap": 119581066.0,
+   "shares_outstanding": 31803475.0,
+   "industry": "Real Estate Investment Trusts",
+   "state_of_incorporation": null,
+   "hq": "NEW YORK, NY",
+   "entity_category": [
+    "Accelerated filer",
+    "Smaller reporting company"
+   ],
+   "detected_at": "2026-12-05T06:37:30+09:00"
+  },
   {
    "id": "0001104659-26-134823",
    "company": "FG Imperii Acquisition Corp.",
@@ -15194,321 +15512,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-11-30T20:06:27+09:00"
-  },
-  {
-   "id": "0001104659-26-132563",
-   "company": "Chagee Holdings Ltd.",
-   "ticker": "CHA",
-   "cik": 2013649,
-   "form": "6-K",
-   "items": [],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입",
-    "배당"
-   ],
-   "confidence": 62,
-   "summary": "4 Share Repurchase Program On May 28, 2026, the Board authorized a share repurchase program (the “Share Repurchase Program”) under which the Company may repurchase up to US$150 million of its Class A ordinary shares in the form of ADSs during a twelve-month pe",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2013649/000110465926132563/0001104659-26-132563-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2013649/000110465926132563/tm2630722d1_ex99-1.htm",
-   "filed_at": "2026-11-30T06:01:14-05:00",
-   "filed_kst": "2026-11-30 20:01",
-   "price": 10.72,
-   "change": -0.46,
-   "price_history": [
-    {
-     "date": "2026-11-27",
-     "close": 10.72,
-     "change": -0.46
-    },
-    {
-     "date": "2026-11-25",
-     "close": 10.77,
-     "change": -1.37
-    },
-    {
-     "date": "2026-11-24",
-     "close": 10.92,
-     "change": -1.27
-    }
-   ],
-   "market_cap": 2044982855.0,
-   "shares_outstanding": 190763326.0,
-   "industry": "Retail-Eating & Drinking Places",
-   "state_of_incorporation": null,
-   "hq": "SICHUAN, F4",
-   "entity_category": [
-    "Non-accelerated filer"
-   ],
-   "detected_at": "2026-11-30T20:04:29+09:00"
-  },
-  {
-   "id": "0001193125-26-480735",
-   "company": "WOODSIDE ENERGY GROUP LTD",
-   "ticker": "WDS",
-   "cik": 844551,
-   "form": "6-K",
-   "items": [],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 56,
-   "summary": "We thank Chevron and our joint venture partners for their collaboration in achieving completion of this transaction.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/844551/000119312526480735/0001193125-26-480735-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/844551/000119312526480735/d152926dex991.htm",
-   "filed_at": "2026-11-30T06:02:03-05:00",
-   "filed_kst": "2026-11-30 20:02",
-   "price": 20.68,
-   "change": 2.33,
-   "price_history": [
-    {
-     "date": "2026-11-27",
-     "close": 20.68,
-     "change": 2.33
-    },
-    {
-     "date": "2026-11-25",
-     "close": 20.21,
-     "change": 2.33
-    },
-    {
-     "date": "2026-11-24",
-     "close": 19.75,
-     "change": 1.44
-    }
-   ],
-   "market_cap": 39314750957.0,
-   "shares_outstanding": 1901100143.0,
-   "industry": "Crude Petroleum & Natural Gas",
-   "state_of_incorporation": null,
-   "hq": "WESTERN AUSTRALIA",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-11-30T20:04:27+09:00"
-  },
-  {
-   "id": "0001193125-26-480744",
-   "company": "DBV Technologies S.A.",
-   "ticker": "DBVT",
-   "cik": 1613780,
-   "form": "8-K",
-   "items": [
-    "8.01",
-    "9.01"
-   ],
-   "primary": "FDA",
-   "primary_key": "fda",
-   "emoji": "🏛️",
-   "types": [
-    "FDA"
-   ],
-   "confidence": 61,
-   "summary": "“ FDA’s acceptance of our BLA for review is another milestone that brings DBV one step closer to delivering a new treatment option to children living with peanut allergy ,” said Daniel Tass é , Chief Executive Officer of DBV Technologies .",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1613780/000119312526480744/0001193125-26-480744-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1613780/000119312526480744/d149498dex991.htm",
-   "filed_at": "2026-11-30T06:03:33-05:00",
-   "filed_kst": "2026-11-30 20:03",
-   "price": 10.42,
-   "change": 3.27,
-   "price_history": [
-    {
-     "date": "2026-11-27",
-     "close": 10.42,
-     "change": 3.27
-    },
-    {
-     "date": "2026-11-25",
-     "close": 10.09,
-     "change": 0.6
-    },
-    {
-     "date": "2026-11-24",
-     "close": 10.03,
-     "change": 9.74
-    }
-   ],
-   "market_cap": 3275931369.0,
-   "shares_outstanding": 314388807.0,
-   "industry": "Biological Products, (No Diagnostic Substances)",
-   "state_of_incorporation": "France",
-   "hq": "CHATILLON",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company"
-   ],
-   "detected_at": "2026-11-30T20:04:22+09:00"
-  },
-  {
-   "id": "0001096906-26-001913",
-   "company": "Sentinel Holdings Ltd.",
-   "ticker": "SNTL",
-   "cik": 889353,
-   "form": "8-K",
-   "items": [
-    "1.02",
-    "9.01"
-   ],
-   "primary": "주식소각",
-   "primary_key": "retirement",
-   "emoji": "🔥",
-   "types": [
-    "주식소각"
-   ],
-   "confidence": 59,
-   "summary": "A related agreement was reached between the Company and Fabianna Carballido de Reitz (“FCR”) resulting in the cancellation of 6,667 Common shares issued to FCR in connection with the Stock Exchange Agreement.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/889353/000109690626001913/0001096906-26-001913-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/889353/000109690626001913/sntl-20261123_8k.htm",
-   "filed_at": "2026-11-27T17:10:27-05:00",
-   "filed_kst": "2026-11-28 07:10",
-   "price": 1.45,
-   "change": -9.37,
-   "price_history": [
-    {
-     "date": "2026-11-27",
-     "close": 1.45,
-     "change": -9.37
-    },
-    {
-     "date": "2026-11-25",
-     "close": 1.6,
-     "change": 1.91
-    },
-    {
-     "date": "2026-11-24",
-     "close": 1.57,
-     "change": -0.63
-    }
-   ],
-   "market_cap": 14631122.0,
-   "shares_outstanding": 10090429.0,
-   "industry": "Services-Personal Services",
-   "state_of_incorporation": "NV",
-   "hq": "LANCASTER, CA",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company"
-   ],
-   "detected_at": "2026-11-28T07:11:25+09:00"
-  },
-  {
-   "id": "0001317861-26-000060",
-   "company": "Dynagas LNG Partners LP",
-   "ticker": "DLNG",
-   "cik": 1578453,
-   "form": "6-K",
-   "items": [],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 56,
-   "summary": "(NYSE: DLNG) is a master limited partnership which owns liquefied natural gas (LNG) carriers employed on multi-year charters.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1578453/000131786126000060/0001317861-26-000060-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1578453/000131786126000060/f112726dlng6k.htm",
-   "filed_at": "2026-11-27T17:02:57-05:00",
-   "filed_kst": "2026-11-28 07:02",
-   "price": 3.08,
-   "change": 0.65,
-   "price_history": [
-    {
-     "date": "2026-11-27",
-     "close": 3.08,
-     "change": 0.65
-    },
-    {
-     "date": "2026-11-25",
-     "close": 3.06,
-     "change": -1.92
-    },
-    {
-     "date": "2026-11-24",
-     "close": 3.12,
-     "change": 0.65
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Water Transportation",
-   "state_of_incorporation": "Marshall Islands",
-   "hq": "ATHENS",
-   "entity_category": [
-    "Accelerated filer"
-   ],
-   "detected_at": "2026-11-28T07:03:46+09:00"
-  },
-  {
-   "id": "0001493152-26-054508",
-   "company": "GULF RESOURCES, INC.",
-   "ticker": "GURE",
-   "cik": 885462,
-   "form": "8-K",
-   "items": [
-    "1.01",
-    "3.02",
-    "8.01",
-    "9.01"
-   ],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 59,
-   "summary": "Under the Agreement, SCHC agreed to acquire specified bromine and crude salt production assets in Shouguang City, China.",
-   "deal_role": "acquirer",
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/885462/000149315226054508/0001493152-26-054508-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/885462/000149315226054508/ex99-1.htm",
-   "filed_at": "2026-11-27T16:45:12-05:00",
-   "filed_kst": "2026-11-28 06:45",
-   "price": 2.7,
-   "change": 5.88,
-   "price_history": [
-    {
-     "date": "2026-11-27",
-     "close": 2.7,
-     "change": 5.88
-    },
-    {
-     "date": "2026-11-25",
-     "close": 2.55,
-     "change": -8.93
-    },
-    {
-     "date": "2026-11-24",
-     "close": 2.8,
-     "change": -1.75
-    }
-   ],
-   "market_cap": 4896534.0,
-   "shares_outstanding": 1813531.0,
-   "industry": "Chemicals & Allied Products",
-   "state_of_incorporation": "NV",
-   "hq": "SHOUGUANG CITY, SHANDONG, F4",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company"
-   ],
-   "detected_at": "2026-11-28T06:46:27+09:00"
   }
  ]
 }
