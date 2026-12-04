@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-05T05:59:07+09:00",
+ "updated_at": "2026-12-05T06:04:49+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001171843-26-007910",
+   "company": "Alvotech",
+   "ticker": "ALVO",
+   "cik": 1898416,
+   "form": "6-K",
+   "items": [],
+   "primary": "FDA",
+   "primary_key": "fda",
+   "emoji": "🏛️",
+   "types": [
+    "FDA"
+   ],
+   "confidence": 65,
+   "summary": "FDA Approves Alvotech’s AVT03 Biosimilars To Prolia® And Xgeva® AVT03 is approved as SYBDENSI™ and FIDONCY™, biosimilars to Prolia ® and Xgeva ® respectively Alvotech developed both products and is responsible for their manufacturing Dr.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1898416/000117184326007910/0001171843-26-007910-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1898416/000117184326007910/exh_991.htm",
+   "filed_at": "2026-12-04T16:00:06-05:00",
+   "filed_kst": "2026-12-05 06:00",
+   "price": 4.21,
+   "change": 19.26,
+   "price_history": [
+    {
+     "date": "2026-12-04",
+     "close": 4.21,
+     "change": 19.26
+    },
+    {
+     "date": "2026-12-03",
+     "close": 3.53,
+     "change": -7.11
+    },
+    {
+     "date": "2026-12-02",
+     "close": 3.8,
+     "change": -2.81
+    }
+   ],
+   "market_cap": 1313609989.0,
+   "shares_outstanding": 312021375.0,
+   "industry": "Biological Products, (No Diagnostic Substances)",
+   "state_of_incorporation": "Luxembourg",
+   "hq": "LUXEMBOURG, N4",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-05T06:01:00+09:00"
+  },
   {
    "id": "0001104659-26-134772",
    "company": "TURKCELL ILETISIM HIZMETLERI A S",
@@ -15460,41 +15510,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-11-28T06:19:16+09:00"
-  },
-  {
-   "id": "0001213900-26-124580",
-   "company": "Crown PropTech Acquisitions",
-   "ticker": "CPTKW",
-   "cik": 1827899,
-   "form": "425",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A",
-    "파트너십"
-   ],
-   "confidence": 70,
-   "summary": "MKAR has signed an Amended and Restated Business Combination Agreement dated September 2, 2026 (the “Business Combination Agreement”) with CPTK, pursuant to which MKAR, which will hold the Songwe Hill and Pulawy projects, is expected to become listed on Nasdaq, subject to the satisfaction or waiver",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1827899/000121390026124580/0001213900-26-124580-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1827899/000121390026124580/ea0313690-425_mkango.htm",
-   "filed_at": "2026-11-27T16:16:39-05:00",
-   "filed_kst": "2026-11-28 06:16",
-   "price": null,
-   "change": null,
-   "price_history": [],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Wholesale-Hardware",
-   "state_of_incorporation": "Cayman Islands",
-   "hq": "NEW YORK, NY",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-11-28T06:17:28+09:00"
   }
  ]
 }
