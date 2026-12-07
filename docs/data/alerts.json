@@ -1,7 +1,58 @@
 {
- "updated_at": "2026-12-07T23:54:11+09:00",
+ "updated_at": "2026-12-07T23:59:14+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001104659-26-135063",
+   "company": "Fresenius Medical Care AG",
+   "ticker": "FMS",
+   "cik": 1333141,
+   "form": "6-K",
+   "items": [],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입",
+    "주식소각"
+   ],
+   "confidence": 73,
+   "summary": "EX-99.1 2 tm2631203d1_ex99-1.htm EXHIBIT 99.1 Exhibit 99.1 Convenience Translation Fresenius Medical Care AG Hof ISIN: DE0005785802 // WKN: 578580 ISIN: US3580291066 // CUSIP: 358029106 Notice pursuant to Section 49(1), sentence 1, no. 2 of the German Securities Trading Act (WpHG) (Resolution on the",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1333141/000110465926135063/0001104659-26-135063-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1333141/000110465926135063/tm2631203d1_ex99-1.htm",
+   "filed_at": "2026-12-07T09:54:50-05:00",
+   "filed_kst": "2026-12-07 23:54",
+   "price": 20.85,
+   "change": 0.63,
+   "price_history": [
+    {
+     "date": "2026-12-07",
+     "close": 20.85,
+     "change": 0.63
+    },
+    {
+     "date": "2026-12-04",
+     "close": 20.72,
+     "change": 0.83
+    },
+    {
+     "date": "2026-12-03",
+     "close": 20.55,
+     "change": 2.6
+    }
+   ],
+   "market_cap": 5823173252.0,
+   "shares_outstanding": 279288885.0,
+   "industry": "Services-Misc Health & Allied Services, NEC",
+   "state_of_incorporation": null,
+   "hq": "BAD HOMBURG, 2M",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-07T23:55:32+09:00"
+  },
   {
    "id": "0001493152-26-055532",
    "company": "Pulmatrix, Inc.",
@@ -15509,56 +15560,6 @@
     "Smaller reporting company"
    ],
    "detected_at": "2026-12-01T02:48:24+09:00"
-  },
-  {
-   "id": "0001648416-26-000149",
-   "company": "Ferrari N.V.",
-   "ticker": "RACE",
-   "cik": 1648416,
-   "form": "6-K",
-   "items": [],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입"
-   ],
-   "confidence": 59,
-   "summary": ": PERIODIC REPORT ON THE BUYBACK PROGRAM Maranello (Italy), November 30, 2026 – Ferrari N.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1648416/000164841626000149/0001648416-26-000149-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1648416/000164841626000149/fnvbb301126prex.htm",
-   "filed_at": "2026-11-30T11:57:27-05:00",
-   "filed_kst": "2026-12-01 01:57",
-   "price": 401.44,
-   "change": -0.0,
-   "price_history": [
-    {
-     "date": "2026-11-30",
-     "close": 401.44,
-     "change": -0.0
-    },
-    {
-     "date": "2026-11-30",
-     "close": 401.45,
-     "change": -3.06
-    },
-    {
-     "date": "2026-11-27",
-     "close": 414.11,
-     "change": 1.1
-    }
-   ],
-   "market_cap": 74165192962.0,
-   "shares_outstanding": 184747890.0,
-   "industry": "Motor Vehicles & Passenger Car Bodies",
-   "state_of_incorporation": "Netherlands",
-   "hq": "MARANELLO, L6",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-01T01:58:40+09:00"
   }
  ]
 }
