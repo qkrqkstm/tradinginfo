@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-07T20:29:28+09:00",
+ "updated_at": "2026-12-07T20:34:46+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001171843-26-007925",
+   "company": "EUPRAXIA PHARMACEUTICALS INC.",
+   "ticker": "EPRX",
+   "cik": 1581178,
+   "form": "6-K",
+   "items": [],
+   "primary": "임상통과",
+   "primary_key": "clinical",
+   "emoji": "🧪",
+   "types": [
+    "임상통과"
+   ],
+   "confidence": 64,
+   "summary": "EX-99.1 2 exh_991.htm PRESS RELEASE EdgarFiling EXHIBIT 99.1 Eupraxia Pharmaceuticals Achieves Statistical Significance in the Primary Endpoint and in Multiple Secondary Endpoints on Interim Analysis of its RESOLVE 2b Trial For the primary endpoint of the trial, EoEHSS grade and stage at week 24, th",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1581178/000117184326007925/0001171843-26-007925-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1581178/000117184326007925/exh_991.htm",
+   "filed_at": "2026-12-07T06:30:03-05:00",
+   "filed_kst": "2026-12-07 20:30",
+   "price": 6.27,
+   "change": -2.49,
+   "price_history": [
+    {
+     "date": "2026-12-04",
+     "close": 6.27,
+     "change": -2.49
+    },
+    {
+     "date": "2026-12-03",
+     "close": 6.43,
+     "change": -0.92
+    },
+    {
+     "date": "2026-12-02",
+     "close": 6.49,
+     "change": 3.18
+    }
+   ],
+   "market_cap": 223472851.0,
+   "shares_outstanding": 35641603.0,
+   "industry": "Pharmaceutical Preparations",
+   "state_of_incorporation": "British Columbia, Canada",
+   "hq": "VANCOUVER",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-07T20:31:11+09:00"
+  },
   {
    "id": "0001575872-26-000827",
    "company": "DR REDDYS LABORATORIES LTD",
@@ -15472,58 +15522,6 @@
     "Smaller reporting company"
    ],
    "detected_at": "2026-11-30T21:06:07+09:00"
-  },
-  {
-   "id": "0001213900-26-124657",
-   "company": "Can-Fite BioPharma Ltd.",
-   "ticker": "CANF",
-   "cik": 1536196,
-   "form": "6-K",
-   "items": [],
-   "primary": "FDA",
-   "primary_key": "fda",
-   "emoji": "🏛️",
-   "types": [
-    "파트너십",
-    "임상통과",
-    "FDA"
-   ],
-   "confidence": 90,
-   "summary": "Namodenoson has been granted Orphan Drug Designation in the U.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1536196/000121390026124657/0001213900-26-124657-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1536196/000121390026124657/ea031385801ex99-1.htm",
-   "filed_at": "2026-11-30T07:03:22-05:00",
-   "filed_kst": "2026-11-30 21:03",
-   "price": 1.51,
-   "change": 4.14,
-   "price_history": [
-    {
-     "date": "2026-11-27",
-     "close": 1.51,
-     "change": 4.14
-    },
-    {
-     "date": "2026-11-25",
-     "close": 1.45,
-     "change": 0.69
-    },
-    {
-     "date": "2026-11-24",
-     "close": 1.44,
-     "change": -6.49
-    }
-   ],
-   "market_cap": 3953822.0,
-   "shares_outstanding": 2618425.0,
-   "industry": "Pharmaceutical Preparations",
-   "state_of_incorporation": "Israel",
-   "hq": "RAMAT GAN, L3",
-   "entity_category": [
-    "Non-accelerated filer"
-   ],
-   "detected_at": "2026-11-30T21:04:09+09:00"
   }
  ]
 }
