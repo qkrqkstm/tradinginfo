@@ -1,7 +1,59 @@
 {
- "updated_at": "2026-12-08T01:54:25+09:00",
+ "updated_at": "2026-12-08T01:59:05+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001493152-26-055542",
+   "company": "Clinuvel Pharmaceuticals Ltd",
+   "ticker": "CUVL",
+   "cik": 1290877,
+   "form": "6-K",
+   "items": [],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십",
+    "배당"
+   ],
+   "confidence": 64,
+   "summary": "EX-99.1 3 ex99-1.htm EX-99.1 Exhibit 99.1 ASX ANNOUNCEMEN T ASX: CUV | Nasdaq: CUVL | Börse Frankfurt: UR9 CLINUVEL ENTERS SCHEME IMPLEMENTATION DEED FOR RE-DOMICILIATION AND NASDAQ LISTING Proposed re-domiciliation to the British Virgin Islands to consolidate trading of CLINUVEL securities on Nasda",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1290877/000149315226055542/0001493152-26-055542-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1290877/000149315226055542/ex99-1.htm",
+   "filed_at": "2026-12-07T11:54:35-05:00",
+   "filed_kst": "2026-12-08 01:54",
+   "price": 5.09,
+   "change": 1.19,
+   "price_history": [
+    {
+     "date": "2026-12-07",
+     "close": 5.09,
+     "change": 1.19
+    },
+    {
+     "date": "2026-12-04",
+     "close": 5.03,
+     "change": 0.2
+    },
+    {
+     "date": "2026-12-03",
+     "close": 5.02,
+     "change": 2.45
+    }
+   ],
+   "market_cap": 256678001.0,
+   "shares_outstanding": 50427898.0,
+   "industry": "Pharmaceutical Preparations",
+   "state_of_incorporation": "Australia",
+   "hq": "MELBOURNE, VICTORIA",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-08T01:55:28+09:00"
+  },
   {
    "id": "0001628280-26-077617",
    "company": "ERICSSON LM TELEPHONE CO",
@@ -15505,56 +15557,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-01T03:40:36+09:00"
-  },
-  {
-   "id": "0001493152-26-054620",
-   "company": "Electrovaya Inc.",
-   "ticker": "ELVA",
-   "cik": 1844450,
-   "form": "6-K",
-   "items": [],
-   "primary": "대형계약",
-   "primary_key": "contract",
-   "emoji": "📝",
-   "types": [
-    "대형계약"
-   ],
-   "confidence": 55,
-   "summary": "The initial deployment is part of Ability Tri-Modal’s approximately US$8.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1844450/000149315226054620/0001493152-26-054620-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1844450/000149315226054620/ex99-1.htm",
-   "filed_at": "2026-11-30T13:15:03-05:00",
-   "filed_kst": "2026-12-01 03:15",
-   "price": 4.01,
-   "change": 5.66,
-   "price_history": [
-    {
-     "date": "2026-11-30",
-     "close": 4.01,
-     "change": 5.66
-    },
-    {
-     "date": "2026-11-27",
-     "close": 3.8,
-     "change": 7.95
-    },
-    {
-     "date": "2026-11-25",
-     "close": 3.52,
-     "change": 4.76
-    }
-   ],
-   "market_cap": 136892037.0,
-   "shares_outstanding": 34137665.0,
-   "industry": "Miscellaneous Electrical Machinery, Equipment & Supplies",
-   "state_of_incorporation": "Ontario, Canada",
-   "hq": "MISSISSAUGA, A6",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-01T03:15:54+09:00"
   }
  ]
 }
