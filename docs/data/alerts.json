@@ -1,7 +1,60 @@
 {
- "updated_at": "2026-12-07T20:59:15+09:00",
+ "updated_at": "2026-12-07T21:04:38+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0000950103-26-018884",
+   "company": "Arxis, Inc.",
+   "ticker": "ARXS",
+   "cik": 2093536,
+   "form": "8-K",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 67,
+   "summary": "1 Arxis Announces Stock Repurchase Program December 7, 2026 BLOOMFIELD, CONN.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2093536/000095010326018884/0000950103-26-018884-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2093536/000095010326018884/dp258233_ex9901.htm",
+   "filed_at": "2026-12-07T07:02:54-05:00",
+   "filed_kst": "2026-12-07 21:02",
+   "price": 55.66,
+   "change": -4.02,
+   "price_history": [
+    {
+     "date": "2026-12-04",
+     "close": 55.66,
+     "change": -4.02
+    },
+    {
+     "date": "2026-12-03",
+     "close": 57.99,
+     "change": 3.41
+    },
+    {
+     "date": "2026-12-02",
+     "close": 56.08,
+     "change": 1.61
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Aircraft Parts & Auxiliary Equipment, NEC",
+   "state_of_incorporation": "DE",
+   "hq": "BLOOMFIELD, CT",
+   "entity_category": [
+    "Non-accelerated filer"
+   ],
+   "detected_at": "2026-12-07T21:03:37+09:00"
+  },
   {
    "id": "0001564708-26-000276",
    "company": "NEWS CORP",
@@ -15471,56 +15524,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-11-30T22:01:36+09:00"
-  },
-  {
-   "id": "0001711375-26-000069",
-   "company": "Loma Negra Compania Industrial Argentina Sociedad Anonima",
-   "ticker": "LOMA",
-   "cik": 1711375,
-   "form": "6-K",
-   "items": [],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입"
-   ],
-   "confidence": 59,
-   "summary": "– Relevant Event Dear Sirs, We are writing in accordance with Article 3, paragraph 23, Section II, Chapter I, Title XII of the Argentine National Securities Commission (“Comisión Nacional de Valores”) Regulations (2013 revised version) regarding the share repurchase plan that was approved by the Boa",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1711375/000171137526000069/0001711375-26-000069-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1711375/000171137526000069/a301126recompradeacciones.htm",
-   "filed_at": "2026-11-30T07:56:36-05:00",
-   "filed_kst": "2026-11-30 21:56",
-   "price": 8.77,
-   "change": 2.57,
-   "price_history": [
-    {
-     "date": "2026-11-27",
-     "close": 8.77,
-     "change": 2.57
-    },
-    {
-     "date": "2026-11-25",
-     "close": 8.55,
-     "change": 3.89
-    },
-    {
-     "date": "2026-11-24",
-     "close": 8.23,
-     "change": -1.2
-    }
-   ],
-   "market_cap": 5117147234.0,
-   "shares_outstanding": 583483151.0,
-   "industry": "Cement, Hydraulic",
-   "state_of_incorporation": null,
-   "hq": "BUENOS AIRES, C1",
-   "entity_category": [
-    "Accelerated filer"
-   ],
-   "detected_at": "2026-11-30T21:57:20+09:00"
   }
  ]
 }
