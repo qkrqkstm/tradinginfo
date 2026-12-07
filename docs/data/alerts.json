@@ -1,7 +1,60 @@
 {
- "updated_at": "2026-12-07T22:34:37+09:00",
+ "updated_at": "2026-12-07T22:39:23+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001759655-26-000090",
+   "company": "Privia Health Group, Inc.",
+   "ticker": "PRVA",
+   "cik": 1759655,
+   "form": "8-K",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 59,
+   "summary": "1 Privia Health Announces $150 Million Share Repurchase Program ARLINGTON, VA — December 7, 2026 — Privia Health Group, Inc.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1759655/000175965526000090/0001759655-26-000090-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1759655/000175965526000090/ex-991prpriviabodannounces.htm",
+   "filed_at": "2026-12-07T08:34:25-05:00",
+   "filed_kst": "2026-12-07 22:34",
+   "price": 26.73,
+   "change": -0.41,
+   "price_history": [
+    {
+     "date": "2026-12-04",
+     "close": 26.73,
+     "change": -0.41
+    },
+    {
+     "date": "2026-12-03",
+     "close": 26.84,
+     "change": 2.25
+    },
+    {
+     "date": "2026-12-02",
+     "close": 26.25,
+     "change": 2.46
+    }
+   ],
+   "market_cap": 3415246285.0,
+   "shares_outstanding": 127768286.0,
+   "industry": "Services-Health Services",
+   "state_of_incorporation": "DE",
+   "hq": "ARLINGTON, VA",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-07T22:35:35+09:00"
+  },
   {
    "id": "0001668438-26-000016",
    "company": "Integrated Media Technology Ltd",
@@ -15493,57 +15546,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-11-30T23:27:18+09:00"
-  },
-  {
-   "id": "0001185185-26-005682",
-   "company": "VinFast Auto Ltd.",
-   "ticker": "VFS",
-   "cik": 1913510,
-   "form": "6-K",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A",
-    "파트너십"
-   ],
-   "confidence": 70,
-   "summary": "and Mercedes-Benz AG (together, the “ Sellers ”), pursuant to which the Buyers have agreed to acquire all of the issued and outstanding stock in Cooperation Manufacturing Plant Aguascalientes, S.",
-   "deal_role": "acquirer",
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1913510/000118518526005682/0001185185-26-005682-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1913510/000118518526005682/vfs6k112826.htm",
-   "filed_at": "2026-11-30T09:25:33-05:00",
-   "filed_kst": "2026-11-30 23:25",
-   "price": 2.74,
-   "change": -2.49,
-   "price_history": [
-    {
-     "date": "2026-11-27",
-     "close": 2.74,
-     "change": -2.49
-    },
-    {
-     "date": "2026-11-25",
-     "close": 2.81,
-     "change": 2.55
-    },
-    {
-     "date": "2026-11-24",
-     "close": 2.74,
-     "change": 3.79
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Motor Vehicles & Passenger Car Bodies",
-   "state_of_incorporation": "Singapore",
-   "hq": "SINGAPORE, U0",
-   "entity_category": [
-    "Accelerated filer"
-   ],
-   "detected_at": "2026-11-30T23:26:05+09:00"
   }
  ]
 }
