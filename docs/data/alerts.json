@@ -1,7 +1,114 @@
 {
- "updated_at": "2026-12-07T21:29:29+09:00",
+ "updated_at": "2026-12-07T21:34:38+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001171843-26-007931",
+   "company": "NOVO NORDISK A S",
+   "ticker": "NVO",
+   "cik": 353278,
+   "form": "6-K",
+   "items": [],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 59,
+   "summary": "6-K 1 f6k_120726.htm FORM 6-K UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 ________________ FORM 6-K ________________ REPORT OF FOREIGN PRIVATE ISSUER Pursuant to Rule 13a-16 or 15d-16 of the Securities Exchange Act of 1934 December 7, 2026 ________________ NOVO NORDISK A/",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/353278/000117184326007931/0001171843-26-007931-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/353278/000117184326007931/f6k_120726.htm",
+   "filed_at": "2026-12-07T07:30:53-05:00",
+   "filed_kst": "2026-12-07 21:30",
+   "price": 41.23,
+   "change": -0.84,
+   "price_history": [
+    {
+     "date": "2026-12-04",
+     "close": 41.23,
+     "change": -0.84
+    },
+    {
+     "date": "2026-12-03",
+     "close": 41.58,
+     "change": 0.9
+    },
+    {
+     "date": "2026-12-02",
+     "close": 41.21,
+     "change": 1.05
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Pharmaceutical Preparations",
+   "state_of_incorporation": null,
+   "hq": "BAGSVAERD DENMARK, G7",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-07T21:31:45+09:00"
+  },
+  {
+   "id": "0001193125-26-488908",
+   "company": "BlossomHill Therapeutics, Inc.",
+   "ticker": "BLSM",
+   "cik": 1839970,
+   "form": "8-K",
+   "items": [
+    "5.02",
+    "7.01",
+    "9.01"
+   ],
+   "primary": "FDA",
+   "primary_key": "fda",
+   "emoji": "🏛️",
+   "types": [
+    "임상통과",
+    "FDA"
+   ],
+   "confidence": 76,
+   "summary": "EX-99.1 2 d181717dex991.htm EX-99.1 EX-99.1 Exhibit 99.1 BlossomHill Therapeutics Announces Senior Leadership Changes Ashley Preston, Ph.D., promoted to Chief Development Officer Vinayak Vittal, Ph.D., joins the company as Senior Vice President, Business Development Geoff Oxnard, M.D., Chief Medical",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1839970/000119312526488908/0001193125-26-488908-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1839970/000119312526488908/d181717dex991.htm",
+   "filed_at": "2026-12-07T07:30:08-05:00",
+   "filed_kst": "2026-12-07 21:30",
+   "price": 14.38,
+   "change": -10.4,
+   "price_history": [
+    {
+     "date": "2026-12-04",
+     "close": 14.38,
+     "change": -10.4
+    },
+    {
+     "date": "2026-12-03",
+     "close": 16.05,
+     "change": 1.9
+    },
+    {
+     "date": "2026-12-02",
+     "close": 15.75,
+     "change": 2.81
+    }
+   ],
+   "market_cap": 457066991.0,
+   "shares_outstanding": 31784909.0,
+   "industry": "Pharmaceutical Preparations",
+   "state_of_incorporation": "DE",
+   "hq": "SAN DIEGO, CA",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Smaller reporting company",
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-07T21:31:12+09:00"
+  },
   {
    "id": "0001193125-26-488899",
    "company": "Hello Group Inc.",
@@ -15439,93 +15546,6 @@
     "Smaller reporting company"
    ],
    "detected_at": "2026-11-30T22:26:07+09:00"
-  },
-  {
-   "id": "0001213900-26-124696",
-   "company": "Quanome Technologies, Inc.",
-   "ticker": "QNME",
-   "cik": 1996192,
-   "form": "8-K",
-   "items": [
-    "7.01",
-    "9.01"
-   ],
-   "primary": "대형계약",
-   "primary_key": "contract",
-   "emoji": "📝",
-   "types": [
-    "대형계약"
-   ],
-   "confidence": 55,
-   "summary": "If finalized and brought into service, the proposed arrangement, together with XDT’s first enterprise customer agreement, could represent over $60 million in estimated annual service fees, and over $300 million in aggregate contract value over five years.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1996192/000121390026124696/0001213900-26-124696-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1996192/000121390026124696/ea031386501ex99-1.htm",
-   "filed_at": "2026-11-30T08:18:34-05:00",
-   "filed_kst": "2026-11-30 22:18",
-   "price": 0.27,
-   "change": 0.0,
-   "price_history": [
-    {
-     "date": "2026-11-27",
-     "close": 0.27,
-     "change": 0.0
-    },
-    {
-     "date": "2026-11-25",
-     "close": 0.27,
-     "change": 6.67
-    },
-    {
-     "date": "2026-11-24",
-     "close": 0.25,
-     "change": -5.56
-    }
-   ],
-   "market_cap": 9441742.0,
-   "shares_outstanding": 34969416.0,
-   "industry": "Arrangement of  Transportation of  Freight & Cargo",
-   "state_of_incorporation": "NV",
-   "hq": "ITASCA, IL",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-11-30T22:19:21+09:00"
-  },
-  {
-   "id": "0001493152-26-054585",
-   "company": "Core AI Holdings, Inc.",
-   "ticker": "CHAI",
-   "cik": 1649009,
-   "form": "6-K",
-   "items": [],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 60,
-   "summary": "1 Core AI Holdings Enters Joint Venture with Radiant Space to Develop Next-Generation Technologies for Orbital Data Centers Strategic partnership expands Core AI’s infrastructure strategy into the emerging space-based computing market, targeting advanced power generation, laser energ",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1649009/000149315226054585/0001493152-26-054585-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1649009/000149315226054585/ex99-1.htm",
-   "filed_at": "2026-11-30T08:12:07-05:00",
-   "filed_kst": "2026-11-30 22:12",
-   "price": 1.84,
-   "change": 1777.55,
-   "price_history": [],
-   "market_cap": 36657220.0,
-   "shares_outstanding": 19922402.0,
-   "industry": "Radiotelephone Communications",
-   "state_of_incorporation": "British Columbia, Canada",
-   "hq": "SURREY",
-   "entity_category": [
-    "Non-accelerated filer"
-   ],
-   "detected_at": "2026-11-30T22:12:52+09:00"
   }
  ]
 }
