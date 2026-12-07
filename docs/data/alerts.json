@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-07T20:19:21+09:00",
+ "updated_at": "2026-12-07T20:24:11+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001575872-26-000827",
+   "company": "DR REDDYS LABORATORIES LTD",
+   "ticker": "RDY",
+   "cik": 1135951,
+   "form": "6-K",
+   "items": [],
+   "primary": "FDA",
+   "primary_key": "fda",
+   "emoji": "🏛️",
+   "types": [
+    "FDA"
+   ],
+   "confidence": 61,
+   "summary": "FDA approval for denosumab biosimilars SYBDENSI™ and FIDONCY™ ” This is for your information and records.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1135951/000157587226000827/0001575872-26-000827-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1135951/000157587226000827/rdy0967_ex99-1.htm",
+   "filed_at": "2026-12-07T06:20:35-05:00",
+   "filed_kst": "2026-12-07 20:20",
+   "price": 15.26,
+   "change": -0.2,
+   "price_history": [
+    {
+     "date": "2026-12-04",
+     "close": 15.26,
+     "change": -0.2
+    },
+    {
+     "date": "2026-12-03",
+     "close": 15.29,
+     "change": 2.34
+    },
+    {
+     "date": "2026-12-02",
+     "close": 14.94,
+     "change": 0.61
+    }
+   ],
+   "market_cap": 12736865362.0,
+   "shares_outstanding": 834656970.0,
+   "industry": "Pharmaceutical Preparations",
+   "state_of_incorporation": "India",
+   "hq": "HYDERABAD",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-07T20:21:05+09:00"
+  },
   {
    "id": "0001213900-26-127020",
    "company": "EQT Corp",
@@ -15474,57 +15524,6 @@
     "Non-accelerated filer"
    ],
    "detected_at": "2026-11-30T21:04:09+09:00"
-  },
-  {
-   "id": "0001493152-26-054570",
-   "company": "CBL International Ltd",
-   "ticker": "BANL",
-   "cik": 1914805,
-   "form": "6-K",
-   "items": [],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 56,
-   "summary": "Under the MOU, the parties intend to explore a strategic collaboration that could include an equity investment by BANL in ENMI.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1914805/000149315226054570/0001493152-26-054570-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1914805/000149315226054570/form6-k.htm",
-   "filed_at": "2026-11-30T07:00:27-05:00",
-   "filed_kst": "2026-11-30 21:00",
-   "price": 5.15,
-   "change": 9.57,
-   "price_history": [
-    {
-     "date": "2026-11-27",
-     "close": 5.15,
-     "change": 9.57
-    },
-    {
-     "date": "2026-11-25",
-     "close": 4.7,
-     "change": 2.84
-    },
-    {
-     "date": "2026-11-24",
-     "close": 4.57,
-     "change": 25.21
-    }
-   ],
-   "market_cap": 141625000.0,
-   "shares_outstanding": 27500000.0,
-   "industry": "Wholesale-Petroleum & Petroleum Products (No Bulk Stations)",
-   "state_of_incorporation": "Cayman Islands",
-   "hq": "KUALA LUMPUR, N8",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-11-30T21:01:45+09:00"
   }
  ]
 }
