@@ -1,7 +1,59 @@
 {
- "updated_at": "2026-12-07T23:19:31+09:00",
+ "updated_at": "2026-12-07T23:24:35+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001493152-26-055532",
+   "company": "Pulmatrix, Inc.",
+   "ticker": "PULM",
+   "cik": 1574235,
+   "form": "425",
+   "items": [],
+   "primary": "FDA",
+   "primary_key": "fda",
+   "emoji": "🏛️",
+   "types": [
+    "M&A",
+    "FDA"
+   ],
+   "confidence": 79,
+   "summary": "SENESCORE has not been validated in a prospective clinical study, nor has it been cleared or approved by the U.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1574235/000149315226055532/0001493152-26-055532-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1574235/000149315226055532/form425.htm",
+   "filed_at": "2026-12-07T09:20:02-05:00",
+   "filed_kst": "2026-12-07 23:20",
+   "price": 1.38,
+   "change": -7.09,
+   "price_history": [
+    {
+     "date": "2026-12-04",
+     "close": 1.38,
+     "change": -7.09
+    },
+    {
+     "date": "2026-12-03",
+     "close": 1.48,
+     "change": 3.5
+    },
+    {
+     "date": "2026-12-02",
+     "close": 1.43,
+     "change": 14.4
+    }
+   ],
+   "market_cap": 5040153.0,
+   "shares_outstanding": 3652285.0,
+   "industry": "Pharmaceutical Preparations",
+   "state_of_incorporation": "DE",
+   "hq": "FRAMINGHAM, MA",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Smaller reporting company"
+   ],
+   "detected_at": "2026-12-07T23:21:14+09:00"
+  },
   {
    "id": "0001213900-26-127077",
    "company": "Silynxcom Ltd.",
@@ -15507,56 +15559,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-01T01:58:40+09:00"
-  },
-  {
-   "id": "0001243429-26-000111",
-   "company": "ArcelorMittal",
-   "ticker": "MT",
-   "cik": 1243429,
-   "form": "6-K",
-   "items": [],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 56,
-   "summary": "It is the largest steel producer in Europe, among the largest in the Americas, and has a growing presence in Asia through its joint venture AM/NS India.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1243429/000124342926000111/0001243429-26-000111-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1243429/000124342926000111/exhibit991113026.htm",
-   "filed_at": "2026-11-30T11:21:46-05:00",
-   "filed_kst": "2026-12-01 01:21",
-   "price": 59.78,
-   "change": 0.0,
-   "price_history": [
-    {
-     "date": "2026-11-30",
-     "close": 59.78,
-     "change": 0.0
-    },
-    {
-     "date": "2026-11-30",
-     "close": 59.78,
-     "change": 0.57
-    },
-    {
-     "date": "2026-11-27",
-     "close": 59.44,
-     "change": 2.64
-    }
-   ],
-   "market_cap": 45500101460.0,
-   "shares_outstanding": 761125819.0,
-   "industry": "Steel Works, Blast Furnaces & Rolling Mills (Coke Ovens)",
-   "state_of_incorporation": null,
-   "hq": "GRAND DUCHY OF LUXEMBOURG, N4",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-01T01:22:22+09:00"
   }
  ]
 }
