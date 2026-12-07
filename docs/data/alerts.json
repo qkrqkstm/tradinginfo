@@ -1,7 +1,59 @@
 {
- "updated_at": "2026-12-08T02:39:10+09:00",
+ "updated_at": "2026-12-08T02:44:32+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0000059478-26-000127",
+   "company": "ELI LILLY & Co",
+   "ticker": "LLY",
+   "cik": 59478,
+   "form": "8-K",
+   "items": [
+    "8.01"
+   ],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 59,
+   "summary": "The new program will commence upon completion of the approximately $6 billion remaining under the $15 billion share repurchase program authorized in December 2024.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000127/0000059478-26-000127-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000127/lly-20261207.htm",
+   "filed_at": "2026-12-07T12:38:49-05:00",
+   "filed_kst": "2026-12-08 02:38",
+   "price": 1424.23,
+   "change": 0.0,
+   "price_history": [
+    {
+     "date": "2026-12-07",
+     "close": 1424.23,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-07",
+     "close": 1424.23,
+     "change": 0.01
+    },
+    {
+     "date": "2026-12-04",
+     "close": 1424.07,
+     "change": 2.38
+    }
+   ],
+   "market_cap": 1339837295501.0,
+   "shares_outstanding": 940745031.0,
+   "industry": "Pharmaceutical Preparations",
+   "state_of_incorporation": "IN",
+   "hq": "INDIANAPOLIS, IN",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-08T02:40:33+09:00"
+  },
   {
    "id": "0001493152-26-055542",
    "company": "Clinuvel Pharmaceuticals Ltd",
@@ -15507,56 +15559,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-01T04:52:36+09:00"
-  },
-  {
-   "id": "0001654954-26-010220",
-   "company": "HSBC HOLDINGS PLC",
-   "ticker": "HSBC",
-   "cik": 1089113,
-   "form": "6-K",
-   "items": [],
-   "primary": "주식소각",
-   "primary_key": "retirement",
-   "emoji": "🔥",
-   "types": [
-    "주식소각"
-   ],
-   "confidence": 59,
-   "summary": "pdf *This represents the Company's issued ordinary share capital and total voting rights following the cancellation of the shares referred to above which have been repurchased today on the UK Venues.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426010220/0001654954-26-010220-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426010220/a2667f.htm",
-   "filed_at": "2026-11-30T13:39:21-05:00",
-   "filed_kst": "2026-12-01 03:39",
-   "price": 82.56,
-   "change": 0.0,
-   "price_history": [
-    {
-     "date": "2026-11-30",
-     "close": 82.56,
-     "change": 0.0
-    },
-    {
-     "date": "2026-11-30",
-     "close": 82.56,
-     "change": -0.97
-    },
-    {
-     "date": "2026-11-27",
-     "close": 83.37,
-     "change": 1.91
-    }
-   ],
-   "market_cap": 1417987803007.0,
-   "shares_outstanding": 17175239862.0,
-   "industry": "Savings Institution, Federally Chartered",
-   "state_of_incorporation": null,
-   "hq": "LONDON, X0",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-01T03:40:36+09:00"
   }
  ]
 }
