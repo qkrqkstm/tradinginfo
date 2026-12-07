@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-07T23:59:14+09:00",
+ "updated_at": "2026-12-08T00:04:53+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001628280-26-077617",
+   "company": "ERICSSON LM TELEPHONE CO",
+   "ticker": "ERIC",
+   "cik": 717826,
+   "form": "6-K",
+   "items": [],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 59,
+   "summary": "00 The share repurchases are a part of the share buyback program of up to SEK 15,000,000,000 which Ericsson announced on April 16, 2026, and which runs between April 23, 2026, and March 31, 2027, at the latest.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/717826/000162828026077617/0001628280-26-077617-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/717826/000162828026077617/sharebuybacksinericssondur.htm",
+   "filed_at": "2026-12-07T10:00:19-05:00",
+   "filed_kst": "2026-12-08 00:00",
+   "price": 10.45,
+   "change": 1.02,
+   "price_history": [
+    {
+     "date": "2026-12-07",
+     "close": 10.44,
+     "change": 1.02
+    },
+    {
+     "date": "2026-12-04",
+     "close": 10.34,
+     "change": -0.86
+    },
+    {
+     "date": "2026-12-03",
+     "close": 10.43,
+     "change": 1.56
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Radio & Tv Broadcasting & Communications Equipment",
+   "state_of_incorporation": "Sweden",
+   "hq": "STOCKHOLM SWEDEN, V7",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-08T00:01:02+09:00"
+  },
   {
    "id": "0001104659-26-135063",
    "company": "Fresenius Medical Care AG",
@@ -15505,61 +15555,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-01T03:15:54+09:00"
-  },
-  {
-   "id": "0001628280-26-076171",
-   "company": "Creatd, Inc.",
-   "ticker": "CRTD",
-   "cik": 1357671,
-   "form": "8-K",
-   "items": [
-    "1.01",
-    "7.01",
-    "9.01"
-   ],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 56,
-   "summary": "Flyte combines a direct-to-consumer booking platform, standardized pricing on select routes and strategic partnerships to deliver privacy, comfort, reliability and convenience at a competitive price.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1357671/000162828026076171/0001628280-26-076171-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1357671/000162828026076171/crtd_-xvjetxxxglobalxsettl.htm",
-   "filed_at": "2026-11-30T12:47:47-05:00",
-   "filed_kst": "2026-12-01 02:47",
-   "price": 4.8,
-   "change": -7.51,
-   "price_history": [
-    {
-     "date": "2026-11-30",
-     "close": 4.8,
-     "change": -7.51
-    },
-    {
-     "date": "2026-11-27",
-     "close": 5.19,
-     "change": 2.98
-    },
-    {
-     "date": "2026-11-25",
-     "close": 5.04,
-     "change": 1.0
-    }
-   ],
-   "market_cap": 29081726.0,
-   "shares_outstanding": 6058693.0,
-   "industry": "Air Transportation, Nonscheduled",
-   "state_of_incorporation": "NV",
-   "hq": "DOVER, DE",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company"
-   ],
-   "detected_at": "2026-12-01T02:48:24+09:00"
   }
  ]
 }
