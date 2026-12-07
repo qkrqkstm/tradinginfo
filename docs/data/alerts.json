@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-08T03:14:40+09:00",
+ "updated_at": "2026-12-08T03:19:38+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001654954-26-010406",
+   "company": "HSBC HOLDINGS PLC",
+   "ticker": "HSBC",
+   "cik": 1089113,
+   "form": "6-K",
+   "items": [],
+   "primary": "주식소각",
+   "primary_key": "retirement",
+   "emoji": "🔥",
+   "types": [
+    "주식소각"
+   ],
+   "confidence": 59,
+   "summary": "pdf *This represents the Company's issued ordinary share capital and total voting rights following the cancellation of the shares referred to above which have been repurchased today on the UK Venues.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426010406/0001654954-26-010406-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426010406/a2616g.htm",
+   "filed_at": "2026-12-07T13:17:00-05:00",
+   "filed_kst": "2026-12-08 03:17",
+   "price": 82.14,
+   "change": 0.0,
+   "price_history": [
+    {
+     "date": "2026-12-07",
+     "close": 82.14,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-07",
+     "close": 82.13,
+     "change": -1.02
+    },
+    {
+     "date": "2026-12-04",
+     "close": 82.98,
+     "change": -0.93
+    }
+   ],
+   "market_cap": 1410774202265.0,
+   "shares_outstanding": 17175239862.0,
+   "industry": "Savings Institution, Federally Chartered",
+   "state_of_incorporation": null,
+   "hq": "LONDON, X0",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-08T03:17:42+09:00"
+  },
   {
    "id": "0000059478-26-000127",
    "company": "ELI LILLY & Co",
@@ -15509,56 +15559,6 @@
     "Accelerated filer"
    ],
    "detected_at": "2026-12-01T05:46:14+09:00"
-  },
-  {
-   "id": "0000947871-26-001067",
-   "company": "STMicroelectronics N.V.",
-   "ticker": "STM",
-   "cik": 932787,
-   "form": "6-K",
-   "items": [],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입"
-   ],
-   "confidence": 59,
-   "summary": "3428C STMicroelectronics Announces Status of Common Share Repurchase Program Disclosure of Transactions in Own Shares – Period from November 23, 2026 to November 24, 2026 AMSTERDAM – November 30, 2026 -- STMicroelectronics N.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/932787/000094787126001067/0000947871-26-001067-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/932787/000094787126001067/ss7115081_6k.htm",
-   "filed_at": "2026-11-30T14:51:46-05:00",
-   "filed_kst": "2026-12-01 04:51",
-   "price": 42.12,
-   "change": 2.72,
-   "price_history": [
-    {
-     "date": "2026-11-30",
-     "close": 42.12,
-     "change": 2.72
-    },
-    {
-     "date": "2026-11-27",
-     "close": 41.01,
-     "change": 3.22
-    },
-    {
-     "date": "2026-11-25",
-     "close": 39.73,
-     "change": 0.08
-    }
-   ],
-   "market_cap": 37434914562.0,
-   "shares_outstanding": 888768152.0,
-   "industry": "Semiconductors & Related Devices",
-   "state_of_incorporation": "Netherlands",
-   "hq": "SCHIPHOL AIRPORT, P7",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-01T04:52:36+09:00"
   }
  ]
 }
