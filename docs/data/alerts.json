@@ -1,7 +1,59 @@
 {
- "updated_at": "2026-12-07T20:39:32+09:00",
+ "updated_at": "2026-12-07T20:44:21+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0000950142-26-003215",
+   "company": "Ovintiv Inc.",
+   "ticker": "OVV",
+   "cik": 1792580,
+   "form": "8-K",
+   "items": [],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A",
+    "파트너십",
+    "지수편입"
+   ],
+   "confidence": 86,
+   "summary": "Transaction Unlocks Higher Margins, Operational Synergies, and Enhances Premium Return Drilling Inventory Highlights: · All-cash transaction priced at approximately $1.",
+   "deal_role": "acquirer",
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1792580/000095014226003215/0000950142-26-003215-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1792580/000095014226003215/eh260864030_ex9901.htm",
+   "filed_at": "2026-12-07T06:40:27-05:00",
+   "filed_kst": "2026-12-07 20:40",
+   "price": 62.22,
+   "change": -0.0,
+   "price_history": [
+    {
+     "date": "2026-12-07",
+     "close": 62.22,
+     "change": -0.0
+    },
+    {
+     "date": "2026-12-04",
+     "close": 62.22,
+     "change": -0.19
+    },
+    {
+     "date": "2026-12-03",
+     "close": 62.34,
+     "change": -2.44
+    }
+   ],
+   "market_cap": 16719015680.0,
+   "shares_outstanding": 268708063.0,
+   "industry": "Crude Petroleum & Natural Gas",
+   "state_of_incorporation": "DE",
+   "hq": "DENVER, CO",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-07T20:41:15+09:00"
+  },
   {
    "id": "0001193125-26-488860",
    "company": "MOGU Inc.",
@@ -15469,56 +15521,6 @@
     "Accelerated filer"
    ],
    "detected_at": "2026-11-30T21:32:33+09:00"
-  },
-  {
-   "id": "0001178913-26-005422",
-   "company": "ZIM Integrated Shipping Services Ltd.",
-   "ticker": "ZIM",
-   "cik": 1654126,
-   "form": "6-K",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 59,
-   "summary": "In addition, pursuant to a merger agreement signed on February 16, 2026, between Hapag-Lloyd AG and the Company, the Company’s ability to distribute dividends beyond regular dividends in accordance with its dividend policy is limited.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1654126/000117891326005422/0001178913-26-005422-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1654126/000117891326005422/exhibit_99-1.htm",
-   "filed_at": "2026-11-30T07:10:01-05:00",
-   "filed_kst": "2026-11-30 21:10",
-   "price": 30.62,
-   "change": -0.84,
-   "price_history": [
-    {
-     "date": "2026-11-27",
-     "close": 30.62,
-     "change": -0.84
-    },
-    {
-     "date": "2026-11-25",
-     "close": 30.88,
-     "change": 1.28
-    },
-    {
-     "date": "2026-11-24",
-     "close": 30.49,
-     "change": 1.84
-    }
-   ],
-   "market_cap": 3688666103.0,
-   "shares_outstanding": 120465908.0,
-   "industry": "Deep Sea Foreign Transportation of  Freight",
-   "state_of_incorporation": "Israel",
-   "hq": "HAIFA",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-11-30T21:11:09+09:00"
   }
  ]
 }
