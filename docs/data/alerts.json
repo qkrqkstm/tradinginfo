@@ -1,7 +1,163 @@
 {
- "updated_at": "2026-12-08T06:04:27+09:00",
+ "updated_at": "2026-12-08T06:09:31+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0000720005-26-000091",
+   "company": "RAYMOND JAMES FINANCIAL INC",
+   "ticker": "RJF",
+   "cik": 720005,
+   "form": "8-K",
+   "items": [
+    "7.01",
+    "8.01",
+    "9.01"
+   ],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입",
+    "배당"
+   ],
+   "confidence": 75,
+   "summary": "com/news-and-media/press-releases RAYMOND JAMES FINANCIAL RAISES QUARTERLY DIVIDEND ON COMMON STOCK BY 11% AND ANNOUNCES COMMON STOCK REPURCHASE AUTHORIZATION ST.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/720005/000072000526000091/0000720005-26-000091-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/720005/000072000526000091/ex991_rjf20261202prdivandr.htm",
+   "filed_at": "2026-12-07T16:08:23-05:00",
+   "filed_kst": "2026-12-08 06:08",
+   "price": 159.48,
+   "change": 0.0,
+   "price_history": [
+    {
+     "date": "2026-12-07",
+     "close": 159.48,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-07",
+     "close": 159.48,
+     "change": -1.34
+    },
+    {
+     "date": "2026-12-04",
+     "close": 161.64,
+     "change": -0.28
+    }
+   ],
+   "market_cap": 30481122465.0,
+   "shares_outstanding": 191128182.0,
+   "industry": "Security Brokers, Dealers & Flotation Companies",
+   "state_of_incorporation": "FL",
+   "hq": "ST PETERSBURG, FL",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-08T06:09:00+09:00"
+  },
+  {
+   "id": "0001213900-26-127261",
+   "company": "Nvni Group Ltd",
+   "ticker": "NVNIF",
+   "cik": 1965143,
+   "form": "6-K",
+   "items": [],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 59,
+   "summary": "(“Beyondsoft”) terminating, with immediate effect, the Share Purchase Agreement dated April 3, 2026, between Beyondsoft, as seller, and the Company, as buyer (the “SPA”), pursuant to which the Company had agreed to acquire 51% of the total equity interest in a holding company to be established by Be",
+   "deal_role": "acquirer",
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1965143/000121390026127261/0001213900-26-127261-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1965143/000121390026127261/ea0314562-6k_nvni.htm",
+   "filed_at": "2026-12-07T16:05:26-05:00",
+   "filed_kst": "2026-12-08 06:05",
+   "price": 0.02,
+   "change": -4.55,
+   "price_history": [
+    {
+     "date": "2026-12-07",
+     "close": 0.02,
+     "change": -4.55
+    },
+    {
+     "date": "2026-12-04",
+     "close": 0.02,
+     "change": 4.76
+    },
+    {
+     "date": "2026-12-03",
+     "close": 0.02,
+     "change": -25.0
+    }
+   ],
+   "market_cap": 200654.0,
+   "shares_outstanding": 10032710.0,
+   "industry": "Services-Prepackaged Software",
+   "state_of_incorporation": "Cayman Islands",
+   "hq": "GRAND CAYMAN, E9",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-08T06:06:39+09:00"
+  },
+  {
+   "id": "0001140361-26-047206",
+   "company": "C. H. ROBINSON WORLDWIDE, INC.",
+   "ticker": "CHRW",
+   "cik": 1043277,
+   "form": "8-K",
+   "items": [],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 63,
+   "summary": "If (i) the Company does not consummate the Acquisition on or prior to the later of (x) the Acquisition Outside Date and (y) such later date to which the termination date under the Merger Agreement as in effect on the date of original issuance of the Notes may be amended in accordance with the terms ",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1043277/000114036126047206/0001140361-26-047206-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1043277/000114036126047206/ef20087104_ex4-1.htm",
+   "filed_at": "2026-12-07T16:05:31-05:00",
+   "filed_kst": "2026-12-08 06:05",
+   "price": 146.99,
+   "change": -0.08,
+   "price_history": [
+    {
+     "date": "2026-12-07",
+     "close": 146.99,
+     "change": -0.08
+    },
+    {
+     "date": "2026-12-04",
+     "close": 147.1,
+     "change": -0.44
+    },
+    {
+     "date": "2026-12-03",
+     "close": 147.75,
+     "change": 2.43
+    }
+   ],
+   "market_cap": 17042260047.0,
+   "shares_outstanding": 115941629.0,
+   "industry": "Arrangement of  Transportation of  Freight & Cargo",
+   "state_of_incorporation": "DE",
+   "hq": "EDEN PRAIRIE, MN",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-08T06:06:20+09:00"
+  },
   {
    "id": "0001104659-26-135209",
    "company": "MATERIALISE NV",
@@ -15401,165 +15557,6 @@
     "Smaller reporting company"
    ],
    "detected_at": "2026-12-01T06:06:32+09:00"
-  },
-  {
-   "id": "0001758021-26-000040",
-   "company": "Karat Packaging Inc.",
-   "ticker": "KRT",
-   "cik": 1758021,
-   "form": "8-K",
-   "items": [
-    "8.01",
-    "9.01"
-   ],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입"
-   ],
-   "confidence": 67,
-   "summary": "(the “Company”) issued a press release announcing that its Board of Directors (the “Board”) has authorized an increase in its share repurchase program (the “Share Repurchase Program”) to permit the Company to purchase up to an additional $10 million of its outstanding common shares, bringing the tot",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1758021/000175802126000040/0001758021-26-000040-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1758021/000175802126000040/krt-20261130.htm",
-   "filed_at": "2026-11-30T16:05:31-05:00",
-   "filed_kst": "2026-12-01 06:05",
-   "price": 34.1,
-   "change": 0.0,
-   "price_history": [
-    {
-     "date": "2026-11-30",
-     "close": 34.1,
-     "change": 0.0
-    },
-    {
-     "date": "2026-11-30",
-     "close": 34.1,
-     "change": 3.49
-    },
-    {
-     "date": "2026-11-27",
-     "close": 32.95,
-     "change": 2.81
-    }
-   ],
-   "market_cap": 682144175.0,
-   "shares_outstanding": 20004228.0,
-   "industry": "Plastics Products, NEC",
-   "state_of_incorporation": "DE",
-   "hq": "CHINO, CA",
-   "entity_category": [
-    "Accelerated filer",
-    "Smaller reporting company",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-01T06:06:24+09:00"
-  },
-  {
-   "id": "0001193125-26-482014",
-   "company": "DANA Inc",
-   "ticker": "DAN",
-   "cik": 26780,
-   "form": "8-K",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A",
-    "파트너십"
-   ],
-   "confidence": 59,
-   "summary": "3 UNAUDITED PRO FORMA CONDENSED COMBINED FINANCIAL INFORMATION OF DANA AND SPINCO Introduction On June 10, 2026, Eaton, Eaton Ohio, SpinCo, Merger Sub, and Dana entered into the Merger Agreement, pursuant to which Dana will combine with the Mobility Business.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/26780/000119312526482014/0001193125-26-482014-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/26780/000119312526482014/d192234dex993.htm",
-   "filed_at": "2026-11-30T16:04:49-05:00",
-   "filed_kst": "2026-12-01 06:04",
-   "price": 22.8,
-   "change": 0.2,
-   "price_history": [
-    {
-     "date": "2026-11-30",
-     "close": 22.8,
-     "change": 0.2
-    },
-    {
-     "date": "2026-11-27",
-     "close": 22.75,
-     "change": -0.52
-    },
-    {
-     "date": "2026-11-25",
-     "close": 22.87,
-     "change": -0.48
-    }
-   ],
-   "market_cap": 2223615988.0,
-   "shares_outstanding": 97527017.0,
-   "industry": "Motor Vehicle Parts & Accessories",
-   "state_of_incorporation": "DE",
-   "hq": "MAUMEE, OH",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-01T06:05:42+09:00"
-  },
-  {
-   "id": "0001728117-26-000129",
-   "company": "Gossamer Bio, Inc.",
-   "ticker": "GOSS",
-   "cik": 1728117,
-   "form": "8-K",
-   "items": [
-    "8.01"
-   ],
-   "primary": "FDA",
-   "primary_key": "fda",
-   "emoji": "🏛️",
-   "types": [
-    "FDA"
-   ],
-   "confidence": 65,
-   "summary": "Food and Drug Administration (“FDA”) has accepted the Company’s New Drug Application (“NDA”) filing for seralutinib for the treatment of pulmonary arterial hypertension and granted a standard review.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1728117/000172811726000129/0001728117-26-000129-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1728117/000172811726000129/goss-20261130.htm",
-   "filed_at": "2026-11-30T16:03:40-05:00",
-   "filed_kst": "2026-12-01 06:03",
-   "price": 11.75,
-   "change": -10.85,
-   "price_history": [
-    {
-     "date": "2026-11-30",
-     "close": 11.75,
-     "change": -10.85
-    },
-    {
-     "date": "2026-11-27",
-     "close": 13.18,
-     "change": -6.33
-    },
-    {
-     "date": "2026-11-25",
-     "close": 14.07,
-     "change": 8.15
-    }
-   ],
-   "market_cap": 71867582.0,
-   "shares_outstanding": 6116390.0,
-   "industry": "Pharmaceutical Preparations",
-   "state_of_incorporation": "DE",
-   "hq": "SAN DIEGO, CA",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company"
-   ],
-   "detected_at": "2026-12-01T06:04:40+09:00"
   }
  ]
 }
