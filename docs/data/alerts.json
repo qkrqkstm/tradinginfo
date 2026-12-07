@@ -1,7 +1,58 @@
 {
- "updated_at": "2026-12-07T23:14:25+09:00",
+ "updated_at": "2026-12-07T23:19:31+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001213900-26-127077",
+   "company": "Silynxcom Ltd.",
+   "ticker": "SYNX",
+   "cik": 1976443,
+   "form": "6-K",
+   "items": [],
+   "primary": "대형계약",
+   "primary_key": "contract",
+   "emoji": "📝",
+   "types": [
+    "대형계약"
+   ],
+   "confidence": 55,
+   "summary": "TITLED \"SILYNXCOM RECEIVES FOLLOW-ON ORDER FROM ASIAN MILITARY CUSTOMER FOLLOWING PREVIOUS $3 MILLION ORDER.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1976443/000121390026127077/0001213900-26-127077-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1976443/000121390026127077/ea031465101ex99-1.htm",
+   "filed_at": "2026-12-07T09:16:15-05:00",
+   "filed_kst": "2026-12-07 23:16",
+   "price": 0.72,
+   "change": 0.01,
+   "price_history": [
+    {
+     "date": "2026-12-07",
+     "close": 0.72,
+     "change": 0.01
+    },
+    {
+     "date": "2026-12-04",
+     "close": 0.72,
+     "change": -0.69
+    },
+    {
+     "date": "2026-12-03",
+     "close": 0.73,
+     "change": -1.63
+    }
+   ],
+   "market_cap": 4776797.0,
+   "shares_outstanding": 6634440.0,
+   "industry": "Household Audio & Video Equipment",
+   "state_of_incorporation": "Israel",
+   "hq": "NETANYA, L3",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-07T23:16:45+09:00"
+  },
   {
    "id": "0001104659-26-135039",
    "company": "ALEXANDRIA REAL ESTATE EQUITIES, INC.",
@@ -15506,56 +15557,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-01T01:22:22+09:00"
-  },
-  {
-   "id": "0001628280-26-076154",
-   "company": "Valneva SE",
-   "ticker": "VALN",
-   "cik": 1836564,
-   "form": "6-K",
-   "items": [],
-   "primary": "FDA",
-   "primary_key": "fda",
-   "emoji": "🏛️",
-   "types": [
-    "FDA"
-   ],
-   "confidence": 61,
-   "summary": "” IXIARO ® is the only JE vaccine approved by the U.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1836564/000162828026076154/0001628280-26-076154-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1836564/000162828026076154/a2026_11x30xixiaroxnewxdod.htm",
-   "filed_at": "2026-11-30T10:58:39-05:00",
-   "filed_kst": "2026-12-01 00:58",
-   "price": 5.42,
-   "change": 0.74,
-   "price_history": [
-    {
-     "date": "2026-11-30",
-     "close": 5.42,
-     "change": 0.74
-    },
-    {
-     "date": "2026-11-27",
-     "close": 5.38,
-     "change": 3.96
-    },
-    {
-     "date": "2026-11-25",
-     "close": 5.18,
-     "change": 3.5
-    }
-   ],
-   "market_cap": 940585418.0,
-   "shares_outstanding": 173539745.0,
-   "industry": "Biological Products, (No Diagnostic Substances)",
-   "state_of_incorporation": "France",
-   "hq": "SAINT-HERBLAIN, I0",
-   "entity_category": [
-    "Accelerated filer"
-   ],
-   "detected_at": "2026-12-01T01:00:55+09:00"
   }
  ]
 }
