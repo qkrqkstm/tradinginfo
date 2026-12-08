@@ -1,7 +1,62 @@
 {
- "updated_at": "2026-12-08T21:39:23+09:00",
+ "updated_at": "2026-12-08T21:44:33+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001628280-26-077808",
+   "company": "HALLADOR ENERGY CO",
+   "ticker": "HNRG",
+   "cik": 788965,
+   "form": "8-K",
+   "items": [
+    "1.01",
+    "7.01",
+    "8.01",
+    "9.01"
+   ],
+   "primary": "대형계약",
+   "primary_key": "contract",
+   "emoji": "📝",
+   "types": [
+    "대형계약"
+   ],
+   "confidence": 55,
+   "summary": "EX-99.1 2 hnrgtcgfidannouncementpr-f.htm EX-99.1 - PRESS RELEASE DATED DECEMBER 8, 2026 Document EXHIBIT 99.1 Hallador Board Approves Final Investment Decision for 460-Megawatt Turtle Creek Gas Plant Announces Long-Term Target 1 of Approximately $130 Million in Average Annual Project-Level EBITDA 2 ",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/788965/000162828026077808/0001628280-26-077808-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/788965/000162828026077808/hnrgtcgfidannouncementpr-f.htm",
+   "filed_at": "2026-12-08T07:40:10-05:00",
+   "filed_kst": "2026-12-08 21:40",
+   "price": 8.95,
+   "change": -10.5,
+   "price_history": [
+    {
+     "date": "2026-12-07",
+     "close": 8.95,
+     "change": -10.5
+    },
+    {
+     "date": "2026-12-04",
+     "close": 10.0,
+     "change": -4.49
+    },
+    {
+     "date": "2026-12-03",
+     "close": 10.47,
+     "change": 1.65
+    }
+   ],
+   "market_cap": 421949996.0,
+   "shares_outstanding": 47145251.0,
+   "industry": "Electric Services",
+   "state_of_incorporation": "CO",
+   "hq": "TERRE HAUTE, IN",
+   "entity_category": [
+    "Accelerated filer"
+   ],
+   "detected_at": "2026-12-08T21:41:06+09:00"
+  },
   {
    "id": "0001104659-26-135410",
    "company": "Swvl Holdings Corp",
@@ -15542,61 +15597,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-01T20:07:12+09:00"
-  },
-  {
-   "id": "0001213900-26-125142",
-   "company": "Planet Green Holdings Corp.",
-   "ticker": "PLAG",
-   "cik": 1117057,
-   "form": "8-K",
-   "items": [
-    "1.01",
-    "8.01",
-    "9.01"
-   ],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 59,
-   "summary": "Under a separate technology transfer agreement dated November 17, 2026 (the “Transfer Agreement”), Taihe Bio agreed to acquire the Product’s formulation, production process, quality standards and registration rights from Aikesailun Bio for RMB1,550,000 (approximately US$232,500).",
-   "deal_role": "acquirer",
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026125142/0001213900-26-125142-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1117057/000121390026125142/ea031388701ex99-1.htm",
-   "filed_at": "2026-11-30T21:45:23-05:00",
-   "filed_kst": "2026-12-01 11:45",
-   "price": 0.36,
-   "change": -1.06,
-   "price_history": [
-    {
-     "date": "2026-12-01",
-     "close": 0.36,
-     "change": -1.06
-    },
-    {
-     "date": "2026-11-30",
-     "close": 0.36,
-     "change": -16.28
-    },
-    {
-     "date": "2026-11-27",
-     "close": 0.43,
-     "change": 0.0
-    }
-   ],
-   "market_cap": 5136020.0,
-   "shares_outstanding": 14266722.0,
-   "industry": "Canned, Frozen & Preservd Fruit, Veg & Food Specialties",
-   "state_of_incorporation": "NV",
-   "hq": "FLUSHING, NY",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company"
-   ],
-   "detected_at": "2026-12-01T20:05:34+09:00"
   }
  ]
 }
