@@ -1,7 +1,62 @@
 {
- "updated_at": "2026-12-09T06:09:06+09:00",
+ "updated_at": "2026-12-09T06:14:39+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001213900-26-127665",
+   "company": "ONE LIBERTY PROPERTIES INC",
+   "ticker": "OLP",
+   "cik": 712770,
+   "form": "8-K",
+   "items": [
+    "7.01",
+    "8.01",
+    "9.01"
+   ],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 63,
+   "summary": "2 ONE LIBERTY PROPERTIES DECLARES 136 TH CONSECUTIVE QUARTERLY DIVIDEND AND ANNOUNCES REPLENISHMENT OF STOCK REPURCHASE PROGRAM – Repurchased Approximately $7.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/712770/000121390026127665/0001213900-26-127665-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/712770/000121390026127665/ea031475501ex99-1.htm",
+   "filed_at": "2026-12-08T16:10:37-05:00",
+   "filed_kst": "2026-12-09 06:10",
+   "price": 20.45,
+   "change": -1.3,
+   "price_history": [
+    {
+     "date": "2026-12-08",
+     "close": 20.45,
+     "change": -1.3
+    },
+    {
+     "date": "2026-12-07",
+     "close": 20.72,
+     "change": -1.66
+    },
+    {
+     "date": "2026-12-04",
+     "close": 21.07,
+     "change": 0.77
+    }
+   ],
+   "market_cap": 447992874.0,
+   "shares_outstanding": 21906742.0,
+   "industry": "Real Estate Investment Trusts",
+   "state_of_incorporation": "MD",
+   "hq": "GREAT NECK, NY",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Smaller reporting company"
+   ],
+   "detected_at": "2026-12-09T06:11:52+09:00"
+  },
   {
    "id": "0001397187-26-000149",
    "company": "lululemon athletica inc.",
@@ -15509,57 +15564,6 @@
     "Smaller reporting company"
    ],
    "detected_at": "2026-12-01T22:34:49+09:00"
-  },
-  {
-   "id": "0001178913-26-005442",
-   "company": "RedHill Biopharma Ltd.",
-   "ticker": "RDHL",
-   "cik": 1553846,
-   "form": "6-K",
-   "items": [],
-   "primary": "FDA",
-   "primary_key": "fda",
-   "emoji": "🏛️",
-   "types": [
-    "임상통과",
-    "FDA"
-   ],
-   "confidence": 84,
-   "summary": "Opaganib has received Orphan Drug designation from the FDA for the treatment of neuroblastoma and cholangiocarcinoma.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1553846/000117891326005442/0001178913-26-005442-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1553846/000117891326005442/exhibit_99-1.htm",
-   "filed_at": "2026-12-01T08:33:34-05:00",
-   "filed_kst": "2026-12-01 22:33",
-   "price": 0.4,
-   "change": -0.03,
-   "price_history": [
-    {
-     "date": "2026-12-01",
-     "close": 0.4,
-     "change": -0.03
-    },
-    {
-     "date": "2026-11-30",
-     "close": 0.4,
-     "change": 21.21
-    },
-    {
-     "date": "2026-11-27",
-     "close": 0.33,
-     "change": 17.86
-    }
-   ],
-   "market_cap": 20369304400.0,
-   "shares_outstanding": 50923261000.0,
-   "industry": "Pharmaceutical Preparations",
-   "state_of_incorporation": "Israel",
-   "hq": "TEL AVIV, L3",
-   "entity_category": [
-    "Non-accelerated filer"
-   ],
-   "detected_at": "2026-12-01T22:34:09+09:00"
   }
  ]
 }
