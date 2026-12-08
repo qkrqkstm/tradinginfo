@@ -1,7 +1,60 @@
 {
- "updated_at": "2026-12-09T07:24:30+09:00",
+ "updated_at": "2026-12-09T07:29:15+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001193125-26-491128",
+   "company": "BYLINE BANCORP, INC.",
+   "ticker": "BY",
+   "cik": 1702750,
+   "form": "8-K",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 63,
+   "summary": "Announces Approval of New Stock Repurchase Program Chicago, IL, December 8, 2026 – Byline Bancorp, Inc.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1702750/000119312526491128/0001193125-26-491128-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1702750/000119312526491128/by-ex99_1.htm",
+   "filed_at": "2026-12-08T17:25:14-05:00",
+   "filed_kst": "2026-12-09 07:25",
+   "price": 35.27,
+   "change": -0.17,
+   "price_history": [
+    {
+     "date": "2026-12-08",
+     "close": 35.27,
+     "change": -0.17
+    },
+    {
+     "date": "2026-12-07",
+     "close": 35.33,
+     "change": -2.08
+    },
+    {
+     "date": "2026-12-04",
+     "close": 36.08,
+     "change": -0.69
+    }
+   ],
+   "market_cap": 1570093146.0,
+   "shares_outstanding": 44516392.0,
+   "industry": "State Commercial Banks",
+   "state_of_incorporation": "DE",
+   "hq": "CHICAGO, IL",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-09T07:26:04+09:00"
+  },
   {
    "id": "0001628280-26-077966",
    "company": "Chiron Real Estate Inc.",
@@ -15526,62 +15579,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-02T06:02:18+09:00"
-  },
-  {
-   "id": "0001493152-26-054838",
-   "company": "MIRA PHARMACEUTICALS, INC.",
-   "ticker": "MIRA",
-   "cik": 1904286,
-   "form": "8-K",
-   "items": [
-    "7.01",
-    "9.01"
-   ],
-   "primary": "임상통과",
-   "primary_key": "clinical",
-   "emoji": "🧪",
-   "types": [
-    "파트너십",
-    "임상통과"
-   ],
-   "confidence": 75,
-   "summary": "Ketamir-2 has successfully completed Phase 1 clinical testing and is advancing toward Phase 2a under an active IND.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1904286/000149315226054838/0001493152-26-054838-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1904286/000149315226054838/ex99-1.htm",
-   "filed_at": "2026-12-01T16:01:12-05:00",
-   "filed_kst": "2026-12-02 06:01",
-   "price": 0.21,
-   "change": -0.09,
-   "price_history": [
-    {
-     "date": "2026-12-01",
-     "close": 0.21,
-     "change": -0.09
-    },
-    {
-     "date": "2026-12-01",
-     "close": 0.21,
-     "change": -3.56
-    },
-    {
-     "date": "2026-11-30",
-     "close": 0.22,
-     "change": 3.79
-    }
-   ],
-   "market_cap": 8824638.0,
-   "shares_outstanding": 42022087.0,
-   "industry": "Pharmaceutical Preparations",
-   "state_of_incorporation": "FL",
-   "hq": "MIAMI, FL",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-02T06:02:16+09:00"
   }
  ]
 }
