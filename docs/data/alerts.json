@@ -1,7 +1,214 @@
 {
- "updated_at": "2026-12-09T05:59:20+09:00",
+ "updated_at": "2026-12-09T06:04:41+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001628280-26-077917",
+   "company": "SEACOAST BANKING CORP OF FLORIDA",
+   "ticker": "SBCF",
+   "cik": 730708,
+   "form": "8-K",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 59,
+   "summary": "01 Other Events On December 3, 2026, the Board of Directors (the “ Board ”) of Seacoast Banking Corporation of Florida (the “ Company ”) authorized the renewal of the Share Repurchase Program (the “ Share Repurchase Program ”), which was set to expire on December 31, 2026, pursuant to which the Comp",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/730708/000162828026077917/0001628280-26-077917-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/730708/000162828026077917/sbcf-20261203.htm",
+   "filed_at": "2026-12-08T16:03:28-05:00",
+   "filed_kst": "2026-12-09 06:03",
+   "price": 29.64,
+   "change": -0.37,
+   "price_history": [
+    {
+     "date": "2026-12-08",
+     "close": 29.64,
+     "change": -0.37
+    },
+    {
+     "date": "2026-12-07",
+     "close": 29.75,
+     "change": -1.46
+    },
+    {
+     "date": "2026-12-04",
+     "close": 30.19,
+     "change": -0.3
+    }
+   ],
+   "market_cap": 2859728910.0,
+   "shares_outstanding": 96482082.0,
+   "industry": "State Commercial Banks",
+   "state_of_incorporation": "FL",
+   "hq": "STUART, FL",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-09T06:04:40+09:00"
+  },
+  {
+   "id": "0001549595-26-000058",
+   "company": "Nurix Therapeutics, Inc.",
+   "ticker": "NRIX",
+   "cik": 1549595,
+   "form": "8-K",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 60,
+   "summary": ", “Sanofi”), of Sanofi’s election to terminate STAT6 as a collaboration target under the Collaboration and License Agreement between the Company and Genzyme Corporation, dated December 19, 2019, as amended (the “Sanofi Agreement”).",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1549595/000154959526000058/0001549595-26-000058-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1549595/000154959526000058/nrix-20261202.htm",
+   "filed_at": "2026-12-08T16:03:20-05:00",
+   "filed_kst": "2026-12-09 06:03",
+   "price": 14.26,
+   "change": -4.62,
+   "price_history": [
+    {
+     "date": "2026-12-08",
+     "close": 14.26,
+     "change": -4.62
+    },
+    {
+     "date": "2026-12-07",
+     "close": 14.95,
+     "change": -1.97
+    },
+    {
+     "date": "2026-12-04",
+     "close": 15.25,
+     "change": -0.72
+    }
+   ],
+   "market_cap": 1557902348.0,
+   "shares_outstanding": 109249814.0,
+   "industry": "Pharmaceutical Preparations",
+   "state_of_incorporation": "DE",
+   "hq": "BRISBANE, CA",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-09T06:04:05+09:00"
+  },
+  {
+   "id": "0001493152-26-055843",
+   "company": "MIRA PHARMACEUTICALS, INC.",
+   "ticker": "MIRA",
+   "cik": 1904286,
+   "form": "8-K",
+   "items": [
+    "7.01",
+    "9.01"
+   ],
+   "primary": "임상통과",
+   "primary_key": "clinical",
+   "emoji": "🧪",
+   "types": [
+    "임상통과"
+   ],
+   "confidence": 64,
+   "summary": "At the effective oral dose, SKNY-1 demonstrated statistically significant weight and fat reduction, a significant shift in the body’s energy utilization toward fat, and a statistically significant 34% reduction in brown fat mass relative to body weight compared with vehicle-treated animals.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1904286/000149315226055843/0001493152-26-055843-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1904286/000149315226055843/ex99-1.htm",
+   "filed_at": "2026-12-08T16:01:36-05:00",
+   "filed_kst": "2026-12-09 06:01",
+   "price": 0.15,
+   "change": 0.07,
+   "price_history": [
+    {
+     "date": "2026-12-08",
+     "close": 0.15,
+     "change": 0.07
+    },
+    {
+     "date": "2026-12-08",
+     "close": 0.15,
+     "change": -1.41
+    },
+    {
+     "date": "2026-12-07",
+     "close": 0.15,
+     "change": -4.49
+    }
+   ],
+   "market_cap": 6303313.0,
+   "shares_outstanding": 42022087.0,
+   "industry": "Pharmaceutical Preparations",
+   "state_of_incorporation": "FL",
+   "hq": "MIAMI, FL",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-09T06:02:45+09:00"
+  },
+  {
+   "id": "0001493152-26-055842",
+   "company": "Gix Internet Ltd.",
+   "ticker": "GIXI",
+   "cik": 1782265,
+   "form": "6-K",
+   "items": [],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 64,
+   "summary": "1 Gix Announces Strategic Collaboration with Starmet for AI-Powered Hospital Robot Fleet Platform Expansion in Canada and Europe Starmet and deliverz.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1782265/000149315226055842/0001493152-26-055842-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1782265/000149315226055842/ex99-1.htm",
+   "filed_at": "2026-12-08T16:01:22-05:00",
+   "filed_kst": "2026-12-09 06:01",
+   "price": 3.16,
+   "change": -11.48,
+   "price_history": [
+    {
+     "date": "2026-12-08",
+     "close": 3.16,
+     "change": -11.48
+    },
+    {
+     "date": "2026-12-07",
+     "close": 3.57,
+     "change": 0.56
+    },
+    {
+     "date": "2026-12-04",
+     "close": 3.55,
+     "change": -13.41
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Services-Prepackaged Software",
+   "state_of_incorporation": "Israel",
+   "hq": "HERZELIA, L3",
+   "entity_category": null,
+   "detected_at": "2026-12-09T06:02:11+09:00"
+  },
   {
    "id": "0001654954-26-010430",
    "company": "HSBC HOLDINGS PLC",
@@ -15379,221 +15586,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-01T22:01:52+09:00"
-  },
-  {
-   "id": "0001493152-26-054770",
-   "company": "AgEagle Aerial Systems Inc.",
-   "ticker": "UAVS",
-   "cik": 8504,
-   "form": "8-K",
-   "items": [
-    "2.02",
-    "9.01"
-   ],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 56,
-   "summary": "eBee VISION production, and the ThirdEye USA counter-UAS joint venture, in which it holds a 51% controlling interest, operating under one roof in Allen, Texas, along with strategic positions in Aerodrome Group Ltd.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/8504/000149315226054770/0001493152-26-054770-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/8504/000149315226054770/ex99-1.htm",
-   "filed_at": "2026-12-01T08:00:34-05:00",
-   "filed_kst": "2026-12-01 22:00",
-   "price": 0.27,
-   "change": 1.11,
-   "price_history": [
-    {
-     "date": "2026-12-01",
-     "close": 0.27,
-     "change": 1.11
-    },
-    {
-     "date": "2026-11-30",
-     "close": 0.27,
-     "change": 8.0
-    },
-    {
-     "date": "2026-11-27",
-     "close": 0.25,
-     "change": -13.79
-    }
-   ],
-   "market_cap": 17293794.0,
-   "shares_outstanding": 64051088.0,
-   "industry": "Aircraft",
-   "state_of_incorporation": "NV",
-   "hq": "ALLEN, TX",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company"
-   ],
-   "detected_at": "2026-12-01T22:01:48+09:00"
-  },
-  {
-   "id": "0001213900-26-125198",
-   "company": "FORUM MARKETS Inc",
-   "ticker": "FRMM",
-   "cik": 1690080,
-   "form": "8-K",
-   "items": [
-    "1.02",
-    "7.01",
-    "8.01",
-    "9.01"
-   ],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 56,
-   "summary": "(“Edge Node”), which previously held a 49% economic interest in the joint venture, has been bought out, leaving Forum with the full economic benefit of the platform’s future profits and cash flows.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1690080/000121390026125198/0001213900-26-125198-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1690080/000121390026125198/ea031394701ex99-1.htm",
-   "filed_at": "2026-12-01T08:00:38-05:00",
-   "filed_kst": "2026-12-01 22:00",
-   "price": 2.15,
-   "change": -3.38,
-   "price_history": [
-    {
-     "date": "2026-11-30",
-     "close": 2.14,
-     "change": -3.38
-    },
-    {
-     "date": "2026-11-27",
-     "close": 2.22,
-     "change": -5.53
-    },
-    {
-     "date": "2026-11-25",
-     "close": 2.35,
-     "change": 4.91
-    }
-   ],
-   "market_cap": 30074942.0,
-   "shares_outstanding": 13988345.0,
-   "industry": "Finance Services",
-   "state_of_incorporation": null,
-   "hq": "PALM BEACH, FL",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company"
-   ],
-   "detected_at": "2026-12-01T22:01:45+09:00"
-  },
-  {
-   "id": "0001213900-26-125191",
-   "company": "Iron Horse Acquisition II Corp.",
-   "ticker": "IRHO",
-   "cik": 2051985,
-   "form": "8-K",
-   "items": [
-    "7.01",
-    "9.01"
-   ],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 63,
-   "summary": "ELECTRA AI has entered into the Merger Agreement with Iron Horse Acquisition II Corp.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2051985/000121390026125191/0001213900-26-125191-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2051985/000121390026125191/ea031379001ex99-1.htm",
-   "filed_at": "2026-12-01T07:56:26-05:00",
-   "filed_kst": "2026-12-01 21:56",
-   "price": 10.13,
-   "change": 0.0,
-   "price_history": [
-    {
-     "date": "2026-11-30",
-     "close": 10.13,
-     "change": 0.0
-    },
-    {
-     "date": "2026-11-27",
-     "close": 10.13,
-     "change": 0.1
-    },
-    {
-     "date": "2026-11-25",
-     "close": 10.12,
-     "change": 0.0
-    }
-   ],
-   "market_cap": 297011600.0,
-   "shares_outstanding": 29320000.0,
-   "industry": "Services-Business Services, NEC",
-   "state_of_incorporation": null,
-   "hq": "BOCA RATON, FL",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-01T21:57:39+09:00"
-  },
-  {
-   "id": "0001104659-26-133083",
-   "company": "Organon & Co.",
-   "ticker": "OGN",
-   "cik": 1821825,
-   "form": "8-K",
-   "items": [
-    "8.01"
-   ],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 63,
-   "summary": "The Notices are expected to provide for the redemption of all Notes outstanding on the date of the closing of the transactions contemplated by the Agreement and Plan of Merger, dated April 26, 2026 (the “ Merger Agreement ”), by and among the Company, Sun Pharmaceutical Holdings USA, Inc.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1821825/000110465926133083/0001104659-26-133083-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1821825/000110465926133083/tm2630939d1_8k.htm",
-   "filed_at": "2026-12-01T07:42:50-05:00",
-   "filed_kst": "2026-12-01 21:42",
-   "price": 13.92,
-   "change": 0.51,
-   "price_history": [
-    {
-     "date": "2026-11-30",
-     "close": 13.92,
-     "change": 0.51
-    },
-    {
-     "date": "2026-11-27",
-     "close": 13.85,
-     "change": -0.07
-    },
-    {
-     "date": "2026-11-25",
-     "close": 13.86,
-     "change": -0.43
-    }
-   ],
-   "market_cap": 3655692449.0,
-   "shares_outstanding": 262621584.0,
-   "industry": "Pharmaceutical Preparations",
-   "state_of_incorporation": null,
-   "hq": "JERSEY CITY, NJ",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-01T21:43:41+09:00"
   }
  ]
 }
