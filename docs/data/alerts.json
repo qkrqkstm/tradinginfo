@@ -1,7 +1,116 @@
 {
- "updated_at": "2026-12-09T06:29:16+09:00",
+ "updated_at": "2026-12-09T06:34:31+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001520138-26-000564",
+   "company": "BIOVIE INC.",
+   "ticker": "BIVI",
+   "cik": 1580149,
+   "form": "8-K",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "primary": "FDA",
+   "primary_key": "fda",
+   "emoji": "🏛️",
+   "types": [
+    "자사주매입",
+    "FDA"
+   ],
+   "confidence": 79,
+   "summary": "In liver disease, BioVie is advancing BIV201, a continuous infusion of terlipressin treatment that has received FDA Orphan and Fast Track designations.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000564/0001520138-26-000564-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1580149/000152013826000564/bivi-20261208_8kex99z1.htm",
+   "filed_at": "2026-12-08T16:30:40-05:00",
+   "filed_kst": "2026-12-09 06:30",
+   "price": 0.84,
+   "change": 4.22,
+   "price_history": [
+    {
+     "date": "2026-12-08",
+     "close": 0.84,
+     "change": 4.22
+    },
+    {
+     "date": "2026-12-07",
+     "close": 0.8,
+     "change": -2.78
+    },
+    {
+     "date": "2026-12-04",
+     "close": 0.83,
+     "change": -3.61
+    }
+   ],
+   "market_cap": 9008768.0,
+   "shares_outstanding": 10724724.0,
+   "industry": "Pharmaceutical Preparations",
+   "state_of_incorporation": "NV",
+   "hq": "CARSON CITY, NV",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Smaller reporting company"
+   ],
+   "detected_at": "2026-12-09T06:32:02+09:00"
+  },
+  {
+   "id": "0000726958-26-000093",
+   "company": "CASEYS GENERAL STORES INC",
+   "ticker": "CASY",
+   "cik": 726958,
+   "form": "8-K",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입",
+    "가이던스상향"
+   ],
+   "confidence": 62,
+   "summary": "The Company has approximately $922 million remaining under its existing share repurchase authorization.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/726958/000072695826000093/0000726958-26-000093-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/726958/000072695826000093/q2fy2027earningspressrelea.htm",
+   "filed_at": "2026-12-08T16:30:23-05:00",
+   "filed_kst": "2026-12-09 06:30",
+   "price": 720.5,
+   "change": 0.27,
+   "price_history": [
+    {
+     "date": "2026-12-08",
+     "close": 720.5,
+     "change": 0.27
+    },
+    {
+     "date": "2026-12-07",
+     "close": 718.55,
+     "change": -0.55
+    },
+    {
+     "date": "2026-12-04",
+     "close": 722.52,
+     "change": 1.68
+    }
+   ],
+   "market_cap": 26629800324.0,
+   "shares_outstanding": 36960167.0,
+   "industry": "Retail-Auto Dealers & Gasoline Stations",
+   "state_of_incorporation": "IA",
+   "hq": "ANKENY, IA",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-09T06:31:24+09:00"
+  },
   {
    "id": "0001104659-26-135605",
    "company": "DIVERSIFIED HEALTHCARE TRUST",
@@ -15458,108 +15567,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-01T23:00:53+09:00"
-  },
-  {
-   "id": "0001104659-26-133118",
-   "company": "TELECOM ARGENTINA SA",
-   "ticker": "TEO",
-   "cik": 932470,
-   "form": "6-K",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 59,
-   "summary": "Lastly, the Company hereby informs that, following receipt of the relevant regulatory approvals, the Board of Directors of the Company and the Board of Directors of TMA, at their respective meetings held on the date hereof, approved the Framework Merger Agreement entered into by the Company and TMA,",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/932470/000110465926133118/0001104659-26-133118-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/932470/000110465926133118/tm2630945d1_6k.htm",
-   "filed_at": "2026-12-01T08:56:37-05:00",
-   "filed_kst": "2026-12-01 22:56",
-   "price": 10.63,
-   "change": 1.33,
-   "price_history": [
-    {
-     "date": "2026-11-30",
-     "close": 10.63,
-     "change": 1.33
-    },
-    {
-     "date": "2026-11-27",
-     "close": 10.49,
-     "change": 1.94
-    },
-    {
-     "date": "2026-11-25",
-     "close": 10.29,
-     "change": 5.65
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Telephone Communications (No Radiotelephone)",
-   "state_of_incorporation": null,
-   "hq": "BUENOS AIRES",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-01T22:57:34+09:00"
-  },
-  {
-   "id": "0001493152-26-054787",
-   "company": "REGENTIS BIOMATERIALS LTD.",
-   "ticker": "RGNT",
-   "cik": 1912966,
-   "form": "6-K",
-   "items": [],
-   "primary": "FDA",
-   "primary_key": "fda",
-   "emoji": "🏛️",
-   "types": [
-    "임상통과",
-    "FDA"
-   ],
-   "confidence": 80,
-   "summary": "The extended follow-up initiative will complement Regentis’ ongoing pivotal Phase III clinical trial, which is intended to support a Premarket Approval (PMA) application to the U.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1912966/000149315226054787/0001493152-26-054787-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1912966/000149315226054787/ex99-1.htm",
-   "filed_at": "2026-12-01T08:50:08-05:00",
-   "filed_kst": "2026-12-01 22:50",
-   "price": 1.05,
-   "change": 9.03,
-   "price_history": [
-    {
-     "date": "2026-11-30",
-     "close": 1.05,
-     "change": 9.03
-    },
-    {
-     "date": "2026-11-27",
-     "close": 0.96,
-     "change": 4.11
-    },
-    {
-     "date": "2026-11-25",
-     "close": 0.93,
-     "change": 15.62
-    }
-   ],
-   "market_cap": 5438347.0,
-   "shares_outstanding": 5179378.0,
-   "industry": "Orthopedic, Prosthetic & Surgical Appliances & Supplies",
-   "state_of_incorporation": "Israel",
-   "hq": "OR AKIVA",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-01T22:51:28+09:00"
   }
  ]
 }
