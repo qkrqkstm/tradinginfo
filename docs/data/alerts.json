@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-09T07:05:02+09:00",
+ "updated_at": "2026-12-09T07:09:08+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001292814-26-005470",
+   "company": "Nu Holdings Ltd.",
+   "ticker": "NU",
+   "cik": 1691493,
+   "form": "6-K",
+   "items": [],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 67,
+   "summary": "Yes No ( X ) Nu Holdings Authorizes New Share Repurchase Program of up to US$2.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1691493/000129281426005470/0001292814-26-005470-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1691493/000129281426005470/nu20261208_6k.htm",
+   "filed_at": "2026-12-08T17:07:52-05:00",
+   "filed_kst": "2026-12-09 07:07",
+   "price": 12.01,
+   "change": -0.58,
+   "price_history": [
+    {
+     "date": "2026-12-08",
+     "close": 12.01,
+     "change": -0.58
+    },
+    {
+     "date": "2026-12-07",
+     "close": 12.08,
+     "change": 0.75
+    },
+    {
+     "date": "2026-12-04",
+     "close": 11.99,
+     "change": -1.4
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Finance Services",
+   "state_of_incorporation": "Cayman Islands",
+   "hq": "SAO PAULO, SP, D5",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-09T07:08:19+09:00"
+  },
   {
    "id": "0001171843-26-007960",
    "company": "Inventiva S.A.",
@@ -15530,57 +15580,6 @@
     "Accelerated filer"
    ],
    "detected_at": "2026-12-02T06:02:14+09:00"
-  },
-  {
-   "id": "0001493152-26-054837",
-   "company": "GrowHub Ltd",
-   "ticker": "TGHL",
-   "cik": 2024114,
-   "form": "6-K",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 59,
-   "summary": "The closing (the “Closing”) of the purchase and sale of the Class A Ordinary Shares to be acquired by such Purchasers from the Company under this Agreement shall take place remotely at such time as the parties hereto have executed this Agreement and all of the conditions set forth in Section 1.",
-   "deal_role": "target",
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2024114/000149315226054837/0001493152-26-054837-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2024114/000149315226054837/ex10-1.htm",
-   "filed_at": "2026-12-01T16:00:29-05:00",
-   "filed_kst": "2026-12-02 06:00",
-   "price": 0.17,
-   "change": -0.06,
-   "price_history": [
-    {
-     "date": "2026-12-01",
-     "close": 0.17,
-     "change": -0.06
-    },
-    {
-     "date": "2026-12-01",
-     "close": 0.17,
-     "change": 7.56
-    },
-    {
-     "date": "2026-11-30",
-     "close": 0.16,
-     "change": -42.03
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Services-Computer Processing & Data Preparation",
-   "state_of_incorporation": null,
-   "hq": "SINGAPORE",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-02T06:00:57+09:00"
   }
  ]
 }
