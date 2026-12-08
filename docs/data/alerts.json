@@ -1,7 +1,60 @@
 {
- "updated_at": "2026-12-08T22:44:28+09:00",
+ "updated_at": "2026-12-08T22:49:17+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001493152-26-055777",
+   "company": "Eightco Holdings Inc.",
+   "ticker": "ORBS",
+   "cik": 1892492,
+   "form": "8-K",
+   "items": [
+    "7.01",
+    "9.01"
+   ],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 59,
+   "summary": "” Eightco has continued to execute its share repurchase program, having repurchased over 66 million shares in 2026 to date.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1892492/000149315226055777/0001493152-26-055777-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1892492/000149315226055777/ex99-1.htm",
+   "filed_at": "2026-12-08T08:45:29-05:00",
+   "filed_kst": "2026-12-08 22:45",
+   "price": 0.52,
+   "change": -0.06,
+   "price_history": [
+    {
+     "date": "2026-12-08",
+     "close": 0.52,
+     "change": -0.06
+    },
+    {
+     "date": "2026-12-07",
+     "close": 0.52,
+     "change": -4.97
+    },
+    {
+     "date": "2026-12-04",
+     "close": 0.54,
+     "change": -7.02
+    }
+   ],
+   "market_cap": 199102833.0,
+   "shares_outstanding": 382890063.0,
+   "industry": "Finance Services",
+   "state_of_incorporation": "TX",
+   "hq": "EASTON, PA",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-08T22:46:07+09:00"
+  },
   {
    "id": "0001213900-26-127473",
    "company": "Quantum Computing Inc.",
@@ -15551,59 +15604,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-01T21:01:01+09:00"
-  },
-  {
-   "id": "0001104659-26-133049",
-   "company": "Citi Trends Inc",
-   "ticker": "CTRN",
-   "cik": 1318484,
-   "form": "8-K",
-   "items": [
-    "2.02",
-    "9.01"
-   ],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입"
-   ],
-   "confidence": 59,
-   "summary": "EX-99.1 2 tm2630856d1_ex99-1.htm EXHIBIT 99.1 Exhibit 99.1 CITITRENDS REPORTS 7.3% COMPARABLE STORE SALES GROWTH IN Q3 2026, ITS NINTH CONSECUTIVE QUARTER OF GROWTH Q3 2026 total sales increased 7.9% to $212.6 million, and comparable store sales increased 18.1% on a two-year basis Net Income for the",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1318484/000110465926133049/0001104659-26-133049-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1318484/000110465926133049/tm2630856d1_ex99-1.htm",
-   "filed_at": "2026-12-01T07:00:06-05:00",
-   "filed_kst": "2026-12-01 21:00",
-   "price": 42.62,
-   "change": 0.0,
-   "price_history": [
-    {
-     "date": "2026-12-01",
-     "close": 42.62,
-     "change": 0.0
-    },
-    {
-     "date": "2026-11-30",
-     "close": 42.62,
-     "change": -4.33
-    },
-    {
-     "date": "2026-11-27",
-     "close": 44.55,
-     "change": 4.77
-    }
-   ],
-   "market_cap": 355427231.0,
-   "shares_outstanding": 8339447.0,
-   "industry": "Retail-Apparel & Accessory Stores",
-   "state_of_incorporation": "DE",
-   "hq": "SAVANNAH, GA",
-   "entity_category": [
-    "Accelerated filer"
-   ],
-   "detected_at": "2026-12-01T21:00:59+09:00"
   }
  ]
 }
