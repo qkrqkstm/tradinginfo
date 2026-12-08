@@ -1,7 +1,62 @@
 {
- "updated_at": "2026-12-09T07:19:42+09:00",
+ "updated_at": "2026-12-09T07:24:30+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001628280-26-077966",
+   "company": "Chiron Real Estate Inc.",
+   "ticker": "XRN",
+   "cik": 1533615,
+   "form": "8-K",
+   "items": [
+    "1.01",
+    "2.01",
+    "2.03",
+    "9.01"
+   ],
+   "primary": "대형계약",
+   "primary_key": "contract",
+   "emoji": "📝",
+   "types": [
+    "대형계약"
+   ],
+   "confidence": 55,
+   "summary": ", as administrative agent, entered into a Term Loan Agreement (the “Term Loan Agreement”) providing for a term loan facility with aggregate commitments of $130 million (the “Term Loan”).",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1533615/000162828026077966/0001628280-26-077966-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1533615/000162828026077966/xrn-20261204.htm",
+   "filed_at": "2026-12-08T17:22:18-05:00",
+   "filed_kst": "2026-12-09 07:22",
+   "price": 33.25,
+   "change": -0.18,
+   "price_history": [
+    {
+     "date": "2026-12-08",
+     "close": 33.25,
+     "change": -0.18
+    },
+    {
+     "date": "2026-12-07",
+     "close": 33.31,
+     "change": 2.78
+    },
+    {
+     "date": "2026-12-04",
+     "close": 32.41,
+     "change": -2.96
+    }
+   ],
+   "market_cap": 440452210.0,
+   "shares_outstanding": 13246683.0,
+   "industry": "Real Estate Investment Trusts",
+   "state_of_incorporation": "MD",
+   "hq": "BETHESDA, MD",
+   "entity_category": [
+    "Accelerated filer"
+   ],
+   "detected_at": "2026-12-09T07:23:21+09:00"
+  },
   {
    "id": "0001292814-26-005470",
    "company": "Nu Holdings Ltd.",
@@ -15527,59 +15582,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-02T06:02:16+09:00"
-  },
-  {
-   "id": "0001104659-26-133326",
-   "company": "Midland States Bancorp, Inc.",
-   "ticker": "MSBI",
-   "cik": 1466026,
-   "form": "8-K",
-   "items": [
-    "8.01",
-    "9.01"
-   ],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입"
-   ],
-   "confidence": 63,
-   "summary": "ANNOUNCES AUTHORIZATION OF NEW $45 MILLION STOCK REPURCHASE PROGRAM Effingham, IL, December 1, 2026 – Midland States Bancorp, Inc.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1466026/000110465926133326/0001104659-26-133326-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1466026/000110465926133326/tm2631025d1_ex99-1.htm",
-   "filed_at": "2026-12-01T16:01:14-05:00",
-   "filed_kst": "2026-12-02 06:01",
-   "price": 28.69,
-   "change": -1.91,
-   "price_history": [
-    {
-     "date": "2026-12-01",
-     "close": 28.69,
-     "change": -1.91
-    },
-    {
-     "date": "2026-11-30",
-     "close": 29.25,
-     "change": -0.98
-    },
-    {
-     "date": "2026-11-27",
-     "close": 29.54,
-     "change": 1.41
-    }
-   ],
-   "market_cap": 596819335.0,
-   "shares_outstanding": 20802347.0,
-   "industry": "State Commercial Banks",
-   "state_of_incorporation": "IL",
-   "hq": "EFFINGHAM, IL",
-   "entity_category": [
-    "Accelerated filer"
-   ],
-   "detected_at": "2026-12-02T06:02:14+09:00"
   }
  ]
 }
