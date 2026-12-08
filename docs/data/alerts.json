@@ -1,7 +1,60 @@
 {
- "updated_at": "2026-12-08T22:39:10+09:00",
+ "updated_at": "2026-12-08T22:44:28+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001213900-26-127473",
+   "company": "Quantum Computing Inc.",
+   "ticker": "QUBT",
+   "cik": 1758009,
+   "form": "8-K",
+   "items": [
+    "7.01",
+    "9.01"
+   ],
+   "primary": "대형계약",
+   "primary_key": "contract",
+   "emoji": "📝",
+   "types": [
+    "대형계약"
+   ],
+   "confidence": 55,
+   "summary": "Defense Technology Program $31 million follow-on order with Pacific Scientific EMC marks important milestone for QCi’s expansion in defense and national security markets HOBOKEN, N.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1758009/000121390026127473/0001213900-26-127473-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1758009/000121390026127473/ea031470201ex99-1.htm",
+   "filed_at": "2026-12-08T08:41:10-05:00",
+   "filed_kst": "2026-12-08 22:41",
+   "price": 5.49,
+   "change": -2.58,
+   "price_history": [
+    {
+     "date": "2026-12-07",
+     "close": 5.49,
+     "change": -2.58
+    },
+    {
+     "date": "2026-12-04",
+     "close": 5.63,
+     "change": -9.34
+    },
+    {
+     "date": "2026-12-03",
+     "close": 6.21,
+     "change": 11.89
+    }
+   ],
+   "market_cap": 1245855351.0,
+   "shares_outstanding": 226931758.0,
+   "industry": "Services-Prepackaged Software",
+   "state_of_incorporation": "DE",
+   "hq": "HOBOKEN, NJ",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-08T22:42:17+09:00"
+  },
   {
    "id": "0001213900-26-127465",
    "company": "Aurelion Inc.",
@@ -15551,60 +15604,6 @@
     "Accelerated filer"
    ],
    "detected_at": "2026-12-01T21:00:59+09:00"
-  },
-  {
-   "id": "0001104659-26-133026",
-   "company": "Hut 8 Corp.",
-   "ticker": "HUT",
-   "cik": 1964789,
-   "form": "8-K",
-   "items": [
-    "1.01",
-    "8.01",
-    "9.01"
-   ],
-   "primary": "대형계약",
-   "primary_key": "contract",
-   "emoji": "📝",
-   "types": [
-    "대형계약"
-   ],
-   "confidence": 55,
-   "summary": "(Nasdaq, TSX: HUT) (“Hut 8” or the “Company”), an energy infrastructure platform integrating power, digital infrastructure, and compute at scale to fuel next-generation, energy-intensive technologies, today announced that it has signed an 18-year, $7.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926133026/0001104659-26-133026-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1964789/000110465926133026/tm2630922d1_ex99-1.htm",
-   "filed_at": "2026-12-01T06:35:26-05:00",
-   "filed_kst": "2026-12-01 20:35",
-   "price": 56.35,
-   "change": 0.0,
-   "price_history": [
-    {
-     "date": "2026-12-01",
-     "close": 56.35,
-     "change": 0.0
-    },
-    {
-     "date": "2026-11-30",
-     "close": 56.35,
-     "change": 7.42
-    },
-    {
-     "date": "2026-11-27",
-     "close": 52.46,
-     "change": 7.43
-    }
-   ],
-   "market_cap": 6764116281.0,
-   "shares_outstanding": 120037556.0,
-   "industry": "Finance Services",
-   "state_of_incorporation": "DE",
-   "hq": "MIAMI, FL",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-01T20:36:12+09:00"
   }
  ]
 }
