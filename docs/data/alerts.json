@@ -1,7 +1,58 @@
 {
- "updated_at": "2026-12-08T21:54:35+09:00",
+ "updated_at": "2026-12-08T21:59:20+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0000950157-26-001330",
+   "company": "DHT Holdings, Inc.",
+   "ticker": "DHT",
+   "cik": 1331284,
+   "form": "6-K",
+   "items": [],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A",
+    "파트너십"
+   ],
+   "confidence": 65,
+   "summary": "(NYSE: DHT) (“DHT” or the “Company”) today announces that it has completed the acquisition of ten companies, each being party to a contract for the construction of a VLCC, from Quantum Crude Tankers (“QCT”), an affiliate of Eastern Pacific Shipping (“EPS”).",
+   "deal_role": "acquirer",
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1331284/000095015726001330/0000950157-26-001330-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1331284/000095015726001330/ex99-1.htm",
+   "filed_at": "2026-12-08T07:56:24-05:00",
+   "filed_kst": "2026-12-08 21:56",
+   "price": 22.91,
+   "change": 4.14,
+   "price_history": [
+    {
+     "date": "2026-12-07",
+     "close": 22.91,
+     "change": 4.14
+    },
+    {
+     "date": "2026-12-04",
+     "close": 22.0,
+     "change": 0.23
+    },
+    {
+     "date": "2026-12-03",
+     "close": 21.95,
+     "change": -2.62
+    }
+   ],
+   "market_cap": 3683914414.0,
+   "shares_outstanding": 160799407.0,
+   "industry": "Deep Sea Foreign Transportation of  Freight",
+   "state_of_incorporation": "Marshall Islands",
+   "hq": "HAMILTON",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-08T21:57:03+09:00"
+  },
   {
    "id": "0001628280-26-077808",
    "company": "HALLADOR ENERGY CO",
@@ -15544,59 +15595,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-01T20:15:46+09:00"
-  },
-  {
-   "id": "0000037996-26-000197",
-   "company": "FORD MOTOR CO",
-   "ticker": "F",
-   "cik": 37996,
-   "form": "8-K",
-   "items": [
-    "2.05",
-    "9.01"
-   ],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 56,
-   "summary": "• Optimize its industrial operations in Europe through partnerships and joint ventures.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/37996/000003799626000197/0000037996-26-000197-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/37996/000003799626000197/f-20261130.htm",
-   "filed_at": "2026-12-01T06:02:54-05:00",
-   "filed_kst": "2026-12-01 20:02",
-   "price": 12.31,
-   "change": -0.16,
-   "price_history": [
-    {
-     "date": "2026-11-30",
-     "close": 12.31,
-     "change": -0.16
-    },
-    {
-     "date": "2026-11-27",
-     "close": 12.33,
-     "change": 1.31
-    },
-    {
-     "date": "2026-11-25",
-     "close": 12.17,
-     "change": 1.84
-    }
-   ],
-   "market_cap": 45883468639.0,
-   "shares_outstanding": 3727332952.0,
-   "industry": "Motor Vehicles & Passenger Car Bodies",
-   "state_of_incorporation": "DE",
-   "hq": "DEARBORN, MI",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-01T20:07:12+09:00"
   }
  ]
 }
