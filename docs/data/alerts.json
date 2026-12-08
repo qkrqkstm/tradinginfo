@@ -1,7 +1,60 @@
 {
- "updated_at": "2026-12-09T06:54:32+09:00",
+ "updated_at": "2026-12-09T06:59:16+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001437749-26-039151",
+   "company": "Orchid Island Capital, Inc.",
+   "ticker": "ORC",
+   "cik": 1518621,
+   "form": "8-K",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 59,
+   "summary": "Share Repurchase Program On June 22, 2026, the Company increased the authorization under its July 29, 2015 share repurchase program (the “Repurchase Program”) by 25 million shares, increasing the total authorization to 26,612,580.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1518621/000143774926039151/0001437749-26-039151-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1518621/000143774926039151/ex_1054846.htm",
+   "filed_at": "2026-12-08T16:55:04-05:00",
+   "filed_kst": "2026-12-09 06:55",
+   "price": 4.82,
+   "change": 0.21,
+   "price_history": [
+    {
+     "date": "2026-12-08",
+     "close": 4.82,
+     "change": 0.21
+    },
+    {
+     "date": "2026-12-07",
+     "close": 4.81,
+     "change": -1.23
+    },
+    {
+     "date": "2026-12-04",
+     "close": 4.87,
+     "change": 0.62
+    }
+   ],
+   "market_cap": 930222211.0,
+   "shares_outstanding": 192992160.0,
+   "industry": "Real Estate Investment Trusts",
+   "state_of_incorporation": "MD",
+   "hq": "VERO BEACH, FL",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-09T06:56:10+09:00"
+  },
   {
    "id": "0001213900-26-127703",
    "company": "APPLIED ENERGETICS, INC.",
@@ -15518,56 +15571,6 @@
    "hq": "VANCOUVER, A1",
    "entity_category": null,
    "detected_at": "2026-12-02T00:38:14+09:00"
-  },
-  {
-   "id": "0001178913-26-005444",
-   "company": "Sol-Gel Technologies Ltd.",
-   "ticker": "SLGL",
-   "cik": 1684693,
-   "form": "6-K",
-   "items": [],
-   "primary": "임상통과",
-   "primary_key": "clinical",
-   "emoji": "🧪",
-   "types": [
-    "임상통과"
-   ],
-   "confidence": 60,
-   "summary": "Sol-Gel recently announced positive results from a Phase 3 clinical trial of SGT-610 for the prevention of new BCCs in patients with Gorlin syndrome and plans to submit a New Drug Application to the FDA in the second quarter of 2027.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1684693/000117891326005444/0001178913-26-005444-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1684693/000117891326005444/zk2636523.htm",
-   "filed_at": "2026-12-01T09:00:39-05:00",
-   "filed_kst": "2026-12-01 23:00",
-   "price": 193.84,
-   "change": 0.0,
-   "price_history": [
-    {
-     "date": "2026-12-01",
-     "close": 193.84,
-     "change": 0.0
-    },
-    {
-     "date": "2026-11-30",
-     "close": 193.84,
-     "change": 253.85
-    },
-    {
-     "date": "2026-11-27",
-     "close": 54.78,
-     "change": -4.4
-    }
-   ],
-   "market_cap": 540068867.0,
-   "shares_outstanding": 2786158.0,
-   "industry": "Pharmaceutical Preparations",
-   "state_of_incorporation": "Israel",
-   "hq": "NESS ZIONA",
-   "entity_category": [
-    "Non-accelerated filer"
-   ],
-   "detected_at": "2026-12-01T23:01:30+09:00"
   }
  ]
 }
