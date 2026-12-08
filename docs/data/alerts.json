@@ -1,7 +1,58 @@
 {
- "updated_at": "2026-12-08T22:19:27+09:00",
+ "updated_at": "2026-12-08T22:24:24+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001213900-26-127465",
+   "company": "Aurelion Inc.",
+   "ticker": "AURE",
+   "cik": 1765850,
+   "form": "6-K",
+   "items": [],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 71,
+   "summary": ", DATED DECEMBER 8, 2026 ANNOUNCING UP TO US$4 MILLION SHARE REPURCHASE PROGRAM Exhibit 99.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1765850/000121390026127465/0001213900-26-127465-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1765850/000121390026127465/ea031479901ex99-1.htm",
+   "filed_at": "2026-12-08T08:22:07-05:00",
+   "filed_kst": "2026-12-08 22:22",
+   "price": 0.42,
+   "change": -19.81,
+   "price_history": [
+    {
+     "date": "2026-12-07",
+     "close": 0.42,
+     "change": -19.81
+    },
+    {
+     "date": "2026-12-04",
+     "close": 0.52,
+     "change": -16.13
+    },
+    {
+     "date": "2026-12-03",
+     "close": 0.62,
+     "change": -12.31
+    }
+   ],
+   "market_cap": 3843000.0,
+   "shares_outstanding": 9150000.0,
+   "industry": "Finance Services",
+   "state_of_incorporation": "Cayman Islands",
+   "hq": "HONG KONG",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-08T22:22:42+09:00"
+  },
   {
    "id": "0001817358-26-000160",
    "company": "Academy Sports & Outdoors, Inc.",
@@ -15554,62 +15605,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-01T20:36:12+09:00"
-  },
-  {
-   "id": "0001193125-26-482829",
-   "company": "American Bitcoin Corp.",
-   "ticker": "ABTC",
-   "cik": 1755953,
-   "form": "8-K",
-   "items": [
-    "1.01",
-    "1.02",
-    "7.01",
-    "9.01"
-   ],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 60,
-   "summary": "Nothing in this Agreement creates a partnership, joint venture or lease.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1755953/000119312526482829/0001193125-26-482829-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1755953/000119312526482829/abtc-ex10_1.htm",
-   "filed_at": "2026-12-01T06:30:16-05:00",
-   "filed_kst": "2026-12-01 20:30",
-   "price": 4.03,
-   "change": 5.77,
-   "price_history": [
-    {
-     "date": "2026-11-30",
-     "close": 4.03,
-     "change": 5.77
-    },
-    {
-     "date": "2026-11-27",
-     "close": 3.81,
-     "change": 2.97
-    },
-    {
-     "date": "2026-11-25",
-     "close": 3.7,
-     "change": 0.82
-    }
-   ],
-   "market_cap": 333693696.0,
-   "shares_outstanding": 82802406.0,
-   "industry": "Finance Services",
-   "state_of_incorporation": "DE",
-   "hq": "MIAMI, FL",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company"
-   ],
-   "detected_at": "2026-12-01T20:30:58+09:00"
   }
  ]
 }
