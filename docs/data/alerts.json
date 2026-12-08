@@ -1,7 +1,60 @@
 {
- "updated_at": "2026-12-08T23:54:33+09:00",
+ "updated_at": "2026-12-08T23:59:36+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0000824142-26-000094",
+   "company": "AAON, INC.",
+   "ticker": "AAON",
+   "cik": 824142,
+   "form": "8-K",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 67,
+   "summary": ", doing business as The Aaon Group (the “Company”), announced that its Board of Directors has authorized a common stock repurchase program of up to $400.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/824142/000082414226000094/0000824142-26-000094-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/824142/000082414226000094/aaon-20261207.htm",
+   "filed_at": "2026-12-08T09:58:57-05:00",
+   "filed_kst": "2026-12-08 23:58",
+   "price": 83.24,
+   "change": 0.0,
+   "price_history": [
+    {
+     "date": "2026-12-08",
+     "close": 83.24,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-08",
+     "close": 83.24,
+     "change": 2.12
+    },
+    {
+     "date": "2026-12-07",
+     "close": 81.51,
+     "change": 3.91
+    }
+   ],
+   "market_cap": 6864181413.0,
+   "shares_outstanding": 82462535.0,
+   "industry": "Air-Cond & Warm Air Heatg Equip & Comm & Indl Refrig Equip",
+   "state_of_incorporation": "NV",
+   "hq": "TULSA, OK",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-08T23:59:36+09:00"
+  },
   {
    "id": "0001292814-26-005468",
    "company": "Sigma Lithium Corp",
@@ -15545,62 +15598,6 @@
     "Smaller reporting company"
    ],
    "detected_at": "2026-12-01T21:33:51+09:00"
-  },
-  {
-   "id": "0001193125-26-482919",
-   "company": "Rapport Therapeutics, Inc.",
-   "ticker": "RAPP",
-   "cik": 2012593,
-   "form": "8-K",
-   "items": [
-    "7.01",
-    "8.01",
-    "9.01"
-   ],
-   "primary": "FDA",
-   "primary_key": "fda",
-   "emoji": "🏛️",
-   "types": [
-    "FDA"
-   ],
-   "confidence": 61,
-   "summary": "More than 30 antiseizure medications have been approved by the U.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2012593/000119312526482919/0001193125-26-482919-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2012593/000119312526482919/d16445dex991.htm",
-   "filed_at": "2026-12-01T07:29:41-05:00",
-   "filed_kst": "2026-12-01 21:29",
-   "price": 26.67,
-   "change": 3.81,
-   "price_history": [
-    {
-     "date": "2026-11-30",
-     "close": 26.67,
-     "change": 3.81
-    },
-    {
-     "date": "2026-11-27",
-     "close": 25.69,
-     "change": 1.46
-    },
-    {
-     "date": "2026-11-25",
-     "close": 25.32,
-     "change": 0.12
-    }
-   ],
-   "market_cap": 1580987732.0,
-   "shares_outstanding": 59279630.0,
-   "industry": "Pharmaceutical Preparations",
-   "state_of_incorporation": "DE",
-   "hq": "BOSTON, MA",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-01T21:30:57+09:00"
   }
  ]
 }
