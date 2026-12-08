@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-08T23:19:30+09:00",
+ "updated_at": "2026-12-08T23:24:27+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001493152-26-055788",
+   "company": "Foresight Autonomous Holdings Ltd.",
+   "ticker": "FRSX",
+   "cik": 1691221,
+   "form": "6-K",
+   "items": [],
+   "primary": "임상통과",
+   "primary_key": "clinical",
+   "emoji": "🧪",
+   "types": [
+    "임상통과"
+   ],
+   "confidence": 60,
+   "summary": "1 Foresight Receives Firm Purchase Order for First Commercial Production Batch of Smart City Systems in Japan Successfully completes prototype development phase with Japanese smart city and road safety solutions manufacturer; first serial commercial production deliveries scheduled for first quarter ",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1691221/000149315226055788/0001493152-26-055788-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1691221/000149315226055788/ex99-1.htm",
+   "filed_at": "2026-12-08T09:23:43-05:00",
+   "filed_kst": "2026-12-08 23:23",
+   "price": 3.66,
+   "change": -5.67,
+   "price_history": [
+    {
+     "date": "2026-12-07",
+     "close": 3.66,
+     "change": -5.67
+    },
+    {
+     "date": "2026-12-04",
+     "close": 3.88,
+     "change": 8.99
+    },
+    {
+     "date": "2026-12-03",
+     "close": 3.56,
+     "change": -9.18
+    }
+   ],
+   "market_cap": 514721981.0,
+   "shares_outstanding": 140634421.0,
+   "industry": "Services-Prepackaged Software",
+   "state_of_incorporation": "Israel",
+   "hq": "NESS ZIONA, L3",
+   "entity_category": [
+    "Non-accelerated filer"
+   ],
+   "detected_at": "2026-12-08T23:24:26+09:00"
+  },
   {
    "id": "0001178913-26-005583",
    "company": "MIND CTI LTD",
@@ -15548,61 +15598,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-01T21:16:26+09:00"
-  },
-  {
-   "id": "0001193125-26-482888",
-   "company": "EQUITY BANCSHARES INC",
-   "ticker": "EQBK",
-   "cik": 1227500,
-   "form": "8-K",
-   "items": [
-    "2.01",
-    "2.03",
-    "5.02",
-    "7.01"
-   ],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 59,
-   "summary": ", a Kansas corporation (the “ Company ”), completed its previously announced acquisition of Lincoln Bancorp, an Iowa corporation (“ Lincoln ”), pursuant to the terms of the Agreement and Plan of Reorganization, dated as of September 2, 2026 (the “ Merger Agreement ”), by and among the Company, Penny",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1227500/000119312526482888/0001193125-26-482888-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1227500/000119312526482888/d180805dex991.htm",
-   "filed_at": "2026-12-01T07:10:10-05:00",
-   "filed_kst": "2026-12-01 21:10",
-   "price": 47.13,
-   "change": -0.0,
-   "price_history": [
-    {
-     "date": "2026-12-01",
-     "close": 47.13,
-     "change": -0.0
-    },
-    {
-     "date": "2026-11-30",
-     "close": 47.13,
-     "change": -0.67
-    },
-    {
-     "date": "2026-11-27",
-     "close": 47.45,
-     "change": 0.42
-    }
-   ],
-   "market_cap": 971355615.0,
-   "shares_outstanding": 20610134.0,
-   "industry": "State Commercial Banks",
-   "state_of_incorporation": "KS",
-   "hq": "WICHITA, KS",
-   "entity_category": [
-    "Accelerated filer"
-   ],
-   "detected_at": "2026-12-01T21:11:17+09:00"
   }
  ]
 }
