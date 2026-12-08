@@ -1,7 +1,111 @@
 {
- "updated_at": "2026-12-08T23:39:26+09:00",
+ "updated_at": "2026-12-08T23:44:49+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001292814-26-005468",
+   "company": "Sigma Lithium Corp",
+   "ticker": "SGML",
+   "cik": 1848309,
+   "form": "6-K",
+   "items": [],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 56,
+   "summary": "· The resolution ends a dispute ongoing since 2024 and gives Sigma Lithium full commercial flexibility to pursue substantially larger, long-term offtake and strategic partnerships.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1848309/000129281426005468/0001292814-26-005468-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1848309/000129281426005468/ex99-1.htm",
+   "filed_at": "2026-12-08T09:40:26-05:00",
+   "filed_kst": "2026-12-08 23:40",
+   "price": 3.93,
+   "change": -1.26,
+   "price_history": [
+    {
+     "date": "2026-12-08",
+     "close": 3.93,
+     "change": -1.26
+    },
+    {
+     "date": "2026-12-07",
+     "close": 3.98,
+     "change": -8.92
+    },
+    {
+     "date": "2026-12-04",
+     "close": 4.37,
+     "change": -2.89
+    }
+   ],
+   "market_cap": 437813707.0,
+   "shares_outstanding": 111402979.0,
+   "industry": "Metal Mining",
+   "state_of_incorporation": "Canada (Federal Level)",
+   "hq": "SAO PAULO, D5",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-08T23:41:14+09:00"
+  },
+  {
+   "id": "0001279569-26-001133",
+   "company": "Trilogy Metals Inc.",
+   "ticker": "TMQ",
+   "cik": 1543418,
+   "form": "8-K",
+   "items": [
+    "7.01",
+    "9.01"
+   ],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 56,
+   "summary": "On December 19, 2019, South32 Limited, a globally diversified mining and metals company, exercised its option to form a 50/50 joint venture with Trilogy Metals.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1543418/000127956926001133/0001279569-26-001133-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1543418/000127956926001133/ex991.htm",
+   "filed_at": "2026-12-08T09:40:08-05:00",
+   "filed_kst": "2026-12-08 23:40",
+   "price": 1.45,
+   "change": -2.68,
+   "price_history": [
+    {
+     "date": "2026-12-08",
+     "close": 1.45,
+     "change": -2.68
+    },
+    {
+     "date": "2026-12-07",
+     "close": 1.49,
+     "change": -5.7
+    },
+    {
+     "date": "2026-12-04",
+     "close": 1.58,
+     "change": -5.39
+    }
+   ],
+   "market_cap": 262973753.0,
+   "shares_outstanding": 181361209.0,
+   "industry": "Gold and Silver Ores",
+   "state_of_incorporation": "British Columbia, Canada",
+   "hq": "VANCOUVER, A1",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Smaller reporting company"
+   ],
+   "detected_at": "2026-12-08T23:41:12+09:00"
+  },
   {
    "id": "0001493152-26-055788",
    "company": "Foresight Autonomous Holdings Ltd.",
@@ -15497,107 +15601,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-01T21:30:57+09:00"
-  },
-  {
-   "id": "0001654954-26-010250",
-   "company": "Wise Group plc",
-   "ticker": "WSE",
-   "cik": 2099039,
-   "form": "6-K",
-   "items": [],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입",
-    "대형계약"
-   ],
-   "confidence": 69,
-   "summary": "6450 NASDAQ The repurchases form part of the Company's share buyback program announced on July 21, 2026 (the \"Buyback\").",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2099039/000165495426010250/0001654954-26-010250-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2099039/000165495426010250/a2742f.htm",
-   "filed_at": "2026-12-01T07:24:30-05:00",
-   "filed_kst": "2026-12-01 21:24",
-   "price": 11.73,
-   "change": -0.68,
-   "price_history": [
-    {
-     "date": "2026-11-30",
-     "close": 11.73,
-     "change": -0.68
-    },
-    {
-     "date": "2026-11-27",
-     "close": 11.81,
-     "change": 1.11
-    },
-    {
-     "date": "2026-11-25",
-     "close": 11.68,
-     "change": 2.64
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Services-Business Services, NEC",
-   "state_of_incorporation": "Jersey",
-   "hq": "LONDON",
-   "entity_category": [
-    "Non-accelerated filer"
-   ],
-   "detected_at": "2026-12-01T21:25:31+09:00"
-  },
-  {
-   "id": "0001654954-26-010248",
-   "company": "RENTOKIL INITIAL PLC /FI",
-   "ticker": "RTO",
-   "cik": 930157,
-   "form": "6-K",
-   "items": [],
-   "primary": "주식소각",
-   "primary_key": "retirement",
-   "emoji": "🔥",
-   "types": [
-    "주식소각"
-   ],
-   "confidence": 59,
-   "summary": "Following the cancellation of the repurchased shares, the Company has 2,515,436,945 ordinary shares in issue.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/930157/000165495426010248/0001654954-26-010248-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/930157/000165495426010248/a2741f.htm",
-   "filed_at": "2026-12-01T07:15:50-05:00",
-   "filed_kst": "2026-12-01 21:15",
-   "price": 24.86,
-   "change": -1.74,
-   "price_history": [
-    {
-     "date": "2026-11-30",
-     "close": 24.86,
-     "change": -1.74
-    },
-    {
-     "date": "2026-11-27",
-     "close": 25.3,
-     "change": 1.69
-    },
-    {
-     "date": "2026-11-25",
-     "close": 24.88,
-     "change": 0.93
-    }
-   ],
-   "market_cap": 62797351541.0,
-   "shares_outstanding": 2526039885.0,
-   "industry": "Services-Management Services",
-   "state_of_incorporation": "United Kingdom",
-   "hq": "CRAWLEY",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-01T21:16:26+09:00"
   }
  ]
 }
