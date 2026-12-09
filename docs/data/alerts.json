@@ -1,7 +1,107 @@
 {
- "updated_at": "2026-12-10T06:14:21+09:00",
+ "updated_at": "2026-12-10T06:19:26+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001104659-26-135955",
+   "company": "Vireo Growth Inc.",
+   "ticker": "VREOF",
+   "cik": 1771706,
+   "form": "425",
+   "items": [],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 63,
+   "summary": ", a British Columbia corporation (“Vireo”), entered into an Agreement and Plan of Merger (the “Merger Agreement”) with Planet 13 Holdings Inc.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1771706/000110465926135955/0001104659-26-135955-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1771706/000110465926135955/tm2628083d7_425.htm",
+   "filed_at": "2026-12-09T16:18:52-05:00",
+   "filed_kst": "2026-12-10 06:18",
+   "price": 5.34,
+   "change": 14.84,
+   "price_history": [
+    {
+     "date": "2026-12-09",
+     "close": 5.34,
+     "change": 14.84
+    },
+    {
+     "date": "2026-12-08",
+     "close": 4.65,
+     "change": -4.91
+    },
+    {
+     "date": "2026-12-07",
+     "close": 4.89,
+     "change": -6.5
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Pharmaceutical Preparations",
+   "state_of_incorporation": "British Columbia, Canada",
+   "hq": "MINNEAPOLIS, MN",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-10T06:19:25+09:00"
+  },
+  {
+   "id": "0001104659-26-135955",
+   "company": "Planet 13 Holdings Inc.",
+   "ticker": "PLNH",
+   "cik": 1813452,
+   "form": "425",
+   "items": [],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 63,
+   "summary": ", a British Columbia corporation (“Vireo”), entered into an Agreement and Plan of Merger (the “Merger Agreement”) with Planet 13 Holdings Inc.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1813452/000110465926135955/0001104659-26-135955-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1813452/000110465926135955/tm2628083d7_425.htm",
+   "filed_at": "2026-12-09T16:18:52-05:00",
+   "filed_kst": "2026-12-10 06:18",
+   "price": 0.07,
+   "change": 2.82,
+   "price_history": [
+    {
+     "date": "2026-12-09",
+     "close": 0.07,
+     "change": 2.82
+    },
+    {
+     "date": "2026-12-08",
+     "close": 0.07,
+     "change": -4.05
+    },
+    {
+     "date": "2026-12-07",
+     "close": 0.07,
+     "change": -7.5
+    }
+   ],
+   "market_cap": 23472362.0,
+   "shares_outstanding": 335319455.0,
+   "industry": "Agricultural Production-Crops",
+   "state_of_incorporation": "NV",
+   "hq": "LAS VEGAS, NV",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-10T06:19:23+09:00"
+  },
   {
    "id": "0000014846-26-000052",
    "company": "BRT Apartments Corp.",
@@ -15423,110 +15523,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-02T22:00:55+09:00"
-  },
-  {
-   "id": "0001140361-26-046463",
-   "company": "SIGA TECHNOLOGIES INC",
-   "ticker": "SIGA",
-   "cik": 1010086,
-   "form": "8-K",
-   "items": [
-    "1.01",
-    "7.01",
-    "9.01"
-   ],
-   "primary": "대형계약",
-   "primary_key": "contract",
-   "emoji": "📝",
-   "types": [
-    "대형계약"
-   ],
-   "confidence": 59,
-   "summary": "This contract is separate and incremental to the contract for up to approximately $15 million of oral TPOXX ® awarded to SIGA by PSPC on behalf of the Canadian Department of National Defence in October.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1010086/000114036126046463/0001140361-26-046463-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1010086/000114036126046463/ef20086917_ex99-1.htm",
-   "filed_at": "2026-12-02T07:35:36-05:00",
-   "filed_kst": "2026-12-02 21:35",
-   "price": 2.64,
-   "change": -2.22,
-   "price_history": [
-    {
-     "date": "2026-12-01",
-     "close": 2.64,
-     "change": -2.22
-    },
-    {
-     "date": "2026-11-30",
-     "close": 2.7,
-     "change": 0.37
-    },
-    {
-     "date": "2026-11-27",
-     "close": 2.69,
-     "change": 2.67
-    }
-   ],
-   "market_cap": 189697240.0,
-   "shares_outstanding": 71855015.0,
-   "industry": "Pharmaceutical Preparations",
-   "state_of_incorporation": "DE",
-   "hq": "NEW YORK, NY",
-   "entity_category": [
-    "Accelerated filer"
-   ],
-   "detected_at": "2026-12-02T21:36:06+09:00"
-  },
-  {
-   "id": "0000950103-26-018633",
-   "company": "Helus Pharma Inc.",
-   "ticker": "HELP",
-   "cik": 1833141,
-   "form": "6-K",
-   "items": [],
-   "primary": "FDA",
-   "primary_key": "fda",
-   "emoji": "🏛️",
-   "types": [
-    "FDA"
-   ],
-   "confidence": 61,
-   "summary": "Helus Pharma is currently developing HLP003, a proprietary NSA, in Phase 3 clinical development for the adjunctive treatment of major depressive disorder, which has received Breakthrough Therapy Designation from the U.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1833141/000095010326018633/0000950103-26-018633-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1833141/000095010326018633/dp257902_ex9901.htm",
-   "filed_at": "2026-12-02T07:30:21-05:00",
-   "filed_kst": "2026-12-02 21:30",
-   "price": 9.04,
-   "change": -0.77,
-   "price_history": [
-    {
-     "date": "2026-12-01",
-     "close": 9.04,
-     "change": -0.77
-    },
-    {
-     "date": "2026-11-30",
-     "close": 9.11,
-     "change": -0.22
-    },
-    {
-     "date": "2026-11-27",
-     "close": 9.13,
-     "change": 12.3
-    }
-   ],
-   "market_cap": 195274920.0,
-   "shares_outstanding": 21601208.0,
-   "industry": "Pharmaceutical Preparations",
-   "state_of_incorporation": "British Columbia, Canada",
-   "hq": "TORONTO",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-02T21:31:26+09:00"
   }
  ]
 }
