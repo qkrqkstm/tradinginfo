@@ -1,7 +1,58 @@
 {
- "updated_at": "2026-12-09T22:29:18+09:00",
+ "updated_at": "2026-12-09T22:34:48+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001213900-26-127871",
+   "company": "Eco Wave Power Global AB (publ)",
+   "ticker": "WAVE",
+   "cik": 1846715,
+   "form": "6-K",
+   "items": [],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 56,
+   "summary": "” International Funding and Strategic Partnerships The Federated States of Micronesia benefits from established international development relationships with the United States, Japan, Australia, the World Bank, the Asian Development Bank and other international institutions.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1846715/000121390026127871/0001213900-26-127871-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1846715/000121390026127871/ea031486001ex99-1.htm",
+   "filed_at": "2026-12-09T08:30:28-05:00",
+   "filed_kst": "2026-12-09 22:30",
+   "price": 2.38,
+   "change": -13.14,
+   "price_history": [
+    {
+     "date": "2026-12-08",
+     "close": 2.38,
+     "change": -13.14
+    },
+    {
+     "date": "2026-12-07",
+     "close": 2.74,
+     "change": -5.84
+    },
+    {
+     "date": "2026-12-04",
+     "close": 2.91,
+     "change": -7.91
+    }
+   ],
+   "market_cap": 111187193.0,
+   "shares_outstanding": 46717308.0,
+   "industry": "Electric Services",
+   "state_of_incorporation": "Sweden",
+   "hq": "STOCKHOLM, V7",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-09T22:31:37+09:00"
+  },
   {
    "id": "0001437749-26-039193",
    "company": "Perma-Pipe International Holdings, Inc.",
@@ -15522,56 +15573,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-02T06:40:34+09:00"
-  },
-  {
-   "id": "0001193125-26-483788",
-   "company": "MASTEC INC",
-   "ticker": "MTZ",
-   "cik": 15615,
-   "form": "8-K",
-   "items": [],
-   "primary": "대형계약",
-   "primary_key": "contract",
-   "emoji": "📝",
-   "types": [
-    "대형계약"
-   ],
-   "confidence": 55,
-   "summary": "The Company intends to use the net proceeds from the Senior Notes Offering to repay all of its $1.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/15615/000119312526483788/0001193125-26-483788-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/15615/000119312526483788/d504280dex991.htm",
-   "filed_at": "2026-12-01T16:33:10-05:00",
-   "filed_kst": "2026-12-02 06:33",
-   "price": 181.93,
-   "change": 0.0,
-   "price_history": [
-    {
-     "date": "2026-12-01",
-     "close": 181.93,
-     "change": 0.0
-    },
-    {
-     "date": "2026-12-01",
-     "close": 181.93,
-     "change": 13.97
-    },
-    {
-     "date": "2026-11-30",
-     "close": 159.63,
-     "change": 1.26
-    }
-   ],
-   "market_cap": 14609130548.0,
-   "shares_outstanding": 80300833.0,
-   "industry": "Water, Sewer, Pipeline, Comm & Power Line Construction",
-   "state_of_incorporation": "FL",
-   "hq": "CORAL GABLES, FL",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-02T06:34:29+09:00"
   }
  ]
 }
