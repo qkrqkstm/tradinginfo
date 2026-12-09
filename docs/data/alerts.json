@@ -1,7 +1,60 @@
 {
- "updated_at": "2026-12-10T05:19:44+09:00",
+ "updated_at": "2026-12-10T05:24:37+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001104659-26-135914",
+   "company": "Bluerock Homes Trust, Inc.",
+   "ticker": "BHM",
+   "cik": 1903382,
+   "form": "8-K",
+   "items": [
+    "1.01",
+    "2.03"
+   ],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 56,
+   "summary": "4 million for an interest of approximately 58% in a joint venture (the “JV”) with U.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1903382/000110465926135914/0001104659-26-135914-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1903382/000110465926135914/tm2631594d1_8k.htm",
+   "filed_at": "2026-12-09T15:21:32-05:00",
+   "filed_kst": "2026-12-10 05:21",
+   "price": 7.35,
+   "change": -1.74,
+   "price_history": [
+    {
+     "date": "2026-12-09",
+     "close": 7.35,
+     "change": -1.74
+    },
+    {
+     "date": "2026-12-08",
+     "close": 7.48,
+     "change": -3.48
+    },
+    {
+     "date": "2026-12-07",
+     "close": 7.75,
+     "change": -2.39
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Real Estate Investment Trusts",
+   "state_of_incorporation": "MD",
+   "hq": "NEW YORK, NY",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-10T05:22:33+09:00"
+  },
   {
    "id": "0001104659-26-135907",
    "company": "UNITED STATES ANTIMONY CORP",
@@ -15470,60 +15523,6 @@
     "Accelerated filer"
    ],
    "detected_at": "2026-12-02T20:26:17+09:00"
-  },
-  {
-   "id": "0000045012-26-000077",
-   "company": "HALLIBURTON CO",
-   "ticker": "HAL",
-   "cik": 45012,
-   "form": "8-K",
-   "items": [
-    "5.02",
-    "7.01",
-    "8.01"
-   ],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 56,
-   "summary": "EX-10.1 2 executiveagreementasofjanu.htm EX-10.1 Document EXHIBIT 10.1 EXECUTIVE AGREEMENT This Executive Agreement (“ Agreement ”) is entered into by and between J. Shannon Slocum (“ Employee ”) and Halliburton Company, for and on behalf of itself, its subsidiaries, and its affiliated companies (co",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/45012/000004501226000077/0000045012-26-000077-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/45012/000004501226000077/executiveagreementasofjanu.htm",
-   "filed_at": "2026-12-02T06:14:00-05:00",
-   "filed_kst": "2026-12-02 20:14",
-   "price": 32.96,
-   "change": 1.6,
-   "price_history": [
-    {
-     "date": "2026-12-01",
-     "close": 32.96,
-     "change": 1.6
-    },
-    {
-     "date": "2026-11-30",
-     "close": 32.44,
-     "change": 0.15
-    },
-    {
-     "date": "2026-11-27",
-     "close": 32.39,
-     "change": 2.47
-    }
-   ],
-   "market_cap": 27262084232.0,
-   "shares_outstanding": 827126342.0,
-   "industry": "Oil & Gas Field Services, NEC",
-   "state_of_incorporation": "DE",
-   "hq": "HOUSTON, TX",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-02T20:15:32+09:00"
   }
  ]
 }
