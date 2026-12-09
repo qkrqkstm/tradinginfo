@@ -1,7 +1,58 @@
 {
- "updated_at": "2026-12-10T06:49:24+09:00",
+ "updated_at": "2026-12-10T06:54:35+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001213900-26-128070",
+   "company": "SEALSQ Corp",
+   "ticker": "LAES",
+   "cik": 1951222,
+   "form": "6-K",
+   "items": [],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 56,
+   "summary": "” RECITALS (A) On the Effective Date, TI and SealSQ France entered into a Purchase Agreement, a Technology License Agreement (the “Technology License Agreement” ), and a Technology Development Agreement (the “Technology Development Agreement” ) focused on secure semiconductor technologies.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1951222/000121390026128070/0001213900-26-128070-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1951222/000121390026128070/ea031473101ex99-2.htm",
+   "filed_at": "2026-12-09T16:52:19-05:00",
+   "filed_kst": "2026-12-10 06:52",
+   "price": 3.06,
+   "change": 4.44,
+   "price_history": [
+    {
+     "date": "2026-12-09",
+     "close": 3.06,
+     "change": 4.44
+    },
+    {
+     "date": "2026-12-08",
+     "close": 2.93,
+     "change": -21.24
+    },
+    {
+     "date": "2026-12-07",
+     "close": 3.72,
+     "change": 10.39
+    }
+   ],
+   "market_cap": 586066895.0,
+   "shares_outstanding": 191525129.0,
+   "industry": "Semiconductors & Related Devices",
+   "state_of_incorporation": "Virgin Islands, British",
+   "hq": "GRAND-LANCY",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-10T06:53:16+09:00"
+  },
   {
    "id": "0001628280-26-078200",
    "company": "Alliance Laundry Holdings Inc.",
@@ -15495,40 +15546,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-02T23:22:28+09:00"
-  },
-  {
-   "id": "0001213900-26-125741",
-   "company": "Scinai Immunotherapeutics Ltd.",
-   "ticker": "SCNI",
-   "cik": 1611747,
-   "form": "6-K",
-   "items": [],
-   "primary": "대형계약",
-   "primary_key": "contract",
-   "emoji": "📝",
-   "types": [
-    "대형계약"
-   ],
-   "confidence": 55,
-   "summary": "1 Scinai Biopharma Services Adds $2.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1611747/000121390026125741/0001213900-26-125741-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1611747/000121390026125741/ea031425601ex99-1.htm",
-   "filed_at": "2026-12-02T09:17:35-05:00",
-   "filed_kst": "2026-12-02 23:17",
-   "price": 1.66,
-   "change": -8.5,
-   "price_history": [],
-   "market_cap": 23029013309.0,
-   "shares_outstanding": 13872899584.0,
-   "industry": "Biological Products, (No Diagnostic Substances)",
-   "state_of_incorporation": "Israel",
-   "hq": "JERUSALEM, L3",
-   "entity_category": [
-    "Non-accelerated filer"
-   ],
-   "detected_at": "2026-12-02T23:18:17+09:00"
   }
  ]
 }
