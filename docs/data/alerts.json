@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-10T05:59:19+09:00",
+ "updated_at": "2026-12-10T06:04:28+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001193125-26-492022",
+   "company": "Maplebear Inc.",
+   "ticker": "CART",
+   "cik": 1579091,
+   "form": "425",
+   "items": [],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 59,
+   "summary": ": 001-41805 Date: December 9, 2026 SHOPPER HELP CENTER UPDATES DoorDash’s Acquisition of Instacart: What Shoppers Need to Know In October, we announced that DoorDash has agreed to acquire Instacart in a deal that will help local businesses compete, offer customers more choice and savings, and create",
+   "deal_role": "acquirer",
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1579091/000119312526492022/0001193125-26-492022-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1579091/000119312526492022/d500061d425.htm",
+   "filed_at": "2026-12-09T16:01:15-05:00",
+   "filed_kst": "2026-12-10 06:01",
+   "price": 56.67,
+   "change": 0.0,
+   "price_history": [
+    {
+     "date": "2026-12-09",
+     "close": 56.67,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-09",
+     "close": 56.67,
+     "change": 0.28
+    },
+    {
+     "date": "2026-12-08",
+     "close": 56.51,
+     "change": -0.49
+    }
+   ],
+   "market_cap": 13409827200.0,
+   "shares_outstanding": 236630090.0,
+   "industry": "Services-Business Services, NEC",
+   "state_of_incorporation": "DE",
+   "hq": "SAN FRANCISCO, CA",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-10T06:02:00+09:00"
+  },
   {
    "id": "0001654954-26-010460",
    "company": "HSBC HOLDINGS PLC",
@@ -15469,60 +15519,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-02T21:05:41+09:00"
-  },
-  {
-   "id": "0001617406-26-000052",
-   "company": "Park Hotels & Resorts Inc.",
-   "ticker": "PK",
-   "cik": 1617406,
-   "form": "8-K",
-   "items": [
-    "7.01",
-    "9.01"
-   ],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십",
-    "가이던스상향"
-   ],
-   "confidence": 64,
-   "summary": "Park expects fourth quarter ADR to reach nearly $350, approximately 36% above pre-renovation levels and fourth quarter Hotel Adjusted EBITDA to exceed $3 million; and • In November 2026, the consolidated joint venture that owns and operates the Hilton Santa Barbara Beachfront Resort repaid the $150 ",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1617406/000161740626000052/0001617406-26-000052-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1617406/000161740626000052/parkpressrelease-opsupdate.htm",
-   "filed_at": "2026-12-02T06:39:42-05:00",
-   "filed_kst": "2026-12-02 20:39",
-   "price": 16.41,
-   "change": 3.6,
-   "price_history": [
-    {
-     "date": "2026-12-01",
-     "close": 16.41,
-     "change": 3.6
-    },
-    {
-     "date": "2026-11-30",
-     "close": 15.84,
-     "change": -0.81
-    },
-    {
-     "date": "2026-11-27",
-     "close": 15.97,
-     "change": 0.5
-    }
-   ],
-   "market_cap": 3316167720.0,
-   "shares_outstanding": 202082128.0,
-   "industry": "Hotels & Motels",
-   "state_of_incorporation": "DE",
-   "hq": "TYSONS, VA",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-02T20:40:40+09:00"
   }
  ]
 }
