@@ -1,7 +1,61 @@
 {
- "updated_at": "2026-12-10T00:19:27+09:00",
+ "updated_at": "2026-12-10T00:24:41+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001140361-26-047473",
+   "company": "NU SKIN ENTERPRISES, INC.",
+   "ticker": "NUS",
+   "cik": 1021561,
+   "form": "8-K",
+   "items": [
+    "1.01",
+    "8.01",
+    "9.01"
+   ],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 63,
+   "summary": "1 Investment Group Led by Sandlot Partners and Including Nu Skin Founders to Acquire Nu Skin Enterprises All-cash transaction delivers significant and certain value for Company stockholders; $5.",
+   "deal_role": "target",
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1021561/000114036126047473/0001140361-26-047473-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1021561/000114036126047473/ef20087430_ex99-1.htm",
+   "filed_at": "2026-12-09T10:22:09-05:00",
+   "filed_kst": "2026-12-10 00:22",
+   "price": 5.14,
+   "change": -0.0,
+   "price_history": [
+    {
+     "date": "2026-12-09",
+     "close": 5.14,
+     "change": -0.0
+    },
+    {
+     "date": "2026-12-09",
+     "close": 5.14,
+     "change": 42.39
+    },
+    {
+     "date": "2026-12-08",
+     "close": 3.61,
+     "change": -2.43
+    }
+   ],
+   "market_cap": 250205213.0,
+   "shares_outstanding": 48678057.0,
+   "industry": "Wholesale-Drugs, Proprietaries & Druggists' Sundries",
+   "state_of_incorporation": "DE",
+   "hq": "PROVO, UT",
+   "entity_category": [
+    "Accelerated filer"
+   ],
+   "detected_at": "2026-12-10T00:23:00+09:00"
+  },
   {
    "id": "0001493152-26-055957",
    "company": "Core AI Holdings, Inc.",
@@ -15499,60 +15553,6 @@
     "Smaller reporting company"
    ],
    "detected_at": "2026-12-02T07:28:33+09:00"
-  },
-  {
-   "id": "0001140361-26-046404",
-   "company": "Cherry Hill Mortgage Investment Corp",
-   "ticker": "CHMI",
-   "cik": 1571776,
-   "form": "8-K",
-   "items": [
-    "8.01",
-    "9.01"
-   ],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 63,
-   "summary": "CHMI continues to expect that the closing will occur by the end of the year, subject to satisfaction of the closing conditions in the merger agreement, including obtaining the required CHMI and MITT stockholder approvals.",
-   "deal_role": "target",
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1571776/000114036126046404/0001140361-26-046404-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1571776/000114036126046404/ef20086957_ex99-1.htm",
-   "filed_at": "2026-12-01T17:26:55-05:00",
-   "filed_kst": "2026-12-02 07:26",
-   "price": 2.19,
-   "change": -0.9,
-   "price_history": [
-    {
-     "date": "2026-12-01",
-     "close": 2.19,
-     "change": -0.9
-    },
-    {
-     "date": "2026-11-30",
-     "close": 2.21,
-     "change": 0.45
-    },
-    {
-     "date": "2026-11-27",
-     "close": 2.2,
-     "change": 0.92
-    }
-   ],
-   "market_cap": 80914793.0,
-   "shares_outstanding": 36947394.0,
-   "industry": "Real Estate Investment Trusts",
-   "state_of_incorporation": "MD",
-   "hq": "TINTON FALLS, NJ",
-   "entity_category": [
-    "Accelerated filer",
-    "Smaller reporting company"
-   ],
-   "detected_at": "2026-12-02T07:27:49+09:00"
   }
  ]
 }
