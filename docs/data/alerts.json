@@ -1,7 +1,110 @@
 {
- "updated_at": "2026-12-10T07:04:52+09:00",
+ "updated_at": "2026-12-10T07:09:17+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001488813-26-000110",
+   "company": "Customers Bancorp, Inc.",
+   "ticker": "CUBI",
+   "cik": 1488813,
+   "form": "8-K",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 59,
+   "summary": "(the “Company”) announced the authorization of a new common stock repurchase program (the “Share Repurchase Program”) to repurchase up to $50 million of the Company’s common stock.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1488813/000148881326000110/0001488813-26-000110-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1488813/000148881326000110/cubi-20261209.htm",
+   "filed_at": "2026-12-09T17:04:15-05:00",
+   "filed_kst": "2026-12-10 07:04",
+   "price": 72.25,
+   "change": -1.0,
+   "price_history": [
+    {
+     "date": "2026-12-09",
+     "close": 72.25,
+     "change": -1.0
+    },
+    {
+     "date": "2026-12-08",
+     "close": 72.98,
+     "change": 0.83
+    },
+    {
+     "date": "2026-12-07",
+     "close": 72.38,
+     "change": 0.77
+    }
+   ],
+   "market_cap": 2409713862.0,
+   "shares_outstanding": 33352441.0,
+   "industry": "State Commercial Banks",
+   "state_of_incorporation": "PA",
+   "hq": "WEST READING, PA",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-10T07:05:33+09:00"
+  },
+  {
+   "id": "0001628280-26-078226",
+   "company": "ADT Inc.",
+   "ticker": "ADT",
+   "cik": 1703056,
+   "form": "8-K",
+   "items": [],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 63,
+   "summary": "EX-4.2 3 exhibit42-8xk.htm EX-4.2 Document Exhibit 4.2 THIRTEENTH SUPPLEMENTAL INDENTURE THIRTEENTH SUPPLEMENTAL INDENTURE (this “ Thirteenth Supplemental Indenture ”) dated as of December 9, 2026, between THE ADT SECURITY CORPORATION (or its successor), a Delaware corporation (the “ Company ”), and",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1703056/000162828026078226/0001628280-26-078226-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1703056/000162828026078226/exhibit42-8xk.htm",
+   "filed_at": "2026-12-09T17:04:53-05:00",
+   "filed_kst": "2026-12-10 07:04",
+   "price": 9.93,
+   "change": 0.0,
+   "price_history": [
+    {
+     "date": "2026-12-09",
+     "close": 9.93,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-08",
+     "close": 9.93,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-07",
+     "close": 9.93,
+     "change": 0.0
+    }
+   ],
+   "market_cap": 7554589628.0,
+   "shares_outstanding": 760784454.0,
+   "industry": "Services-Detective, Guard & Armored Car Services",
+   "state_of_incorporation": "DE",
+   "hq": "BOCA RATON, FL",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-10T07:05:30+09:00"
+  },
   {
    "id": "0001213900-26-128073",
    "company": "WISeQey Corp.",
@@ -15461,90 +15564,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-03T05:40:39+09:00"
-  },
-  {
-   "id": "0001654954-26-010303",
-   "company": "HSBC HOLDINGS PLC",
-   "ticker": "HSBC",
-   "cik": 1089113,
-   "form": "6-K",
-   "items": [],
-   "primary": "주식소각",
-   "primary_key": "retirement",
-   "emoji": "🔥",
-   "types": [
-    "주식소각"
-   ],
-   "confidence": 59,
-   "summary": "pdf *This represents the Company's issued ordinary share capital and total voting rights following the cancellation of the shares referred to above which have been repurchased today on the UK Venues.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426010303/0001654954-26-010303-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426010303/a6826f.htm",
-   "filed_at": "2026-12-02T13:17:29-05:00",
-   "filed_kst": "2026-12-03 03:17",
-   "price": null,
-   "change": null,
-   "price_history": [],
-   "market_cap": null,
-   "shares_outstanding": 17175239862.0,
-   "industry": "Savings Institution, Federally Chartered",
-   "state_of_incorporation": null,
-   "hq": "LONDON, X0",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-03T03:18:18+09:00"
-  },
-  {
-   "id": "0001213900-26-125764",
-   "company": "CollPlant Biotechnologies Ltd",
-   "ticker": "OPHI",
-   "cik": 1631487,
-   "form": "6-K",
-   "items": [],
-   "primary": "주식소각",
-   "primary_key": "retirement",
-   "emoji": "🔥",
-   "types": [
-    "주식소각"
-   ],
-   "confidence": 59,
-   "summary": "8 (d) Reduce shares in the issued capital of the Company in such manner that these shares will be canceled and all consideration paid in respect thereof will be recorded in the books of the Company as a capital fund that shall be deemed for all intents and purposes as a premium that was paid on the ",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1631487/000121390026125764/0001213900-26-125764-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1631487/000121390026125764/ea031424901ex99-2.htm",
-   "filed_at": "2026-12-02T09:47:30-05:00",
-   "filed_kst": "2026-12-02 23:47",
-   "price": 4.98,
-   "change": 11.73,
-   "price_history": [
-    {
-     "date": "2026-12-02",
-     "close": 4.98,
-     "change": 11.73
-    },
-    {
-     "date": "2026-12-01",
-     "close": 4.46,
-     "change": 10.95
-    },
-    {
-     "date": "2026-11-30",
-     "close": 4.02,
-     "change": 10.14
-    }
-   ],
-   "market_cap": 63758970.0,
-   "shares_outstanding": 12803006.0,
-   "industry": "Orthopedic, Prosthetic & Surgical Appliances & Supplies",
-   "state_of_incorporation": "Israel",
-   "hq": "REHOVOT",
-   "entity_category": [
-    "Non-accelerated filer"
-   ],
-   "detected_at": "2026-12-02T23:48:35+09:00"
   }
  ]
 }
