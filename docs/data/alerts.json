@@ -1,7 +1,41 @@
 {
- "updated_at": "2026-12-10T03:39:33+09:00",
+ "updated_at": "2026-12-10T03:44:38+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001648416-26-000151",
+   "company": "Ferrari N.V.",
+   "ticker": "RACE",
+   "cik": 1648416,
+   "form": "6-K",
+   "items": [],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 59,
+   "summary": ": PERIODIC REPORT ON THE BUYBACK PROGRAM Maranello (Italy), December 9, 2026 – Ferrari N.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1648416/000164841626000151/0001648416-26-000151-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1648416/000164841626000151/fnvbb91226prex.htm",
+   "filed_at": "2026-12-09T13:40:06-05:00",
+   "filed_kst": "2026-12-10 03:40",
+   "price": null,
+   "change": null,
+   "price_history": [],
+   "market_cap": null,
+   "shares_outstanding": 184747890.0,
+   "industry": "Motor Vehicles & Passenger Car Bodies",
+   "state_of_incorporation": "Netherlands",
+   "hq": "MARANELLO, L6",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-10T03:40:46+09:00"
+  },
   {
    "id": "0001829126-26-013265",
    "company": "STARRY SEA ACQUISITION CORP",
@@ -15490,60 +15524,6 @@
     "Smaller reporting company"
    ],
    "detected_at": "2026-12-02T20:03:31+09:00"
-  },
-  {
-   "id": "0001628280-26-076568",
-   "company": "Cherry Hill Mortgage Investment Corp",
-   "ticker": "CHMI",
-   "cik": 1571776,
-   "form": "425",
-   "items": [
-    "8.01",
-    "9.01"
-   ],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 59,
-   "summary": "Eastern Time, at the offices of Hunton Andrews Kurth LLP, 200 Park Avenue, New York, New York 10166, to provide additional time for CHMI to solicit proxies for quorum and to align both companies’ stockholder meetings on the same date in accordance with the merger agreement.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1571776/000162828026076568/0001628280-26-076568-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1571776/000162828026076568/a8k-12126pr.htm",
-   "filed_at": "2026-12-01T18:39:49-05:00",
-   "filed_kst": "2026-12-02 08:39",
-   "price": 2.19,
-   "change": -0.9,
-   "price_history": [
-    {
-     "date": "2026-12-01",
-     "close": 2.19,
-     "change": -0.9
-    },
-    {
-     "date": "2026-11-30",
-     "close": 2.21,
-     "change": 0.45
-    },
-    {
-     "date": "2026-11-27",
-     "close": 2.2,
-     "change": 0.92
-    }
-   ],
-   "market_cap": 80914793.0,
-   "shares_outstanding": 36947394.0,
-   "industry": "Real Estate Investment Trusts",
-   "state_of_incorporation": "MD",
-   "hq": "TINTON FALLS, NJ",
-   "entity_category": [
-    "Accelerated filer",
-    "Smaller reporting company"
-   ],
-   "detected_at": "2026-12-02T20:03:29+09:00"
   }
  ]
 }
