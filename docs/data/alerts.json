@@ -1,7 +1,62 @@
 {
- "updated_at": "2026-12-09T22:24:21+09:00",
+ "updated_at": "2026-12-09T22:29:18+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001437749-26-039193",
+   "company": "Perma-Pipe International Holdings, Inc.",
+   "ticker": "PPIH",
+   "cik": 914122,
+   "form": "8-K",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십",
+    "대형계약"
+   ],
+   "confidence": 61,
+   "summary": "7 Million at October 31, 2026; India Joint Venture Secures First Award of Approximately $21 Million Subsequent to Quarter End ● Net Income Attributable to Common Stock Increased 19% to $7.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/914122/000143774926039193/0001437749-26-039193-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/914122/000143774926039193/ex_1016139.htm",
+   "filed_at": "2026-12-09T08:24:45-05:00",
+   "filed_kst": "2026-12-09 22:24",
+   "price": 26.31,
+   "change": -1.79,
+   "price_history": [
+    {
+     "date": "2026-12-08",
+     "close": 26.31,
+     "change": -1.79
+    },
+    {
+     "date": "2026-12-07",
+     "close": 26.79,
+     "change": -1.72
+    },
+    {
+     "date": "2026-12-04",
+     "close": 27.26,
+     "change": -2.12
+    }
+   ],
+   "market_cap": 215615159.0,
+   "shares_outstanding": 8195179.0,
+   "industry": "Industrial & Commercial Fans & Blowers & Air Purifing Equip",
+   "state_of_incorporation": "DE",
+   "hq": "THE WOODLANDS, TX",
+   "entity_category": [
+    "Accelerated filer",
+    "Smaller reporting company"
+   ],
+   "detected_at": "2026-12-09T22:25:31+09:00"
+  },
   {
    "id": "0001764013-26-000138",
    "company": "Immunovant, Inc.",
@@ -15517,57 +15572,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-02T06:34:29+09:00"
-  },
-  {
-   "id": "0001493152-26-054852",
-   "company": "CL Workshop Group Ltd",
-   "ticker": "NWGL",
-   "cik": 1948294,
-   "form": "6-K",
-   "items": [],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 56,
-   "summary": "EX-4.1 2 ex4-1.htm EX-4.1 Exhibit 4.1 AMENDED AND RESTATED EMPLOYMENT AGREEMENT This AMENDED AND RESTATED EMPLOYMENT AGREEMENT (the “Agreement”) is entered into by and between CL Workshop Group Limited (formerly known as Nature Wood Group Limited), a company incorporated under the laws of the Britis",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1948294/000149315226054852/0001493152-26-054852-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1948294/000149315226054852/ex4-1.htm",
-   "filed_at": "2026-12-01T16:30:11-05:00",
-   "filed_kst": "2026-12-02 06:30",
-   "price": 2.17,
-   "change": 3.83,
-   "price_history": [
-    {
-     "date": "2026-12-01",
-     "close": 2.17,
-     "change": 3.83
-    },
-    {
-     "date": "2026-11-30",
-     "close": 2.09,
-     "change": 1.95
-    },
-    {
-     "date": "2026-11-27",
-     "close": 2.05,
-     "change": 14.53
-    }
-   ],
-   "market_cap": 287362947.0,
-   "shares_outstanding": 132425321.0,
-   "industry": "Lumber & Wood Products (No Furniture)",
-   "state_of_incorporation": "Virgin Islands, British",
-   "hq": "EL MONTE, CA",
-   "entity_category": [
-    "Accelerated filer",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-02T06:31:33+09:00"
   }
  ]
 }
