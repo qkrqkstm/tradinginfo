@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-10T07:14:42+09:00",
+ "updated_at": "2026-12-10T07:19:39+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001713683-26-000263",
+   "company": "Zscaler, Inc.",
+   "ticker": "ZS",
+   "cik": 1713683,
+   "form": "425",
+   "items": [],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 59,
+   "summary": "com/watch?v=5lsKwmtbtTM Akash Parsicha: Zscaler has been in the headlines lately, not just because it agreed to be acquired by CrowdStrike for nearly $44 billion, but also because it is at the center of the post-quantum cryptography migration that everyone is racing to complete right now.",
+   "deal_role": "target",
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000263/0001713683-26-000263-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000263/jcontitvmedia12926.htm",
+   "filed_at": "2026-12-09T17:16:23-05:00",
+   "filed_kst": "2026-12-10 07:16",
+   "price": 275.07,
+   "change": -0.0,
+   "price_history": [
+    {
+     "date": "2026-12-09",
+     "close": 275.07,
+     "change": -0.0
+    },
+    {
+     "date": "2026-12-09",
+     "close": 275.07,
+     "change": -4.28
+    },
+    {
+     "date": "2026-12-08",
+     "close": 287.36,
+     "change": 4.93
+    }
+   ],
+   "market_cap": 45146884260.0,
+   "shares_outstanding": 164128710.0,
+   "industry": "Services-Computer Programming Services",
+   "state_of_incorporation": "DE",
+   "hq": "SANTA CLARA, CA",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-10T07:16:54+09:00"
+  },
   {
    "id": "0001488813-26-000110",
    "company": "Customers Bancorp, Inc.",
@@ -15514,56 +15564,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-03T05:40:41+09:00"
-  },
-  {
-   "id": "0001104659-26-133756",
-   "company": "Zscaler, Inc.",
-   "ticker": "ZS",
-   "cik": 1713683,
-   "form": "425",
-   "items": [],
-   "primary": "대형계약",
-   "primary_key": "contract",
-   "emoji": "📝",
-   "types": [
-    "대형계약"
-   ],
-   "confidence": 55,
-   "summary": "Underpinning all this is Falcon Flex, which really has enabled us, I think we're almost at like $2.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1713683/000110465926133756/0001104659-26-133756-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1713683/000110465926133756/tm2630454d21_425.htm",
-   "filed_at": "2026-12-02T15:38:37-05:00",
-   "filed_kst": "2026-12-03 05:38",
-   "price": 263.69,
-   "change": -0.0,
-   "price_history": [
-    {
-     "date": "2026-12-02",
-     "close": 263.69,
-     "change": -0.0
-    },
-    {
-     "date": "2026-12-02",
-     "close": 263.69,
-     "change": 2.25
-    },
-    {
-     "date": "2026-12-01",
-     "close": 257.89,
-     "change": -0.99
-    }
-   ],
-   "market_cap": 42995893316.0,
-   "shares_outstanding": 163054698.0,
-   "industry": "Services-Computer Programming Services",
-   "state_of_incorporation": "DE",
-   "hq": "SANTA CLARA, CA",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-03T05:40:39+09:00"
   }
  ]
 }
