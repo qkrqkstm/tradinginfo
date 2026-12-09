@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-09T21:39:23+09:00",
+ "updated_at": "2026-12-09T21:44:27+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001554855-26-002483",
+   "company": "Cosan S.A.",
+   "ticker": "CSANY",
+   "cik": 1430162,
+   "form": "6-K",
+   "items": [],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 56,
+   "summary": "With the Transaction, which contemplates the execution of a new shareholders’ agreement (“ Shareholders Agreement ”) that will become effective upon completion of the Second Tranche, the Company begins a long-term strategic partnership with one of the world’s largest agribusiness groups.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1430162/000155485526002483/0001554855-26-002483-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1430162/000155485526002483/MainDocument.htm",
+   "filed_at": "2026-12-09T07:44:00-05:00",
+   "filed_kst": "2026-12-09 21:44",
+   "price": 2.58,
+   "change": -2.27,
+   "price_history": [
+    {
+     "date": "2026-12-08",
+     "close": 2.58,
+     "change": -2.27
+    },
+    {
+     "date": "2026-12-07",
+     "close": 2.64,
+     "change": -1.86
+    },
+    {
+     "date": "2026-12-04",
+     "close": 2.69,
+     "change": 2.67
+    }
+   ],
+   "market_cap": 10233753005.0,
+   "shares_outstanding": 3966570932.0,
+   "industry": "Retail-Auto Dealers & Gasoline Stations",
+   "state_of_incorporation": "Brazil",
+   "hq": "SAO PAULO, SP, D5",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-09T21:44:26+09:00"
+  },
   {
    "id": "0001628280-26-078023",
    "company": "Bambusa Therapeutics, Inc.",
@@ -15514,60 +15564,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-02T06:31:27+09:00"
-  },
-  {
-   "id": "0001193125-26-483748",
-   "company": "EAGLE FINANCIAL SERVICES INC",
-   "ticker": "EFSI",
-   "cik": 880641,
-   "form": "8-K",
-   "items": [
-    "8.01",
-    "9.01"
-   ],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 59,
-   "summary": "John Marshall and EFSI announced the signing of a definitive merger agreement on September 8, 2026.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/880641/000119312526483748/0001193125-26-483748-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/880641/000119312526483748/d196434dex991.htm",
-   "filed_at": "2026-12-01T16:20:50-05:00",
-   "filed_kst": "2026-12-02 06:20",
-   "price": 44.6,
-   "change": 0.0,
-   "price_history": [
-    {
-     "date": "2026-12-01",
-     "close": 44.6,
-     "change": 0.0
-    },
-    {
-     "date": "2026-12-01",
-     "close": 44.6,
-     "change": -0.4
-    },
-    {
-     "date": "2026-11-30",
-     "close": 44.78,
-     "change": -0.18
-    }
-   ],
-   "market_cap": 241431485.0,
-   "shares_outstanding": 5413262.0,
-   "industry": "State Commercial Banks",
-   "state_of_incorporation": "VA",
-   "hq": "BERRYVILLE, VA",
-   "entity_category": [
-    "Accelerated filer",
-    "Smaller reporting company"
-   ],
-   "detected_at": "2026-12-02T06:21:50+09:00"
   }
  ]
 }
