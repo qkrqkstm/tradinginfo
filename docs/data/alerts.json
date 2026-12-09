@@ -1,7 +1,61 @@
 {
- "updated_at": "2026-12-09T22:19:49+09:00",
+ "updated_at": "2026-12-09T22:24:21+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001764013-26-000138",
+   "company": "Immunovant, Inc.",
+   "ticker": "IMVT",
+   "cik": 1764013,
+   "form": "8-K",
+   "items": [
+    "7.01",
+    "8.01",
+    "9.01"
+   ],
+   "primary": "탑라인결과",
+   "primary_key": "topline",
+   "emoji": "📊",
+   "types": [
+    "탑라인결과"
+   ],
+   "confidence": 60,
+   "summary": "EX-99.1 2 exhibit991.htm EX-99.1 exhibit991 115 IMVT-1402 Exhibit 99.1 For investor audiences only imvt-20261209 0001764013 FALSE 0001764013 2026-12-09 2026-12-09 UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of the Se",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1764013/000176401326000138/0001764013-26-000138-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1764013/000176401326000138/exhibit991.htm",
+   "filed_at": "2026-12-09T08:20:49-05:00",
+   "filed_kst": "2026-12-09 22:20",
+   "price": 36.56,
+   "change": -0.0,
+   "price_history": [
+    {
+     "date": "2026-12-09",
+     "close": 36.56,
+     "change": -0.0
+    },
+    {
+     "date": "2026-12-08",
+     "close": 36.56,
+     "change": -2.43
+    },
+    {
+     "date": "2026-12-07",
+     "close": 37.47,
+     "change": -0.64
+    }
+   ],
+   "market_cap": 7566010032.0,
+   "shares_outstanding": 206947758.0,
+   "industry": "Biological Products, (No Diagnostic Substances)",
+   "state_of_incorporation": "DE",
+   "hq": "DURHAM, NC",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-09T22:21:43+09:00"
+  },
   {
    "id": "0001834376-26-000062",
    "company": "InnovAge Holding Corp.",
@@ -15514,57 +15568,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-02T06:31:33+09:00"
-  },
-  {
-   "id": "0001185185-26-005708",
-   "company": "EShallGo Inc.",
-   "ticker": "EHGO",
-   "cik": 1879754,
-   "form": "6-K",
-   "items": [],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 56,
-   "summary": "EX-3.1 2 ehgoex3-1.htm EXHIBIT 3.1 Exhibit 3.1 Territory of the British Virgin Islands The BVI Business Companies Act, 2004 MEMORANDUM AND ARTICLES OF ASSOCIATION OF Eshallgo International Inc A BVI business company limited by shares and continued into the British Virgin Islands on 24 November 2026 ",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1879754/000118518526005708/0001185185-26-005708-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1879754/000118518526005708/ehgoex3-1.htm",
-   "filed_at": "2026-12-01T16:30:23-05:00",
-   "filed_kst": "2026-12-02 06:30",
-   "price": 1.45,
-   "change": -0.34,
-   "price_history": [
-    {
-     "date": "2026-12-01",
-     "close": 1.45,
-     "change": -0.34
-    },
-    {
-     "date": "2026-11-30",
-     "close": 1.46,
-     "change": 4.68
-    },
-    {
-     "date": "2026-11-27",
-     "close": 1.39,
-     "change": 4.51
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Services-Equipment Rental & Leasing, NEC",
-   "state_of_incorporation": "Cayman Islands",
-   "hq": "SHANGHAI, F4",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-02T06:31:32+09:00"
   }
  ]
 }
