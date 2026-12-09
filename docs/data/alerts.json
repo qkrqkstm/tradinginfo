@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-10T03:59:39+09:00",
+ "updated_at": "2026-12-10T04:04:49+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001468522-26-000092",
+   "company": "Ferrovial N.V.",
+   "ticker": "FER",
+   "cik": 1468522,
+   "form": "6-K",
+   "items": [],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 59,
+   "summary": "is submitting this current report on Form 6-K to report the change of broker with respect to its share repurchase program, effective as of December 11, 2026.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1468522/000146852226000092/0001468522-26-000092-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1468522/000146852226000092/a6kchangeofbrokerrepurchas.htm",
+   "filed_at": "2026-12-09T14:03:52-05:00",
+   "filed_kst": "2026-12-10 04:03",
+   "price": 61.59,
+   "change": 1.37,
+   "price_history": [
+    {
+     "date": "2026-12-09",
+     "close": 61.58,
+     "change": 1.37
+    },
+    {
+     "date": "2026-12-08",
+     "close": 60.75,
+     "change": -0.08
+    },
+    {
+     "date": "2026-12-07",
+     "close": 60.8,
+     "change": -0.52
+    }
+   ],
+   "market_cap": 44383366488.0,
+   "shares_outstanding": 720626181.0,
+   "industry": "Heavy Construction Other Than Bldg Const - Contractors",
+   "state_of_incorporation": "Netherlands",
+   "hq": "AMSTERDAM",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-10T04:04:48+09:00"
+  },
   {
    "id": "0001648416-26-000151",
    "company": "Ferrari N.V.",
@@ -15470,60 +15520,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-02T20:06:59+09:00"
-  },
-  {
-   "id": "0001628280-26-076568",
-   "company": "TPG Mortgage Investment Trust, Inc.",
-   "ticker": "MITT",
-   "cik": 1514281,
-   "form": "425",
-   "items": [
-    "8.01",
-    "9.01"
-   ],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 59,
-   "summary": "Eastern Time, at the offices of Hunton Andrews Kurth LLP, 200 Park Avenue, New York, New York 10166, to provide additional time for CHMI to solicit proxies for quorum and to align both companies’ stockholder meetings on the same date in accordance with the merger agreement.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1514281/000162828026076568/0001628280-26-076568-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1514281/000162828026076568/a8k-12126pr.htm",
-   "filed_at": "2026-12-01T18:39:49-05:00",
-   "filed_kst": "2026-12-02 08:39",
-   "price": 4.28,
-   "change": 0.0,
-   "price_history": [
-    {
-     "date": "2026-12-01",
-     "close": 4.28,
-     "change": 0.0
-    },
-    {
-     "date": "2026-11-30",
-     "close": 4.28,
-     "change": -0.47
-    },
-    {
-     "date": "2026-11-27",
-     "close": 4.3,
-     "change": 1.9
-    }
-   ],
-   "market_cap": 136118873.0,
-   "shares_outstanding": 31803475.0,
-   "industry": "Real Estate Investment Trusts",
-   "state_of_incorporation": null,
-   "hq": "NEW YORK, NY",
-   "entity_category": [
-    "Accelerated filer",
-    "Smaller reporting company"
-   ],
-   "detected_at": "2026-12-02T20:03:31+09:00"
   }
  ]
 }
