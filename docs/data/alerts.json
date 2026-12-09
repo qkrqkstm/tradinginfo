@@ -1,7 +1,105 @@
 {
- "updated_at": "2026-12-10T02:14:28+09:00",
+ "updated_at": "2026-12-10T02:19:14+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0000863064-26-000047",
+   "company": "RIO TINTO PLC",
+   "ticker": "RIO",
+   "cik": 863064,
+   "form": "6-K",
+   "items": [],
+   "primary": "대형계약",
+   "primary_key": "contract",
+   "emoji": "📝",
+   "types": [
+    "대형계약"
+   ],
+   "confidence": 55,
+   "summary": "2 Stock Exchange announcement dated 9 December 2026 entitled ‘ Rio Tinto announces $2.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/863064/000086306426000047/0000863064-26-000047-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/863064/000086306426000047/form6k20261209.htm",
+   "filed_at": "2026-12-09T12:15:01-05:00",
+   "filed_kst": "2026-12-10 02:15",
+   "price": 80.71,
+   "change": 0.82,
+   "price_history": [
+    {
+     "date": "2026-12-09",
+     "close": 80.71,
+     "change": 0.82
+    },
+    {
+     "date": "2026-12-08",
+     "close": 80.05,
+     "change": 0.16
+    },
+    {
+     "date": "2026-12-07",
+     "close": 79.92,
+     "change": -0.44
+    }
+   ],
+   "market_cap": 101372592443.0,
+   "shares_outstanding": 1256010314.0,
+   "industry": "Metal Mining",
+   "state_of_incorporation": "United Kingdom",
+   "hq": "LONDON, SW1Y 4AD, X0",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-10T02:15:39+09:00"
+  },
+  {
+   "id": "0000863064-26-000047",
+   "company": "RIO TINTO LTD",
+   "ticker": "RTNTF",
+   "cik": 887028,
+   "form": "6-K",
+   "items": [],
+   "primary": "대형계약",
+   "primary_key": "contract",
+   "emoji": "📝",
+   "types": [
+    "대형계약"
+   ],
+   "confidence": 55,
+   "summary": "2 Stock Exchange announcement dated 9 December 2026 entitled ‘ Rio Tinto announces $2.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/887028/000086306426000047/0000863064-26-000047-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/887028/000086306426000047/form6k20261209.htm",
+   "filed_at": "2026-12-09T12:15:01-05:00",
+   "filed_kst": "2026-12-10 02:15",
+   "price": 99.36,
+   "change": -0.53,
+   "price_history": [
+    {
+     "date": "2026-12-08",
+     "close": 99.36,
+     "change": -0.53
+    },
+    {
+     "date": "2026-12-07",
+     "close": 99.89,
+     "change": 2.18
+    },
+    {
+     "date": "2026-12-04",
+     "close": 97.76,
+     "change": -0.24
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Metal Mining",
+   "state_of_incorporation": "Australia",
+   "hq": "VICTORIA 3000, C3",
+   "entity_category": null,
+   "detected_at": "2026-12-10T02:15:36+09:00"
+  },
   {
    "id": "0001174947-26-001034",
    "company": "ENI SPA",
@@ -15443,112 +15541,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-02T20:02:22+09:00"
-  },
-  {
-   "id": "0001185185-26-005717",
-   "company": "Blue Acquisition Corp/Cayman",
-   "ticker": "BACC",
-   "cik": 2059654,
-   "form": "8-K",
-   "items": [
-    "1.02"
-   ],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 59,
-   "summary": ", a Cayman Island exempted company (“ Blue ”), entered into a Business Combination Agreement (as amended by the First Amendment to the Business Combination Agreement on March 19, 2026, the Second Amendment to the Business Combination Agreement on May 6, 2026, the Third Amendment to the Business Comb",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2059654/000118518526005717/0001185185-26-005717-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2059654/000118518526005717/bacc8k120126.htm",
-   "filed_at": "2026-12-01T17:53:12-05:00",
-   "filed_kst": "2026-12-02 07:53",
-   "price": 10.47,
-   "change": 0.05,
-   "price_history": [
-    {
-     "date": "2026-12-01",
-     "close": 10.48,
-     "change": 0.05
-    },
-    {
-     "date": "2026-11-30",
-     "close": 10.47,
-     "change": -0.08
-    },
-    {
-     "date": "2026-11-27",
-     "close": 10.48,
-     "change": 0.08
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Blank Checks",
-   "state_of_incorporation": "Cayman Islands",
-   "hq": "NEWPORT BEACH, CA",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-02T20:01:31+09:00"
-  },
-  {
-   "id": "0001140361-26-046405",
-   "company": "TPG Mortgage Investment Trust, Inc.",
-   "ticker": "MITT",
-   "cik": 1514281,
-   "form": "425",
-   "items": [
-    "8.01",
-    "9.01"
-   ],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 63,
-   "summary": "CHMI continues to expect that the closing will occur by the end of the year, subject to satisfaction of the closing conditions in the merger agreement, including obtaining the required CHMI and MITT stockholder approvals.",
-   "deal_role": "target",
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1514281/000114036126046405/0001140361-26-046405-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1514281/000114036126046405/ef20086957_ex99-1.htm",
-   "filed_at": "2026-12-01T17:27:42-05:00",
-   "filed_kst": "2026-12-02 07:27",
-   "price": 4.28,
-   "change": 0.0,
-   "price_history": [
-    {
-     "date": "2026-12-01",
-     "close": 4.28,
-     "change": 0.0
-    },
-    {
-     "date": "2026-11-30",
-     "close": 4.28,
-     "change": -0.47
-    },
-    {
-     "date": "2026-11-27",
-     "close": 4.3,
-     "change": 1.9
-    }
-   ],
-   "market_cap": 136118873.0,
-   "shares_outstanding": 31803475.0,
-   "industry": "Real Estate Investment Trusts",
-   "state_of_incorporation": null,
-   "hq": "NEW YORK, NY",
-   "entity_category": [
-    "Accelerated filer",
-    "Smaller reporting company"
-   ],
-   "detected_at": "2026-12-02T07:28:34+09:00"
   }
  ]
 }
