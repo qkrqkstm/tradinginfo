@@ -1,7 +1,55 @@
 {
- "updated_at": "2026-12-10T06:24:39+09:00",
+ "updated_at": "2026-12-10T06:29:36+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001104659-26-135960",
+   "company": "Cizzle Brands Corp",
+   "ticker": "CZZL",
+   "cik": 2105038,
+   "form": "6-K",
+   "items": [],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 60,
+   "summary": "EX-99.1 2 tm2631339d2_ex99-1.htm EXHIBIT 99.1 Exhibit 99.1 Cizzle Brands Corporation Announces Three-Year Exclusive Quebec Agreement with Geloso Group of Companies to Scale CWENCH Hydration™ Through Geloso’s Network of 6,000+ Quebec Retailers Geloso Group of Companies appointed exclusive off-premise",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2105038/000110465926135960/0001104659-26-135960-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2105038/000110465926135960/tm2631339d2_ex99-1.htm",
+   "filed_at": "2026-12-09T16:26:55-05:00",
+   "filed_kst": "2026-12-10 06:26",
+   "price": 2.77,
+   "change": 9.49,
+   "price_history": [
+    {
+     "date": "2026-12-09",
+     "close": 2.77,
+     "change": 9.49
+    },
+    {
+     "date": "2026-12-08",
+     "close": 2.53,
+     "change": -4.89
+    },
+    {
+     "date": "2026-12-07",
+     "close": 2.66,
+     "change": -5.67
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Food and Kindred Products",
+   "state_of_incorporation": "British Columbia, Canada",
+   "hq": "CONCORD",
+   "entity_category": null,
+   "detected_at": "2026-12-10T06:27:47+09:00"
+  },
   {
    "id": "0001104659-26-135956",
    "company": "ALUMIS INC.",
@@ -15474,59 +15522,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-02T22:16:21+09:00"
-  },
-  {
-   "id": "0001178913-26-005458",
-   "company": "Silexion Therapeutics Corp",
-   "ticker": "SLXN",
-   "cik": 2022416,
-   "form": "8-K",
-   "items": [
-    "7.01",
-    "9.01"
-   ],
-   "primary": "FDA",
-   "primary_key": "fda",
-   "emoji": "🏛️",
-   "types": [
-    "FDA"
-   ],
-   "confidence": 61,
-   "summary": "Golan, lead author of the Phase 3 POLO trial that supported the FDA approval of the first PARP inhibitor for pancreatic cancer, leads the trial at Sheba Grand Cayman, Cayman Islands and Ramat Gan, Israel, December 2, 2026 -- Silexion Therapeutics Corp.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2022416/000117891326005458/0001178913-26-005458-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2022416/000117891326005458/zk2636531.htm",
-   "filed_at": "2026-12-02T08:09:40-05:00",
-   "filed_kst": "2026-12-02 22:09",
-   "price": 2.24,
-   "change": 40.0,
-   "price_history": [
-    {
-     "date": "2026-12-01",
-     "close": 2.24,
-     "change": 40.0
-    },
-    {
-     "date": "2026-11-30",
-     "close": 1.6,
-     "change": 1.91
-    },
-    {
-     "date": "2026-11-27",
-     "close": 1.57,
-     "change": 5.37
-    }
-   ],
-   "market_cap": 1454943.0,
-   "shares_outstanding": 649528.0,
-   "industry": "Biological Products, (No Diagnostic Substances)",
-   "state_of_incorporation": "Cayman Islands",
-   "hq": "RAMAT GAN, L3",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-02T22:10:37+09:00"
   }
  ]
 }
