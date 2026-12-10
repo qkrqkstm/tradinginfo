@@ -1,7 +1,58 @@
 {
- "updated_at": "2026-12-10T20:09:23+09:00",
+ "updated_at": "2026-12-10T20:14:16+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001104659-26-136069",
+   "company": "51Talk Online Education Group",
+   "ticker": "COE",
+   "cik": 1659494,
+   "form": "6-K",
+   "items": [],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입",
+    "가이던스상향"
+   ],
+   "confidence": 63,
+   "summary": "Reflecting our confidence in the business and our strong cash generation, our board has approved a new share repurchase program of up to US$10 million over the next 12 months.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1659494/000110465926136069/0001104659-26-136069-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1659494/000110465926136069/tm2631643d2_ex99-1.htm",
+   "filed_at": "2026-12-10T06:11:01-05:00",
+   "filed_kst": "2026-12-10 20:11",
+   "price": 11.39,
+   "change": 17.79,
+   "price_history": [
+    {
+     "date": "2026-12-09",
+     "close": 11.39,
+     "change": 17.79
+    },
+    {
+     "date": "2026-12-08",
+     "close": 9.67,
+     "change": -0.62
+    },
+    {
+     "date": "2026-12-07",
+     "close": 9.73,
+     "change": -6.17
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Services-Educational Services",
+   "state_of_incorporation": "Cayman Islands",
+   "hq": "SINGAPORE",
+   "entity_category": [
+    "Non-accelerated filer"
+   ],
+   "detected_at": "2026-12-10T20:11:37+09:00"
+  },
   {
    "id": "0001104659-26-136054",
    "company": "LightInTheBox Holding Co., Ltd.",
@@ -15496,57 +15547,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-03T06:14:58+09:00"
-  },
-  {
-   "id": "0001140361-26-046624",
-   "company": "C. H. ROBINSON WORLDWIDE, INC.",
-   "ticker": "CHRW",
-   "cik": 1043277,
-   "form": "8-K",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A",
-    "파트너십"
-   ],
-   "confidence": 74,
-   "summary": "(“ RXO ”), a Delaware corporation, pursuant to a merger agreement, dated as of October 4, 2026 (the “ Sale Agreement ”), by and between the Company and RXO.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1043277/000114036126046624/0001140361-26-046624-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1043277/000114036126046624/ny20086156x6_ex1-1.htm",
-   "filed_at": "2026-12-02T16:09:13-05:00",
-   "filed_kst": "2026-12-03 06:09",
-   "price": 144.24,
-   "change": -0.0,
-   "price_history": [
-    {
-     "date": "2026-12-02",
-     "close": 144.24,
-     "change": -0.0
-    },
-    {
-     "date": "2026-12-02",
-     "close": 144.24,
-     "change": -0.85
-    },
-    {
-     "date": "2026-12-01",
-     "close": 145.48,
-     "change": 1.25
-    }
-   ],
-   "market_cap": 16723420567.0,
-   "shares_outstanding": 115941629.0,
-   "industry": "Arrangement of  Transportation of  Freight & Cargo",
-   "state_of_incorporation": "DE",
-   "hq": "EDEN PRAIRIE, MN",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-03T06:10:51+09:00"
   }
  ]
 }
