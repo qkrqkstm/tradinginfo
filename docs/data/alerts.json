@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-11T03:05:05+09:00",
+ "updated_at": "2026-12-11T03:09:14+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001654954-26-010483",
+   "company": "HSBC HOLDINGS PLC",
+   "ticker": "HSBC",
+   "cik": 1089113,
+   "form": "6-K",
+   "items": [],
+   "primary": "주식소각",
+   "primary_key": "retirement",
+   "emoji": "🔥",
+   "types": [
+    "주식소각"
+   ],
+   "confidence": 59,
+   "summary": "pdf *This represents the Company's issued ordinary share capital and total voting rights following the cancellation of the shares referred to above which have been repurchased today on the UK Venues.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426010483/0001654954-26-010483-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426010483/a8398g.htm",
+   "filed_at": "2026-12-10T13:07:22-05:00",
+   "filed_kst": "2026-12-11 03:07",
+   "price": 80.27,
+   "change": 0.0,
+   "price_history": [
+    {
+     "date": "2026-12-10",
+     "close": 80.27,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-10",
+     "close": 80.27,
+     "change": -1.87
+    },
+    {
+     "date": "2026-12-09",
+     "close": 81.8,
+     "change": 0.18
+    }
+   ],
+   "market_cap": 1378656503723.0,
+   "shares_outstanding": 17175239862.0,
+   "industry": "Savings Institution, Federally Chartered",
+   "state_of_incorporation": null,
+   "hq": "LONDON, X0",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-11T03:08:00+09:00"
+  },
   {
    "id": "0001193125-26-492920",
    "company": "CoastalSouth Bancshares, Inc.",
@@ -15556,57 +15606,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-03T21:01:41+09:00"
-  },
-  {
-   "id": "0001213900-26-126186",
-   "company": "KAMADA LTD",
-   "ticker": "KMDA",
-   "cik": 1567529,
-   "form": "6-K",
-   "items": [],
-   "primary": "FDA",
-   "primary_key": "fda",
-   "emoji": "🏛️",
-   "types": [
-    "파트너십",
-    "FDA"
-   ],
-   "confidence": 72,
-   "summary": "” Under the terms of the agreement, Kamada will pay Azurity an upfront payment of $2 million at signing and will pay Zydus Lifesciences (“Zydus”), from which Azurity bought the product, double-digit royalties on net sales through July 2034, and three milestone payments of up to a total of $8 million",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1567529/000121390026126186/0001213900-26-126186-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1567529/000121390026126186/ea031406701ex99-1.htm",
-   "filed_at": "2026-12-03T07:00:22-05:00",
-   "filed_kst": "2026-12-03 21:00",
-   "price": 8.9,
-   "change": 2.65,
-   "price_history": [
-    {
-     "date": "2026-12-02",
-     "close": 8.9,
-     "change": 2.65
-    },
-    {
-     "date": "2026-12-01",
-     "close": 8.67,
-     "change": 0.81
-    },
-    {
-     "date": "2026-11-30",
-     "close": 8.6,
-     "change": 3.49
-    }
-   ],
-   "market_cap": 513405898.0,
-   "shares_outstanding": 57686056.0,
-   "industry": "Pharmaceutical Preparations",
-   "state_of_incorporation": "Israel",
-   "hq": "REHOVOT, L3",
-   "entity_category": [
-    "Accelerated filer"
-   ],
-   "detected_at": "2026-12-03T21:01:39+09:00"
   }
  ]
 }
