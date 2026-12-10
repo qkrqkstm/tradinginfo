@@ -1,7 +1,61 @@
 {
- "updated_at": "2026-12-11T06:39:14+09:00",
+ "updated_at": "2026-12-11T06:44:46+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001493152-26-056200",
+   "company": "Lion Copper Corp.",
+   "ticker": "LCU",
+   "cik": 1339688,
+   "form": "8-K",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "primary": "지수편입",
+   "primary_key": "index",
+   "emoji": "📈",
+   "types": [
+    "파트너십",
+    "지수편입"
+   ],
+   "confidence": 72,
+   "summary": "( NASDAQ: LCU ) ( CSE: LCU ) (“ Lion” or the “Company ”) is pleased to announce that it is scheduled to be added to the Russell Microcap® Index as part of the December 2026 semi-annual reconstitution of the Russell US Indexes, effective after the U.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1339688/000149315226056200/0001493152-26-056200-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1339688/000149315226056200/ex99-1.htm",
+   "filed_at": "2026-12-10T16:40:37-05:00",
+   "filed_kst": "2026-12-11 06:40",
+   "price": 5.81,
+   "change": -4.28,
+   "price_history": [
+    {
+     "date": "2026-12-10",
+     "close": 5.81,
+     "change": -4.28
+    },
+    {
+     "date": "2026-12-09",
+     "close": 6.07,
+     "change": 0.5
+    },
+    {
+     "date": "2026-12-08",
+     "close": 6.04,
+     "change": 2.03
+    }
+   ],
+   "market_cap": 92905543.0,
+   "shares_outstanding": 15990627.0,
+   "industry": "Metal Mining",
+   "state_of_incorporation": "British Columbia, Canada",
+   "hq": "YERINGTON",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-11T06:41:22+09:00"
+  },
   {
    "id": "0001213900-26-128418",
    "company": "Jaguar Uranium Corp.",
@@ -15546,58 +15600,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-04T02:34:21+09:00"
-  },
-  {
-   "id": "0001171843-26-007884",
-   "company": "FIRST MID BANCSHARES, INC.",
-   "ticker": "FMBH",
-   "cik": 700565,
-   "form": "425",
-   "items": [
-    "8.01"
-   ],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 67,
-   "summary": "(“First Mid”) and Raven Sub LLC, a Missouri limited liability company and wholly owned subsidiary of First Mid (“Merger Sub”), entered into an Agreement and Plan of Merger (the “Merger Agreement”) with Evergreen Bancshares, Inc.",
-   "deal_role": "acquirer",
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/700565/000117184326007884/0001171843-26-007884-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/700565/000117184326007884/f425_120326.htm",
-   "filed_at": "2026-12-03T12:16:16-05:00",
-   "filed_kst": "2026-12-04 02:16",
-   "price": 46.64,
-   "change": -2.43,
-   "price_history": [
-    {
-     "date": "2026-12-03",
-     "close": 46.64,
-     "change": -2.43
-    },
-    {
-     "date": "2026-12-02",
-     "close": 47.8,
-     "change": -0.56
-    },
-    {
-     "date": "2026-12-01",
-     "close": 48.07,
-     "change": -0.85
-    }
-   ],
-   "market_cap": 1240959668.0,
-   "shares_outstanding": 26607197.0,
-   "industry": "State Commercial Banks",
-   "state_of_incorporation": "DE",
-   "hq": "MATTOON, IL",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-04T02:16:54+09:00"
   }
  ]
 }
