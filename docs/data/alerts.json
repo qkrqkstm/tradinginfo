@@ -1,7 +1,58 @@
 {
- "updated_at": "2026-12-11T05:29:28+09:00",
+ "updated_at": "2026-12-11T05:34:34+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001683168-26-009412",
+   "company": "ATHENA GOLD CORP",
+   "ticker": "AHNRF",
+   "cik": 1304409,
+   "form": "6-K",
+   "items": [],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 56,
+   "summary": "Meanwhile, Athena maintains a 20% interest in the Excelsior Springs project, located in the prolific Walker Lane Trend in Nevada, where it is currently being advanced under a joint venture with Mammoth Minerals Limited.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1304409/000168316826009412/0001683168-26-009412-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1304409/000168316826009412/athena_ex9902.htm",
+   "filed_at": "2026-12-10T15:32:20-05:00",
+   "filed_kst": "2026-12-11 05:32",
+   "price": 0.15,
+   "change": 0.0,
+   "price_history": [
+    {
+     "date": "2026-12-09",
+     "close": 0.15,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-08",
+     "close": 0.15,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-07",
+     "close": 0.15,
+     "change": 15.38
+    }
+   ],
+   "market_cap": 4735130.0,
+   "shares_outstanding": 31567535.0,
+   "industry": "Gold and Silver Ores",
+   "state_of_incorporation": "British Columbia, Canada",
+   "hq": "TORONTO",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-11T05:33:17+09:00"
+  },
   {
    "id": "0001605484-26-000107",
    "company": "Stellantis N.V.",
@@ -15551,60 +15602,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-03T21:05:33+09:00"
-  },
-  {
-   "id": "0000078239-26-000063",
-   "company": "PVH CORP. /DE/",
-   "ticker": "PVH",
-   "cik": 78239,
-   "form": "8-K",
-   "items": [
-    "2.02",
-    "9.01"
-   ],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입",
-    "가이던스상향"
-   ],
-   "confidence": 63,
-   "summary": "8% in the prior year period, and exceeded guidance of approximately 7.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/78239/000007823926000063/0000078239-26-000063-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/78239/000007823926000063/ex99120263q8k.htm",
-   "filed_at": "2026-12-03T07:03:01-05:00",
-   "filed_kst": "2026-12-03 21:03",
-   "price": 94.39,
-   "change": -2.98,
-   "price_history": [
-    {
-     "date": "2026-12-02",
-     "close": 94.39,
-     "change": -2.98
-    },
-    {
-     "date": "2026-12-01",
-     "close": 97.29,
-     "change": 1.06
-    },
-    {
-     "date": "2026-11-30",
-     "close": 96.27,
-     "change": -2.51
-    }
-   ],
-   "market_cap": 4354950057.0,
-   "shares_outstanding": 46137833.0,
-   "industry": "Men's & Boys' Furnishgs, Work Clothg, & Allied Garments",
-   "state_of_incorporation": "DE",
-   "hq": "NEW YORK, NY",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-03T21:04:14+09:00"
   }
  ]
 }
