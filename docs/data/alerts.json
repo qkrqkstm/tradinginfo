@@ -1,7 +1,61 @@
 {
- "updated_at": "2026-12-10T21:59:46+09:00",
+ "updated_at": "2026-12-10T22:04:42+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001437749-26-039299",
+   "company": "Monopar Therapeutics",
+   "ticker": "MNPR",
+   "cik": 1645469,
+   "form": "8-K",
+   "items": [
+    "7.01",
+    "9.01"
+   ],
+   "primary": "임상통과",
+   "primary_key": "clinical",
+   "emoji": "🧪",
+   "types": [
+    "임상통과"
+   ],
+   "confidence": 60,
+   "summary": "The trial met its primary endpoint, demonstrating significantly greater copper mobilization with ALXN1840 compared to standard of care.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1645469/000143774926039299/0001437749-26-039299-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1645469/000143774926039299/mnpr20261209_8k.htm",
+   "filed_at": "2026-12-10T08:00:14-05:00",
+   "filed_kst": "2026-12-10 22:00",
+   "price": 81.03,
+   "change": 0.0,
+   "price_history": [
+    {
+     "date": "2026-12-10",
+     "close": 81.03,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-09",
+     "close": 81.03,
+     "change": 1.29
+    },
+    {
+     "date": "2026-12-08",
+     "close": 80.0,
+     "change": -5.37
+    }
+   ],
+   "market_cap": 549121916.0,
+   "shares_outstanding": 6776773.0,
+   "industry": "Pharmaceutical Preparations",
+   "state_of_incorporation": "DE",
+   "hq": "WILMETTE, IL",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Smaller reporting company"
+   ],
+   "detected_at": "2026-12-10T22:00:59+09:00"
+  },
   {
    "id": "0000950103-26-019074",
    "company": "AC Immune SA",
@@ -15499,56 +15553,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-03T06:45:51+09:00"
-  },
-  {
-   "id": "0001713683-26-000255",
-   "company": "Zscaler, Inc.",
-   "ticker": "ZS",
-   "cik": 1713683,
-   "form": "425",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 59,
-   "summary": "Dear Team, Following the recent announcement regarding Zscaler entering into a definitive Merger Agreement, we understand that you may have questions regarding your employee benefits; specifically the status of our Employee Stock Purchase Plan (ESPP).",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000255/0001713683-26-000255-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1713683/000171368326000255/stockadmineml12226.htm",
-   "filed_at": "2026-12-02T16:40:09-05:00",
-   "filed_kst": "2026-12-03 06:40",
-   "price": 264.94,
-   "change": -0.0,
-   "price_history": [
-    {
-     "date": "2026-12-02",
-     "close": 264.94,
-     "change": -0.0
-    },
-    {
-     "date": "2026-12-02",
-     "close": 264.94,
-     "change": 2.73
-    },
-    {
-     "date": "2026-12-01",
-     "close": 257.89,
-     "change": -0.99
-    }
-   ],
-   "market_cap": 43199711688.0,
-   "shares_outstanding": 163054698.0,
-   "industry": "Services-Computer Programming Services",
-   "state_of_incorporation": "DE",
-   "hq": "SANTA CLARA, CA",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-03T06:40:42+09:00"
   }
  ]
 }
