@@ -1,7 +1,61 @@
 {
- "updated_at": "2026-12-11T06:09:38+09:00",
+ "updated_at": "2026-12-11T06:14:54+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0000023197-26-000134",
+   "company": "COMTECH TELECOMMUNICATIONS CORP /DE/",
+   "ticker": "CMTL",
+   "cik": 23197,
+   "form": "8-K",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "primary": "대형계약",
+   "primary_key": "contract",
+   "emoji": "📝",
+   "types": [
+    "대형계약"
+   ],
+   "confidence": 55,
+   "summary": "Key contract awards during the first quarter of fiscal 2027 included: • in excess of $46.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/23197/000002319726000134/0000023197-26-000134-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/23197/000002319726000134/fy27q1ex991earningsrelease.htm",
+   "filed_at": "2026-12-10T16:12:03-05:00",
+   "filed_kst": "2026-12-11 06:12",
+   "price": 0.99,
+   "change": 0.02,
+   "price_history": [
+    {
+     "date": "2026-12-10",
+     "close": 0.99,
+     "change": 0.02
+    },
+    {
+     "date": "2026-12-10",
+     "close": 0.99,
+     "change": -0.62
+    },
+    {
+     "date": "2026-12-09",
+     "close": 1.0,
+     "change": 0.0
+    }
+   ],
+   "market_cap": 30637661.0,
+   "shares_outstanding": 30947132.0,
+   "industry": "Radio & Tv Broadcasting & Communications Equipment",
+   "state_of_incorporation": "DE",
+   "hq": "CHANDLER, AZ",
+   "entity_category": [
+    "Accelerated filer",
+    "Smaller reporting company"
+   ],
+   "detected_at": "2026-12-11T06:12:55+09:00"
+  },
   {
    "id": "0001193125-26-493188",
    "company": "GEN Restaurant Group, Inc.",
@@ -15555,60 +15609,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-03T22:05:53+09:00"
-  },
-  {
-   "id": "0001213900-26-126197",
-   "company": "Ramaco Resources, Inc.",
-   "ticker": "METC",
-   "cik": 1687187,
-   "form": "8-K",
-   "items": [
-    "5.02",
-    "7.01",
-    "9.01"
-   ],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 56,
-   "summary": "In connection with these activities, it holds a body of more than 70 intellectual property patents, pending applications, exclusive licensing agreements and various trademarks.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1687187/000121390026126197/0001213900-26-126197-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1687187/000121390026126197/ea031406601ex99-1.htm",
-   "filed_at": "2026-12-03T08:00:13-05:00",
-   "filed_kst": "2026-12-03 22:00",
-   "price": 7.32,
-   "change": 15.82,
-   "price_history": [
-    {
-     "date": "2026-12-02",
-     "close": 7.32,
-     "change": 15.82
-    },
-    {
-     "date": "2026-12-01",
-     "close": 6.32,
-     "change": 0.16
-    },
-    {
-     "date": "2026-11-30",
-     "close": 6.31,
-     "change": 0.16
-    }
-   ],
-   "market_cap": 325111102.0,
-   "shares_outstanding": 44414085.0,
-   "industry": "Silver Ores",
-   "state_of_incorporation": "DE",
-   "hq": "LEXINGTON, KY",
-   "entity_category": [
-    "Accelerated filer"
-   ],
-   "detected_at": "2026-12-03T22:00:56+09:00"
   }
  ]
 }
