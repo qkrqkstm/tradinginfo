@@ -1,7 +1,62 @@
 {
- "updated_at": "2026-12-11T05:59:17+09:00",
+ "updated_at": "2026-12-11T06:05:03+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001129928-26-000088",
+   "company": "ONCOLYTICS BIOTECH INC",
+   "ticker": "ONCY",
+   "cik": 1129928,
+   "form": "8-K",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "primary": "FDA",
+   "primary_key": "fda",
+   "emoji": "🏛️",
+   "types": [
+    "파트너십",
+    "FDA"
+   ],
+   "confidence": 76,
+   "summary": "Established greater clarity regarding the clinical development and potential FDA approval pathway for pelareorep in advanced squamous cell carcinoma of the anal canal (“SCAC”), positioning the Company to pursue development in patients who have progressed following first-line standard of care.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1129928/000112992826000088/0001129928-26-000088-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1129928/000112992826000088/oncolyticscorporateupdate.htm",
+   "filed_at": "2026-12-10T16:03:40-05:00",
+   "filed_kst": "2026-12-11 06:03",
+   "price": 0.24,
+   "change": -1.92,
+   "price_history": [
+    {
+     "date": "2026-12-10",
+     "close": 0.24,
+     "change": -1.92
+    },
+    {
+     "date": "2026-12-09",
+     "close": 0.24,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-08",
+     "close": 0.24,
+     "change": -7.69
+    }
+   ],
+   "market_cap": 32673713.0,
+   "shares_outstanding": 136140469.0,
+   "industry": "Pharmaceutical Preparations",
+   "state_of_incorporation": "NV",
+   "hq": "SAN DIEGO, CA",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Smaller reporting company"
+   ],
+   "detected_at": "2026-12-11T06:04:19+09:00"
+  },
   {
    "id": "0001683168-26-009412",
    "company": "ATHENA GOLD CORP",
@@ -15549,59 +15604,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-03T21:06:19+09:00"
-  },
-  {
-   "id": "0001104659-26-134087",
-   "company": "KROGER CO",
-   "ticker": "KR",
-   "cik": 56873,
-   "form": "8-K",
-   "items": [
-    "2.02",
-    "9.01"
-   ],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입"
-   ],
-   "confidence": 62,
-   "summary": "23 · Adjusted eCommerce sales grew 16% 1 ; Retail Media revenue grew 27% · Approved a new $2 billion share repurchase authorization CINCINNATI, December 3, 2026 – The Kroger Co.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/0001104659-26-134087-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/tm2630942d1_ex99-1.htm",
-   "filed_at": "2026-12-03T07:04:21-05:00",
-   "filed_kst": "2026-12-03 21:04",
-   "price": 66.94,
-   "change": -0.0,
-   "price_history": [
-    {
-     "date": "2026-12-03",
-     "close": 66.94,
-     "change": -0.0
-    },
-    {
-     "date": "2026-12-02",
-     "close": 66.94,
-     "change": 0.95
-    },
-    {
-     "date": "2026-12-01",
-     "close": 66.31,
-     "change": -1.12
-    }
-   ],
-   "market_cap": 39534007578.0,
-   "shares_outstanding": 590588700.0,
-   "industry": "Retail-Grocery Stores",
-   "state_of_incorporation": "OH",
-   "hq": "CINCINNATI, OH",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-03T21:05:33+09:00"
   }
  ]
 }
