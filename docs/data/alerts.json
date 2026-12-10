@@ -1,7 +1,61 @@
 {
- "updated_at": "2026-12-10T22:34:53+09:00",
+ "updated_at": "2026-12-10T22:39:34+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001193125-26-492693",
+   "company": "CRH PUBLIC LTD CO",
+   "ticker": "CRH",
+   "cik": 849395,
+   "form": "8-K",
+   "items": [
+    "5.02",
+    "7.01",
+    "9.01"
+   ],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 59,
+   "summary": "Additionally, pursuant to the terms of the merger agreement entered into in connection with the acquisition by the Company of Arcosa, Inc.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/849395/000119312526492693/0001193125-26-492693-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/849395/000119312526492693/d121621dex991.htm",
+   "filed_at": "2026-12-10T08:35:21-05:00",
+   "filed_kst": "2026-12-10 22:35",
+   "price": 95.81,
+   "change": 0.0,
+   "price_history": [
+    {
+     "date": "2026-12-10",
+     "close": 95.81,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-09",
+     "close": 95.81,
+     "change": 3.38
+    },
+    {
+     "date": "2026-12-08",
+     "close": 92.68,
+     "change": -1.04
+    }
+   ],
+   "market_cap": 63735758253.0,
+   "shares_outstanding": 665230751.0,
+   "industry": "Cement, Hydraulic",
+   "state_of_incorporation": "Ireland",
+   "hq": "DUBLIN 16, L2",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-10T22:36:16+09:00"
+  },
   {
    "id": "0001493152-26-056111",
    "company": "MANGOCEUTICALS, INC.",
@@ -15541,56 +15595,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-03T07:16:26+09:00"
-  },
-  {
-   "id": "0001193125-26-485459",
-   "company": "Axalta Coating Systems Ltd.",
-   "ticker": "AXTA",
-   "cik": 1616862,
-   "form": "425",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 59,
-   "summary": "Both companies have not been able to repurchase shares over the last year, given how the contract and how the merger agreement was put in place.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1616862/000119312526485459/0001193125-26-485459-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1616862/000119312526485459/d54029d425.htm",
-   "filed_at": "2026-12-02T17:15:07-05:00",
-   "filed_kst": "2026-12-03 07:15",
-   "price": 37.95,
-   "change": 0.53,
-   "price_history": [
-    {
-     "date": "2026-12-02",
-     "close": 37.95,
-     "change": 0.53
-    },
-    {
-     "date": "2026-12-01",
-     "close": 37.75,
-     "change": 1.13
-    },
-    {
-     "date": "2026-11-30",
-     "close": 37.33,
-     "change": 1.72
-    }
-   ],
-   "market_cap": 8123011431.0,
-   "shares_outstanding": 214045097.0,
-   "industry": "Paints, Varnishes, Lacquers, Enamels & Allied Prods",
-   "state_of_incorporation": "Bermuda",
-   "hq": "PHILADELPHIA, PA",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-03T07:16:24+09:00"
   }
  ]
 }
