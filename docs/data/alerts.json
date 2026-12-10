@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-10T20:49:33+09:00",
+ "updated_at": "2026-12-10T20:54:39+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001193125-26-492626",
+   "company": "Baidu, Inc.",
+   "ticker": "BIDU",
+   "cik": 1329099,
+   "form": "6-K",
+   "items": [],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 59,
+   "summary": "Alongside the Dividend, the Company continues to evaluate various shareholder return measures and is actively executing share repurchases under its share repurchase program announced in February 2026 to further enhance shareholder value.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1329099/000119312526492626/0001193125-26-492626-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1329099/000119312526492626/d187459dex991.htm",
+   "filed_at": "2026-12-10T06:50:23-05:00",
+   "filed_kst": "2026-12-10 20:50",
+   "price": 64.1,
+   "change": 0.0,
+   "price_history": [
+    {
+     "date": "2026-12-10",
+     "close": 64.1,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-09",
+     "close": 64.1,
+     "change": 2.28
+    },
+    {
+     "date": "2026-12-08",
+     "close": 62.67,
+     "change": -1.8
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Services-Computer Programming, Data Processing, Etc.",
+   "state_of_incorporation": "Cayman Islands",
+   "hq": "BEIJING",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-10T20:51:03+09:00"
+  },
   {
    "id": "0001345099-26-000108",
    "company": "MESOBLAST LTD",
@@ -15496,59 +15546,6 @@
     "Accelerated filer"
    ],
    "detected_at": "2026-12-03T06:23:41+09:00"
-  },
-  {
-   "id": "0001193125-26-485229",
-   "company": "DIODES INC /DEL/",
-   "ticker": "DIOD",
-   "cik": 29002,
-   "form": "8-K",
-   "items": [
-    "8.01",
-    "9.01"
-   ],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입"
-   ],
-   "confidence": 63,
-   "summary": "1 Diodes Incorporated Announces Additional $100 Million Stock Repurchase Program Three-Year Share Repurchase Program Reflects Company’s Continued Commitment to Delivering Shareholder Value PLANO, Texas – December 2, 2026 – Diodes Incorporated (Diodes) (Nasdaq: DIOD) today announced that its Board of",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/29002/000119312526485229/0001193125-26-485229-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/29002/000119312526485229/diod-ex99_1.htm",
-   "filed_at": "2026-12-02T16:17:48-05:00",
-   "filed_kst": "2026-12-03 06:17",
-   "price": 84.15,
-   "change": -0.0,
-   "price_history": [
-    {
-     "date": "2026-12-02",
-     "close": 84.15,
-     "change": -0.0
-    },
-    {
-     "date": "2026-12-02",
-     "close": 84.15,
-     "change": -6.86
-    },
-    {
-     "date": "2026-12-01",
-     "close": 90.35,
-     "change": 8.49
-    }
-   ],
-   "market_cap": 3845680497.0,
-   "shares_outstanding": 45700303.0,
-   "industry": "Semiconductors & Related Devices",
-   "state_of_incorporation": "DE",
-   "hq": "PLANO, TX",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-03T06:18:58+09:00"
   }
  ]
 }
