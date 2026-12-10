@@ -1,7 +1,62 @@
 {
- "updated_at": "2026-12-10T21:09:23+09:00",
+ "updated_at": "2026-12-10T21:14:42+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001628280-26-078279",
+   "company": "CIENA CORP",
+   "ticker": "CIEN",
+   "cik": 936395,
+   "form": "8-K",
+   "items": [
+    "2.02",
+    "8.01",
+    "9.01"
+   ],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입",
+    "가이던스상향"
+   ],
+   "confidence": 71,
+   "summary": "1 Document FOR IMMEDIATE RELEASE Ciena Reports Fiscal Fourth Quarter 2026 and Year-End Financial Results Announces new share repurchase program of up to $5.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/936395/000162828026078279/0001628280-26-078279-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/936395/000162828026078279/ex9912026q4earningspressre.htm",
+   "filed_at": "2026-12-10T07:13:41-05:00",
+   "filed_kst": "2026-12-10 21:13",
+   "price": 264.25,
+   "change": 0.19,
+   "price_history": [
+    {
+     "date": "2026-12-09",
+     "close": 264.25,
+     "change": 0.19
+    },
+    {
+     "date": "2026-12-08",
+     "close": 263.74,
+     "change": -2.46
+    },
+    {
+     "date": "2026-12-07",
+     "close": 270.39,
+     "change": -2.74
+    }
+   ],
+   "market_cap": 37472902731.0,
+   "shares_outstanding": 141808525.0,
+   "industry": "Telephone & Telegraph Apparatus",
+   "state_of_incorporation": "MD",
+   "hq": "HANOVER, MD",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-10T21:14:41+09:00"
+  },
   {
    "id": "0001437749-26-039296",
    "company": "CervoMed Inc.",
@@ -15494,61 +15549,6 @@
    "hq": "SOUTH SAN FRANCISCO, CA",
    "entity_category": null,
    "detected_at": "2026-12-03T06:36:45+09:00"
-  },
-  {
-   "id": "0001213900-26-126021",
-   "company": "Meshflow Acquisition Corp",
-   "ticker": "MESH",
-   "cik": 2081468,
-   "form": "8-K",
-   "items": [
-    "7.01",
-    "9.01"
-   ],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 59,
-   "summary": "The completion of the Business Combination remains subject to the satisfaction or waiver of the conditions set forth in the business combination agreement (the “Business Combination Agreement”), including, but not limited to, approval by Meshflow’s shareholders, the Registration Statement being decl",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2081468/000121390026126021/0001213900-26-126021-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2081468/000121390026126021/ea031413601ex99-1.htm",
-   "filed_at": "2026-12-02T16:33:41-05:00",
-   "filed_kst": "2026-12-03 06:33",
-   "price": 10.15,
-   "change": 0.0,
-   "price_history": [
-    {
-     "date": "2026-12-02",
-     "close": 10.15,
-     "change": 0.0
-    },
-    {
-     "date": "2026-12-01",
-     "close": 10.15,
-     "change": 0.0
-    },
-    {
-     "date": "2026-11-30",
-     "close": 10.15,
-     "change": 0.2
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Blank Checks",
-   "state_of_incorporation": "Cayman Islands",
-   "hq": "CHICAGO, IL",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-03T06:34:44+09:00"
   }
  ]
 }
