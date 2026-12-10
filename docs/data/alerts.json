@@ -1,7 +1,58 @@
 {
- "updated_at": "2026-12-10T22:45:18+09:00",
+ "updated_at": "2026-12-10T22:54:12+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001213900-26-128161",
+   "company": "IceCure Medical Ltd.",
+   "ticker": "ICCM",
+   "cik": 1584371,
+   "form": "6-K",
+   "items": [],
+   "primary": "임상통과",
+   "primary_key": "clinical",
+   "emoji": "🧪",
+   "types": [
+    "임상통과"
+   ],
+   "confidence": 60,
+   "summary": "htm PRESS RELEASE DATED DECEMBER 10, 2026 TITLED \"ICECURE REPORTS NEW CLINICAL DATA FROM PHASE III BREAST CANCER CRYOABLATION TRIAL PRESENTED AT RSNA 2026: 100% TECHNICAL SUCCESS, NO TUMOR RECURRENCES OBSERVED\" Exhibit 99.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1584371/000121390026128161/0001213900-26-128161-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1584371/000121390026128161/ea031505001ex99-1.htm",
+   "filed_at": "2026-12-10T08:45:52-05:00",
+   "filed_kst": "2026-12-10 22:45",
+   "price": 1.01,
+   "change": -11.4,
+   "price_history": [
+    {
+     "date": "2026-12-09",
+     "close": 1.01,
+     "change": -11.4
+    },
+    {
+     "date": "2026-12-08",
+     "close": 1.14,
+     "change": -8.06
+    },
+    {
+     "date": "2026-12-07",
+     "close": 1.24,
+     "change": 30.53
+    }
+   ],
+   "market_cap": 73853516.0,
+   "shares_outstanding": 73122293.0,
+   "industry": "Surgical & Medical Instruments & Apparatus",
+   "state_of_incorporation": "Israel",
+   "hq": "CAESAREA",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-10T22:50:38+09:00"
+  },
   {
    "id": "0001193125-26-492693",
    "company": "CRH PUBLIC LTD CO",
@@ -15542,59 +15593,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-03T07:20:37+09:00"
-  },
-  {
-   "id": "0001213900-26-126083",
-   "company": "Silicon Valley Acquisition Corp.",
-   "ticker": "SVAQ",
-   "cik": 2085659,
-   "form": "425",
-   "items": [
-    "7.01",
-    "9.01"
-   ],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 59,
-   "summary": ", a Cayman Islands exempted company (“SVAQ”, and following the Business Combination Closing, “PubCo”), entered into a Business Combination Agreement (as amended by that certain Amendment No.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2085659/000121390026126083/0001213900-26-126083-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2085659/000121390026126083/ea031435801-425_eigenq.htm",
-   "filed_at": "2026-12-02T17:14:35-05:00",
-   "filed_kst": "2026-12-03 07:14",
-   "price": 10.25,
-   "change": 0.0,
-   "price_history": [
-    {
-     "date": "2026-12-02",
-     "close": 10.25,
-     "change": 0.0
-    },
-    {
-     "date": "2026-12-01",
-     "close": 10.25,
-     "change": 0.0
-    },
-    {
-     "date": "2026-11-30",
-     "close": 10.25,
-     "change": -0.58
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Services-Prepackaged Software",
-   "state_of_incorporation": "Cayman Islands",
-   "hq": "PALO ALTO, CA",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-03T07:16:26+09:00"
   }
  ]
 }
