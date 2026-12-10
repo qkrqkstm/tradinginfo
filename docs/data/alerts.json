@@ -1,7 +1,62 @@
 {
- "updated_at": "2026-12-10T22:19:29+09:00",
+ "updated_at": "2026-12-10T22:24:33+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001437749-26-039301",
+   "company": "PUMA BIOTECHNOLOGY, INC.",
+   "ticker": "PBYI",
+   "cik": 1401667,
+   "form": "8-K",
+   "items": [
+    "7.01",
+    "9.01"
+   ],
+   "primary": "FDA",
+   "primary_key": "fda",
+   "emoji": "🏛️",
+   "types": [
+    "파트너십",
+    "FDA"
+   ],
+   "confidence": 76,
+   "summary": "In September 2022, Puma entered into an exclusive license agreement for the development and commercialization of the anti-cancer drug alisertib, a selective, small molecule, orally administered inhibitor of aurora kinase A.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1401667/000143774926039301/0001437749-26-039301-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1401667/000143774926039301/pbyi20261209_8k.htm",
+   "filed_at": "2026-12-10T08:23:49-05:00",
+   "filed_kst": "2026-12-10 22:23",
+   "price": 8.24,
+   "change": 3.65,
+   "price_history": [
+    {
+     "date": "2026-12-09",
+     "close": 8.24,
+     "change": 3.65
+    },
+    {
+     "date": "2026-12-08",
+     "close": 7.95,
+     "change": 3.38
+    },
+    {
+     "date": "2026-12-07",
+     "close": 7.69,
+     "change": -3.27
+    }
+   ],
+   "market_cap": 425994453.0,
+   "shares_outstanding": 51698356.0,
+   "industry": "Pharmaceutical Preparations",
+   "state_of_incorporation": "DE",
+   "hq": "LOS ANGELES, CA",
+   "entity_category": [
+    "Accelerated filer",
+    "Smaller reporting company"
+   ],
+   "detected_at": "2026-12-10T22:24:32+09:00"
+  },
   {
    "id": "0001193125-26-492672",
    "company": "Hadron Energy, Inc.",
@@ -15534,40 +15589,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-03T07:12:11+09:00"
-  },
-  {
-   "id": "0001213900-26-126073",
-   "company": "WISeQey Corp.",
-   "ticker": "WSKEF",
-   "cik": 1738699,
-   "form": "6-K",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 63,
-   "summary": "htm FIRST AMENDMENT TO AGREEMENT AND PLAN OF MERGER, DATED AS OF NOVEMBER 24, 2026, BY AND AMONG QUANTISIMO HOLDINGS CORP.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1738699/000121390026126073/0001213900-26-126073-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1738699/000121390026126073/ea031427301ex99-1.htm",
-   "filed_at": "2026-12-02T17:10:10-05:00",
-   "filed_kst": "2026-12-03 07:10",
-   "price": 12.5,
-   "change": 27.16,
-   "price_history": [],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Services-Computer Processing & Data Preparation",
-   "state_of_incorporation": "Virgin Islands, British",
-   "hq": "GRAND-LANCY",
-   "entity_category": [
-    "Non-accelerated filer"
-   ],
-   "detected_at": "2026-12-03T07:11:07+09:00"
   }
  ]
 }
