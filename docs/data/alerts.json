@@ -1,7 +1,59 @@
 {
- "updated_at": "2026-12-10T23:19:26+09:00",
+ "updated_at": "2026-12-10T23:24:44+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001193125-26-492745",
+   "company": "Rani Therapeutics Holdings, Inc.",
+   "ticker": "RANI",
+   "cik": 1856725,
+   "form": "8-K",
+   "items": [
+    "1.01"
+   ],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 56,
+   "summary": "01 Entry into a Material Definitive Agreement License Agreement On December 10, 2026, Rani Therapeutics, LLC (“Rani LLC”), a subsidiary of Rani Therapeutics Holdings, Inc.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1856725/000119312526492745/0001193125-26-492745-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1856725/000119312526492745/d140203d8k.htm",
+   "filed_at": "2026-12-10T09:23:53-05:00",
+   "filed_kst": "2026-12-10 23:23",
+   "price": 0.57,
+   "change": 0.05,
+   "price_history": [
+    {
+     "date": "2026-12-10",
+     "close": 0.57,
+     "change": 0.05
+    },
+    {
+     "date": "2026-12-09",
+     "close": 0.57,
+     "change": -0.7
+    },
+    {
+     "date": "2026-12-08",
+     "close": 0.57,
+     "change": -1.88
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Pharmaceutical Preparations",
+   "state_of_incorporation": null,
+   "hq": "FREMONT, CA",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-10T23:24:43+09:00"
+  },
   {
    "id": "0001140361-26-047619",
    "company": "Icon Energy Corp",
@@ -15542,59 +15594,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-03T20:08:26+09:00"
-  },
-  {
-   "id": "0001493152-26-055113",
-   "company": "UMH PROPERTIES, INC.",
-   "ticker": "UMH",
-   "cik": 752642,
-   "form": "8-K",
-   "items": [
-    "7.01",
-    "9.01"
-   ],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 56,
-   "summary": "Included in the 145 communities are two communities in Florida, containing 363 sites, and one community in Pennsylvania, containing 113 sites, that UMH has an ownership interest in and operates through its joint ventures with Nuveen Real Estate.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/752642/000149315226055113/0001493152-26-055113-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/752642/000149315226055113/ex99.htm",
-   "filed_at": "2026-12-03T06:05:42-05:00",
-   "filed_kst": "2026-12-03 20:05",
-   "price": 14.33,
-   "change": 0.14,
-   "price_history": [
-    {
-     "date": "2026-12-02",
-     "close": 14.33,
-     "change": 0.14
-    },
-    {
-     "date": "2026-12-01",
-     "close": 14.31,
-     "change": -2.05
-    },
-    {
-     "date": "2026-11-30",
-     "close": 14.61,
-     "change": 0.27
-    }
-   ],
-   "market_cap": 1228509352.0,
-   "shares_outstanding": 85729892.0,
-   "industry": "Real Estate Investment Trusts",
-   "state_of_incorporation": "MD",
-   "hq": "FREEHOLD, NJ",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-03T20:06:42+09:00"
   }
  ]
 }
