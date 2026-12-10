@@ -1,7 +1,109 @@
 {
- "updated_at": "2026-12-10T20:59:26+09:00",
+ "updated_at": "2026-12-10T21:04:36+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0000074260-26-000110",
+   "company": "OLD REPUBLIC INTERNATIONAL CORP",
+   "ticker": "ORI",
+   "cik": 74260,
+   "form": "8-K",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입",
+    "배당"
+   ],
+   "confidence": 67,
+   "summary": "This special dividend complements our ongoing share repurchase program and reflects our disciplined approach to capital management while continuing to pursue select growth opportunities.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/74260/000007426026000110/0000074260-26-000110-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/74260/000007426026000110/ori-20261210.htm",
+   "filed_at": "2026-12-10T07:01:31-05:00",
+   "filed_kst": "2026-12-10 21:01",
+   "price": 39.41,
+   "change": -0.66,
+   "price_history": [
+    {
+     "date": "2026-12-09",
+     "close": 39.41,
+     "change": -0.66
+    },
+    {
+     "date": "2026-12-08",
+     "close": 39.67,
+     "change": -0.2
+    },
+    {
+     "date": "2026-12-07",
+     "close": 39.75,
+     "change": 0.66
+    }
+   ],
+   "market_cap": 9450836433.0,
+   "shares_outstanding": 239808080.0,
+   "industry": "Surety Insurance",
+   "state_of_incorporation": "DE",
+   "hq": "CHICAGO, IL",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-10T21:02:00+09:00"
+  },
+  {
+   "id": "0001062993-26-006467",
+   "company": "IAMGOLD CORP",
+   "ticker": "IAG",
+   "cik": 1203464,
+   "form": "6-K",
+   "items": [],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 59,
+   "summary": "Since the share buyback program commenced in December 2025, IAMGOLD has returned approximately $656 million to shareholders through share repurchases as of November 30, 2026.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1203464/000106299326006467/0001062993-26-006467-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1203464/000106299326006467/exhibit99-1.htm",
+   "filed_at": "2026-12-10T07:00:19-05:00",
+   "filed_kst": "2026-12-10 21:00",
+   "price": 18.73,
+   "change": 2.74,
+   "price_history": [
+    {
+     "date": "2026-12-09",
+     "close": 18.73,
+     "change": 2.74
+    },
+    {
+     "date": "2026-12-08",
+     "close": 18.23,
+     "change": -1.19
+    },
+    {
+     "date": "2026-12-07",
+     "close": 18.45,
+     "change": -0.11
+    }
+   ],
+   "market_cap": 11072137328.0,
+   "shares_outstanding": 591144545.0,
+   "industry": "Gold and Silver Ores",
+   "state_of_incorporation": "Ontario, Canada",
+   "hq": "TORONTO, A6",
+   "entity_category": null,
+   "detected_at": "2026-12-10T21:01:28+09:00"
+  },
   {
    "id": "0001193125-26-492626",
    "company": "Baidu, Inc.",
@@ -15441,111 +15543,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-03T06:31:41+09:00"
-  },
-  {
-   "id": "0001104659-26-133814",
-   "company": "BNB PLUS CORP.",
-   "ticker": "BNBX",
-   "cik": 744452,
-   "form": "8-K",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A",
-    "파트너십"
-   ],
-   "confidence": 69,
-   "summary": "The Investor is purchasing this Safe and the securities to be acquired by the Investor hereunder for its own account for investment, not as a nominee or agent, and not with a view to, or for resale in connection with, the distribution thereof, and the Investor has no present intention of selling, gr",
-   "deal_role": "target",
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/744452/000110465926133814/0001104659-26-133814-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/744452/000110465926133814/tm2630858d1_ex99-1.htm",
-   "filed_at": "2026-12-02T16:30:33-05:00",
-   "filed_kst": "2026-12-03 06:30",
-   "price": 0.07,
-   "change": 16.67,
-   "price_history": [
-    {
-     "date": "2026-12-01",
-     "close": 0.07,
-     "change": 16.67
-    },
-    {
-     "date": "2026-11-30",
-     "close": 0.06,
-     "change": -14.29
-    },
-    {
-     "date": "2026-11-27",
-     "close": 0.07,
-     "change": 0.0
-    }
-   ],
-   "market_cap": 433806.0,
-   "shares_outstanding": 6197223.0,
-   "industry": "Finance Services",
-   "state_of_incorporation": "DE",
-   "hq": "STONY BROOK, NY",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company"
-   ],
-   "detected_at": "2026-12-03T06:31:29+09:00"
-  },
-  {
-   "id": "0001437071-26-000092",
-   "company": "Invesco Mortgage Capital Inc.",
-   "ticker": "IVR",
-   "cik": 1437071,
-   "form": "8-K",
-   "items": [
-    "8.01",
-    "9.01"
-   ],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입"
-   ],
-   "confidence": 63,
-   "summary": "Announces Share Repurchase Program Atlanta, December 2, 2026 – Invesco Mortgage Capital Inc.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1437071/000143707126000092/0001437071-26-000092-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1437071/000143707126000092/ivr12022026-8kxex991.htm",
-   "filed_at": "2026-12-02T16:22:29-05:00",
-   "filed_kst": "2026-12-03 06:22",
-   "price": 5.52,
-   "change": -0.54,
-   "price_history": [
-    {
-     "date": "2026-12-02",
-     "close": 5.52,
-     "change": -0.54
-    },
-    {
-     "date": "2026-12-01",
-     "close": 5.55,
-     "change": 3.54
-    },
-    {
-     "date": "2026-11-30",
-     "close": 5.36,
-     "change": -2.55
-    }
-   ],
-   "market_cap": 602252325.0,
-   "shares_outstanding": 109103682.0,
-   "industry": "Real Estate Investment Trusts",
-   "state_of_incorporation": "MD",
-   "hq": "ATLANTA, GA",
-   "entity_category": [
-    "Accelerated filer"
-   ],
-   "detected_at": "2026-12-03T06:23:41+09:00"
   }
  ]
 }
