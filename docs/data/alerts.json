@@ -1,7 +1,58 @@
 {
- "updated_at": "2026-12-11T06:19:45+09:00",
+ "updated_at": "2026-12-11T06:24:18+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0000950103-26-019108",
+   "company": "Vinci Compass Investments Ltd.",
+   "ticker": "VINP",
+   "cik": 1826286,
+   "form": "6-K",
+   "items": [],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 59,
+   "summary": "EX-99.1 2 dp258434_ex9901.htm EXHIBIT 99.1 Exhibit 99.1 1 December 2026 Investor Presentation 2 Vinci Compass is a leading full - service alternative asset manager in Latin America Notes: ¹Considers assets under management and advisory as of September 2026 R$ 14 bn Long - term positions based on fun",
+   "deal_role": "acquirer",
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1826286/000095010326019108/0000950103-26-019108-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1826286/000095010326019108/dp258434_ex9901.htm",
+   "filed_at": "2026-12-10T16:20:06-05:00",
+   "filed_kst": "2026-12-11 06:20",
+   "price": 8.7,
+   "change": -3.33,
+   "price_history": [
+    {
+     "date": "2026-12-10",
+     "close": 8.7,
+     "change": -3.33
+    },
+    {
+     "date": "2026-12-09",
+     "close": 9.0,
+     "change": -0.66
+    },
+    {
+     "date": "2026-12-08",
+     "close": 9.06,
+     "change": 0.11
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Investment Advice",
+   "state_of_incorporation": "Cayman Islands",
+   "hq": "LEBLON-RIO DE JANEIRO",
+   "entity_category": [
+    "Accelerated filer",
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-11T06:21:17+09:00"
+  },
   {
    "id": "0001104659-26-136256",
    "company": "Rainier Acquisition Corp",
@@ -15558,59 +15609,6 @@
     "Smaller reporting company"
    ],
    "detected_at": "2026-12-03T23:51:53+09:00"
-  },
-  {
-   "id": "0001213900-26-126247",
-   "company": "Iron Horse Acquisition II Corp.",
-   "ticker": "IRHO",
-   "cik": 2051985,
-   "form": "425",
-   "items": [
-    "7.01",
-    "9.01"
-   ],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 59,
-   "summary": "Electra is currently party to a business combination agreement with Iron Horse Acquisition II Corp.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2051985/000121390026126247/0001213900-26-126247-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2051985/000121390026126247/ea031432301ex99-1.htm",
-   "filed_at": "2026-12-03T09:39:11-05:00",
-   "filed_kst": "2026-12-03 23:39",
-   "price": 10.14,
-   "change": 0.0,
-   "price_history": [
-    {
-     "date": "2026-12-02",
-     "close": 10.14,
-     "change": 0.0
-    },
-    {
-     "date": "2026-12-01",
-     "close": 10.14,
-     "change": 0.1
-    },
-    {
-     "date": "2026-11-30",
-     "close": 10.13,
-     "change": 0.0
-    }
-   ],
-   "market_cap": 297304800.0,
-   "shares_outstanding": 29320000.0,
-   "industry": "Services-Business Services, NEC",
-   "state_of_incorporation": null,
-   "hq": "BOCA RATON, FL",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-03T23:40:49+09:00"
   }
  ]
 }
