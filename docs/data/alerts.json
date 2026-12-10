@@ -1,7 +1,63 @@
 {
- "updated_at": "2026-12-11T02:09:42+09:00",
+ "updated_at": "2026-12-11T02:14:38+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001193125-26-492920",
+   "company": "CoastalSouth Bancshares, Inc.",
+   "ticker": "COSO",
+   "cik": 1297107,
+   "form": "8-K",
+   "items": [
+    "7.01",
+    "8.01",
+    "9.01"
+   ],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 63,
+   "summary": "Announces Stock Repurchase Plan ATLANTA, GA (December 10, 2026) -- CoastalSouth Bancshares, Inc.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1297107/000119312526492920/0001193125-26-492920-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1297107/000119312526492920/coso-ex99_1.htm",
+   "filed_at": "2026-12-10T12:12:14-05:00",
+   "filed_kst": "2026-12-11 02:12",
+   "price": 26.56,
+   "change": 0.99,
+   "price_history": [
+    {
+     "date": "2026-12-10",
+     "close": 26.56,
+     "change": 0.99
+    },
+    {
+     "date": "2026-12-09",
+     "close": 26.3,
+     "change": -0.08
+    },
+    {
+     "date": "2026-12-08",
+     "close": 26.32,
+     "change": -0.04
+    }
+   ],
+   "market_cap": 310047044.0,
+   "shares_outstanding": 11673458.0,
+   "industry": "State Commercial Banks",
+   "state_of_incorporation": null,
+   "hq": "ATLANTA, GA",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Smaller reporting company",
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-11T02:12:58+09:00"
+  },
   {
    "id": "0000058361-26-000083",
    "company": "LEE ENTERPRISES, Inc",
@@ -15551,59 +15607,6 @@
     "Accelerated filer"
    ],
    "detected_at": "2026-12-03T21:01:39+09:00"
-  },
-  {
-   "id": "0001645113-26-000088",
-   "company": "NovoCure Ltd",
-   "ticker": "NVCR",
-   "cik": 1645113,
-   "form": "8-K",
-   "items": [
-    "7.01",
-    "9.01"
-   ],
-   "primary": "탑라인결과",
-   "primary_key": "topline",
-   "emoji": "📊",
-   "types": [
-    "탑라인결과"
-   ],
-   "confidence": 60,
-   "summary": "1 Novocure Completes Enrollment in Phase 3 KEYNOTE D58 Trial of Tumor Treating Fields and KEYTRUDA® (Pembrolizumab) for Newly Diagnosed Glioblastoma Novocure anticipates topline data readout from KEYNOTE D58 in the first half of 2029 BAAR, Switzerland – December 2, 2026 – Novocure (Nasdaq: NVCR) ann",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1645113/000164511326000088/0001645113-26-000088-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1645113/000164511326000088/nvcr-20261203.htm",
-   "filed_at": "2026-12-03T07:00:25-05:00",
-   "filed_kst": "2026-12-03 21:00",
-   "price": 11.59,
-   "change": 5.6,
-   "price_history": [
-    {
-     "date": "2026-12-02",
-     "close": 11.59,
-     "change": 5.6
-    },
-    {
-     "date": "2026-12-01",
-     "close": 10.98,
-     "change": -4.65
-    },
-    {
-     "date": "2026-11-30",
-     "close": 11.51,
-     "change": 1.68
-    }
-   ],
-   "market_cap": 1355055965.0,
-   "shares_outstanding": 116915959.0,
-   "industry": "Surgical & Medical Instruments & Apparatus",
-   "state_of_incorporation": null,
-   "hq": "ST. HELIER",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-03T21:01:37+09:00"
   }
  ]
 }
