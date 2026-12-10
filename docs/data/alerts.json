@@ -1,7 +1,56 @@
 {
- "updated_at": "2026-12-11T06:24:18+09:00",
+ "updated_at": "2026-12-11T06:29:18+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001104659-26-136261",
+   "company": "FS Credit Opportunities Corp.",
+   "ticker": "FSCO",
+   "cik": 1568194,
+   "form": "8-K",
+   "items": [],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A",
+    "파트너십"
+   ],
+   "confidence": 74,
+   "summary": "(NYSE: FSCO) and FS Specialty Lending Fund (NYSE: FSSL) (each, a Fund, and together, the Funds) announced that their boards (the Boards) unanimously approved an agreement and plan of merger (the Merger Agreement) under which FSSL will be merged with and into FSCO in a stock-for-stock merger.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1568194/000110465926136261/0001104659-26-136261-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1568194/000110465926136261/tm2631633d1_ex99-2.htm",
+   "filed_at": "2026-12-10T16:26:35-05:00",
+   "filed_kst": "2026-12-11 06:26",
+   "price": 4.97,
+   "change": -1.19,
+   "price_history": [
+    {
+     "date": "2026-12-10",
+     "close": 4.97,
+     "change": -1.19
+    },
+    {
+     "date": "2026-12-09",
+     "close": 5.03,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-08",
+     "close": 5.03,
+     "change": 0.8
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": null,
+   "state_of_incorporation": "MD",
+   "hq": "PHILADELPHIA, PA",
+   "entity_category": null,
+   "detected_at": "2026-12-11T06:27:39+09:00"
+  },
   {
    "id": "0000950103-26-019108",
    "company": "Vinci Compass Investments Ltd.",
@@ -15555,60 +15604,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-04T00:10:33+09:00"
-  },
-  {
-   "id": "0001079973-26-001582",
-   "company": "BION ENVIRONMENTAL TECHNOLOGIES INC",
-   "ticker": "BNET",
-   "cik": 875729,
-   "form": "8-K",
-   "items": [
-    "8.01",
-    "9.01"
-   ],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 56,
-   "summary": "EX-99.1 2 ex99x1.htm EXTENSION OF MEMORANDUM OF UNDERSTANDING Exhibit 99.1 EXTENSION OF MEMORANDUM OF UNDERSTANDING This Extension of Memorandum of Understanding (this \"Extension\" ) is entered into as of December 2, 2026 (the \"Extension Effective Date\" ), by and between: Bion Environmental Technolog",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/875729/000107997326001582/0001079973-26-001582-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/875729/000107997326001582/ex99x1.htm",
-   "filed_at": "2026-12-03T09:51:10-05:00",
-   "filed_kst": "2026-12-03 23:51",
-   "price": 0.13,
-   "change": -18.75,
-   "price_history": [
-    {
-     "date": "2026-12-02",
-     "close": 0.13,
-     "change": -18.75
-    },
-    {
-     "date": "2026-12-01",
-     "close": 0.16,
-     "change": 0.0
-    },
-    {
-     "date": "2026-11-30",
-     "close": 0.16,
-     "change": 0.0
-    }
-   ],
-   "market_cap": 7463600.0,
-   "shares_outstanding": 57412311.0,
-   "industry": "Agricultural Chemicals",
-   "state_of_incorporation": "CO",
-   "hq": "OLD BETHPAGE, NY",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company"
-   ],
-   "detected_at": "2026-12-03T23:51:53+09:00"
   }
  ]
 }
