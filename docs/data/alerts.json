@@ -1,7 +1,58 @@
 {
- "updated_at": "2026-12-11T00:34:43+09:00",
+ "updated_at": "2026-12-11T00:39:22+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001213900-26-128225",
+   "company": "J-Long Group Ltd",
+   "ticker": "JL",
+   "cik": 1948436,
+   "form": "6-K",
+   "items": [],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 56,
+   "summary": "6-K 1 ea0315054-6k_jlonggroup.htm REPORT OF FOREIGN PRIVATE ISSUER UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 6-K REPORT OF FOREIGN PRIVATE ISSUER PURSUANT TO RULE 13a-16 OR 15d-16 UNDER THE SECURITIES EXCHANGE ACT OF 1934 For the month of December 2026 Commission F",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1948436/000121390026128225/0001213900-26-128225-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1948436/000121390026128225/ea0315054-6k_jlonggroup.htm",
+   "filed_at": "2026-12-10T10:35:15-05:00",
+   "filed_kst": "2026-12-11 00:35",
+   "price": 3.97,
+   "change": 11.2,
+   "price_history": [
+    {
+     "date": "2026-12-10",
+     "close": 3.97,
+     "change": 11.2
+    },
+    {
+     "date": "2026-12-09",
+     "close": 3.57,
+     "change": -14.8
+    },
+    {
+     "date": "2026-12-08",
+     "close": 4.19,
+     "change": 6.62
+    }
+   ],
+   "market_cap": 14933953.0,
+   "shares_outstanding": 3761701.0,
+   "industry": "Retail-Apparel & Accessory Stores",
+   "state_of_incorporation": "Cayman Islands",
+   "hq": "TSUEN WAN, N.T., K3",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-11T00:36:20+09:00"
+  },
   {
    "id": "0001140361-26-047622",
    "company": "Freenome, Inc.",
@@ -15546,60 +15597,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-03T20:59:11+09:00"
-  },
-  {
-   "id": "0001571123-26-000154",
-   "company": "Science Applications International Corp",
-   "ticker": "SAIC",
-   "cik": 1571123,
-   "form": "8-K",
-   "items": [
-    "2.02",
-    "9.01"
-   ],
-   "primary": "대형계약",
-   "primary_key": "contract",
-   "emoji": "📝",
-   "types": [
-    "대형계약",
-    "가이던스상향"
-   ],
-   "confidence": 67,
-   "summary": "Navy: During the quarter, SAIC was awarded a five-year contract (one-year base, plus four, one-year option periods) of approximately $100 million subcontract award to provide Command, Control, Communications, and Intelligence (C3I) and cyber support for the Expeditionary C3 and Cyber Division w",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1571123/000157112326000154/0001571123-26-000154-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1571123/000157112326000154/saic12032026ex991earningsr.htm",
-   "filed_at": "2026-12-03T06:55:17-05:00",
-   "filed_kst": "2026-12-03 20:55",
-   "price": 150.01,
-   "change": 0.0,
-   "price_history": [
-    {
-     "date": "2026-12-03",
-     "close": 150.01,
-     "change": 0.0
-    },
-    {
-     "date": "2026-12-02",
-     "close": 150.01,
-     "change": 1.5
-    },
-    {
-     "date": "2026-12-01",
-     "close": 147.79,
-     "change": 0.38
-    }
-   ],
-   "market_cap": 6285064226.0,
-   "shares_outstanding": 41897635.0,
-   "industry": "Services-Computer Integrated Systems Design",
-   "state_of_incorporation": "DE",
-   "hq": "RESTON, VA",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-03T20:56:35+09:00"
   }
  ]
 }
