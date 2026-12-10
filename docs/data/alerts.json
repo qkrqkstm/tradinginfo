@@ -1,7 +1,62 @@
 {
- "updated_at": "2026-12-10T21:29:20+09:00",
+ "updated_at": "2026-12-10T21:34:47+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001193125-26-492652",
+   "company": "PALVELLA THERAPEUTICS, INC.",
+   "ticker": "PVLA",
+   "cik": 1583648,
+   "form": "8-K",
+   "items": [
+    "7.01",
+    "8.01",
+    "9.01"
+   ],
+   "primary": "FDA",
+   "primary_key": "fda",
+   "emoji": "🏛️",
+   "types": [
+    "FDA"
+   ],
+   "confidence": 61,
+   "summary": "The Company intends to pursue regulatory approval under the 505(b)(2) pathway, with an anticipated supplemental New Drug Application (sNDA) submission subject to prior FDA approval of QTORIN™ rapamycin in other clinical indications.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1583648/000119312526492652/0001193125-26-492652-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1583648/000119312526492652/pvla-ex99_2.htm",
+   "filed_at": "2026-12-10T07:30:19-05:00",
+   "filed_kst": "2026-12-10 21:30",
+   "price": 153.69,
+   "change": -0.0,
+   "price_history": [
+    {
+     "date": "2026-12-10",
+     "close": 153.69,
+     "change": -0.0
+    },
+    {
+     "date": "2026-12-09",
+     "close": 153.69,
+     "change": -2.47
+    },
+    {
+     "date": "2026-12-08",
+     "close": 157.58,
+     "change": 0.41
+    }
+   ],
+   "market_cap": 2246710656.0,
+   "shares_outstanding": 14618457.0,
+   "industry": "Pharmaceutical Preparations",
+   "state_of_incorporation": "NV",
+   "hq": "RADNOR, PA",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Smaller reporting company"
+   ],
+   "detected_at": "2026-12-10T21:31:17+09:00"
+  },
   {
    "id": "0001628280-26-078279",
    "company": "CIENA CORP",
@@ -15497,58 +15552,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-03T06:38:55+09:00"
-  },
-  {
-   "id": "0001628280-26-076810",
-   "company": "Lycia Therapeutics, Inc.",
-   "ticker": "LYCA",
-   "cik": 1806540,
-   "form": "8-K",
-   "items": [
-    "2.02",
-    "5.02",
-    "9.01"
-   ],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 56,
-   "summary": "5 million for the quarter ended September 30, 2025, under Lycia’s collaboration agreement with Eli Lilly and Company.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1806540/000162828026076810/0001628280-26-076810-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1806540/000162828026076810/lyciaex991.htm",
-   "filed_at": "2026-12-02T16:35:34-05:00",
-   "filed_kst": "2026-12-03 06:35",
-   "price": 37.81,
-   "change": -0.0,
-   "price_history": [
-    {
-     "date": "2026-12-02",
-     "close": 37.81,
-     "change": -0.0
-    },
-    {
-     "date": "2026-12-02",
-     "close": 37.81,
-     "change": 10.69
-    },
-    {
-     "date": "2026-12-01",
-     "close": 34.16,
-     "change": -1.36
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Biological Products, (No Diagnostic Substances)",
-   "state_of_incorporation": "DE",
-   "hq": "SOUTH SAN FRANCISCO, CA",
-   "entity_category": null,
-   "detected_at": "2026-12-03T06:36:45+09:00"
   }
  ]
 }
