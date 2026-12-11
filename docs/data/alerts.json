@@ -1,7 +1,60 @@
 {
- "updated_at": "2026-12-11T23:09:09+09:00",
+ "updated_at": "2026-12-11T23:14:26+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001493152-26-056324",
+   "company": "EnerSyn Global Inc.",
+   "ticker": "ESYN",
+   "cik": 1897245,
+   "form": "8-K",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 56,
+   "summary": "Hearty Nova Limited owns 51% of a joint venture company in Hong Kong, China Gas Africa Clean Energy Investment Holdings Limited (the “JV Company”).",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1897245/000149315226056324/0001493152-26-056324-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1897245/000149315226056324/form8-k.htm",
+   "filed_at": "2026-12-11T09:10:22-05:00",
+   "filed_kst": "2026-12-11 23:10",
+   "price": 0.98,
+   "change": -0.81,
+   "price_history": [
+    {
+     "date": "2026-12-10",
+     "close": 0.98,
+     "change": -0.81
+    },
+    {
+     "date": "2026-12-09",
+     "close": 0.99,
+     "change": 4.0
+    },
+    {
+     "date": "2026-12-08",
+     "close": 0.95,
+     "change": -4.04
+    }
+   ],
+   "market_cap": 33051872.0,
+   "shares_outstanding": 33726400.0,
+   "industry": "Wholesale-Drugs, Proprietaries & Druggists' Sundries",
+   "state_of_incorporation": "NV",
+   "hq": "BETHESDA, MD",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-11T23:11:12+09:00"
+  },
   {
    "id": "0001477932-26-007511",
    "company": "Meridian Holdings Inc./NV",
@@ -15493,56 +15546,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-04T07:12:04+09:00"
-  },
-  {
-   "id": "0001140361-26-046843",
-   "company": "DoorDash, Inc.",
-   "ticker": "DASH",
-   "cik": 1792789,
-   "form": "425",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 59,
-   "summary": ", a Delaware corporation (“Instacart”), pursuant to the terms of that certain Agreement and Plan of Merger, dated as of October 28, 2026, among DoorDash, Ibiza Merger Sub, Inc.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1792789/000114036126046843/0001140361-26-046843-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1792789/000114036126046843/ef20087099_425.htm",
-   "filed_at": "2026-12-03T17:11:28-05:00",
-   "filed_kst": "2026-12-04 07:11",
-   "price": 174.53,
-   "change": 0.0,
-   "price_history": [
-    {
-     "date": "2026-12-03",
-     "close": 174.53,
-     "change": 0.0
-    },
-    {
-     "date": "2026-12-03",
-     "close": 174.53,
-     "change": -0.66
-    },
-    {
-     "date": "2026-12-02",
-     "close": 175.69,
-     "change": 3.86
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Services-Business Services, NEC",
-   "state_of_incorporation": "NV",
-   "hq": "SAN FRANCISCO, CA",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-04T07:12:02+09:00"
   }
  ]
 }
