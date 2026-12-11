@@ -1,7 +1,55 @@
 {
- "updated_at": "2026-12-12T02:44:19+09:00",
+ "updated_at": "2026-12-12T02:49:17+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001104659-26-136495",
+   "company": "Above Food Ingredients Inc.",
+   "ticker": "ABVEF",
+   "cik": 1979484,
+   "form": "6-K",
+   "items": [],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 59,
+   "summary": "Above Food and Palm Global Discontinue Business Combination Agreement Regina, Saskatchewan — November 20, 2026 – Above Food Ingredients Inc.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1979484/000110465926136495/0001104659-26-136495-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1979484/000110465926136495/tm2631763d1_ex99-1.htm",
+   "filed_at": "2026-12-11T12:47:12-05:00",
+   "filed_kst": "2026-12-12 02:47",
+   "price": 0.0,
+   "change": -25.0,
+   "price_history": [
+    {
+     "date": "2026-12-10",
+     "close": 0.0,
+     "change": -25.0
+    },
+    {
+     "date": "2026-12-09",
+     "close": 0.0,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-08",
+     "close": 0.0,
+     "change": 33.33
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Food and Kindred Products",
+   "state_of_incorporation": "Alberta, Canada",
+   "hq": "REGINA, SASKATCHEWAN",
+   "entity_category": null,
+   "detected_at": "2026-12-12T02:47:33+09:00"
+  },
   {
    "id": "0001213900-26-128676",
    "company": "Aurelion Inc.",
@@ -15494,59 +15542,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-04T20:02:21+09:00"
-  },
-  {
-   "id": "0000950103-26-018828",
-   "company": "CINTAS CORP",
-   "ticker": "CTAS",
-   "cik": 723254,
-   "form": "8-K",
-   "items": [
-    "8.01",
-    "9.01"
-   ],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 63,
-   "summary": "”) and Bruin Merger Sub II, LLC (“ Merger Sub LLC ”) entered into an Agreement and Plan of Merger (the “ Merger Agreement ”), pursuant to which (i) Merger Sub Inc.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/723254/000095010326018828/0000950103-26-018828-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/723254/000095010326018828/dp258150_ex9901.htm",
-   "filed_at": "2026-12-03T17:28:47-05:00",
-   "filed_kst": "2026-12-04 07:28",
-   "price": 218.39,
-   "change": -2.35,
-   "price_history": [
-    {
-     "date": "2026-12-03",
-     "close": 218.39,
-     "change": -2.35
-    },
-    {
-     "date": "2026-12-02",
-     "close": 223.65,
-     "change": -0.22
-    },
-    {
-     "date": "2026-12-01",
-     "close": 224.15,
-     "change": -0.73
-    }
-   ],
-   "market_cap": 86717229560.0,
-   "shares_outstanding": 397075093.0,
-   "industry": "Men's & Boys' Furnishgs, Work Clothg, & Allied Garments",
-   "state_of_incorporation": "WA",
-   "hq": "CINCINNATI, OH",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-04T07:29:28+09:00"
   }
  ]
 }
