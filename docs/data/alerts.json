@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-11T20:04:56+09:00",
+ "updated_at": "2026-12-11T20:09:28+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001648257-26-000089",
+   "company": "HUTCHMED (China) Ltd",
+   "ticker": "HCM",
+   "cik": 1648257,
+   "form": "6-K",
+   "items": [],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 60,
+   "summary": "EX-99.2 3 hcm-ex99d2.htm EX-99.2 Exhibit 99.2 ​ Hong Kong Exchanges and Clearing Limited and The Stock Exchange of Hong Kong Limited take no responsibility for the contents of this announcement, make no representation as to its accuracy or completeness and expressly disclaim any liability whatsoever",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1648257/000164825726000089/0001648257-26-000089-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1648257/000164825726000089/hcm-ex99d2.htm",
+   "filed_at": "2026-12-11T06:04:40-05:00",
+   "filed_kst": "2026-12-11 20:04",
+   "price": 14.79,
+   "change": -0.94,
+   "price_history": [
+    {
+     "date": "2026-12-10",
+     "close": 14.79,
+     "change": -0.94
+    },
+    {
+     "date": "2026-12-09",
+     "close": 14.93,
+     "change": -0.8
+    },
+    {
+     "date": "2026-12-08",
+     "close": 15.05,
+     "change": 2.66
+    }
+   ],
+   "market_cap": 12901725500.0,
+   "shares_outstanding": 872327620.0,
+   "industry": "Pharmaceutical Preparations",
+   "state_of_incorporation": "Cayman Islands",
+   "hq": "HONG KONG",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-11T20:05:31+09:00"
+  },
   {
    "id": "0001213900-26-128593",
    "company": "Silicon Valley Acquisition Corp.",
@@ -15544,59 +15594,6 @@
     "Accelerated filer"
    ],
    "detected_at": "2026-12-04T06:22:24+09:00"
-  },
-  {
-   "id": "0001104659-26-134335",
-   "company": "REDWOOD TRUST INC",
-   "ticker": "RWT",
-   "cik": 930236,
-   "form": "8-K",
-   "items": [
-    "7.01",
-    "9.01"
-   ],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 56,
-   "summary": "We deliver customized housing credit investments to a diverse mix of investors, through our best-in-class securitization platforms, whole-loan distribution activities, joint ventures and our publicly traded shares.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/930236/000110465926134335/0001104659-26-134335-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/930236/000110465926134335/tm2631057d1_ex99-1.htm",
-   "filed_at": "2026-12-03T16:15:30-05:00",
-   "filed_kst": "2026-12-04 06:15",
-   "price": 2.53,
-   "change": 2.02,
-   "price_history": [
-    {
-     "date": "2026-12-03",
-     "close": 2.53,
-     "change": 2.02
-    },
-    {
-     "date": "2026-12-02",
-     "close": 2.48,
-     "change": -8.49
-    },
-    {
-     "date": "2026-12-01",
-     "close": 2.71,
-     "change": 2.26
-    }
-   ],
-   "market_cap": 295074290.0,
-   "shares_outstanding": 116630154.0,
-   "industry": "Real Estate Investment Trusts",
-   "state_of_incorporation": "MD",
-   "hq": "MILL VALLEY, CA",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-04T06:17:17+09:00"
   }
  ]
 }
