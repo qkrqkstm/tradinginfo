@@ -1,7 +1,62 @@
 {
- "updated_at": "2026-12-12T05:09:10+09:00",
+ "updated_at": "2026-12-12T05:14:25+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001750735-26-000078",
+   "company": "Meridian Corp",
+   "ticker": "MRBK",
+   "cik": 1750735,
+   "form": "8-K",
+   "items": [
+    "7.01",
+    "8.01",
+    "9.01"
+   ],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 59,
+   "summary": "In connection with the approval of the stock repurchase plan (as described below), Meridian Corporation (“Meridian”), issued a press release on December 11, 2026, a copy of which is attached hereto as Exhibit 99.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1750735/000175073526000078/0001750735-26-000078-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1750735/000175073526000078/mrbk-20261211.htm",
+   "filed_at": "2026-12-11T15:13:57-05:00",
+   "filed_kst": "2026-12-12 05:13",
+   "price": 14.39,
+   "change": 0.59,
+   "price_history": [
+    {
+     "date": "2026-12-11",
+     "close": 14.4,
+     "change": 0.59
+    },
+    {
+     "date": "2026-12-10",
+     "close": 14.31,
+     "change": -0.62
+    },
+    {
+     "date": "2026-12-09",
+     "close": 14.4,
+     "change": 2.35
+    }
+   ],
+   "market_cap": 171838876.0,
+   "shares_outstanding": 11941548.0,
+   "industry": "National Commercial Banks",
+   "state_of_incorporation": "PA",
+   "hq": "MALVERN, PA",
+   "entity_category": [
+    "Accelerated filer",
+    "Smaller reporting company"
+   ],
+   "detected_at": "2026-12-12T05:14:24+09:00"
+  },
   {
    "id": "0001654954-26-010504",
    "company": "HSBC HOLDINGS PLC",
@@ -15485,60 +15540,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-04T20:03:46+09:00"
-  },
-  {
-   "id": "0001193125-26-487641",
-   "company": "ODYSSEY MARINE EXPLORATION INC",
-   "ticker": "OMEX",
-   "cik": 798528,
-   "form": "8-K/A",
-   "items": [
-    "1.01",
-    "8.01"
-   ],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 63,
-   "summary": "(“Odyssey” or the “Company”) on December 2, 2026 (the “Original Report”), relating to the Agreement and Plan of Merger, dated as of April 8, 2026 (as amended, the “Merger Agreement”), with Oceanus Merger Sub, Inc.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/798528/000119312526487641/0001193125-26-487641-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/798528/000119312526487641/d188735d8ka.htm",
-   "filed_at": "2026-12-04T06:02:00-05:00",
-   "filed_kst": "2026-12-04 20:02",
-   "price": 10.09,
-   "change": -4.81,
-   "price_history": [
-    {
-     "date": "2026-12-03",
-     "close": 10.09,
-     "change": -4.81
-    },
-    {
-     "date": "2026-12-02",
-     "close": 10.6,
-     "change": 10.99
-    },
-    {
-     "date": "2026-12-01",
-     "close": 9.55,
-     "change": -2.65
-    }
-   ],
-   "market_cap": 23686961.0,
-   "shares_outstanding": 2347568.0,
-   "industry": "Water Transportation",
-   "state_of_incorporation": "NV",
-   "hq": "TAMPA, FL",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company"
-   ],
-   "detected_at": "2026-12-04T20:03:44+09:00"
   }
  ]
 }
