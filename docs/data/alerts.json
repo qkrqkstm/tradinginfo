@@ -1,7 +1,61 @@
 {
- "updated_at": "2026-12-11T21:29:28+09:00",
+ "updated_at": "2026-12-11T21:34:42+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001493152-26-056297",
+   "company": "Soluna Holdings, Inc",
+   "ticker": "SLNH",
+   "cik": 64463,
+   "form": "8-K",
+   "items": [
+    "7.01",
+    "9.01"
+   ],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 56,
+   "summary": "1 Soluna and Applied Digital Close Dorothy 3 Joint Venture; ChronoScale Signs $1 Billion+ Lease for 52 MW+ AI Data Center Venture owned 51% by Applied Digital and 49% by Soluna signs 10-year triple-net lease with ChronoScale for planned 52+ MW critical IT AI data center in Texas, to be powered in pa",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/64463/000149315226056297/0001493152-26-056297-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/64463/000149315226056297/ex99-1.htm",
+   "filed_at": "2026-12-11T07:30:18-05:00",
+   "filed_kst": "2026-12-11 21:30",
+   "price": 0.32,
+   "change": -0.94,
+   "price_history": [
+    {
+     "date": "2026-12-11",
+     "close": 0.32,
+     "change": -0.94
+    },
+    {
+     "date": "2026-12-10",
+     "close": 0.32,
+     "change": -5.88
+    },
+    {
+     "date": "2026-12-09",
+     "close": 0.34,
+     "change": 13.33
+    }
+   ],
+   "market_cap": 82824845.0,
+   "shares_outstanding": 258827640.0,
+   "industry": "Finance Services",
+   "state_of_incorporation": "NV",
+   "hq": "ALBANY, NY",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Smaller reporting company"
+   ],
+   "detected_at": "2026-12-11T21:31:21+09:00"
+  },
   {
    "id": "0001213900-26-128650",
    "company": "Metalpha Technology Holding Ltd",
@@ -15509,59 +15563,6 @@
     "Non-accelerated filer"
    ],
    "detected_at": "2026-12-04T06:34:18+09:00"
-  },
-  {
-   "id": "0000874716-26-000154",
-   "company": "IDEXX LABORATORIES INC /DE",
-   "ticker": "IDXX",
-   "cik": 874716,
-   "form": "8-K",
-   "items": [
-    "8.01",
-    "9.01"
-   ],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입"
-   ],
-   "confidence": 67,
-   "summary": "1 IDEXX Laboratories Announces Increase in Share Repurchase Program Authorization WESTBROOK, Maine, December 3, 2026—IDEXX Laboratories, Inc.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/874716/000087471626000154/0000874716-26-000154-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/874716/000087471626000154/ex991-2026idxxsharerepurch.htm",
-   "filed_at": "2026-12-03T16:32:51-05:00",
-   "filed_kst": "2026-12-04 06:32",
-   "price": 712.04,
-   "change": 0.0,
-   "price_history": [
-    {
-     "date": "2026-12-03",
-     "close": 712.04,
-     "change": 0.0
-    },
-    {
-     "date": "2026-12-03",
-     "close": 712.04,
-     "change": -1.23
-    },
-    {
-     "date": "2026-12-02",
-     "close": 720.92,
-     "change": 1.56
-    }
-   ],
-   "market_cap": 56098972131.0,
-   "shares_outstanding": 78786265.0,
-   "industry": "In Vitro & In Vivo Diagnostic Substances",
-   "state_of_incorporation": "DE",
-   "hq": "WESTBROOK, ME",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-04T06:33:28+09:00"
   }
  ]
 }
