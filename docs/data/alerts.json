@@ -1,7 +1,162 @@
 {
- "updated_at": "2026-12-12T06:29:06+09:00",
+ "updated_at": "2026-12-12T06:34:42+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001104659-26-136574",
+   "company": "Hoyne Bancorp, Inc.",
+   "ticker": "HYNE",
+   "cik": 2073153,
+   "form": "8-K",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 67,
+   "summary": "1 Hoyne Bancorp Announces Authorization of Stock Repurchase Program Chicago, IL, December 11, 2026 - Hoyne Bancorp, Inc.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2073153/000110465926136574/0001104659-26-136574-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2073153/000110465926136574/tm2631752d1_ex99-1.htm",
+   "filed_at": "2026-12-11T16:30:42-05:00",
+   "filed_kst": "2026-12-12 06:30",
+   "price": 16.86,
+   "change": 1.44,
+   "price_history": [
+    {
+     "date": "2026-12-11",
+     "close": 16.86,
+     "change": 1.44
+    },
+    {
+     "date": "2026-12-10",
+     "close": 16.62,
+     "change": -1.42
+    },
+    {
+     "date": "2026-12-09",
+     "close": 16.86,
+     "change": 2.46
+    }
+   ],
+   "market_cap": 136514375.0,
+   "shares_outstanding": 8096938.0,
+   "industry": "Savings Institutions, Not Federally Chartered",
+   "state_of_incorporation": "DE",
+   "hq": "OAK PARK, IL",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-12T06:32:20+09:00"
+  },
+  {
+   "id": "0001104659-26-136568",
+   "company": "51Talk Online Education Group",
+   "ticker": "COE",
+   "cik": 1659494,
+   "form": "6-K/A",
+   "items": [],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입",
+    "가이던스상향"
+   ],
+   "confidence": 63,
+   "summary": "Reflecting our confidence in the business and our strong cash generation, our board has approved a new share repurchase program of up to US$10 million over the next 12 months.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1659494/000110465926136568/0001104659-26-136568-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1659494/000110465926136568/tm2631749d1_ex99-1.htm",
+   "filed_at": "2026-12-11T16:30:22-05:00",
+   "filed_kst": "2026-12-12 06:30",
+   "price": 10.15,
+   "change": 3.36,
+   "price_history": [
+    {
+     "date": "2026-12-11",
+     "close": 10.15,
+     "change": 3.36
+    },
+    {
+     "date": "2026-12-10",
+     "close": 9.82,
+     "change": -13.78
+    },
+    {
+     "date": "2026-12-09",
+     "close": 11.39,
+     "change": 17.79
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Services-Educational Services",
+   "state_of_incorporation": "Cayman Islands",
+   "hq": "SINGAPORE",
+   "entity_category": [
+    "Non-accelerated filer"
+   ],
+   "detected_at": "2026-12-12T06:31:33+09:00"
+  },
+  {
+   "id": "0001376474-26-000747",
+   "company": "ZenaTech, Inc.",
+   "ticker": "ZENA",
+   "cik": 1997403,
+   "form": "6-K",
+   "items": [],
+   "primary": "대형계약",
+   "primary_key": "contract",
+   "emoji": "📝",
+   "types": [
+    "대형계약"
+   ],
+   "confidence": 55,
+   "summary": "Recent DaaS wins include approximately US$1.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1997403/000137647426000747/0001376474-26-000747-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1997403/000137647426000747/zt_ex99z2.htm",
+   "filed_at": "2026-12-11T16:29:06-05:00",
+   "filed_kst": "2026-12-12 06:29",
+   "price": 0.38,
+   "change": 0.11,
+   "price_history": [
+    {
+     "date": "2026-12-11",
+     "close": 0.38,
+     "change": 0.11
+    },
+    {
+     "date": "2026-12-11",
+     "close": 0.38,
+     "change": -3.18
+    },
+    {
+     "date": "2026-12-10",
+     "close": 0.39,
+     "change": -2.26
+    }
+   ],
+   "market_cap": 18247936.0,
+   "shares_outstanding": 48020885.0,
+   "industry": "Services-Prepackaged Software",
+   "state_of_incorporation": "Canada (Federal Level)",
+   "hq": "VANCOUVER, A1",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-12T06:30:46+09:00"
+  },
   {
    "id": "0001104659-26-136559",
    "company": "McEwen Inc.",
@@ -15387,161 +15542,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-05T02:00:52+09:00"
-  },
-  {
-   "id": "0001493152-26-055350",
-   "company": "Core AI Holdings, Inc.",
-   "ticker": "CHAI",
-   "cik": 1649009,
-   "form": "6-K",
-   "items": [],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 60,
-   "summary": "Michael Keidar as Chief Scientific Advisor of Sapir Space, the Company’s joint venture with Radiant Space LLC, to lead the scientific direction and technological development of the venture’s next-generation space infrastructure initiatives.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1649009/000149315226055350/0001493152-26-055350-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1649009/000149315226055350/ex99-1.htm",
-   "filed_at": "2026-12-04T09:24:48-05:00",
-   "filed_kst": "2026-12-04 23:24",
-   "price": 1.77,
-   "change": -2.21,
-   "price_history": [
-    {
-     "date": "2026-12-03",
-     "close": 1.77,
-     "change": -2.21
-    },
-    {
-     "date": "2026-12-02",
-     "close": 1.81,
-     "change": 1.12
-    },
-    {
-     "date": "2026-12-01",
-     "close": 1.79,
-     "change": -2.72
-    }
-   ],
-   "market_cap": 35262652.0,
-   "shares_outstanding": 19922402.0,
-   "industry": "Radiotelephone Communications",
-   "state_of_incorporation": "British Columbia, Canada",
-   "hq": "SURREY",
-   "entity_category": [
-    "Non-accelerated filer"
-   ],
-   "detected_at": "2026-12-04T23:25:57+09:00"
-  },
-  {
-   "id": "0001493152-26-055345",
-   "company": "Peace Acquisition Corp.",
-   "ticker": "PECE",
-   "cik": 2088626,
-   "form": "425",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A",
-    "파트너십"
-   ],
-   "confidence": 73,
-   "summary": "1 Peace Acquisition Corp Announces Business Combination Agreement with Lumivance Technologies Inc New York, NY, December 3, 2026 — Peace Acquisition Corp (NASDAQ: PECE) (“Peace”), a special purpose acquisition company, today announced the execution of a Business Combination Agreement (the “",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2088626/000149315226055345/0001493152-26-055345-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2088626/000149315226055345/ex99-1.htm",
-   "filed_at": "2026-12-04T09:05:03-05:00",
-   "filed_kst": "2026-12-04 23:05",
-   "price": 10.09,
-   "change": -0.05,
-   "price_history": [
-    {
-     "date": "2026-12-04",
-     "close": 10.09,
-     "change": -0.05
-    },
-    {
-     "date": "2026-12-03",
-     "close": 10.09,
-     "change": 0.0
-    },
-    {
-     "date": "2026-12-02",
-     "close": 10.09,
-     "change": 0.1
-    }
-   ],
-   "market_cap": 85134375.0,
-   "shares_outstanding": 8437500.0,
-   "industry": "Blank Checks",
-   "state_of_incorporation": "Cayman Islands",
-   "hq": "NEW YORK, NY",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-04T23:05:57+09:00"
-  },
-  {
-   "id": "0001178913-26-005512",
-   "company": "Chemomab Therapeutics Ltd.",
-   "ticker": "CMMB",
-   "cik": 1534248,
-   "form": "6-K",
-   "items": [],
-   "primary": "임상통과",
-   "primary_key": "clinical",
-   "emoji": "🧪",
-   "types": [
-    "M&A",
-    "임상통과"
-   ],
-   "confidence": 73,
-   "summary": "Chemomab has reported positive results from five clinical trials of nebokitug, including the Phase 2 SPRING trial in patients with primary sclerosing cholangitis.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1534248/000117891326005512/0001178913-26-005512-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1534248/000117891326005512/exhibit_99-1.htm",
-   "filed_at": "2026-12-04T09:00:49-05:00",
-   "filed_kst": "2026-12-04 23:00",
-   "price": 1.62,
-   "change": 5.19,
-   "price_history": [
-    {
-     "date": "2026-12-03",
-     "close": 1.62,
-     "change": 5.19
-    },
-    {
-     "date": "2026-12-02",
-     "close": 1.54,
-     "change": 0.65
-    },
-    {
-     "date": "2026-12-01",
-     "close": 1.53,
-     "change": 7.75
-    }
-   ],
-   "market_cap": 932117738.0,
-   "shares_outstanding": 575381320.0,
-   "industry": "Pharmaceutical Preparations",
-   "state_of_incorporation": "Israel",
-   "hq": "TEL AVIV",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company"
-   ],
-   "detected_at": "2026-12-04T23:01:48+09:00"
   }
  ]
 }
