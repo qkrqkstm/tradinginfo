@@ -1,7 +1,58 @@
 {
- "updated_at": "2026-12-12T07:09:13+09:00",
+ "updated_at": "2026-12-12T07:14:54+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001193125-26-494643",
+   "company": "WhiteHawk Minerals Corp.",
+   "ticker": "WHK",
+   "cik": 1921603,
+   "form": "8-K",
+   "items": [],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 56,
+   "summary": "EX-2.1 2 whk-ex2_1.htm EX-2.1 EX-2.1 Exhibit 2.1 Execution Version PURCHASE AND SALE AGREEMENT by and between Three Rivers Royalty II, LLC as Seller, and WhiteHawk Income MARCELLUS LLC as Buyer Dated as of December 8, 2026 TABLE OF CONTENTS Page Article 1 Definitions 1 1.1 Definitions 1 Article 2 Pu",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1921603/000119312526494643/0001193125-26-494643-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1921603/000119312526494643/whk-ex2_1.htm",
+   "filed_at": "2026-12-11T17:13:49-05:00",
+   "filed_kst": "2026-12-12 07:13",
+   "price": 25.55,
+   "change": -0.85,
+   "price_history": [
+    {
+     "date": "2026-12-11",
+     "close": 25.55,
+     "change": -0.85
+    },
+    {
+     "date": "2026-12-10",
+     "close": 25.77,
+     "change": -0.12
+    },
+    {
+     "date": "2026-12-09",
+     "close": 25.8,
+     "change": -0.73
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Crude Petroleum & Natural Gas",
+   "state_of_incorporation": "DE",
+   "hq": "PHILADELPHIA, PA",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-12T07:14:53+09:00"
+  },
   {
    "id": "0001104659-26-136574",
    "company": "Hoyne Bancorp, Inc.",
@@ -15492,56 +15543,6 @@
     "Smaller reporting company"
    ],
    "detected_at": "2026-12-05T03:00:48+09:00"
-  },
-  {
-   "id": "0001171843-26-007905",
-   "company": "Alvotech",
-   "ticker": "ALVO",
-   "cik": 1898416,
-   "form": "6-K",
-   "items": [],
-   "primary": "FDA",
-   "primary_key": "fda",
-   "emoji": "🏛️",
-   "types": [
-    "FDA"
-   ],
-   "confidence": 65,
-   "summary": "Press Release On December 4, 2026, Alvotech issued a press release (the \"Press Release\") announcing approval by the U.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1898416/000117184326007905/0001171843-26-007905-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1898416/000117184326007905/f6k_120426.htm",
-   "filed_at": "2026-12-04T12:00:07-05:00",
-   "filed_kst": "2026-12-05 02:00",
-   "price": 4.17,
-   "change": -0.01,
-   "price_history": [
-    {
-     "date": "2026-12-04",
-     "close": 4.17,
-     "change": -0.01
-    },
-    {
-     "date": "2026-12-04",
-     "close": 4.17,
-     "change": 18.17
-    },
-    {
-     "date": "2026-12-03",
-     "close": 3.53,
-     "change": -7.11
-    }
-   ],
-   "market_cap": 1301129134.0,
-   "shares_outstanding": 312021375.0,
-   "industry": "Biological Products, (No Diagnostic Substances)",
-   "state_of_incorporation": "Luxembourg",
-   "hq": "LUXEMBOURG, N4",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-05T02:00:52+09:00"
   }
  ]
 }
