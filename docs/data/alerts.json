@@ -1,7 +1,260 @@
 {
- "updated_at": "2026-12-11T19:59:26+09:00",
+ "updated_at": "2026-12-11T20:04:56+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001213900-26-128593",
+   "company": "Silicon Valley Acquisition Corp.",
+   "ticker": "SVAQ",
+   "cik": 2085659,
+   "form": "425",
+   "items": [],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 59,
+   "summary": "425 1 ea0315185-425_eigenq.htm FORM 425 Filed by EigenQ, Inc. Pursuant to Rule 425 under the Securities Act of 1933, as amended and deemed filed pursuant to Rule 14a-12 under the Securities Exchange Act of 1934, as amended Subject Company: Silicon Valley Acquisition Corp. (Commission File No. 001-43",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2085659/000121390026128593/0001213900-26-128593-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2085659/000121390026128593/ea0315185-425_eigenq.htm",
+   "filed_at": "2026-12-10T21:00:02-05:00",
+   "filed_kst": "2026-12-11 11:00",
+   "price": 10.3,
+   "change": 0.1,
+   "price_history": [
+    {
+     "date": "2026-12-10",
+     "close": 10.3,
+     "change": 0.1
+    },
+    {
+     "date": "2026-12-09",
+     "close": 10.29,
+     "change": -0.19
+    },
+    {
+     "date": "2026-12-08",
+     "close": 10.31,
+     "change": 0.1
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Services-Prepackaged Software",
+   "state_of_incorporation": "Cayman Islands",
+   "hq": "PALO ALTO, CA",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-11T20:03:07+09:00"
+  },
+  {
+   "id": "0001395064-26-000355",
+   "company": "TAKEDA PHARMACEUTICAL CO LTD",
+   "ticker": "TAK",
+   "cik": 1395064,
+   "form": "6-K",
+   "items": [],
+   "primary": "FDA",
+   "primary_key": "fda",
+   "emoji": "🏛️",
+   "types": [
+    "FDA"
+   ],
+   "confidence": 61,
+   "summary": "In mid-September, Takeda submitted zasocitinib to the FDA under Priority Review.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1395064/000139506426000355/0001395064-26-000355-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1395064/000139506426000355/a2026_cmd.htm",
+   "filed_at": "2026-12-10T20:10:50-05:00",
+   "filed_kst": "2026-12-11 10:10",
+   "price": 22.09,
+   "change": -0.81,
+   "price_history": [
+    {
+     "date": "2026-12-10",
+     "close": 22.09,
+     "change": -0.81
+    },
+    {
+     "date": "2026-12-09",
+     "close": 22.27,
+     "change": -1.33
+    },
+    {
+     "date": "2026-12-08",
+     "close": 22.57,
+     "change": -1.74
+    }
+   ],
+   "market_cap": 34411042016.0,
+   "shares_outstanding": 1557765596.0,
+   "industry": "Pharmaceutical Preparations",
+   "state_of_incorporation": null,
+   "hq": "TOKYO, M0",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-11T20:03:06+09:00"
+  },
+  {
+   "id": "0001564708-26-000280",
+   "company": "NEWS CORP",
+   "ticker": "NWS",
+   "cik": 1564708,
+   "form": "8-K",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 59,
+   "summary": "As previously reported, under News Corporation's (the \"Company's\") stock repurchase program (the \"Repurchase Program\"), the Company is authorized to acquire from time to time up to $1 billion in the aggregate of the Company's outstanding shares of Class A common stock and Class B common stock.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000280/0001564708-26-000280-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000280/appendix3cclassa20261210.htm",
+   "filed_at": "2026-12-10T19:10:14-05:00",
+   "filed_kst": "2026-12-11 09:10",
+   "price": 29.58,
+   "change": -2.73,
+   "price_history": [
+    {
+     "date": "2026-12-10",
+     "close": 29.58,
+     "change": -2.73
+    },
+    {
+     "date": "2026-12-09",
+     "close": 30.41,
+     "change": 0.03
+    },
+    {
+     "date": "2026-12-08",
+     "close": 30.4,
+     "change": 1.74
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Newspapers: Publishing or  Publishing & Printing",
+   "state_of_incorporation": "DE",
+   "hq": "NEW YORK, NY",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-11T20:02:23+09:00"
+  },
+  {
+   "id": "0001193125-26-493606",
+   "company": "MasterBrand, Inc.",
+   "ticker": "MBC",
+   "cik": 1941365,
+   "form": "8-K",
+   "items": [],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 59,
+   "summary": "“ Acquisition Agreement ” means that certain Agreement and Plan of Merger, dated as of August 5, 2025, among the Borrower, Maple Merger Sub, Inc.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1941365/000119312526493606/0001193125-26-493606-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1941365/000119312526493606/d123351dex101.htm",
+   "filed_at": "2026-12-10T19:40:09-05:00",
+   "filed_kst": "2026-12-11 09:40",
+   "price": 5.89,
+   "change": -8.54,
+   "price_history": [
+    {
+     "date": "2026-12-10",
+     "close": 5.89,
+     "change": -8.54
+    },
+    {
+     "date": "2026-12-09",
+     "close": 6.44,
+     "change": 1.74
+    },
+    {
+     "date": "2026-12-08",
+     "close": 6.33,
+     "change": -2.01
+    }
+   ],
+   "market_cap": 1198891494.0,
+   "shares_outstanding": 203546943.0,
+   "industry": "Wood Household Furniture, (No Upholstered)",
+   "state_of_incorporation": "DE",
+   "hq": "BEACHWOOD, OH",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-11T20:02:21+09:00"
+  },
+  {
+   "id": "0001193125-26-493450",
+   "company": "IMMUTEP Ltd",
+   "ticker": "IMMP",
+   "cik": 1506184,
+   "form": "6-K",
+   "items": [],
+   "primary": "FDA",
+   "primary_key": "fda",
+   "emoji": "🏛️",
+   "types": [
+    "FDA"
+   ],
+   "confidence": 65,
+   "summary": "Next Steps Efti has received Fast Track designation from the U.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1506184/000119312526493450/0001193125-26-493450-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1506184/000119312526493450/d133387dex991.htm",
+   "filed_at": "2026-12-10T17:50:21-05:00",
+   "filed_kst": "2026-12-11 07:50",
+   "price": 2.9,
+   "change": -7.64,
+   "price_history": [
+    {
+     "date": "2026-12-10",
+     "close": 2.9,
+     "change": -7.64
+    },
+    {
+     "date": "2026-12-09",
+     "close": 3.14,
+     "change": 6.08
+    },
+    {
+     "date": "2026-12-08",
+     "close": 2.96,
+     "change": -0.34
+    }
+   ],
+   "market_cap": 4273791787.0,
+   "shares_outstanding": 1473721306.0,
+   "industry": "Pharmaceutical Preparations",
+   "state_of_incorporation": "Australia",
+   "hq": "SYDNEY,, C3",
+   "entity_category": [
+    "Accelerated filer"
+   ],
+   "detected_at": "2026-12-11T20:01:23+09:00"
+  },
   {
    "id": "0001437749-26-039399",
    "company": "Planet 13 Holdings Inc.",
@@ -15344,273 +15597,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-04T06:17:17+09:00"
-  },
-  {
-   "id": "0001734722-26-000053",
-   "company": "UiPath, Inc.",
-   "ticker": "PATH",
-   "cik": 1734722,
-   "form": "8-K",
-   "items": [
-    "2.02",
-    "8.01",
-    "9.01"
-   ],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십",
-    "가이던스상향"
-   ],
-   "confidence": 65,
-   "summary": "• UiPath and Snowflake Announce Two-Way Integration, Connecting Automation and Governed Data: UiPath expanded its partnership with Snowflake connecting Snowflake's governed data platform directly to the UiPath business orchestration and automation platform.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1734722/000173472226000053/0001734722-26-000053-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1734722/000173472226000053/path-20261031xex991.htm",
-   "filed_at": "2026-12-03T16:13:11-05:00",
-   "filed_kst": "2026-12-04 06:13",
-   "price": 11.45,
-   "change": -3.78,
-   "price_history": [
-    {
-     "date": "2026-12-03",
-     "close": 11.45,
-     "change": -3.78
-    },
-    {
-     "date": "2026-12-02",
-     "close": 11.9,
-     "change": -3.02
-    },
-    {
-     "date": "2026-12-01",
-     "close": 12.27,
-     "change": 1.49
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Services-Prepackaged Software",
-   "state_of_incorporation": "DE",
-   "hq": "NEW YORK, NY",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-04T06:13:50+09:00"
-  },
-  {
-   "id": "0001583708-26-000062",
-   "company": "SentinelOne, Inc.",
-   "ticker": "S",
-   "cik": 1583708,
-   "form": "8-K",
-   "items": [],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입",
-    "가이던스상향"
-   ],
-   "confidence": 67,
-   "summary": "In addition, the board of directors has authorized a $300 million share repurchase program.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1583708/000158370826000062/0001583708-26-000062-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1583708/000158370826000062/sentineloneq327exhibit991.htm",
-   "filed_at": "2026-12-03T16:12:01-05:00",
-   "filed_kst": "2026-12-04 06:12",
-   "price": 26.57,
-   "change": 3.67,
-   "price_history": [
-    {
-     "date": "2026-12-03",
-     "close": 26.57,
-     "change": 3.67
-    },
-    {
-     "date": "2026-12-02",
-     "close": 25.63,
-     "change": -1.31
-    },
-    {
-     "date": "2026-12-01",
-     "close": 25.97,
-     "change": 0.31
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Services-Prepackaged Software",
-   "state_of_incorporation": "DE",
-   "hq": "MOUNTAIN VIEW, CA",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-04T06:12:43+09:00"
-  },
-  {
-   "id": "0001213900-26-126453",
-   "company": "WEN Acquisition Corp",
-   "ticker": "WENN",
-   "cik": 2057043,
-   "form": "425",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A",
-    "대형계약"
-   ],
-   "confidence": 69,
-   "summary": "(Wen) (Nasdaq: WENN) have announced a definitive business combination agreement to take ONE public.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2057043/000121390026126453/0001213900-26-126453-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2057043/000121390026126453/ea0314471-425_ournext.htm",
-   "filed_at": "2026-12-03T16:08:11-05:00",
-   "filed_kst": "2026-12-04 06:08",
-   "price": 10.51,
-   "change": 0.1,
-   "price_history": [
-    {
-     "date": "2026-12-03",
-     "close": 10.51,
-     "change": 0.1
-    },
-    {
-     "date": "2026-12-02",
-     "close": 10.5,
-     "change": 0.1
-    },
-    {
-     "date": "2026-12-01",
-     "close": 10.49,
-     "change": -0.05
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Blank Checks",
-   "state_of_incorporation": "Cayman Islands",
-   "hq": "OAKLAND, CA",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-04T06:09:12+09:00"
-  },
-  {
-   "id": "0001193125-26-486962",
-   "company": "UNIFIRST CORP",
-   "ticker": "UNF",
-   "cik": 717954,
-   "form": "8-K",
-   "items": [
-    "7.01",
-    "8.01",
-    "9.01"
-   ],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 63,
-   "summary": "”) and Bruin Merger Sub II, LLC (“ Merger Sub LLC ”) entered into an Agreement and Plan of Merger (the “ Merger Agreement ”), pursuant to which (i) Merger Sub Inc.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/717954/000119312526486962/0001193125-26-486962-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/717954/000119312526486962/d106295dex991.htm",
-   "filed_at": "2026-12-03T16:08:07-05:00",
-   "filed_kst": "2026-12-04 06:08",
-   "price": 200.88,
-   "change": 0.0,
-   "price_history": [
-    {
-     "date": "2026-12-03",
-     "close": 200.88,
-     "change": 0.0
-    },
-    {
-     "date": "2026-12-03",
-     "close": 200.88,
-     "change": -7.07
-    },
-    {
-     "date": "2026-12-02",
-     "close": 216.17,
-     "change": -5.6
-    }
-   ],
-   "market_cap": 3991214010.0,
-   "shares_outstanding": 19868648.0,
-   "industry": "Services-Personal Services",
-   "state_of_incorporation": "MA",
-   "hq": "WILMINGTON, MA",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-04T06:09:08+09:00"
-  },
-  {
-   "id": "0001213900-26-126451",
-   "company": "Aperture AC",
-   "ticker": "APUR",
-   "cik": 2093524,
-   "form": "425",
-   "items": [
-    "1.01",
-    "2.03",
-    "9.01"
-   ],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 59,
-   "summary": "Expense Note As previously disclosed, on September 10, 2026, Aperture AC, a Cayman Islands exempted company (“ Aperture ”), entered into a Business Combination Agreement (as may be amended from time to time, the “ Business Combination Agreement ”) with Atlantic HPC Group Inc, a Delaware corporation ",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2093524/000121390026126451/0001213900-26-126451-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2093524/000121390026126451/ea0314378-8k425_aperture.htm",
-   "filed_at": "2026-12-03T16:07:01-05:00",
-   "filed_kst": "2026-12-04 06:07",
-   "price": 10.12,
-   "change": 0.0,
-   "price_history": [
-    {
-     "date": "2026-12-02",
-     "close": 10.12,
-     "change": 0.0
-    },
-    {
-     "date": "2026-12-01",
-     "close": 10.12,
-     "change": 0.0
-    },
-    {
-     "date": "2026-11-30",
-     "close": 10.12,
-     "change": 0.0
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Finance Services",
-   "state_of_incorporation": "Cayman Islands",
-   "hq": "ALHAMBRA, CA",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-04T06:08:30+09:00"
   }
  ]
 }
