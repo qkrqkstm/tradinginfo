@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-11T22:29:14+09:00",
+ "updated_at": "2026-12-11T22:34:53+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001213900-26-128661",
+   "company": "Silicon Valley Acquisition Corp.",
+   "ticker": "SVAQ",
+   "cik": 2085659,
+   "form": "425",
+   "items": [],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 59,
+   "summary": "425 1 ea0315217-425_eigenq.htm FORM 425 Filed by EigenQ, Inc. Pursuant to Rule 425 under the Securities Act of 1933, as amended and deemed filed pursuant to Rule 14a-12 under the Securities Exchange Act of 1934, as amended Subject Company: Silicon Valley Acquisition Corp. (Commission File No. 001-43",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2085659/000121390026128661/0001213900-26-128661-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2085659/000121390026128661/ea0315217-425_eigenq.htm",
+   "filed_at": "2026-12-11T08:30:01-05:00",
+   "filed_kst": "2026-12-11 22:30",
+   "price": 10.3,
+   "change": 0.1,
+   "price_history": [
+    {
+     "date": "2026-12-10",
+     "close": 10.3,
+     "change": 0.1
+    },
+    {
+     "date": "2026-12-09",
+     "close": 10.29,
+     "change": -0.19
+    },
+    {
+     "date": "2026-12-08",
+     "close": 10.31,
+     "change": 0.1
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Services-Prepackaged Software",
+   "state_of_incorporation": "Cayman Islands",
+   "hq": "PALO ALTO, CA",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-11T22:31:06+09:00"
+  },
   {
    "id": "0001062993-26-006486",
    "company": "GREENPOWER MOTOR Co INC.",
@@ -15512,57 +15562,6 @@
    "hq": "TORONTO",
    "entity_category": null,
    "detected_at": "2026-12-04T06:48:02+09:00"
-  },
-  {
-   "id": "0001104659-26-134372",
-   "company": "Jefferson Capital, Inc. / DE",
-   "ticker": "JCAP",
-   "cik": 2046042,
-   "form": "8-K",
-   "items": [],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 56,
-   "summary": "EX-99.2 4 tm2631062d2_ex99-2.htm EXHIBIT 99.2 Exhibit 99.2 Jefferson Capital Announces Pricing of Secondary Public Offering and Concurrent Share Repurchase MINNEAPOLIS, December 2, 2026 -- Jefferson Capital, Inc. (Nasdaq: JCAP) (“Jefferson Capital”), a leading analytically driven purchaser and manag",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2046042/000110465926134372/0001104659-26-134372-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2046042/000110465926134372/tm2631062d2_ex99-2.htm",
-   "filed_at": "2026-12-03T16:38:20-05:00",
-   "filed_kst": "2026-12-04 06:38",
-   "price": 19.42,
-   "change": -6.63,
-   "price_history": [
-    {
-     "date": "2026-12-03",
-     "close": 19.42,
-     "change": -6.63
-    },
-    {
-     "date": "2026-12-02",
-     "close": 20.8,
-     "change": -0.72
-    },
-    {
-     "date": "2026-12-01",
-     "close": 20.95,
-     "change": -0.52
-    }
-   ],
-   "market_cap": 1115868054.0,
-   "shares_outstanding": 57459735.0,
-   "industry": "Short-Term Business Credit Institutions",
-   "state_of_incorporation": "DE",
-   "hq": "MINNEAPOLIS, MN",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-04T06:39:31+09:00"
   }
  ]
 }
