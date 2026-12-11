@@ -1,7 +1,43 @@
 {
- "updated_at": "2026-12-11T20:14:22+09:00",
+ "updated_at": "2026-12-11T20:19:16+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001213900-26-128631",
+   "company": "Crown PropTech Acquisitions",
+   "ticker": "CPTKW",
+   "cik": 1827899,
+   "form": "8-K",
+   "items": [
+    "8.01"
+   ],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 59,
+   "summary": "” CPTK agreed to use reasonable best efforts to qualify the Class A ordinary shares to trade on OTC Markets under the business combination agreement relating to its previously announced proposed business combination (the “Proposed Business Combination”) with Mkango Rare Earths Limited, a BVI busines",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1827899/000121390026128631/0001213900-26-128631-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1827899/000121390026128631/ea0315230-8k425_crown.htm",
+   "filed_at": "2026-12-11T06:17:28-05:00",
+   "filed_kst": "2026-12-11 20:17",
+   "price": null,
+   "change": null,
+   "price_history": [],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Wholesale-Hardware",
+   "state_of_incorporation": "Cayman Islands",
+   "hq": "NEW YORK, NY",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-11T20:18:09+09:00"
+  },
   {
    "id": "0001648257-26-000089",
    "company": "HUTCHMED (China) Ltd",
@@ -15544,56 +15580,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-04T06:31:35+09:00"
-  },
-  {
-   "id": "0001104659-26-134352",
-   "company": "KNOT Offshore Partners LP",
-   "ticker": "KNOP",
-   "cik": 1564180,
-   "form": "6-K",
-   "items": [],
-   "primary": "대형계약",
-   "primary_key": "contract",
-   "emoji": "📝",
-   "types": [
-    "대형계약"
-   ],
-   "confidence": 55,
-   "summary": "As of September 30, 2026, the Partnership’s net exposure to floating interest rate fluctuations was approximately $355.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1564180/000110465926134352/0001104659-26-134352-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1564180/000110465926134352/knop-ex99d1.htm",
-   "filed_at": "2026-12-03T16:21:40-05:00",
-   "filed_kst": "2026-12-04 06:21",
-   "price": 9.29,
-   "change": -2.62,
-   "price_history": [
-    {
-     "date": "2026-12-03",
-     "close": 9.29,
-     "change": -2.62
-    },
-    {
-     "date": "2026-12-02",
-     "close": 9.54,
-     "change": -0.93
-    },
-    {
-     "date": "2026-12-01",
-     "close": 9.63,
-     "change": 5.94
-    }
-   ],
-   "market_cap": 316278802.0,
-   "shares_outstanding": 34045081.0,
-   "industry": "Water Transportation",
-   "state_of_incorporation": "Marshall Islands",
-   "hq": "ABERDEEN",
-   "entity_category": [
-    "Accelerated filer"
-   ],
-   "detected_at": "2026-12-04T06:22:24+09:00"
   }
  ]
 }
