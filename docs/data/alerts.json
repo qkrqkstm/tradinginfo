@@ -1,7 +1,53 @@
 {
- "updated_at": "2026-12-12T05:59:06+09:00",
+ "updated_at": "2026-12-12T06:04:44+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001493152-26-056382",
+   "company": "GrowHub Ltd",
+   "ticker": "TGHL",
+   "cik": 2024114,
+   "form": "6-K",
+   "items": [],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 63,
+   "summary": "As disclosed on Form 6-K furnished to the SEC on July 15, 2026, the Company entered into an Agreement and Plan of Merger (the “Merger Agreement”) dated as of July 14, 2026, by and among the Company, EnChem Co.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2024114/000149315226056382/0001493152-26-056382-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2024114/000149315226056382/form6-k.htm",
+   "filed_at": "2026-12-11T16:00:17-05:00",
+   "filed_kst": "2026-12-12 06:00",
+   "price": 0.52,
+   "change": 81.11,
+   "price_history": [
+    {
+     "date": "2026-12-11",
+     "close": 0.52,
+     "change": 81.11
+    },
+    {
+     "date": "2026-12-10",
+     "close": 0.29,
+     "change": -44.79
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Services-Computer Processing & Data Preparation",
+   "state_of_incorporation": null,
+   "hq": "SINGAPORE",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-12T06:00:54+09:00"
+  },
   {
    "id": "0001750735-26-000078",
    "company": "Meridian Corp",
@@ -15489,57 +15535,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-04T20:12:10+09:00"
-  },
-  {
-   "id": "0001104659-26-134513",
-   "company": "NovaGold Corp",
-   "ticker": "NG",
-   "cik": 1173420,
-   "form": "8-K12B/A",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A",
-    "파트너십"
-   ],
-   "confidence": 65,
-   "summary": "On July 21, 2026, NOVAGOLD, Paulson and NovaGold Corporation, a newly formed Delaware corporation (“New NOVAGOLD”), entered into an Arrangement Agreement, pursuant to which, New NOVAGOLD agreed to acquire all of the issued and outstanding common shares of NOVAGOLD (“NOVAGOLD Shares”) by way of a sta",
-   "deal_role": "acquirer",
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1173420/000110465926134513/0001104659-26-134513-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1173420/000110465926134513/tm2630730d13_ex99-5.htm",
-   "filed_at": "2026-12-03T21:53:36-05:00",
-   "filed_kst": "2026-12-04 11:53",
-   "price": 5.45,
-   "change": 3.22,
-   "price_history": [
-    {
-     "date": "2026-12-03",
-     "close": 5.45,
-     "change": 3.22
-    },
-    {
-     "date": "2026-12-02",
-     "close": 5.28,
-     "change": 7.32
-    },
-    {
-     "date": "2026-12-01",
-     "close": 4.92,
-     "change": -0.2
-    }
-   ],
-   "market_cap": 2391547167.0,
-   "shares_outstanding": 438815994.0,
-   "industry": "Gold and Silver Ores",
-   "state_of_incorporation": "British Columbia, Canada",
-   "hq": "SALT LAKE CITY, UT",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-04T20:03:46+09:00"
   }
  ]
 }
