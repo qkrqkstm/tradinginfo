@@ -1,7 +1,116 @@
 {
- "updated_at": "2026-12-11T22:59:51+09:00",
+ "updated_at": "2026-12-11T23:04:48+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001477932-26-007511",
+   "company": "Meridian Holdings Inc./NV",
+   "ticker": "MRDN",
+   "cik": 1437925,
+   "form": "8-K",
+   "items": [
+    "7.01",
+    "8.01",
+    "9.01"
+   ],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 63,
+   "summary": "0 Million Share Repurchase Program to December 2027 LAS VEGAS, NV – December 11, 2026 (NEWMEDIAWIRE) – Meridian Holdings Inc.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1437925/000147793226007511/0001477932-26-007511-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1437925/000147793226007511/meridian_ex991.htm",
+   "filed_at": "2026-12-11T09:00:32-05:00",
+   "filed_kst": "2026-12-11 23:00",
+   "price": 4.6,
+   "change": -6.12,
+   "price_history": [
+    {
+     "date": "2026-12-10",
+     "close": 4.6,
+     "change": -6.12
+    },
+    {
+     "date": "2026-12-09",
+     "close": 4.9,
+     "change": -2.39
+    },
+    {
+     "date": "2026-12-08",
+     "close": 5.02,
+     "change": -3.46
+    }
+   ],
+   "market_cap": 58348916.0,
+   "shares_outstanding": 12684547.0,
+   "industry": "Services-Prepackaged Software",
+   "state_of_incorporation": "NV",
+   "hq": "LAS VEGAS, NV",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Smaller reporting company"
+   ],
+   "detected_at": "2026-12-11T23:01:25+09:00"
+  },
+  {
+   "id": "0001628280-26-078525",
+   "company": "Graham Holdings Co",
+   "ticker": "GHC",
+   "cik": 104889,
+   "form": "8-K",
+   "items": [
+    "1.02",
+    "7.01",
+    "9.01"
+   ],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 56,
+   "summary": "The parties also are negotiating a separate license agreement for certain intellectual property not covered under the TOSA.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/104889/000162828026078525/0001628280-26-078525-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/104889/000162828026078525/a2026-12x11form8xkex991.htm",
+   "filed_at": "2026-12-11T09:00:07-05:00",
+   "filed_kst": "2026-12-11 23:00",
+   "price": 1187.44,
+   "change": 0.0,
+   "price_history": [
+    {
+     "date": "2026-12-11",
+     "close": 1187.44,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-10",
+     "close": 1187.44,
+     "change": -2.23
+    },
+    {
+     "date": "2026-12-09",
+     "close": 1214.51,
+     "change": -0.72
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Services-Educational Services",
+   "state_of_incorporation": "DE",
+   "hq": "ARLINGTON, VA",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-11T23:00:50+09:00"
+  },
   {
    "id": "0001213900-26-128671",
    "company": "Crown PropTech Acquisitions",
@@ -15434,106 +15543,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-04T07:12:02+09:00"
-  },
-  {
-   "id": "0001140361-26-046840",
-   "company": "Maplebear Inc.",
-   "ticker": "CART",
-   "cik": 1579091,
-   "form": "425",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 59,
-   "summary": ", a Delaware corporation (“Instacart”), pursuant to the terms of that certain Agreement and Plan of Merger, dated as of October 28, 2026, among DoorDash, Ibiza Merger Sub, Inc.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1579091/000114036126046840/0001140361-26-046840-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1579091/000114036126046840/ef20087097_425.htm",
-   "filed_at": "2026-12-03T17:08:10-05:00",
-   "filed_kst": "2026-12-04 07:08",
-   "price": 56.82,
-   "change": -0.51,
-   "price_history": [
-    {
-     "date": "2026-12-03",
-     "close": 56.82,
-     "change": -0.51
-    },
-    {
-     "date": "2026-12-02",
-     "close": 57.11,
-     "change": -0.1
-    },
-    {
-     "date": "2026-12-01",
-     "close": 57.17,
-     "change": 0.26
-    }
-   ],
-   "market_cap": 13445321714.0,
-   "shares_outstanding": 236630090.0,
-   "industry": "Services-Business Services, NEC",
-   "state_of_incorporation": "DE",
-   "hq": "SAN FRANCISCO, CA",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-04T07:08:56+09:00"
-  },
-  {
-   "id": "0001140361-26-046840",
-   "company": "DoorDash, Inc.",
-   "ticker": "DASH",
-   "cik": 1792789,
-   "form": "425",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 59,
-   "summary": ", a Delaware corporation (“Instacart”), pursuant to the terms of that certain Agreement and Plan of Merger, dated as of October 28, 2026, among DoorDash, Ibiza Merger Sub, Inc.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1792789/000114036126046840/0001140361-26-046840-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1792789/000114036126046840/ef20087097_425.htm",
-   "filed_at": "2026-12-03T17:08:10-05:00",
-   "filed_kst": "2026-12-04 07:08",
-   "price": 174.53,
-   "change": 0.0,
-   "price_history": [
-    {
-     "date": "2026-12-03",
-     "close": 174.53,
-     "change": 0.0
-    },
-    {
-     "date": "2026-12-03",
-     "close": 174.53,
-     "change": -0.66
-    },
-    {
-     "date": "2026-12-02",
-     "close": 175.69,
-     "change": 3.86
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Services-Business Services, NEC",
-   "state_of_incorporation": "NV",
-   "hq": "SAN FRANCISCO, CA",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-04T07:08:54+09:00"
   }
  ]
 }
