@@ -1,7 +1,58 @@
 {
- "updated_at": "2026-12-11T22:09:12+09:00",
+ "updated_at": "2026-12-11T22:14:28+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001062993-26-006486",
+   "company": "GREENPOWER MOTOR Co INC.",
+   "ticker": "GP",
+   "cik": 1584547,
+   "form": "6-K",
+   "items": [],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 56,
+   "summary": "com Press Release GreenPower Advances Company with Strategic Partnership in Manufacturing, Marketing, Sales and After Sales Support and Service of its Platform of Commercial and School Bus EVs Lancaster, California, December 11, 2026 - GreenPower Motor Company Inc.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1584547/000106299326006486/0001062993-26-006486-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1584547/000106299326006486/exhibit99-1.htm",
+   "filed_at": "2026-12-11T08:10:50-05:00",
+   "filed_kst": "2026-12-11 22:10",
+   "price": 0.98,
+   "change": -2.97,
+   "price_history": [
+    {
+     "date": "2026-12-10",
+     "close": 0.98,
+     "change": -2.97
+    },
+    {
+     "date": "2026-12-09",
+     "close": 1.01,
+     "change": -7.34
+    },
+    {
+     "date": "2026-12-08",
+     "close": 1.09,
+     "change": -11.38
+    }
+   ],
+   "market_cap": 4928705.0,
+   "shares_outstanding": 5029291.0,
+   "industry": "Truck & Bus Bodies",
+   "state_of_incorporation": "British Columbia, Canada",
+   "hq": "VANCOUVER, A1",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-11T22:11:46+09:00"
+  },
   {
    "id": "0001628280-26-078520",
    "company": "Chiron Real Estate Inc.",
@@ -15512,58 +15563,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-04T06:39:31+09:00"
-  },
-  {
-   "id": "0000897077-26-000114",
-   "company": "ALAMO GROUP INC",
-   "ticker": "ALG",
-   "cik": 897077,
-   "form": "8-K",
-   "items": [
-    "8.01"
-   ],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입"
-   ],
-   "confidence": 63,
-   "summary": ", a Delaware corporation (the “Company”), authorized a new stock repurchase program.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/897077/000089707726000114/0000897077-26-000114-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/897077/000089707726000114/alg-20261201.htm",
-   "filed_at": "2026-12-03T16:34:36-05:00",
-   "filed_kst": "2026-12-04 06:34",
-   "price": 143.91,
-   "change": -0.0,
-   "price_history": [
-    {
-     "date": "2026-12-03",
-     "close": 143.91,
-     "change": -0.0
-    },
-    {
-     "date": "2026-12-03",
-     "close": 143.91,
-     "change": 2.99
-    },
-    {
-     "date": "2026-12-02",
-     "close": 139.73,
-     "change": -1.38
-    }
-   ],
-   "market_cap": 1750655940.0,
-   "shares_outstanding": 12164936.0,
-   "industry": "Farm Machinery & Equipment",
-   "state_of_incorporation": "DE",
-   "hq": "SEGUIN, TX",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-04T06:35:41+09:00"
   }
  ]
 }
