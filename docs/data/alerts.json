@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-15T06:34:28+09:00",
+ "updated_at": "2026-12-15T06:39:08+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001104659-26-136979",
+   "company": "GeoPark Ltd",
+   "ticker": "GPRK",
+   "cik": 1464591,
+   "form": "6-K",
+   "items": [],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 56,
+   "summary": "2 Where applicable, final activity levels remain subject to ongoing discussions and alignment with joint venture partners, in line with standard governance processes across operated and non-operated blocks.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1464591/000110465926136979/0001104659-26-136979-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1464591/000110465926136979/gprk-20261214x6k.htm",
+   "filed_at": "2026-12-14T16:36:58-05:00",
+   "filed_kst": "2026-12-15 06:36",
+   "price": 7.91,
+   "change": -4.24,
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "close": 7.91,
+     "change": -4.24
+    },
+    {
+     "date": "2026-12-11",
+     "close": 8.26,
+     "change": -4.29
+    },
+    {
+     "date": "2026-12-10",
+     "close": 8.63,
+     "change": -3.58
+    }
+   ],
+   "market_cap": 409003936.0,
+   "shares_outstanding": 51707198.0,
+   "industry": "Crude Petroleum & Natural Gas",
+   "state_of_incorporation": "Bermuda",
+   "hq": "BOGOTA, F8",
+   "entity_category": [
+    "Accelerated filer"
+   ],
+   "detected_at": "2026-12-15T06:38:04+09:00"
+  },
   {
    "id": "0001104659-26-136974",
    "company": "Vireo Growth Inc.",
@@ -15532,56 +15582,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-08T06:06:39+09:00"
-  },
-  {
-   "id": "0001140361-26-047206",
-   "company": "C. H. ROBINSON WORLDWIDE, INC.",
-   "ticker": "CHRW",
-   "cik": 1043277,
-   "form": "8-K",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 63,
-   "summary": "If (i) the Company does not consummate the Acquisition on or prior to the later of (x) the Acquisition Outside Date and (y) such later date to which the termination date under the Merger Agreement as in effect on the date of original issuance of the Notes may be amended in accordance with the terms ",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1043277/000114036126047206/0001140361-26-047206-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1043277/000114036126047206/ef20087104_ex4-1.htm",
-   "filed_at": "2026-12-07T16:05:31-05:00",
-   "filed_kst": "2026-12-08 06:05",
-   "price": 146.99,
-   "change": -0.08,
-   "price_history": [
-    {
-     "date": "2026-12-07",
-     "close": 146.99,
-     "change": -0.08
-    },
-    {
-     "date": "2026-12-04",
-     "close": 147.1,
-     "change": -0.44
-    },
-    {
-     "date": "2026-12-03",
-     "close": 147.75,
-     "change": 2.43
-    }
-   ],
-   "market_cap": 17042260047.0,
-   "shares_outstanding": 115941629.0,
-   "industry": "Arrangement of  Transportation of  Freight & Cargo",
-   "state_of_incorporation": "DE",
-   "hq": "EDEN PRAIRIE, MN",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-08T06:06:20+09:00"
   }
  ]
 }
