@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-14T21:24:22+09:00",
+ "updated_at": "2026-12-14T21:29:39+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001628280-26-078720",
+   "company": "TERAWULF INC.",
+   "ticker": "WULF",
+   "cik": 1083301,
+   "form": "8-K",
+   "items": [],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 56,
+   "summary": "EX-99.2 3 tectonic-exx992riskfactors.htm EX-99.2 Document Exhibit 99.2 Risks Relating to Our Business If we are unable to complete the development of the Justified Data Campus in a timely manner or within our anticipated cost estimates, our business and results of operations could be adversely affec",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026078720/0001628280-26-078720-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026078720/tectonic-exx992riskfactors.htm",
+   "filed_at": "2026-12-14T07:25:05-05:00",
+   "filed_kst": "2026-12-14 21:25",
+   "price": 9.24,
+   "change": -9.41,
+   "price_history": [
+    {
+     "date": "2026-12-11",
+     "close": 9.24,
+     "change": -9.41
+    },
+    {
+     "date": "2026-12-10",
+     "close": 10.2,
+     "change": -8.85
+    },
+    {
+     "date": "2026-12-09",
+     "close": 11.19,
+     "change": 5.97
+    }
+   ],
+   "market_cap": 4634059630.0,
+   "shares_outstanding": 501521605.0,
+   "industry": "Finance Services",
+   "state_of_incorporation": "DE",
+   "hq": "EASTON, MD",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-14T21:26:04+09:00"
+  },
   {
    "id": "0001279569-26-001144",
    "company": "Collective Mining Ltd.",
@@ -15498,59 +15548,6 @@
     "Smaller reporting company"
    ],
    "detected_at": "2026-12-05T07:23:22+09:00"
-  },
-  {
-   "id": "0001581760-26-000200",
-   "company": "Life360, Inc.",
-   "ticker": "LIF",
-   "cik": 1581760,
-   "form": "8-K",
-   "items": [
-    "1.01",
-    "1.02"
-   ],
-   "primary": "대형계약",
-   "primary_key": "contract",
-   "emoji": "📝",
-   "types": [
-    "대형계약"
-   ],
-   "confidence": 55,
-   "summary": "The Company is required to make a $23.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1581760/000158176026000200/0001581760-26-000200-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1581760/000158176026000200/lifx-20261130.htm",
-   "filed_at": "2026-12-04T17:22:01-05:00",
-   "filed_kst": "2026-12-05 07:22",
-   "price": 39.91,
-   "change": -4.13,
-   "price_history": [
-    {
-     "date": "2026-12-04",
-     "close": 39.91,
-     "change": -4.13
-    },
-    {
-     "date": "2026-12-03",
-     "close": 41.63,
-     "change": -0.72
-    },
-    {
-     "date": "2026-12-02",
-     "close": 41.93,
-     "change": 2.06
-    }
-   ],
-   "market_cap": 3262854821.0,
-   "shares_outstanding": 81755320.0,
-   "industry": "Services-Computer Processing & Data Preparation",
-   "state_of_incorporation": "DE",
-   "hq": "SAN MATEO, CA",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-05T07:22:36+09:00"
   }
  ]
 }
