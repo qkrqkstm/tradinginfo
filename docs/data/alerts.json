@@ -1,7 +1,113 @@
 {
- "updated_at": "2026-12-14T20:59:30+09:00",
+ "updated_at": "2026-12-14T21:04:41+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001104659-26-136746",
+   "company": "Adagene Inc.",
+   "ticker": "ADAG",
+   "cik": 1818838,
+   "form": "6-K",
+   "items": [],
+   "primary": "FDA",
+   "primary_key": "fda",
+   "emoji": "🏛️",
+   "types": [
+    "파트너십",
+    "임상통과",
+    "FDA"
+   ],
+   "confidence": 87,
+   "summary": "1 Adagene’s lead clinical program, muzastotug (ADG126), is a masked, anti-CTLA-4 SAFEbody with FDA Fast Track designation that targets a unique epitope of CTLA-4 in regulatory T cells (Tregs) in the tumor microenvironment.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1818838/000110465926136746/0001104659-26-136746-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1818838/000110465926136746/tm2631736d1_ex99-1.htm",
+   "filed_at": "2026-12-14T07:00:33-05:00",
+   "filed_kst": "2026-12-14 21:00",
+   "price": 1.37,
+   "change": 0.0,
+   "price_history": [
+    {
+     "date": "2026-12-11",
+     "close": 1.37,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-10",
+     "close": 1.37,
+     "change": -4.86
+    },
+    {
+     "date": "2026-12-09",
+     "close": 1.44,
+     "change": 1.41
+    }
+   ],
+   "market_cap": 81147830.0,
+   "shares_outstanding": 59231993.0,
+   "industry": "Pharmaceutical Preparations",
+   "state_of_incorporation": "Cayman Islands",
+   "hq": "JIANGSU, F4",
+   "entity_category": [
+    "Accelerated filer",
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-14T21:01:47+09:00"
+  },
+  {
+   "id": "0001645113-26-000091",
+   "company": "NovoCure Ltd",
+   "ticker": "NVCR",
+   "cik": 1645113,
+   "form": "8-K",
+   "items": [
+    "7.01",
+    "9.01"
+   ],
+   "primary": "FDA",
+   "primary_key": "fda",
+   "emoji": "🏛️",
+   "types": [
+    "FDA"
+   ],
+   "confidence": 61,
+   "summary": "TTFields therapy is approved by the U.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1645113/000164511326000091/0001645113-26-000091-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1645113/000164511326000091/nccnpr.htm",
+   "filed_at": "2026-12-14T07:00:02-05:00",
+   "filed_kst": "2026-12-14 21:00",
+   "price": 12.14,
+   "change": 2.32,
+   "price_history": [
+    {
+     "date": "2026-12-11",
+     "close": 12.14,
+     "change": 2.32
+    },
+    {
+     "date": "2026-12-10",
+     "close": 11.86,
+     "change": -1.62
+    },
+    {
+     "date": "2026-12-09",
+     "close": 12.06,
+     "change": -2.51
+    }
+   ],
+   "market_cap": 1419359742.0,
+   "shares_outstanding": 116915959.0,
+   "industry": "Surgical & Medical Instruments & Apparatus",
+   "state_of_incorporation": null,
+   "hq": "ST. HELIER",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-14T21:00:53+09:00"
+  },
   {
    "id": "0001564708-26-000281",
    "company": "NEWS CORP",
@@ -15451,114 +15557,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-05T07:02:07+09:00"
-  },
-  {
-   "id": "0001213900-26-126937",
-   "company": "Bluerock Acquisition Corp.",
-   "ticker": "BLRK",
-   "cik": 2081532,
-   "form": "8-K",
-   "items": [
-    "1.01",
-    "3.02",
-    "7.01",
-    "9.01"
-   ],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 59,
-   "summary": "ai”), entered into a Business Combination Agreement (as it may be amended, supplemented or otherwise modified from time to time in accordance with its terms, the “Business Combination Agreement” and the transactions contemplated thereby, the “Business Combination”) with Bitonic Te",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2081532/000121390026126937/0001213900-26-126937-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2081532/000121390026126937/ea031401701ex99-1.htm",
-   "filed_at": "2026-12-04T16:59:44-05:00",
-   "filed_kst": "2026-12-05 06:59",
-   "price": 10.18,
-   "change": 0.05,
-   "price_history": [
-    {
-     "date": "2026-12-04",
-     "close": 10.18,
-     "change": 0.05
-    },
-    {
-     "date": "2026-12-03",
-     "close": 10.17,
-     "change": 0.1
-    },
-    {
-     "date": "2026-12-02",
-     "close": 10.16,
-     "change": 0.0
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Blank Checks",
-   "state_of_incorporation": "Cayman Islands",
-   "hq": "SOUTHFIELD, MI",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-05T07:00:46+09:00"
-  },
-  {
-   "id": "0001104659-26-134835",
-   "company": "Nyxoah SA",
-   "ticker": "NYXH",
-   "cik": 1857190,
-   "form": "6-K",
-   "items": [],
-   "primary": "FDA",
-   "primary_key": "fda",
-   "emoji": "🏛️",
-   "types": [
-    "FDA"
-   ],
-   "confidence": 65,
-   "summary": "Following the positive outcomes of the BETTER SLEEP study, Nyxoah received CE mark approval for the expansion of its therapeutic indications to Complete Concentric Collapse (CCC) patients, currently contraindicated in competitors’ therapy.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1857190/000110465926134835/0001104659-26-134835-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1857190/000110465926134835/tm2631265d1_ex99-1.htm",
-   "filed_at": "2026-12-04T16:49:58-05:00",
-   "filed_kst": "2026-12-05 06:49",
-   "price": 0.8,
-   "change": -6.24,
-   "price_history": [
-    {
-     "date": "2026-12-04",
-     "close": 0.8,
-     "change": -6.24
-    },
-    {
-     "date": "2026-12-03",
-     "close": 0.85,
-     "change": -2.3
-    },
-    {
-     "date": "2026-12-02",
-     "close": 0.87,
-     "change": 12.4
-    }
-   ],
-   "market_cap": 34421168.0,
-   "shares_outstanding": 43026460.0,
-   "industry": "Surgical & Medical Instruments & Apparatus",
-   "state_of_incorporation": "Belgium",
-   "hq": "MONT-SAINT-GUIBERT",
-   "entity_category": [
-    "Accelerated filer",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-05T06:50:40+09:00"
   }
  ]
 }
