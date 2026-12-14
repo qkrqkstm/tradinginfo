@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-14T20:49:20+09:00",
+ "updated_at": "2026-12-14T20:54:48+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001104659-26-136734",
+   "company": "BANCO BILBAO VIZCAYA ARGENTARIA, S.A.",
+   "ticker": "BBVA",
+   "cik": 842180,
+   "form": "6-K",
+   "items": [],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 59,
+   "summary": "6-K 1 tm2630783d4_6k.htm FORM 6-K UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, D.C. 20549 FORM 6-K REPORT OF FOREIGN ISSUER PURSUANT TO RULE 13a-16 OR 15d-16 UNDER THE SECURITIES EXCHANGE ACT OF 1934 For the month of December, 2026 Commission file number: 1-10110 BANCO BILBAO VIZCAYA",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/842180/000110465926136734/0001104659-26-136734-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/842180/000110465926136734/tm2630783d4_6k.htm",
+   "filed_at": "2026-12-14T06:49:13-05:00",
+   "filed_kst": "2026-12-14 20:49",
+   "price": 22.71,
+   "change": -1.73,
+   "price_history": [
+    {
+     "date": "2026-12-11",
+     "close": 22.71,
+     "change": -1.73
+    },
+    {
+     "date": "2026-12-10",
+     "close": 23.11,
+     "change": -4.46
+    },
+    {
+     "date": "2026-12-09",
+     "close": 24.19,
+     "change": 0.88
+    }
+   ],
+   "market_cap": 129650679177.0,
+   "shares_outstanding": 5708968700.0,
+   "industry": "Commercial Banks, NEC",
+   "state_of_incorporation": null,
+   "hq": "MADRID, U3",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-14T20:50:38+09:00"
+  },
   {
    "id": "0001193125-26-495209",
    "company": "Cullinan Therapeutics, Inc.",
@@ -15510,60 +15560,6 @@
     "Smaller reporting company"
    ],
    "detected_at": "2026-12-05T06:40:35+09:00"
-  },
-  {
-   "id": "0001289419-26-000060",
-   "company": "Morningstar, Inc.",
-   "ticker": "MORN",
-   "cik": 1289419,
-   "form": "8-K",
-   "items": [
-    "8.01",
-    "9.01"
-   ],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입",
-    "배당"
-   ],
-   "confidence": 71,
-   "summary": "Additionally, the Company's Board of Directors has also approved a new three-year share repurchase program that authorizes the Company to repurchase up to $1 billion in shares of the Company's outstanding common stock, effective December 7, 2026.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1289419/000128941926000060/0001289419-26-000060-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1289419/000128941926000060/morn-20261204.htm",
-   "filed_at": "2026-12-04T16:38:13-05:00",
-   "filed_kst": "2026-12-05 06:38",
-   "price": 236.11,
-   "change": 1.15,
-   "price_history": [
-    {
-     "date": "2026-12-04",
-     "close": 236.11,
-     "change": 1.15
-    },
-    {
-     "date": "2026-12-03",
-     "close": 233.42,
-     "change": -2.8
-    },
-    {
-     "date": "2026-12-02",
-     "close": 240.14,
-     "change": 3.4
-    }
-   ],
-   "market_cap": 8760698870.0,
-   "shares_outstanding": 37104311.0,
-   "industry": "Investment Advice",
-   "state_of_incorporation": "IL",
-   "hq": "CHICAGO, IL",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-05T06:39:11+09:00"
   }
  ]
 }
