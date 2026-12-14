@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-15T07:24:29+09:00",
+ "updated_at": "2026-12-15T07:29:10+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001213900-26-129386",
+   "company": "Launch Two Acquisition Corp.",
+   "ticker": "LPBB",
+   "cik": 2023676,
+   "form": "425",
+   "items": [],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 59,
+   "summary": "EX-99.1 2 ea031542201ex99-1.htm INVESTOR PRESENTATION, DATED NOVEMBER 2026 Exhibit 99.1 Investor Presentation December 2026 Disclaimer 2 Disclaimer This presentation and any oral statements regarding the subject matter of this presentation (this \"Presentation\") is being furnished solely for the purp",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2023676/000121390026129386/0001213900-26-129386-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2023676/000121390026129386/ea031542201ex99-1.htm",
+   "filed_at": "2026-12-14T17:25:24-05:00",
+   "filed_kst": "2026-12-15 07:25",
+   "price": 10.86,
+   "change": -0.09,
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "close": 10.86,
+     "change": -0.09
+    },
+    {
+     "date": "2026-12-11",
+     "close": 10.87,
+     "change": 0.09
+    },
+    {
+     "date": "2026-12-10",
+     "close": 10.86,
+     "change": 0.0
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Fabricated Plate Work (Boiler Shops)",
+   "state_of_incorporation": "Cayman Islands",
+   "hq": "OAKLAND, CA",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-15T07:26:23+09:00"
+  },
   {
    "id": "0001213900-26-129379",
    "company": "Launch Two Acquisition Corp.",
@@ -15517,56 +15567,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-08T20:06:27+09:00"
-  },
-  {
-   "id": "0001654954-26-010415",
-   "company": "RENTOKIL INITIAL PLC /FI",
-   "ticker": "RTO",
-   "cik": 930157,
-   "form": "6-K",
-   "items": [],
-   "primary": "주식소각",
-   "primary_key": "retirement",
-   "emoji": "🔥",
-   "types": [
-    "주식소각"
-   ],
-   "confidence": 59,
-   "summary": "Following the cancellation of the repurchased shares, the Company has 2,512,950,884 ordinary shares in issue.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/930157/000165495426010415/0001654954-26-010415-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/930157/000165495426010415/a2657g.htm",
-   "filed_at": "2026-12-08T06:03:42-05:00",
-   "filed_kst": "2026-12-08 20:03",
-   "price": 25.48,
-   "change": 0.71,
-   "price_history": [
-    {
-     "date": "2026-12-07",
-     "close": 25.48,
-     "change": 0.71
-    },
-    {
-     "date": "2026-12-04",
-     "close": 25.3,
-     "change": 1.2
-    },
-    {
-     "date": "2026-12-03",
-     "close": 25.0,
-     "change": 0.24
-    }
-   ],
-   "market_cap": 64363496270.0,
-   "shares_outstanding": 2526039885.0,
-   "industry": "Services-Management Services",
-   "state_of_incorporation": "United Kingdom",
-   "hq": "CRAWLEY",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-08T20:05:48+09:00"
   }
  ]
 }
