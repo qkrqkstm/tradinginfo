@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-14T21:14:20+09:00",
+ "updated_at": "2026-12-14T21:19:51+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001279569-26-001144",
+   "company": "Collective Mining Ltd.",
+   "ticker": "CNL",
+   "cik": 1953575,
+   "form": "6-K",
+   "items": [],
+   "primary": "지수편입",
+   "primary_key": "index",
+   "emoji": "📈",
+   "types": [
+    "지수편입"
+   ],
+   "confidence": 57,
+   "summary": "(NASDAQ: CNL) (TSX: CNL) (\"Collective\" or the \"Company\") is pleased to announce that it has been added to the Russell 2000® Index, the leading benchmark for U.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1953575/000127956926001144/0001279569-26-001144-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1953575/000127956926001144/ex991.htm",
+   "filed_at": "2026-12-14T07:18:36-05:00",
+   "filed_kst": "2026-12-14 21:18",
+   "price": 10.04,
+   "change": 1.83,
+   "price_history": [
+    {
+     "date": "2026-12-11",
+     "close": 10.04,
+     "change": 1.83
+    },
+    {
+     "date": "2026-12-10",
+     "close": 9.86,
+     "change": -7.42
+    },
+    {
+     "date": "2026-12-09",
+     "close": 10.65,
+     "change": 1.53
+    }
+   ],
+   "market_cap": 929081500.0,
+   "shares_outstanding": 92537998.0,
+   "industry": "Gold and Silver Ores",
+   "state_of_incorporation": "Ontario, Canada",
+   "hq": "MIAMI, FL",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-14T21:19:16+09:00"
+  },
   {
    "id": "0001213900-26-129105",
    "company": "Can-Fite BioPharma Ltd.",
@@ -15501,58 +15551,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-05T07:22:36+09:00"
-  },
-  {
-   "id": "0001628280-26-077505",
-   "company": "ADT Inc.",
-   "ticker": "ADT",
-   "cik": 1703056,
-   "form": "8-K",
-   "items": [
-    "8.01"
-   ],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 59,
-   "summary": "(the “Company”) entered into an Agreement and Plan of Merger, with Abode Parent, LLC, a Delaware limited liability company (“Parent”), and Abode Merger Sub, Inc.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1703056/000162828026077505/0001628280-26-077505-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1703056/000162828026077505/adt-20261203.htm",
-   "filed_at": "2026-12-04T17:06:08-05:00",
-   "filed_kst": "2026-12-05 07:06",
-   "price": 9.93,
-   "change": 0.0,
-   "price_history": [
-    {
-     "date": "2026-12-04",
-     "close": 9.93,
-     "change": 0.0
-    },
-    {
-     "date": "2026-12-03",
-     "close": 9.93,
-     "change": 0.0
-    },
-    {
-     "date": "2026-12-02",
-     "close": 9.93,
-     "change": -0.1
-    }
-   ],
-   "market_cap": 7554589628.0,
-   "shares_outstanding": 760784454.0,
-   "industry": "Services-Detective, Guard & Armored Car Services",
-   "state_of_incorporation": "DE",
-   "hq": "BOCA RATON, FL",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-05T07:06:36+09:00"
   }
  ]
 }
