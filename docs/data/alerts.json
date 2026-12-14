@@ -1,7 +1,111 @@
 {
- "updated_at": "2026-12-15T06:54:40+09:00",
+ "updated_at": "2026-12-15T06:59:37+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001104659-26-136989",
+   "company": "ANI PHARMACEUTICALS INC",
+   "ticker": "ANIP",
+   "cik": 1023024,
+   "form": "8-K",
+   "items": [],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A",
+    "파트너십",
+    "대형계약"
+   ],
+   "confidence": 70,
+   "summary": "“ Acquisition Agreement ” shall mean that certain Agreement and Plan of Merger, dated as of June 21, 2024, by and among, the Lead Borrower, ANIP Merger Sub INC.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1023024/000110465926136989/0001104659-26-136989-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1023024/000110465926136989/tm2631782d1_ex10-1.htm",
+   "filed_at": "2026-12-14T16:54:58-05:00",
+   "filed_kst": "2026-12-15 06:54",
+   "price": 72.95,
+   "change": 0.0,
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "close": 72.95,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-14",
+     "close": 72.95,
+     "change": 3.18
+    },
+    {
+     "date": "2026-12-11",
+     "close": 70.7,
+     "change": 0.77
+    }
+   ],
+   "market_cap": 1781602408.0,
+   "shares_outstanding": 24422240.0,
+   "industry": "Pharmaceutical Preparations",
+   "state_of_incorporation": "DE",
+   "hq": "PRINCETON, NJ",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-15T06:56:00+09:00"
+  },
+  {
+   "id": "0001140361-26-048037",
+   "company": "DoorDash, Inc.",
+   "ticker": "DASH",
+   "cik": 1792789,
+   "form": "8-K",
+   "items": [
+    "5.07"
+   ],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 55,
+   "summary": ", a Nevada corporation (the “ Company ”), entered into an Agreement and Plan of Merger (the “ Merger Agreement ”) with Maplebear Inc.",
+   "deal_role": null,
+   "is_followup": true,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1792789/000114036126048037/0001140361-26-048037-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1792789/000114036126048037/ef20087580_8k.htm",
+   "filed_at": "2026-12-14T16:54:29-05:00",
+   "filed_kst": "2026-12-15 06:54",
+   "price": 172.4,
+   "change": 0.0,
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "close": 172.4,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-14",
+     "close": 172.4,
+     "change": 0.02
+    },
+    {
+     "date": "2026-12-11",
+     "close": 172.37,
+     "change": 3.6
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Services-Business Services, NEC",
+   "state_of_incorporation": "NV",
+   "hq": "SAN FRANCISCO, CA",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-15T06:55:27+09:00"
+  },
   {
    "id": "0001437749-26-039716",
    "company": "FRIEDMAN INDUSTRIES INC",
@@ -15465,112 +15569,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-08T06:17:47+09:00"
-  },
-  {
-   "id": "0001140361-26-047209",
-   "company": "ON SEMICONDUCTOR CORP",
-   "ticker": "ON",
-   "cik": 1097864,
-   "form": "8-K",
-   "items": [
-    "8.01"
-   ],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 59,
-   "summary": "On December 7, 2026, ON Semiconductor Corporation completed the acquisition of Ferric, Inc.",
-   "deal_role": "acquirer",
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1097864/000114036126047209/0001140361-26-047209-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1097864/000114036126047209/ef20087028_8k.htm",
-   "filed_at": "2026-12-07T16:15:33-05:00",
-   "filed_kst": "2026-12-08 06:15",
-   "price": 63.94,
-   "change": 0.0,
-   "price_history": [
-    {
-     "date": "2026-12-07",
-     "close": 63.94,
-     "change": 0.0
-    },
-    {
-     "date": "2026-12-07",
-     "close": 63.94,
-     "change": -3.69
-    },
-    {
-     "date": "2026-12-04",
-     "close": 66.39,
-     "change": -7.21
-    }
-   ],
-   "market_cap": 24890850227.0,
-   "shares_outstanding": 389284489.0,
-   "industry": "Semiconductors & Related Devices",
-   "state_of_incorporation": "DE",
-   "hq": "SCOTTSDALE, AZ",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-08T06:17:14+09:00"
-  },
-  {
-   "id": "0001193125-26-489709",
-   "company": "DANA Inc",
-   "ticker": "DAN",
-   "cik": 26780,
-   "form": "8-K",
-   "items": [
-    "5.07",
-    "7.01",
-    "9.01"
-   ],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 55,
-   "summary": "EX-99.1 2 d174425dex991.htm EX-99.1 EX-99.1 Exhibit 99.1 Dana Stockholders Approve Combination with Eaton’s Mobility Business MAUMEE, Ohio, December 7, 2026 – Dana Incorporated (NYSE: DAN) (“Dana”) today announced that, at Dana’s Special Meeting of Stockholders held today, Dana stockholders overwhel",
-   "deal_role": null,
-   "is_followup": true,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/26780/000119312526489709/0001193125-26-489709-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/26780/000119312526489709/d174425dex991.htm",
-   "filed_at": "2026-12-07T16:15:42-05:00",
-   "filed_kst": "2026-12-08 06:15",
-   "price": 19.67,
-   "change": -4.1,
-   "price_history": [
-    {
-     "date": "2026-12-07",
-     "close": 19.67,
-     "change": -4.1
-    },
-    {
-     "date": "2026-12-04",
-     "close": 20.51,
-     "change": -3.53
-    },
-    {
-     "date": "2026-12-03",
-     "close": 21.26,
-     "change": 3.91
-    }
-   ],
-   "market_cap": 1918356424.0,
-   "shares_outstanding": 97527017.0,
-   "industry": "Motor Vehicle Parts & Accessories",
-   "state_of_incorporation": "DE",
-   "hq": "MAUMEE, OH",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-08T06:17:11+09:00"
   }
  ]
 }
