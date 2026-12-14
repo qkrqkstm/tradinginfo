@@ -1,7 +1,60 @@
 {
- "updated_at": "2026-12-14T20:54:48+09:00",
+ "updated_at": "2026-12-14T20:59:30+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001564708-26-000281",
+   "company": "NEWS CORP",
+   "ticker": "NWS",
+   "cik": 1564708,
+   "form": "8-K",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 59,
+   "summary": "As previously reported, under News Corporation's (the \"Company's\") stock repurchase program (the \"Repurchase Program\"), the Company is authorized to acquire from time to time up to $1 billion in the aggregate of the Company's outstanding shares of Class A common stock and Class B common stock.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000281/0001564708-26-000281-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000281/appendix3cclassa20261211.htm",
+   "filed_at": "2026-12-14T06:58:32-05:00",
+   "filed_kst": "2026-12-14 20:58",
+   "price": 29.32,
+   "change": -0.88,
+   "price_history": [
+    {
+     "date": "2026-12-11",
+     "close": 29.32,
+     "change": -0.88
+    },
+    {
+     "date": "2026-12-10",
+     "close": 29.58,
+     "change": -2.73
+    },
+    {
+     "date": "2026-12-09",
+     "close": 30.41,
+     "change": 0.03
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Newspapers: Publishing or  Publishing & Printing",
+   "state_of_incorporation": "DE",
+   "hq": "NEW YORK, NY",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-14T20:59:29+09:00"
+  },
   {
    "id": "0001104659-26-136734",
    "company": "BANCO BILBAO VIZCAYA ARGENTARIA, S.A.",
@@ -15506,60 +15559,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-05T06:50:40+09:00"
-  },
-  {
-   "id": "0001784254-26-000059",
-   "company": "Mediaco Holding Inc.",
-   "ticker": "MDIA",
-   "cik": 1784254,
-   "form": "8-K",
-   "items": [
-    "1.01",
-    "2.04"
-   ],
-   "primary": "대형계약",
-   "primary_key": "contract",
-   "emoji": "📝",
-   "types": [
-    "대형계약"
-   ],
-   "confidence": 55,
-   "summary": "As of November 30, 2026, approximately $45.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1784254/000178425426000059/0001784254-26-000059-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1784254/000178425426000059/mdia-20261130.htm",
-   "filed_at": "2026-12-04T16:38:51-05:00",
-   "filed_kst": "2026-12-05 06:38",
-   "price": 0.78,
-   "change": 0.26,
-   "price_history": [
-    {
-     "date": "2026-12-04",
-     "close": 0.78,
-     "change": 0.26
-    },
-    {
-     "date": "2026-12-03",
-     "close": 0.78,
-     "change": -8.14
-    },
-    {
-     "date": "2026-12-02",
-     "close": 0.85,
-     "change": 2.54
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Radio Broadcasting Stations",
-   "state_of_incorporation": "IN",
-   "hq": "NEW YORK, NY",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company"
-   ],
-   "detected_at": "2026-12-05T06:40:35+09:00"
   }
  ]
 }
