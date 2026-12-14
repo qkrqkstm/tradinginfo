@@ -1,7 +1,220 @@
 {
- "updated_at": "2026-12-15T07:04:39+09:00",
+ "updated_at": "2026-12-15T07:09:24+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0000927089-26-000204",
+   "company": "Magnolia Bancorp, Inc.",
+   "ticker": "MGNO",
+   "cik": 2033615,
+   "form": "8-K",
+   "items": [
+    "7.01",
+    "9.01"
+   ],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 63,
+   "summary": "(the “Company”) announced today that its Board of Directors approved the Company’s second stock repurchase program.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2033615/000092708926000204/0000927089-26-000204-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2033615/000092708926000204/mban20261209_8k.htm",
+   "filed_at": "2026-12-14T17:07:50-05:00",
+   "filed_kst": "2026-12-15 07:07",
+   "price": 13.85,
+   "change": 2.59,
+   "price_history": [
+    {
+     "date": "2026-12-11",
+     "close": 13.85,
+     "change": 2.59
+    },
+    {
+     "date": "2026-12-10",
+     "close": 13.5,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-09",
+     "close": 13.5,
+     "change": 0.0
+    }
+   ],
+   "market_cap": 11527189.0,
+   "shares_outstanding": 832288.0,
+   "industry": "Savings Institution, Federally Chartered",
+   "state_of_incorporation": null,
+   "hq": "METAIRIE, LA",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Smaller reporting company",
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-15T07:08:39+09:00"
+  },
+  {
+   "id": "0001140361-26-048043",
+   "company": "Maplebear Inc.",
+   "ticker": "CART",
+   "cik": 1579091,
+   "form": "425",
+   "items": [
+    "5.07"
+   ],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 55,
+   "summary": ", a Nevada corporation (the “ Company ”), entered into an Agreement and Plan of Merger (the “ Merger Agreement ”) with Maplebear Inc.",
+   "deal_role": null,
+   "is_followup": true,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1579091/000114036126048043/0001140361-26-048043-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1579091/000114036126048043/ef20087580_425.htm",
+   "filed_at": "2026-12-14T17:04:37-05:00",
+   "filed_kst": "2026-12-15 07:04",
+   "price": 56.44,
+   "change": 0.0,
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "close": 56.44,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-14",
+     "close": 56.44,
+     "change": -0.28
+    },
+    {
+     "date": "2026-12-11",
+     "close": 56.6,
+     "change": 0.43
+    }
+   ],
+   "market_cap": 13355402280.0,
+   "shares_outstanding": 236630090.0,
+   "industry": "Services-Business Services, NEC",
+   "state_of_incorporation": "DE",
+   "hq": "SAN FRANCISCO, CA",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-15T07:05:48+09:00"
+  },
+  {
+   "id": "0001140361-26-048043",
+   "company": "DoorDash, Inc.",
+   "ticker": "DASH",
+   "cik": 1792789,
+   "form": "425",
+   "items": [
+    "5.07"
+   ],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 55,
+   "summary": ", a Nevada corporation (the “ Company ”), entered into an Agreement and Plan of Merger (the “ Merger Agreement ”) with Maplebear Inc.",
+   "deal_role": null,
+   "is_followup": true,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1792789/000114036126048043/0001140361-26-048043-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1792789/000114036126048043/ef20087580_425.htm",
+   "filed_at": "2026-12-14T17:04:37-05:00",
+   "filed_kst": "2026-12-15 07:04",
+   "price": 172.4,
+   "change": 0.0,
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "close": 172.4,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-14",
+     "close": 172.4,
+     "change": 0.02
+    },
+    {
+     "date": "2026-12-11",
+     "close": 172.37,
+     "change": 3.6
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Services-Business Services, NEC",
+   "state_of_incorporation": "NV",
+   "hq": "SAN FRANCISCO, CA",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-15T07:05:46+09:00"
+  },
+  {
+   "id": "0001437749-26-039730",
+   "company": "Trump Media & Technology Group Corp.",
+   "ticker": "DJT",
+   "cik": 1849635,
+   "form": "8-K",
+   "items": [
+    "5.07",
+    "7.01",
+    "9.01"
+   ],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 55,
+   "summary": "Fi, announced today that the Company’s shareholders have voted to approve the proposed merger (the “ Merger ”) contemplated by the Agreement and Plan of Merger, dated as of December 18, 2025 (the “ Merger Agreement ”), by and among TMTG, T Media Sub, Inc.",
+   "deal_role": null,
+   "is_followup": true,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926039730/0001437749-26-039730-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1849635/000143774926039730/djt20261214_8k.htm",
+   "filed_at": "2026-12-14T17:04:40-05:00",
+   "filed_kst": "2026-12-15 07:04",
+   "price": 3.05,
+   "change": -4.09,
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "close": 3.05,
+     "change": -4.09
+    },
+    {
+     "date": "2026-12-11",
+     "close": 3.18,
+     "change": 0.32
+    },
+    {
+     "date": "2026-12-10",
+     "close": 3.17,
+     "change": -3.06
+    }
+   ],
+   "market_cap": 849206199.0,
+   "shares_outstanding": 278428262.0,
+   "industry": "Services-Computer Programming, Data Processing, Etc.",
+   "state_of_incorporation": "FL",
+   "hq": "SARASOTA, FL",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-15T07:05:44+09:00"
+  },
   {
    "id": "0001193125-26-496167",
    "company": "SEACOR Marine Holdings Inc.",
@@ -15350,217 +15563,6 @@
     "Smaller reporting company"
    ],
    "detected_at": "2026-12-08T07:10:46+09:00"
-  },
-  {
-   "id": "0001079973-26-001594",
-   "company": "American Fusion, Inc.",
-   "ticker": "AMFN",
-   "cik": 96664,
-   "form": "8-K",
-   "items": [
-    "1.01",
-    "7.01",
-    "9.01"
-   ],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 59,
-   "summary": "(the “Company”), completed the acquisition of an approximately 12.",
-   "deal_role": "acquirer",
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/96664/000107997326001594/0001079973-26-001594-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/96664/000107997326001594/ex99x1.htm",
-   "filed_at": "2026-12-07T17:04:31-05:00",
-   "filed_kst": "2026-12-08 07:04",
-   "price": 0.04,
-   "change": -0.69,
-   "price_history": [
-    {
-     "date": "2026-12-07",
-     "close": 0.04,
-     "change": -0.69
-    },
-    {
-     "date": "2026-12-07",
-     "close": 0.04,
-     "change": -13.4
-    },
-    {
-     "date": "2026-12-04",
-     "close": 0.05,
-     "change": -10.71
-    }
-   ],
-   "market_cap": 67002041.0,
-   "shares_outstanding": 1675051029.0,
-   "industry": "Electric Services",
-   "state_of_incorporation": "TX",
-   "hq": "SOUTHLAKE, TX",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-08T07:05:30+09:00"
-  },
-  {
-   "id": "0001104659-26-135256",
-   "company": "NERVGEN PHARMA CORP.",
-   "ticker": "NGEN",
-   "cik": 1751912,
-   "form": "6-K",
-   "items": [],
-   "primary": "FDA",
-   "primary_key": "fda",
-   "emoji": "🏛️",
-   "types": [
-    "FDA"
-   ],
-   "confidence": 68,
-   "summary": "EX-99.1 2 tm2631355d1_ex99-1.htm EXHIBIT 99.1 Exhibit 99.1 NervGen Appoints Veteran Biotech Executive Edward M. Kaye, MD, as Board Chair · Dr. Kaye brings more than 25 years of experience, including serving as CEO of both Stoke Therapeutics and Sarepta Therapeutics, as well as Group Vice President o",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1751912/000110465926135256/0001104659-26-135256-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1751912/000110465926135256/tm2631355d1_ex99-1.htm",
-   "filed_at": "2026-12-07T16:44:18-05:00",
-   "filed_kst": "2026-12-08 06:44",
-   "price": 2.3,
-   "change": 3.14,
-   "price_history": [
-    {
-     "date": "2026-12-07",
-     "close": 2.3,
-     "change": 3.14
-    },
-    {
-     "date": "2026-12-04",
-     "close": 2.23,
-     "change": -0.89
-    },
-    {
-     "date": "2026-12-03",
-     "close": 2.25,
-     "change": 6.13
-    }
-   ],
-   "market_cap": 183193291.0,
-   "shares_outstanding": 79649257.0,
-   "industry": "Pharmaceutical Preparations",
-   "state_of_incorporation": null,
-   "hq": "MIAMI, FL",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-08T06:45:35+09:00"
-  },
-  {
-   "id": "0000896264-26-000080",
-   "company": "USANA HEALTH SCIENCES INC",
-   "ticker": "USNA",
-   "cik": 896264,
-   "form": "8-K",
-   "items": [
-    "8.01",
-    "9.01"
-   ],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A",
-    "파트너십"
-   ],
-   "confidence": 70,
-   "summary": "USANA may also receive additional proceeds over the two years following the closing of the transaction if Built achieves certain milestones under the definitive merger agreement.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/896264/000089626426000080/0000896264-26-000080-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/896264/000089626426000080/usna-20261207.htm",
-   "filed_at": "2026-12-07T16:31:28-05:00",
-   "filed_kst": "2026-12-08 06:31",
-   "price": 15.15,
-   "change": 10.58,
-   "price_history": [
-    {
-     "date": "2026-12-07",
-     "close": 15.15,
-     "change": 10.58
-    },
-    {
-     "date": "2026-12-04",
-     "close": 13.7,
-     "change": 6.28
-    },
-    {
-     "date": "2026-12-03",
-     "close": 12.89,
-     "change": 5.92
-    }
-   ],
-   "market_cap": 280104578.0,
-   "shares_outstanding": 18488751.0,
-   "industry": "Medicinal Chemicals & Botanical Products",
-   "state_of_incorporation": "UT",
-   "hq": "SALT LAKE CITY, UT",
-   "entity_category": [
-    "Accelerated filer"
-   ],
-   "detected_at": "2026-12-08T06:32:23+09:00"
-  },
-  {
-   "id": "0001493152-26-055641",
-   "company": "BriaCell Therapeutics Corp.",
-   "ticker": "BCTX",
-   "cik": 1610820,
-   "form": "8-K",
-   "items": [],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 56,
-   "summary": "Except as disclosed in the Registration Statement, the Disclosure Package and the Prospectus, the Company has no subsidiaries and has no other interest, nominal or beneficial, direct or indirect, in any other corporation, joint venture or other business entity.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1610820/000149315226055641/0001493152-26-055641-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1610820/000149315226055641/ex99-1.htm",
-   "filed_at": "2026-12-07T16:30:22-05:00",
-   "filed_kst": "2026-12-08 06:30",
-   "price": 2.38,
-   "change": 3.93,
-   "price_history": [
-    {
-     "date": "2026-12-07",
-     "close": 2.38,
-     "change": 3.93
-    },
-    {
-     "date": "2026-12-04",
-     "close": 2.29,
-     "change": -28.66
-    },
-    {
-     "date": "2026-12-03",
-     "close": 3.21,
-     "change": -8.81
-    }
-   ],
-   "market_cap": 20783067.0,
-   "shares_outstanding": 8732381.0,
-   "industry": "Pharmaceutical Preparations",
-   "state_of_incorporation": "British Columbia, Canada",
-   "hq": "WEST VANCOUVER, A1",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company"
-   ],
-   "detected_at": "2026-12-08T06:31:39+09:00"
   }
  ]
 }
