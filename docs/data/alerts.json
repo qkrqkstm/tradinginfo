@@ -1,7 +1,218 @@
 {
- "updated_at": "2026-12-14T21:29:39+09:00",
+ "updated_at": "2026-12-14T21:34:24+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0000879407-26-000086",
+   "company": "ARROWHEAD PHARMACEUTICALS, INC.",
+   "ticker": "ARWR",
+   "cik": 879407,
+   "form": "8-K",
+   "items": [
+    "1.01",
+    "7.01",
+    "9.01"
+   ],
+   "primary": "FDA",
+   "primary_key": "fda",
+   "emoji": "🏛️",
+   "types": [
+    "FDA"
+   ],
+   "confidence": 77,
+   "summary": "1 PRESS RELEASE December 14 , 2026 Arrowhead Pharmaceuticals Sells FDA Priority Review Voucher for $210 Million PASADENA, Calif.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/879407/000087940726000086/0000879407-26-000086-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/879407/000087940726000086/arwr-202612148kex991.htm",
+   "filed_at": "2026-12-14T07:30:46-05:00",
+   "filed_kst": "2026-12-14 21:30",
+   "price": 46.85,
+   "change": 0.0,
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "close": 46.85,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-11",
+     "close": 46.85,
+     "change": -0.51
+    },
+    {
+     "date": "2026-12-10",
+     "close": 47.09,
+     "change": -4.89
+    }
+   ],
+   "market_cap": 6623090987.0,
+   "shares_outstanding": 141368004.0,
+   "industry": "Pharmaceutical Preparations",
+   "state_of_incorporation": "DE",
+   "hq": "PASADENA, CA",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-14T21:32:11+09:00"
+  },
+  {
+   "id": "0001104659-26-136758",
+   "company": "Black Spade Acquisition III Co",
+   "ticker": "BIII",
+   "cik": 2087087,
+   "form": "425",
+   "items": [
+    "1.01",
+    "9.01"
+   ],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 59,
+   "summary": ", a private company limited by shares incorporated under the laws of Singapore and a direct wholly-owned subsidiary of Astrum (“ Astrum Singapore ”), entered into a Business Combination Agreement (as amended, restated, modified or supplemented from time to time, the “ BCA ”); WHEREAS , on the terms ",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2087087/000110465926136758/0001104659-26-136758-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2087087/000110465926136758/tm2631840d1_ex10-1.htm",
+   "filed_at": "2026-12-14T07:30:55-05:00",
+   "filed_kst": "2026-12-14 21:30",
+   "price": 10.32,
+   "change": 0.0,
+   "price_history": [
+    {
+     "date": "2026-12-11",
+     "close": 10.32,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-10",
+     "close": 10.32,
+     "change": 0.1
+    },
+    {
+     "date": "2026-12-09",
+     "close": 10.31,
+     "change": 0.0
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Communications Services, NEC",
+   "state_of_incorporation": "Hong Kong",
+   "hq": "CENTRAL",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-14T21:31:30+09:00"
+  },
+  {
+   "id": "0001493152-26-056589",
+   "company": "Applied Digital Corp.",
+   "ticker": "APLD",
+   "cik": 1144879,
+   "form": "8-K",
+   "items": [],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A",
+    "파트너십"
+   ],
+   "confidence": 69,
+   "summary": "Notwithstanding anything to the contrary in this definition or any provision of Rule 13d-3 of the Exchange Act, (i) a Person or group shall not be deemed to beneficially own Capital Stock (x) to be acquired by such Person or group pursuant to a stock or asset purchase agreement, merger agreement, op",
+   "deal_role": "target",
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226056589/0001493152-26-056589-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226056589/ex4-1.htm",
+   "filed_at": "2026-12-14T07:30:26-05:00",
+   "filed_kst": "2026-12-14 21:30",
+   "price": 10.66,
+   "change": -8.38,
+   "price_history": [
+    {
+     "date": "2026-12-11",
+     "close": 10.66,
+     "change": -8.38
+    },
+    {
+     "date": "2026-12-10",
+     "close": 11.64,
+     "change": -10.8
+    },
+    {
+     "date": "2026-12-09",
+     "close": 13.05,
+     "change": 1.01
+    }
+   ],
+   "market_cap": 3223446912.0,
+   "shares_outstanding": 302387140.0,
+   "industry": "Services-Computer Processing & Data Preparation",
+   "state_of_incorporation": "NV",
+   "hq": "DALLAS, TX",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-14T21:31:27+09:00"
+  },
+  {
+   "id": "0001104659-26-136756",
+   "company": "Black Spade Acquisition III Co",
+   "ticker": "BIII",
+   "cik": 2087087,
+   "form": "8-K",
+   "items": [
+    "1.01",
+    "9.01"
+   ],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 59,
+   "summary": "Securities and Exchange Commission (the “SEC”), on August 27, 2026, Black Spade Acquisition III Co, an exempted company incorporated with limited liability under the laws of the Cayman Islands (“Black Spade III”), entered into a business combination agreement (as amended by the First Amendment to Bu",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2087087/000110465926136756/0001104659-26-136756-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2087087/000110465926136756/tm2631840d1_8k.htm",
+   "filed_at": "2026-12-14T07:30:26-05:00",
+   "filed_kst": "2026-12-14 21:30",
+   "price": 10.32,
+   "change": 0.0,
+   "price_history": [
+    {
+     "date": "2026-12-11",
+     "close": 10.32,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-10",
+     "close": 10.32,
+     "change": 0.1
+    },
+    {
+     "date": "2026-12-09",
+     "close": 10.31,
+     "change": 0.0
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Communications Services, NEC",
+   "state_of_incorporation": "Hong Kong",
+   "hq": "CENTRAL",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-14T21:31:25+09:00"
+  },
   {
    "id": "0001628280-26-078720",
    "company": "TERAWULF INC.",
@@ -15346,208 +15557,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-07T20:15:31+09:00"
-  },
-  {
-   "id": "0001711375-26-000071",
-   "company": "Loma Negra Compania Industrial Argentina Sociedad Anonima",
-   "ticker": "LOMA",
-   "cik": 1711375,
-   "form": "6-K",
-   "items": [],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입"
-   ],
-   "confidence": 59,
-   "summary": "– Relevant Event Dear Sirs, We are writing in accordance with Article 3, paragraph 23, Section II, Chapter I, Title XII of the Argentine National Securities Commission (“Comisión Nacional de Valores”) Regulations (2013 revised version) regarding the share repurchase plan that was approved by the Boa",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1711375/000171137526000071/0001711375-26-000071-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1711375/000171137526000071/a041226recompradeacciones.htm",
-   "filed_at": "2026-12-04T18:46:18-05:00",
-   "filed_kst": "2026-12-05 08:46",
-   "price": 9.53,
-   "change": 5.19,
-   "price_history": [
-    {
-     "date": "2026-12-04",
-     "close": 9.53,
-     "change": 5.19
-    },
-    {
-     "date": "2026-12-03",
-     "close": 9.06,
-     "change": 0.89
-    },
-    {
-     "date": "2026-12-02",
-     "close": 8.98,
-     "change": 2.98
-    }
-   ],
-   "market_cap": 5560594429.0,
-   "shares_outstanding": 583483151.0,
-   "industry": "Cement, Hydraulic",
-   "state_of_incorporation": null,
-   "hq": "BUENOS AIRES, C1",
-   "entity_category": [
-    "Accelerated filer"
-   ],
-   "detected_at": "2026-12-07T20:01:29+09:00"
-  },
-  {
-   "id": "0000810136-26-000009",
-   "company": "PHOTRONICS INC",
-   "ticker": "PLAB",
-   "cik": 810136,
-   "form": "8-K",
-   "items": [],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십",
-    "대형계약"
-   ],
-   "confidence": 56,
-   "summary": "EX-10.1 6 ex_10.htm MATERIAL CONTRACTS CREDIT AGREEMENT Dated as of December 1, 2026 among PHOTRONICS, INC., as the Borrower, CERTAIN SUBSIDIARIES OF THE BORROWER PARTY HERETO, as Guarantors, BANK OF AMERICA, N.A., as Administrative Agent, Swingline Lender and L/C Issuer, and THE LENDERS PARTY HERET",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/810136/000081013626000009/0000810136-26-000009-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/810136/000081013626000009/ex_10.htm",
-   "filed_at": "2026-12-04T18:16:56-05:00",
-   "filed_kst": "2026-12-05 08:16",
-   "price": 26.33,
-   "change": -5.49,
-   "price_history": [
-    {
-     "date": "2026-12-04",
-     "close": 26.33,
-     "change": -5.49
-    },
-    {
-     "date": "2026-12-03",
-     "close": 27.86,
-     "change": 3.26
-    },
-    {
-     "date": "2026-12-02",
-     "close": 26.98,
-     "change": -3.68
-    }
-   ],
-   "market_cap": 1553395407.0,
-   "shares_outstanding": 58997167.0,
-   "industry": "Semiconductors & Related Devices",
-   "state_of_incorporation": "CT",
-   "hq": "BROOKFIELD, CT",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-07T20:01:25+09:00"
-  },
-  {
-   "id": "0000950103-26-018875",
-   "company": "CHARLES RIVER LABORATORIES INTERNATIONAL, INC.",
-   "ticker": "CRL",
-   "cik": 1100682,
-   "form": "8-K",
-   "items": [],
-   "primary": "주식소각",
-   "primary_key": "retirement",
-   "emoji": "🔥",
-   "types": [
-    "주식소각"
-   ],
-   "confidence": 59,
-   "summary": "(New York City time) on the date on which the Target becomes a direct or indirect wholly-owned Subsidiary of Bidco and Bidco has paid all sums due pursuant to or in connection with the Target Acquisition and any surrender or cancellation of options or awards over the shares of the Target; (b) 11:59 ",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1100682/000095010326018875/0000950103-26-018875-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1100682/000095010326018875/dp258188_ex1001.htm",
-   "filed_at": "2026-12-04T17:23:20-05:00",
-   "filed_kst": "2026-12-05 07:23",
-   "price": 363.49,
-   "change": 0.0,
-   "price_history": [
-    {
-     "date": "2026-12-04",
-     "close": 363.49,
-     "change": 0.0
-    },
-    {
-     "date": "2026-12-04",
-     "close": 363.49,
-     "change": 1.1
-    },
-    {
-     "date": "2026-12-03",
-     "close": 359.54,
-     "change": -0.83
-    }
-   ],
-   "market_cap": 17417520080.0,
-   "shares_outstanding": 47917467.0,
-   "industry": "Services-Commercial Physical & Biological Research",
-   "state_of_incorporation": null,
-   "hq": "WILMINGTON, MA",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-05T07:24:25+09:00"
-  },
-  {
-   "id": "0001140361-26-047063",
-   "company": "Cherry Hill Mortgage Investment Corp",
-   "ticker": "CHMI",
-   "cik": 1571776,
-   "form": "425",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 63,
-   "summary": "The amount of the dividend is subject to proration in accordance with the terms of the merger agreement with MITT if the proposed merger closes during the fourth quarter of 2026.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1571776/000114036126047063/0001140361-26-047063-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1571776/000114036126047063/ef20087168_425.htm",
-   "filed_at": "2026-12-04T17:22:39-05:00",
-   "filed_kst": "2026-12-05 07:22",
-   "price": 2.03,
-   "change": -0.49,
-   "price_history": [
-    {
-     "date": "2026-12-04",
-     "close": 2.03,
-     "change": -0.49
-    },
-    {
-     "date": "2026-12-03",
-     "close": 2.04,
-     "change": -3.32
-    },
-    {
-     "date": "2026-12-02",
-     "close": 2.11,
-     "change": -3.65
-    }
-   ],
-   "market_cap": 75003210.0,
-   "shares_outstanding": 36947394.0,
-   "industry": "Real Estate Investment Trusts",
-   "state_of_incorporation": "MD",
-   "hq": "TINTON FALLS, NJ",
-   "entity_category": [
-    "Accelerated filer",
-    "Smaller reporting company"
-   ],
-   "detected_at": "2026-12-05T07:23:22+09:00"
   }
  ]
 }
