@@ -1,7 +1,166 @@
 {
- "updated_at": "2026-12-15T06:29:20+09:00",
+ "updated_at": "2026-12-15T06:34:28+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001104659-26-136974",
+   "company": "Vireo Growth Inc.",
+   "ticker": "VREOF",
+   "cik": 1771706,
+   "form": "8-K",
+   "items": [
+    "2.01",
+    "2.03",
+    "7.01",
+    "8.01"
+   ],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입",
+    "M&A"
+   ],
+   "confidence": 77,
+   "summary": "(“Vireo” or the “Company”) (CSE: VREO; OTCQX: VREOF), a leading vertically integrated cannabis company and agricultural markets platform, today announced an amendment to its share buyback program (“Buyback Program”) pursuant to a normal course issuer bid (“NCIB”).",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1771706/000110465926136974/0001104659-26-136974-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1771706/000110465926136974/tm2629831d1_ex99-1.htm",
+   "filed_at": "2026-12-14T16:33:06-05:00",
+   "filed_kst": "2026-12-15 06:33",
+   "price": 5.55,
+   "change": 13.96,
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "close": 5.55,
+     "change": 13.96
+    },
+    {
+     "date": "2026-12-11",
+     "close": 4.87,
+     "change": 1.35
+    },
+    {
+     "date": "2026-12-10",
+     "close": 4.8,
+     "change": -10.02
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Pharmaceutical Preparations",
+   "state_of_incorporation": "British Columbia, Canada",
+   "hq": "MINNEAPOLIS, MN",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-15T06:33:57+09:00"
+  },
+  {
+   "id": "0001776985-26-000089",
+   "company": "BioNTech SE",
+   "ticker": "BNTX",
+   "cik": 1776985,
+   "form": "6-K",
+   "items": [],
+   "primary": "FDA",
+   "primary_key": "fda",
+   "emoji": "🏛️",
+   "types": [
+    "FDA",
+    "대형계약"
+   ],
+   "confidence": 71,
+   "summary": "Food and Drug Administration Rare Pediatric Disease Priority Review Voucher from Scholar Rock, Inc.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000089/0001776985-26-000089-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000089/form6-kprvclosing14dec2026.htm",
+   "filed_at": "2026-12-14T16:32:31-05:00",
+   "filed_kst": "2026-12-15 06:32",
+   "price": 87.38,
+   "change": 0.0,
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "close": 87.38,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-14",
+     "close": 87.38,
+     "change": -0.92
+    },
+    {
+     "date": "2026-12-11",
+     "close": 88.19,
+     "change": -1.23
+    }
+   ],
+   "market_cap": 22097026726.0,
+   "shares_outstanding": 252884261.0,
+   "industry": "Biological Products, (No Diagnostic Substances)",
+   "state_of_incorporation": "Germany",
+   "hq": "MAINZ, 2M",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-15T06:33:24+09:00"
+  },
+  {
+   "id": "0001193125-26-496036",
+   "company": "Scholar Rock Holding Corp",
+   "ticker": "SRRK",
+   "cik": 1727196,
+   "form": "8-K",
+   "items": [
+    "2.01"
+   ],
+   "primary": "FDA",
+   "primary_key": "fda",
+   "emoji": "🏛️",
+   "types": [
+    "FDA"
+   ],
+   "confidence": 61,
+   "summary": "On December 8, 2026, the Company, through Scholar Rock, completed the previously disclosed sale (the “PRV Sale”) of its Rare Pediatric Disease Priority Review Voucher (“PRV”) to BioNTech US Inc.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1727196/000119312526496036/0001193125-26-496036-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1727196/000119312526496036/srrk-20261214.htm",
+   "filed_at": "2026-12-14T16:30:15-05:00",
+   "filed_kst": "2026-12-15 06:30",
+   "price": 47.57,
+   "change": -0.4,
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "close": 47.57,
+     "change": -0.4
+    },
+    {
+     "date": "2026-12-11",
+     "close": 47.76,
+     "change": -1.73
+    },
+    {
+     "date": "2026-12-10",
+     "close": 48.6,
+     "change": -4.29
+    }
+   ],
+   "market_cap": 5803753018.0,
+   "shares_outstanding": 122004478.0,
+   "industry": "Biological Products, (No Diagnostic Substances)",
+   "state_of_incorporation": "DE",
+   "hq": "CAMBRIDGE, MA",
+   "entity_category": [
+    "Non-accelerated filer"
+   ],
+   "detected_at": "2026-12-15T06:31:27+09:00"
+  },
   {
    "id": "0001477333-26-000063",
    "company": "Cloudflare, Inc.",
@@ -15423,160 +15582,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-08T06:06:20+09:00"
-  },
-  {
-   "id": "0001104659-26-135209",
-   "company": "MATERIALISE NV",
-   "ticker": "MTLS",
-   "cik": 1091223,
-   "form": "6-K",
-   "items": [],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입"
-   ],
-   "confidence": 59,
-   "summary": "7 December 2026 – Materialise NV (Euronext: MTLS) (Nasdaq: MTLS) (“Materialise”) (“the Company”) hereby discloses certain information in relation to its share buyback program announced on 30 October 2025, in accordance with Article 8:4 of the Royal Decree of 29 April 2019 implementing the Belgian Co",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1091223/000110465926135209/0001104659-26-135209-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1091223/000110465926135209/tm2631370d1_ex99-1.htm",
-   "filed_at": "2026-12-07T16:01:05-05:00",
-   "filed_kst": "2026-12-08 06:01",
-   "price": 6.04,
-   "change": -3.51,
-   "price_history": [
-    {
-     "date": "2026-12-07",
-     "close": 6.04,
-     "change": -3.51
-    },
-    {
-     "date": "2026-12-04",
-     "close": 6.26,
-     "change": -1.73
-    },
-    {
-     "date": "2026-12-03",
-     "close": 6.37,
-     "change": 0.79
-    }
-   ],
-   "market_cap": 356765803.0,
-   "shares_outstanding": 59067186.0,
-   "industry": "Services-Prepackaged Software",
-   "state_of_incorporation": null,
-   "hq": "LEVUEN",
-   "entity_category": [
-    "Accelerated filer"
-   ],
-   "detected_at": "2026-12-08T06:01:57+09:00"
-  },
-  {
-   "id": "0001493152-26-055608",
-   "company": "NETSOL TECHNOLOGIES INC",
-   "ticker": "NTWK",
-   "cik": 1039280,
-   "form": "8-K",
-   "items": [
-    "8.01"
-   ],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입"
-   ],
-   "confidence": 59,
-   "summary": "will report the details of shares purchased under the buyback program to the PSX on a daily basis ( in case of purchase ), in accordance with the applicable regulatory requirements.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1039280/000149315226055608/0001493152-26-055608-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1039280/000149315226055608/form8-k.htm",
-   "filed_at": "2026-12-07T16:00:15-05:00",
-   "filed_kst": "2026-12-08 06:00",
-   "price": 4.16,
-   "change": -2.35,
-   "price_history": [
-    {
-     "date": "2026-12-07",
-     "close": 4.16,
-     "change": -2.35
-    },
-    {
-     "date": "2026-12-04",
-     "close": 4.26,
-     "change": -3.4
-    },
-    {
-     "date": "2026-12-03",
-     "close": 4.41,
-     "change": -2.0
-    }
-   ],
-   "market_cap": 49987796.0,
-   "shares_outstanding": 12016297.0,
-   "industry": "Services-Prepackaged Software",
-   "state_of_incorporation": "NV",
-   "hq": "ENCINO,, CA",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company"
-   ],
-   "detected_at": "2026-12-08T06:01:24+09:00"
-  },
-  {
-   "id": "0001193125-26-489659",
-   "company": "Oculis Holding AG",
-   "ticker": "OCS",
-   "cik": 1953530,
-   "form": "6-K",
-   "items": [],
-   "primary": "FDA",
-   "primary_key": "fda",
-   "emoji": "🏛️",
-   "types": [
-    "임상통과",
-    "FDA"
-   ],
-   "confidence": 84,
-   "summary": "Privosegtor has received Breakthrough Therapy designation from the U.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1953530/000119312526489659/0001193125-26-489659-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1953530/000119312526489659/ocs-ex99_1.htm",
-   "filed_at": "2026-12-07T16:00:03-05:00",
-   "filed_kst": "2026-12-08 06:00",
-   "price": 8.98,
-   "change": -0.66,
-   "price_history": [
-    {
-     "date": "2026-12-07",
-     "close": 8.98,
-     "change": -0.66
-    },
-    {
-     "date": "2026-12-04",
-     "close": 9.04,
-     "change": 6.1
-    },
-    {
-     "date": "2026-12-03",
-     "close": 8.52,
-     "change": 0.95
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Pharmaceutical Preparations",
-   "state_of_incorporation": "Switzerland",
-   "hq": "ZUG, V8",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-08T06:00:49+09:00"
   }
  ]
 }
