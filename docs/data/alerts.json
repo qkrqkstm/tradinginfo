@@ -1,7 +1,113 @@
 {
- "updated_at": "2026-12-14T21:04:41+09:00",
+ "updated_at": "2026-12-14T21:09:15+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001213900-26-129105",
+   "company": "Can-Fite BioPharma Ltd.",
+   "ticker": "CANF",
+   "cik": 1536196,
+   "form": "6-K",
+   "items": [],
+   "primary": "FDA",
+   "primary_key": "fda",
+   "emoji": "🏛️",
+   "types": [
+    "FDA"
+   ],
+   "confidence": 65,
+   "summary": "1 Can-Fite Announces Positive EMA Committee Opinion on Orphan Drug Designation for Piclidenoson in Lowe Syndrome and Dent Disease Type 2 Potential for 10 Years of EU Market Exclusivity Following Marketing Authorization Ramat Gan, Israel, Dec.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1536196/000121390026129105/0001213900-26-129105-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1536196/000121390026129105/ea031537701ex99-1.htm",
+   "filed_at": "2026-12-14T07:05:10-05:00",
+   "filed_kst": "2026-12-14 21:05",
+   "price": 1.26,
+   "change": -3.82,
+   "price_history": [
+    {
+     "date": "2026-12-11",
+     "close": 1.26,
+     "change": -3.82
+    },
+    {
+     "date": "2026-12-10",
+     "close": 1.31,
+     "change": -1.5
+    },
+    {
+     "date": "2026-12-09",
+     "close": 1.33,
+     "change": 0.76
+    }
+   ],
+   "market_cap": 3299216.0,
+   "shares_outstanding": 2618425.0,
+   "industry": "Pharmaceutical Preparations",
+   "state_of_incorporation": "Israel",
+   "hq": "RAMAT GAN, L3",
+   "entity_category": [
+    "Non-accelerated filer"
+   ],
+   "detected_at": "2026-12-14T21:06:21+09:00"
+  },
+  {
+   "id": "0001193125-26-495226",
+   "company": "EyePoint, Inc.",
+   "ticker": "EYPT",
+   "cik": 1314102,
+   "form": "8-K",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "primary": "FDA",
+   "primary_key": "fda",
+   "emoji": "🏛️",
+   "types": [
+    "임상통과",
+    "탑라인결과",
+    "FDA"
+   ],
+   "confidence": 95,
+   "summary": "FDA approval and the timeline for potential approval is uncertain.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1314102/000119312526495226/0001193125-26-495226-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1314102/000119312526495226/eypt-ex99_1.htm",
+   "filed_at": "2026-12-14T07:05:15-05:00",
+   "filed_kst": "2026-12-14 21:05",
+   "price": 0.21,
+   "change": -0.86,
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "close": 0.21,
+     "change": -0.86
+    },
+    {
+     "date": "2026-12-11",
+     "close": 0.21,
+     "change": -16.0
+    },
+    {
+     "date": "2026-12-10",
+     "close": 0.25,
+     "change": 4.17
+    }
+   ],
+   "market_cap": 23894345.0,
+   "shares_outstanding": 113782597.0,
+   "industry": "Laboratory Analytical Instruments",
+   "state_of_incorporation": "DE",
+   "hq": "WATERTOWN, MA",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Smaller reporting company"
+   ],
+   "detected_at": "2026-12-14T21:06:19+09:00"
+  },
   {
    "id": "0001104659-26-136746",
    "company": "Adagene Inc.",
@@ -15447,116 +15553,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-05T07:06:36+09:00"
-  },
-  {
-   "id": "0001140361-26-047052",
-   "company": "WAFD INC",
-   "ticker": "WAFD",
-   "cik": 936528,
-   "form": "8-K",
-   "items": [
-    "8.01",
-    "9.01"
-   ],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 63,
-   "summary": ", a Washington corporation (“WaFd”), entered into an Agreement and Plan of Merger (as amended from time to time, the “merger agreement”) with EverBank Financial Corp, a Delaware corporation (“EverBank”).",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/936528/000114036126047052/0001140361-26-047052-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/936528/000114036126047052/wafd-20261204.htm",
-   "filed_at": "2026-12-04T17:05:17-05:00",
-   "filed_kst": "2026-12-05 07:05",
-   "price": 25.46,
-   "change": -0.12,
-   "price_history": [
-    {
-     "date": "2026-12-04",
-     "close": 25.46,
-     "change": -0.12
-    },
-    {
-     "date": "2026-12-03",
-     "close": 25.49,
-     "change": -1.2
-    },
-    {
-     "date": "2026-12-02",
-     "close": 25.8,
-     "change": -2.09
-    }
-   ],
-   "market_cap": 1884212822.0,
-   "shares_outstanding": 74006788.0,
-   "industry": "National Commercial Banks",
-   "state_of_incorporation": "WA",
-   "hq": "SEATTLE, WA",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-05T07:05:59+09:00"
-  },
-  {
-   "id": "0001213900-26-126944",
-   "company": "Bluerock Acquisition Corp.",
-   "ticker": "BLRK",
-   "cik": 2081532,
-   "form": "425",
-   "items": [
-    "1.01",
-    "3.02",
-    "7.01",
-    "9.01"
-   ],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 59,
-   "summary": "ai”), entered into a Business Combination Agreement (as it may be amended, supplemented or otherwise modified from time to time in accordance with its terms, the “Business Combination Agreement” and the transactions contemplated thereby, the “Business Combination”) with Bitonic Te",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2081532/000121390026126944/0001213900-26-126944-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2081532/000121390026126944/ea031401701ex99-1.htm",
-   "filed_at": "2026-12-04T17:00:54-05:00",
-   "filed_kst": "2026-12-05 07:00",
-   "price": 10.18,
-   "change": 0.05,
-   "price_history": [
-    {
-     "date": "2026-12-04",
-     "close": 10.18,
-     "change": 0.05
-    },
-    {
-     "date": "2026-12-03",
-     "close": 10.17,
-     "change": 0.1
-    },
-    {
-     "date": "2026-12-02",
-     "close": 10.16,
-     "change": 0.0
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Blank Checks",
-   "state_of_incorporation": "Cayman Islands",
-   "hq": "SOUTHFIELD, MI",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-05T07:02:07+09:00"
   }
  ]
 }
