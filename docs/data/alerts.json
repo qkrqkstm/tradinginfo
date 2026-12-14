@@ -1,7 +1,59 @@
 {
- "updated_at": "2026-12-14T22:04:41+09:00",
+ "updated_at": "2026-12-14T22:09:24+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001104659-26-136769",
+   "company": "Braemar Hotels & Resorts Inc.",
+   "ticker": "BHR",
+   "cik": 1574085,
+   "form": "8-K",
+   "items": [],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입",
+    "파트너십"
+   ],
+   "confidence": 69,
+   "summary": "EX-99.2 3 tm2631833d1_ex99-2.htm EXHIBIT 99.2 Exhibit 99.2 The Next Chapter of Braemar Starts Now Investor Presentation – December 2026 The Ritz - Carlton, Lake Tahoe Investor Presentation | December 2026 2 Forward - Looking Statements Forward - Looking Statements Certain statements in this communic",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1574085/000110465926136769/0001104659-26-136769-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1574085/000110465926136769/tm2631833d1_ex99-2.htm",
+   "filed_at": "2026-12-14T08:06:06-05:00",
+   "filed_kst": "2026-12-14 22:06",
+   "price": 1.73,
+   "change": -5.98,
+   "price_history": [
+    {
+     "date": "2026-12-11",
+     "close": 1.73,
+     "change": -5.98
+    },
+    {
+     "date": "2026-12-10",
+     "close": 1.84,
+     "change": -2.13
+    },
+    {
+     "date": "2026-12-09",
+     "close": 1.88,
+     "change": 5.03
+    }
+   ],
+   "market_cap": 118815220.0,
+   "shares_outstanding": 68679318.0,
+   "industry": "Real Estate Investment Trusts",
+   "state_of_incorporation": "MD",
+   "hq": "DALLAS, TX",
+   "entity_category": [
+    "Accelerated filer",
+    "Smaller reporting company"
+   ],
+   "detected_at": "2026-12-14T22:07:33+09:00"
+  },
   {
    "id": "0001104659-26-136768",
    "company": "MultiSensor AI Holdings, Inc.",
@@ -15523,58 +15575,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-07T20:48:44+09:00"
-  },
-  {
-   "id": "0000950142-26-003215",
-   "company": "Ovintiv Inc.",
-   "ticker": "OVV",
-   "cik": 1792580,
-   "form": "8-K",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A",
-    "파트너십",
-    "지수편입"
-   ],
-   "confidence": 86,
-   "summary": "Transaction Unlocks Higher Margins, Operational Synergies, and Enhances Premium Return Drilling Inventory Highlights: · All-cash transaction priced at approximately $1.",
-   "deal_role": "acquirer",
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1792580/000095014226003215/0000950142-26-003215-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1792580/000095014226003215/eh260864030_ex9901.htm",
-   "filed_at": "2026-12-07T06:40:27-05:00",
-   "filed_kst": "2026-12-07 20:40",
-   "price": 62.22,
-   "change": -0.0,
-   "price_history": [
-    {
-     "date": "2026-12-07",
-     "close": 62.22,
-     "change": -0.0
-    },
-    {
-     "date": "2026-12-04",
-     "close": 62.22,
-     "change": -0.19
-    },
-    {
-     "date": "2026-12-03",
-     "close": 62.34,
-     "change": -2.44
-    }
-   ],
-   "market_cap": 16719015680.0,
-   "shares_outstanding": 268708063.0,
-   "industry": "Crude Petroleum & Natural Gas",
-   "state_of_incorporation": "DE",
-   "hq": "DENVER, CO",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-07T20:41:15+09:00"
   }
  ]
 }
