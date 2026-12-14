@@ -1,7 +1,58 @@
 {
- "updated_at": "2026-12-15T05:39:11+09:00",
+ "updated_at": "2026-12-15T05:44:48+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001466593-26-000085",
+   "company": "Otter Tail Corp",
+   "ticker": "OTTR",
+   "cik": 1466593,
+   "form": "8-K",
+   "items": [],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십",
+    "대형계약"
+   ],
+   "confidence": 61,
+   "summary": "For all purposes of this Agreement, the Indebtedness of any Person shall include the Indebtedness of any partnership or joint venture in which such Person is a general partner or a joint venturer, but shall exclude trade liabilities and intercompany liabilities incurred in the ordinary course of bus",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1466593/000146659326000085/0001466593-26-000085-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1466593/000146659326000085/ottertailpowercompanyannex.htm",
+   "filed_at": "2026-12-14T15:39:11-05:00",
+   "filed_kst": "2026-12-15 05:39",
+   "price": 72.33,
+   "change": -0.0,
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "close": 72.33,
+     "change": -0.0
+    },
+    {
+     "date": "2026-12-14",
+     "close": 72.33,
+     "change": -0.67
+    },
+    {
+     "date": "2026-12-11",
+     "close": 72.82,
+     "change": -2.93
+    }
+   ],
+   "market_cap": 3036817001.0,
+   "shares_outstanding": 41985580.0,
+   "industry": "Electric Services",
+   "state_of_incorporation": "MN",
+   "hq": "FERGUS FALLS, MN",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-15T05:40:38+09:00"
+  },
   {
    "id": "0001654954-26-010531",
    "company": "HSBC HOLDINGS PLC",
@@ -15513,60 +15564,6 @@
     "Non-accelerated filer"
    ],
    "detected_at": "2026-12-07T22:31:09+09:00"
-  },
-  {
-   "id": "0001683168-26-009330",
-   "company": "Empery Digital Inc.",
-   "ticker": "EMPD",
-   "cik": 1829794,
-   "form": "8-K",
-   "items": [
-    "7.01",
-    "8.01",
-    "9.01"
-   ],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입"
-   ],
-   "confidence": 63,
-   "summary": "” Share Repurchase Update In the week ended December 4, 2026, the Company repurchased 267,471 shares of its common stock under its $200 million share repurchase program at an average price of $2.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1829794/000168316826009330/0001683168-26-009330-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1829794/000168316826009330/empery_ex9901.htm",
-   "filed_at": "2026-12-07T08:30:15-05:00",
-   "filed_kst": "2026-12-07 22:30",
-   "price": 2.07,
-   "change": -4.17,
-   "price_history": [
-    {
-     "date": "2026-12-04",
-     "close": 2.07,
-     "change": -4.17
-    },
-    {
-     "date": "2026-12-03",
-     "close": 2.16,
-     "change": -18.64
-    },
-    {
-     "date": "2026-12-02",
-     "close": 2.65,
-     "change": -1.67
-    }
-   ],
-   "market_cap": 57441448.0,
-   "shares_outstanding": 27749492.0,
-   "industry": "Finance Services",
-   "state_of_incorporation": "DE",
-   "hq": "PFLUGERVILLE, TX",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-07T22:31:07+09:00"
   }
  ]
 }
