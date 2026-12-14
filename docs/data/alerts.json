@@ -1,7 +1,60 @@
 {
- "updated_at": "2026-12-14T20:09:18+09:00",
+ "updated_at": "2026-12-14T20:14:33+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001178913-26-005674",
+   "company": "Silexion Therapeutics Corp",
+   "ticker": "SLXN",
+   "cik": 2022416,
+   "form": "8-K",
+   "items": [
+    "7.01",
+    "9.01"
+   ],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 64,
+   "summary": "Announcement of Strategic Collaboration with NeuroSense On December 11, 2026, Silexion Therapeutics Corp and NeuroSense Therapeutics Ltd.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2022416/000117891326005674/0001178913-26-005674-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2022416/000117891326005674/zk2636630.htm",
+   "filed_at": "2026-12-14T06:11:59-05:00",
+   "filed_kst": "2026-12-14 20:11",
+   "price": 1.63,
+   "change": -17.26,
+   "price_history": [
+    {
+     "date": "2026-12-11",
+     "close": 1.63,
+     "change": -17.26
+    },
+    {
+     "date": "2026-12-10",
+     "close": 1.97,
+     "change": -13.97
+    },
+    {
+     "date": "2026-12-09",
+     "close": 2.29,
+     "change": 11.71
+    }
+   ],
+   "market_cap": 1058731.0,
+   "shares_outstanding": 649528.0,
+   "industry": "Biological Products, (No Diagnostic Substances)",
+   "state_of_incorporation": "Cayman Islands",
+   "hq": "RAMAT GAN, L3",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-14T20:12:46+09:00"
+  },
   {
    "id": "0001178913-26-005670",
    "company": "ELBIT SYSTEMS LTD",
@@ -15506,56 +15559,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-05T06:31:41+09:00"
-  },
-  {
-   "id": "0001213900-26-126879",
-   "company": "FG Imperii Acquisition Corp.",
-   "ticker": "FGII",
-   "cik": 2090452,
-   "form": "425",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 59,
-   "summary": "(Nasdaq: FGII) announced a definitive business combination agreement valuing tZERO at $350 million on a pre-money equity basis, including up to $25 million contingent on specified milestones.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2090452/000121390026126879/0001213900-26-126879-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2090452/000121390026126879/ea0314597-425_tzero.htm",
-   "filed_at": "2026-12-04T16:15:04-05:00",
-   "filed_kst": "2026-12-05 06:15",
-   "price": 10.11,
-   "change": -0.1,
-   "price_history": [
-    {
-     "date": "2026-12-04",
-     "close": 10.11,
-     "change": -0.1
-    },
-    {
-     "date": "2026-12-03",
-     "close": 10.12,
-     "change": 0.1
-    },
-    {
-     "date": "2026-12-02",
-     "close": 10.11,
-     "change": -0.1
-    }
-   ],
-   "market_cap": 292583400.0,
-   "shares_outstanding": 28940000.0,
-   "industry": "Security & Commodity Brokers, Dealers, Exchanges & Services",
-   "state_of_incorporation": "Cayman Islands",
-   "hq": "ITASCA, IL",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-05T06:16:01+09:00"
   }
  ]
 }
