@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-15T06:44:20+09:00",
+ "updated_at": "2026-12-15T06:49:20+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001292814-26-005534",
+   "company": "TELEFONICA BRASIL S.A.",
+   "ticker": "VIV",
+   "cik": 1066119,
+   "form": "6-K",
+   "items": [],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 59,
+   "summary": "5881-4 The amount per share of the IoC may be adjusted considering the Company’s shareholding base on December 28, 2026, due to possible acquisitions of shares under the Company’s ongoing Share Buyback Program.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1066119/000129281426005534/0001292814-26-005534-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1066119/000129281426005534/viv20261214_6k2.htm",
+   "filed_at": "2026-12-14T16:45:37-05:00",
+   "filed_kst": "2026-12-15 06:45",
+   "price": 12.16,
+   "change": 0.66,
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "close": 12.16,
+     "change": 0.66
+    },
+    {
+     "date": "2026-12-11",
+     "close": 12.08,
+     "change": 1.0
+    },
+    {
+     "date": "2026-12-10",
+     "close": 11.96,
+     "change": -3.39
+    }
+   ],
+   "market_cap": 38858573240.0,
+   "shares_outstanding": 3195606352.0,
+   "industry": "Telephone Communications (No Radiotelephone)",
+   "state_of_incorporation": null,
+   "hq": "SAO PAULO-SP, D5",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-15T06:46:13+09:00"
+  },
   {
    "id": "0001292814-26-005532",
    "company": "TELEFONICA BRASIL S.A.",
@@ -15522,60 +15572,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-08T06:16:26+09:00"
-  },
-  {
-   "id": "0001140361-26-047208",
-   "company": "Neutron Holdings, Inc.",
-   "ticker": "LIME",
-   "cik": 1699963,
-   "form": "8-K",
-   "items": [
-    "7.01",
-    "9.01"
-   ],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입"
-   ],
-   "confidence": 67,
-   "summary": "1 Lime Announces $100 Million Share Repurchase Authorization SAN FRANCISCO, December 7, 2026 (GLOBE NEWSWIRE) -- Neutron Holdings, Inc.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1699963/000114036126047208/0001140361-26-047208-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1699963/000114036126047208/ef20087190_ex99-1.htm",
-   "filed_at": "2026-12-07T16:13:19-05:00",
-   "filed_kst": "2026-12-08 06:13",
-   "price": 17.75,
-   "change": -10.35,
-   "price_history": [
-    {
-     "date": "2026-12-07",
-     "close": 17.75,
-     "change": -10.35
-    },
-    {
-     "date": "2026-12-04",
-     "close": 19.8,
-     "change": -4.53
-    },
-    {
-     "date": "2026-12-03",
-     "close": 20.74,
-     "change": -2.17
-    }
-   ],
-   "market_cap": 1159784077.0,
-   "shares_outstanding": 65339948.0,
-   "industry": "Services-Prepackaged Software",
-   "state_of_incorporation": "DE",
-   "hq": "SAN FRANCISCO, CA",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-08T06:14:12+09:00"
   }
  ]
 }
