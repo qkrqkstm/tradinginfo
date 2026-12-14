@@ -1,7 +1,61 @@
 {
- "updated_at": "2026-12-15T06:49:20+09:00",
+ "updated_at": "2026-12-15T06:54:40+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001437749-26-039716",
+   "company": "FRIEDMAN INDUSTRIES INC",
+   "ticker": "FRD",
+   "cik": 39092,
+   "form": "8-K",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 63,
+   "summary": "Other Events Effective December 14, 2026, the Board of Directors of Friedman Industries, Incorporated (the “Company”) authorized a share repurchase program under which the Company may repurchase up to 1,084,572 shares of the Company’s outstanding common stock through December 14, 2029, which equates",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/39092/000143774926039716/0001437749-26-039716-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/39092/000143774926039716/frd20261214_8k.htm",
+   "filed_at": "2026-12-14T16:52:03-05:00",
+   "filed_kst": "2026-12-15 06:52",
+   "price": 35.92,
+   "change": -0.84,
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "close": 35.92,
+     "change": -0.84
+    },
+    {
+     "date": "2026-12-11",
+     "close": 36.23,
+     "change": 1.4
+    },
+    {
+     "date": "2026-12-10",
+     "close": 35.73,
+     "change": -3.28
+    }
+   ],
+   "market_cap": 258820878.0,
+   "shares_outstanding": 7205481.0,
+   "industry": "Steel Works, Blast Furnaces & Rolling & Finishing Mills",
+   "state_of_incorporation": "TX",
+   "hq": "LONGVIEW, TX",
+   "entity_category": [
+    "Accelerated filer",
+    "Smaller reporting company"
+   ],
+   "detected_at": "2026-12-15T06:52:32+09:00"
+  },
   {
    "id": "0001292814-26-005534",
    "company": "TELEFONICA BRASIL S.A.",
@@ -15517,61 +15571,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-08T06:17:11+09:00"
-  },
-  {
-   "id": "0001213900-26-127278",
-   "company": "Eureka Acquisition Corp",
-   "ticker": "EURK",
-   "cik": 2000410,
-   "form": "8-K",
-   "items": [
-    "1.01",
-    "2.03",
-    "3.02",
-    "9.01"
-   ],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 59,
-   "summary": "(“ Marine Thinking ”), pursuant to that certain business combination agreement dated as of October 29, 2025 (as the same may be amended, supplemented or otherwise modified from time to time, the “ BCA ”), with Marine Thinking, an autonomous ship and fleet solution providing company incorporated unde",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2000410/000121390026127278/0001213900-26-127278-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2000410/000121390026127278/ea0314697-8k425_eureka.htm",
-   "filed_at": "2026-12-07T16:15:24-05:00",
-   "filed_kst": "2026-12-08 06:15",
-   "price": 11.55,
-   "change": 0.0,
-   "price_history": [
-    {
-     "date": "2026-12-04",
-     "close": 11.55,
-     "change": 0.0
-    },
-    {
-     "date": "2026-12-03",
-     "close": 11.55,
-     "change": 0.0
-    },
-    {
-     "date": "2026-12-02",
-     "close": 11.55,
-     "change": 0.0
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Water Transportation",
-   "state_of_incorporation": "Cayman Islands",
-   "hq": "SINGAPORE",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-08T06:16:26+09:00"
   }
  ]
 }
