@@ -1,7 +1,62 @@
 {
- "updated_at": "2026-12-14T21:34:24+09:00",
+ "updated_at": "2026-12-14T21:39:19+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0000048287-26-000152",
+   "company": "HNI CORP",
+   "ticker": "HNI",
+   "cik": 48287,
+   "form": "8-K",
+   "items": [
+    "7.01",
+    "8.01",
+    "9.01"
+   ],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입",
+    "대형계약"
+   ],
+   "confidence": 77,
+   "summary": "On December 14, 2026, HNI Corporation (the “Corporation”) issued a press release announcing that it had entered into an accelerated share repurchase agreement with a financial institution to repurchase $50 million of the Corporation’s common stock under the Corporation’s existing share repurchase au",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/48287/000004828726000152/0000048287-26-000152-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/48287/000004828726000152/hni-20261214.htm",
+   "filed_at": "2026-12-14T07:35:43-05:00",
+   "filed_kst": "2026-12-14 21:35",
+   "price": 50.3,
+   "change": 1.23,
+   "price_history": [
+    {
+     "date": "2026-12-11",
+     "close": 50.3,
+     "change": 1.23
+    },
+    {
+     "date": "2026-12-10",
+     "close": 49.69,
+     "change": -3.51
+    },
+    {
+     "date": "2026-12-09",
+     "close": 51.5,
+     "change": 0.76
+    }
+   ],
+   "market_cap": 3635348097.0,
+   "shares_outstanding": 72273322.0,
+   "industry": "Office Furniture (No Wood)",
+   "state_of_incorporation": "IA",
+   "hq": "MUSCATINE, IA",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-14T21:36:54+09:00"
+  },
   {
    "id": "0000879407-26-000086",
    "company": "ARROWHEAD PHARMACEUTICALS, INC.",
@@ -15507,56 +15562,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-07T20:15:36+09:00"
-  },
-  {
-   "id": "0001213900-26-127020",
-   "company": "RANGE RESOURCES CORP",
-   "ticker": "RRC",
-   "cik": 315852,
-   "form": "425",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 63,
-   "summary": "Rice, President and Chief Executive Officer of EQT Corporation (“EQT”), regarding EQT’s proposed acquisition (the “proposed transaction”) of Range Resources Corporation (“Range”) pursuant to the Agreement and Plan of Merger, dated as of October 25, 2026 (the “Merger Agreement”), by and among EQT, EQ",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/315852/000121390026127020/0001213900-26-127020-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/315852/000121390026127020/ea0314650-425_eqtcorp.htm",
-   "filed_at": "2026-12-07T06:15:03-05:00",
-   "filed_kst": "2026-12-07 20:15",
-   "price": 49.1,
-   "change": 0.0,
-   "price_history": [
-    {
-     "date": "2026-12-07",
-     "close": 49.1,
-     "change": 0.0
-    },
-    {
-     "date": "2026-12-04",
-     "close": 49.1,
-     "change": -2.31
-    },
-    {
-     "date": "2026-12-03",
-     "close": 50.26,
-     "change": -3.05
-    }
-   ],
-   "market_cap": 11474218722.0,
-   "shares_outstanding": 233690809.0,
-   "industry": "Crude Petroleum & Natural Gas",
-   "state_of_incorporation": "DE",
-   "hq": "FT WORTH, TX",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-07T20:15:31+09:00"
   }
  ]
 }
