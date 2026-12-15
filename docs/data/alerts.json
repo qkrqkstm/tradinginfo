@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-15T20:59:08+09:00",
+ "updated_at": "2026-12-15T21:04:55+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001654954-26-010536",
+   "company": "RENTOKIL INITIAL PLC /FI",
+   "ticker": "RTO",
+   "cik": 930157,
+   "form": "6-K",
+   "items": [],
+   "primary": "주식소각",
+   "primary_key": "retirement",
+   "emoji": "🔥",
+   "types": [
+    "주식소각"
+   ],
+   "confidence": 59,
+   "summary": "Following the cancellation of the repurchased shares, the Company has 2,510,672,984 ordinary shares in issue.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/930157/000165495426010536/0001654954-26-010536-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/930157/000165495426010536/a2426h.htm",
+   "filed_at": "2026-12-15T07:01:32-05:00",
+   "filed_kst": "2026-12-15 21:01",
+   "price": 24.56,
+   "change": 0.33,
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "close": 24.56,
+     "change": 0.33
+    },
+    {
+     "date": "2026-12-11",
+     "close": 24.48,
+     "change": 1.53
+    },
+    {
+     "date": "2026-12-10",
+     "close": 24.11,
+     "change": -3.06
+    }
+   ],
+   "market_cap": 62039539576.0,
+   "shares_outstanding": 2526039885.0,
+   "industry": "Services-Management Services",
+   "state_of_incorporation": "United Kingdom",
+   "hq": "CRAWLEY",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-15T21:02:20+09:00"
+  },
   {
    "id": "0001171843-26-008048",
    "company": "NOVO NORDISK A S",
@@ -15481,61 +15531,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-08T22:22:42+09:00"
-  },
-  {
-   "id": "0001817358-26-000160",
-   "company": "Academy Sports & Outdoors, Inc.",
-   "ticker": "ASO",
-   "cik": 1817358,
-   "form": "8-K",
-   "items": [
-    "2.02",
-    "7.01",
-    "9.01"
-   ],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입",
-    "가이던스상향"
-   ],
-   "confidence": 67,
-   "summary": "2% Authorized New $1 Billion Share Repurchase Program Raised Sales & Profit Guidance, Including Adjusted EPS Range of $6.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1817358/000181735826000160/0001817358-26-000160-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1817358/000181735826000160/exhibit991pressreleaseq320.htm",
-   "filed_at": "2026-12-08T08:03:03-05:00",
-   "filed_kst": "2026-12-08 22:03",
-   "price": 62.03,
-   "change": 0.0,
-   "price_history": [
-    {
-     "date": "2026-12-08",
-     "close": 62.03,
-     "change": 0.0
-    },
-    {
-     "date": "2026-12-07",
-     "close": 62.03,
-     "change": -6.64
-    },
-    {
-     "date": "2026-12-04",
-     "close": 66.44,
-     "change": 0.64
-    }
-   ],
-   "market_cap": 3819738609.0,
-   "shares_outstanding": 61578891.0,
-   "industry": "Retail-Miscellaneous Shopping Goods Stores",
-   "state_of_incorporation": "DE",
-   "hq": "KATY, TX",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-08T22:04:04+09:00"
   }
  ]
 }
