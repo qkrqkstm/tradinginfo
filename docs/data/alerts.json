@@ -1,7 +1,61 @@
 {
- "updated_at": "2026-12-15T21:39:11+09:00",
+ "updated_at": "2026-12-15T21:44:31+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001193125-26-496732",
+   "company": "Pyxis Oncology, Inc.",
+   "ticker": "PYXS",
+   "cik": 1782223,
+   "form": "8-K",
+   "items": [
+    "7.01",
+    "8.01",
+    "9.01"
+   ],
+   "primary": "FDA",
+   "primary_key": "fda",
+   "emoji": "🏛️",
+   "types": [
+    "FDA"
+   ],
+   "confidence": 61,
+   "summary": "MICVO received Fast Track Designation from the U.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1782223/000119312526496732/0001193125-26-496732-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1782223/000119312526496732/pyxs-ex99_2.htm",
+   "filed_at": "2026-12-15T07:42:16-05:00",
+   "filed_kst": "2026-12-15 21:42",
+   "price": 2.18,
+   "change": 12.95,
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "close": 2.18,
+     "change": 12.95
+    },
+    {
+     "date": "2026-12-11",
+     "close": 1.93,
+     "change": 7.82
+    },
+    {
+     "date": "2026-12-10",
+     "close": 1.79,
+     "change": -11.39
+    }
+   ],
+   "market_cap": 260745124.0,
+   "shares_outstanding": 119607855.0,
+   "industry": "Pharmaceutical Preparations",
+   "state_of_incorporation": "DE",
+   "hq": "BOSTON, MA",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-15T21:43:25+09:00"
+  },
   {
    "id": "0001654954-26-010539",
    "company": "Wise Group plc",
@@ -15480,56 +15534,6 @@
     "Non-accelerated filer"
    ],
    "detected_at": "2026-12-08T23:24:26+09:00"
-  },
-  {
-   "id": "0001178913-26-005583",
-   "company": "MIND CTI LTD",
-   "ticker": "MNDO",
-   "cik": 1119083,
-   "form": "6-K",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 63,
-   "summary": "At the Meeting, you will be asked to consider and vote upon a proposal to approve the Agreement and Plan of Merger, dated as of November 10, 2026 (the “Merger Agreement”), by and among Enghouse Holdings (UK) Limited, a United Kingdom corporation (the “Purchaser”), Eng House Merger Subsidiary Ltd.",
-   "deal_role": "target",
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1119083/000117891326005583/0001178913-26-005583-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1119083/000117891326005583/exhibit_2.htm",
-   "filed_at": "2026-12-08T08:54:29-05:00",
-   "filed_kst": "2026-12-08 22:54",
-   "price": 1.24,
-   "change": -0.8,
-   "price_history": [
-    {
-     "date": "2026-12-07",
-     "close": 1.24,
-     "change": -0.8
-    },
-    {
-     "date": "2026-12-04",
-     "close": 1.25,
-     "change": 0.0
-    },
-    {
-     "date": "2026-12-03",
-     "close": 1.25,
-     "change": 0.0
-    }
-   ],
-   "market_cap": 25262307.0,
-   "shares_outstanding": 20372828.0,
-   "industry": "Services-Computer Programming Services",
-   "state_of_incorporation": null,
-   "hq": "YOQNEAM ILIT ISRAEL, L3",
-   "entity_category": [
-    "Non-accelerated filer"
-   ],
-   "detected_at": "2026-12-08T22:55:28+09:00"
   }
  ]
 }
