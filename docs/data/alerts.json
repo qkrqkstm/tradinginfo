@@ -1,7 +1,60 @@
 {
- "updated_at": "2026-12-16T07:19:24+09:00",
+ "updated_at": "2026-12-16T07:24:44+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0000916540-26-000031",
+   "company": "DARLING INGREDIENTS INC.",
+   "ticker": "DAR",
+   "cik": 916540,
+   "form": "8-K",
+   "items": [
+    "7.01",
+    "9.01"
+   ],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 56,
+   "summary": "(the “Company”) issued a press release (the “Press Release”) announcing that it and Tessenderlo Group NV (“Tessenderlo”) have mutually agreed not to proceed with the previously announced proposed joint venture to combine their respective collagen and gelatin businesses, Rousselot and PB Leiner.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/916540/000091654026000031/0000916540-26-000031-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/916540/000091654026000031/dar-20261215.htm",
+   "filed_at": "2026-12-15T17:20:51-05:00",
+   "filed_kst": "2026-12-16 07:20",
+   "price": 46.33,
+   "change": -0.0,
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "close": 46.33,
+     "change": -0.0
+    },
+    {
+     "date": "2026-12-15",
+     "close": 46.33,
+     "change": -1.34
+    },
+    {
+     "date": "2026-12-14",
+     "close": 46.96,
+     "change": -0.21
+    }
+   ],
+   "market_cap": 7178141561.0,
+   "shares_outstanding": 154935065.0,
+   "industry": "Fats & Oils",
+   "state_of_incorporation": "DE",
+   "hq": "IRVING, TX",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-16T07:21:29+09:00"
+  },
   {
    "id": "0001628280-26-079354",
    "company": "Ascend Wellness Holdings, Inc.",
@@ -15519,57 +15572,6 @@
     "Smaller reporting company"
    ],
    "detected_at": "2026-12-09T21:24:35+09:00"
-  },
-  {
-   "id": "0001104659-26-135765",
-   "company": "Kanzhun Ltd",
-   "ticker": "BZ",
-   "cik": 1842827,
-   "form": "6-K",
-   "items": [],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입",
-    "주식소각"
-   ],
-   "confidence": 73,
-   "summary": "57 million) will be used to fund future on-market repurchases, from time to time pursuant to the Company’s share repurchase program, of the Company’s Class A Ordinary Shares and/or ADSs, subject to prevailing market conditions and applicable laws and regulations.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1842827/000110465926135765/0001104659-26-135765-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1842827/000110465926135765/tm2631078d1_ex99-2.htm",
-   "filed_at": "2026-12-09T07:22:29-05:00",
-   "filed_kst": "2026-12-09 21:22",
-   "price": 14.75,
-   "change": 3.07,
-   "price_history": [
-    {
-     "date": "2026-12-08",
-     "close": 14.75,
-     "change": 3.07
-    },
-    {
-     "date": "2026-12-07",
-     "close": 14.31,
-     "change": 2.88
-    },
-    {
-     "date": "2026-12-04",
-     "close": 13.91,
-     "change": -2.32
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Services-Computer Programming, Data Processing, Etc.",
-   "state_of_incorporation": "Cayman Islands",
-   "hq": "BEIJING",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-09T21:23:12+09:00"
   }
  ]
 }
