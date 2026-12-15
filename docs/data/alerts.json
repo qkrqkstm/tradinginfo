@@ -1,7 +1,164 @@
 {
- "updated_at": "2026-12-16T05:59:15+09:00",
+ "updated_at": "2026-12-16T06:04:43+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0000811830-26-000067",
+   "company": "Santander Holdings USA, Inc.",
+   "ticker": "SNUS-PH",
+   "cik": 811830,
+   "form": "8-K",
+   "items": [
+    "9.01"
+   ],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 59,
+   "summary": "(“SHUSA”), completed its previously announced acquisition of Webster Financial Corporation (“Webster”) pursuant to the Agreement and Plan of Merger, dated as of February 3, 2026 by and among Santander, Webster and a wholly owned subsidiary of Webster incorporated in the State of Virginia.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/811830/000081183026000067/0000811830-26-000067-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/811830/000081183026000067/ex991pro-forma093026.htm",
+   "filed_at": "2026-12-15T16:03:18-05:00",
+   "filed_kst": "2026-12-16 06:03",
+   "price": 25.0,
+   "change": 0.0,
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "close": 25.0,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-11",
+     "close": 25.0,
+     "change": 0.12
+    },
+    {
+     "date": "2026-12-10",
+     "close": 24.97,
+     "change": -0.02
+    }
+   ],
+   "market_cap": 13259776075.0,
+   "shares_outstanding": 530391043.0,
+   "industry": "National Commercial Banks",
+   "state_of_incorporation": "VA",
+   "hq": "BOSTON, MA",
+   "entity_category": [
+    "Non-accelerated filer"
+   ],
+   "detected_at": "2026-12-16T06:04:42+09:00"
+  },
+  {
+   "id": "0001213900-26-129686",
+   "company": "FORUM MARKETS Inc",
+   "ticker": "FRMM",
+   "cik": 1690080,
+   "form": "8-K/A",
+   "items": [],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 56,
+   "summary": "2 SETTLEMENT, MEMBERSHIP INTEREST ASSIGNMENT, AND RELEASE AGREEMENT Termination of Joint Venture Forum Edge AI LLC This Settlement, Membership Interest Assignment, and Release Agreement (this “ Agreement ”) is dated as of November 24, 2026 and is entered into by and among Forum Markets, Incorporated",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1690080/000121390026129686/0001213900-26-129686-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1690080/000121390026129686/ea031550001ex10-1.htm",
+   "filed_at": "2026-12-15T16:01:43-05:00",
+   "filed_kst": "2026-12-16 06:01",
+   "price": 2.5,
+   "change": -5.66,
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "close": 2.5,
+     "change": -5.66
+    },
+    {
+     "date": "2026-12-14",
+     "close": 2.65,
+     "change": 16.74
+    },
+    {
+     "date": "2026-12-11",
+     "close": 2.27,
+     "change": 10.73
+    }
+   ],
+   "market_cap": 34970862.0,
+   "shares_outstanding": 13988345.0,
+   "industry": "Finance Services",
+   "state_of_incorporation": null,
+   "hq": "PALM BEACH, FL",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Smaller reporting company"
+   ],
+   "detected_at": "2026-12-16T06:03:10+09:00"
+  },
+  {
+   "id": "0001437749-26-039871",
+   "company": "NWPX Infrastructure, Inc.",
+   "ticker": "NWPX",
+   "cik": 1001385,
+   "form": "8-K",
+   "items": [
+    "5.02",
+    "8.01",
+    "9.01"
+   ],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 59,
+   "summary": "01 OTHER EVENTS On December 10, 2026, the Board of Directors of the Company authorized a new share repurchase program of up to $20 million of its outstanding common stock.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1001385/000143774926039871/0001437749-26-039871-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1001385/000143774926039871/nwpx20260928_8k.htm",
+   "filed_at": "2026-12-15T16:02:16-05:00",
+   "filed_kst": "2026-12-16 06:02",
+   "price": 82.75,
+   "change": -1.0,
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "close": 82.75,
+     "change": -1.0
+    },
+    {
+     "date": "2026-12-14",
+     "close": 83.59,
+     "change": -2.62
+    },
+    {
+     "date": "2026-12-11",
+     "close": 85.84,
+     "change": 2.09
+    }
+   ],
+   "market_cap": 796882666.0,
+   "shares_outstanding": 9630002.0,
+   "industry": "Steel Pipe & Tubes",
+   "state_of_incorporation": "OR",
+   "hq": "VANCOUVER, WA",
+   "entity_category": [
+    "Accelerated filer"
+   ],
+   "detected_at": "2026-12-16T06:03:02+09:00"
+  },
   {
    "id": "0001628280-26-079178",
    "company": "Ares Real Estate Income Trust Inc.",
@@ -15399,152 +15556,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-09T06:06:45+09:00"
-  },
-  {
-   "id": "0001104659-26-135579",
-   "company": "Golden Minerals Co",
-   "ticker": "AUMN",
-   "cik": 1011509,
-   "form": "8-K",
-   "items": [
-    "5.02",
-    "7.01",
-    "9.01"
-   ],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 56,
-   "summary": "” About Golden Minerals Golden Minerals is a precious metals exploration company holding a 66 2/3% majority control in the Desierto 1 & 2 concessions and a 51% joint venture interest in the Sarita Este concession, each located in northwest Salta Province, Argentina.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1011509/000110465926135579/0001104659-26-135579-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1011509/000110465926135579/tm2631387d1_ex99-1.htm",
-   "filed_at": "2026-12-08T16:05:19-05:00",
-   "filed_kst": "2026-12-09 06:05",
-   "price": 0.18,
-   "change": 5.29,
-   "price_history": [
-    {
-     "date": "2026-12-08",
-     "close": 0.18,
-     "change": 5.29
-    },
-    {
-     "date": "2026-12-07",
-     "close": 0.17,
-     "change": -5.56
-    },
-    {
-     "date": "2026-12-04",
-     "close": 0.18,
-     "change": 0.0
-    }
-   ],
-   "market_cap": 6615034.0,
-   "shares_outstanding": 36750191.0,
-   "industry": "Gold and Silver Ores",
-   "state_of_incorporation": "DE",
-   "hq": "DENVER, CO",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company"
-   ],
-   "detected_at": "2026-12-09T06:06:43+09:00"
-  },
-  {
-   "id": "0001104659-26-135582",
-   "company": "ODNB Financial Corp",
-   "ticker": "NACB",
-   "cik": 1947463,
-   "form": "8-K",
-   "items": [
-    "2.01",
-    "2.03",
-    "3.03",
-    "5.02"
-   ],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 63,
-   "summary": "Pursuant to the terms of the Agreement and Plan of Merger, dated June 15, 2026, together with the related Plan of Merger (together, the “Merger Agreement”), by and between ODNB and NACB, NACB merged with and into ODNB (the “Merger”), with ODNB continuing as the surviving corporation (the",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1947463/000110465926135582/0001104659-26-135582-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1947463/000110465926135582/tm2631321d2_ex99-1.htm",
-   "filed_at": "2026-12-08T16:06:08-05:00",
-   "filed_kst": "2026-12-09 06:06",
-   "price": 87.0,
-   "change": 0.0,
-   "price_history": [],
-   "market_cap": 997199655.0,
-   "shares_outstanding": 11462065.0,
-   "industry": "State Commercial Banks",
-   "state_of_incorporation": "VA",
-   "hq": "TYSONS CORNER, VA",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-09T06:06:36+09:00"
-  },
-  {
-   "id": "0001213900-26-127653",
-   "company": "Constellation Acquisition Corp I",
-   "ticker": "CSTAF",
-   "cik": 1834032,
-   "form": "425",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 59,
-   "summary": "5 million was funded upon signing of the business combination agreement and a further $2.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1834032/000121390026127653/0001213900-26-127653-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1834032/000121390026127653/ea031436701-425_constell1.htm",
-   "filed_at": "2026-12-08T16:05:10-05:00",
-   "filed_kst": "2026-12-09 06:05",
-   "price": 13.05,
-   "change": 0.0,
-   "price_history": [
-    {
-     "date": "2026-12-07",
-     "close": 13.05,
-     "change": 0.0
-    },
-    {
-     "date": "2026-12-04",
-     "close": 13.05,
-     "change": 0.0
-    },
-    {
-     "date": "2026-12-03",
-     "close": 13.05,
-     "change": 0.0
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Blank Checks",
-   "state_of_incorporation": "Cayman Islands",
-   "hq": "NEW YORK, NY",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-09T06:06:04+09:00"
   }
  ]
 }
