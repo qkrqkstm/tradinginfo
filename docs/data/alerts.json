@@ -1,7 +1,60 @@
 {
- "updated_at": "2026-12-16T06:49:21+09:00",
+ "updated_at": "2026-12-16T06:54:38+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001628280-26-079354",
+   "company": "Ascend Wellness Holdings, Inc.",
+   "ticker": "AAWH",
+   "cik": 1756390,
+   "form": "8-K",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 59,
+   "summary": "(the “Company”) has received authorization from the Company’s Board of Directors to implement a share buyback program (“Buyback Program”) to purchase up to $5.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1756390/000162828026079354/0001628280-26-079354-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1756390/000162828026079354/aawh-20261215.htm",
+   "filed_at": "2026-12-15T16:52:56-05:00",
+   "filed_kst": "2026-12-16 06:52",
+   "price": 0.27,
+   "change": -0.66,
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "close": 0.27,
+     "change": -0.66
+    },
+    {
+     "date": "2026-12-14",
+     "close": 0.27,
+     "change": -3.89
+    },
+    {
+     "date": "2026-12-11",
+     "close": 0.28,
+     "change": -1.74
+    }
+   ],
+   "market_cap": 54923852.0,
+   "shares_outstanding": 203421675.0,
+   "industry": "Medicinal Chemicals & Botanical Products",
+   "state_of_incorporation": "DE",
+   "hq": "ROCHELLE PARK, NJ",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-16T06:53:31+09:00"
+  },
   {
    "id": "0000950142-26-003289",
    "company": "DANA Inc",
@@ -15517,61 +15570,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-09T21:23:12+09:00"
-  },
-  {
-   "id": "0001628280-26-078019",
-   "company": "Chewy, Inc.",
-   "ticker": "CHWY",
-   "cik": 1766502,
-   "form": "8-K",
-   "items": [
-    "2.02",
-    "8.01",
-    "9.01"
-   ],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입",
-    "가이던스상향"
-   ],
-   "confidence": 63,
-   "summary": "25 billion to the Company’s previously authorized share repurchase program (the “Program”) for the repurchase of shares of the Company’s Class A common stock, par value $0.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1766502/000162828026078019/0001628280-26-078019-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1766502/000162828026078019/chwyq32026exhibit991.htm",
-   "filed_at": "2026-12-09T07:05:17-05:00",
-   "filed_kst": "2026-12-09 21:05",
-   "price": 20.57,
-   "change": 0.83,
-   "price_history": [
-    {
-     "date": "2026-12-08",
-     "close": 20.57,
-     "change": 0.83
-    },
-    {
-     "date": "2026-12-07",
-     "close": 20.4,
-     "change": 0.94
-    },
-    {
-     "date": "2026-12-04",
-     "close": 20.21,
-     "change": -1.08
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Retail-Catalog & Mail-Order Houses",
-   "state_of_incorporation": "DE",
-   "hq": "PLANTATION, FL",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-09T21:06:06+09:00"
   }
  ]
 }
