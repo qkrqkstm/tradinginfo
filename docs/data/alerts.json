@@ -1,7 +1,163 @@
 {
- "updated_at": "2026-12-15T21:29:38+09:00",
+ "updated_at": "2026-12-15T21:34:29+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001654954-26-010539",
+   "company": "Wise Group plc",
+   "ticker": "WSE",
+   "cik": 2099039,
+   "form": "6-K",
+   "items": [],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입",
+    "대형계약"
+   ],
+   "confidence": 69,
+   "summary": "6600 NASDAQ The repurchases form part of the Company's share buyback program announced on July 21, 2026 (the \"Buyback\").",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2099039/000165495426010539/0001654954-26-010539-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2099039/000165495426010539/a2427h.htm",
+   "filed_at": "2026-12-15T07:31:31-05:00",
+   "filed_kst": "2026-12-15 21:31",
+   "price": 11.75,
+   "change": -0.09,
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "close": 11.75,
+     "change": -0.09
+    },
+    {
+     "date": "2026-12-11",
+     "close": 11.76,
+     "change": 0.77
+    },
+    {
+     "date": "2026-12-10",
+     "close": 11.67,
+     "change": -3.55
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Services-Business Services, NEC",
+   "state_of_incorporation": "Jersey",
+   "hq": "LONDON",
+   "entity_category": [
+    "Non-accelerated filer"
+   ],
+   "detected_at": "2026-12-15T21:32:14+09:00"
+  },
+  {
+   "id": "0001213900-26-129466",
+   "company": "Clearmind Medicine Inc.",
+   "ticker": "CMND",
+   "cik": 1892500,
+   "form": "6-K",
+   "items": [],
+   "primary": "FDA",
+   "primary_key": "fda",
+   "emoji": "🏛️",
+   "types": [
+    "FDA"
+   ],
+   "confidence": 69,
+   "summary": "FDA Appropriations Directives: Advancing psychedelic research through federal collaboration: The Committee encourages the FDA to work with the VA, Department of Defense (DoD), and NIH to leverage clinical trials and develop public-private collaborations to",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1892500/000121390026129466/0001213900-26-129466-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1892500/000121390026129466/ea031554202ex99-1.htm",
+   "filed_at": "2026-12-15T07:29:39-05:00",
+   "filed_kst": "2026-12-15 21:29",
+   "price": 2.6,
+   "change": -8.77,
+   "price_history": [
+    {
+     "date": "2026-12-14",
+     "close": 2.6,
+     "change": -8.77
+    },
+    {
+     "date": "2026-12-11",
+     "close": 2.85,
+     "change": -2.06
+    },
+    {
+     "date": "2026-12-10",
+     "close": 2.91,
+     "change": 1.57
+    }
+   ],
+   "market_cap": 410998.0,
+   "shares_outstanding": 158076.0,
+   "industry": "Pharmaceutical Preparations",
+   "state_of_incorporation": "Canada (Federal Level)",
+   "hq": "VANCOUVER, BRITISH COLUMBIA, Z4",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-15T21:30:48+09:00"
+  },
+  {
+   "id": "0001193125-26-496727",
+   "company": "PALVELLA THERAPEUTICS, INC.",
+   "ticker": "PVLA",
+   "cik": 1583648,
+   "form": "8-K",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "primary": "FDA",
+   "primary_key": "fda",
+   "emoji": "🏛️",
+   "types": [
+    "FDA"
+   ],
+   "confidence": 69,
+   "summary": "EX-99.1 2 pvla-ex99_1.htm PRESS RELEASE ISSUED BY PALVELLA THERAPEUTICS, INC. ON DECEMBER 15, 2026 EX-99.1 Palvella Therapeutics Announces First Patient Dosed in Phase 3 VIRTA Trial of QTORIN™ Rapamycin in Cutaneous Venous Malformations Venous malformations are the most common vascular malformation,",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1583648/000119312526496727/0001193125-26-496727-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1583648/000119312526496727/pvla-ex99_1.htm",
+   "filed_at": "2026-12-15T07:30:15-05:00",
+   "filed_kst": "2026-12-15 21:30",
+   "price": 164.94,
+   "change": -0.0,
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "close": 164.94,
+     "change": -0.0
+    },
+    {
+     "date": "2026-12-14",
+     "close": 164.94,
+     "change": 0.97
+    },
+    {
+     "date": "2026-12-11",
+     "close": 163.35,
+     "change": 6.26
+    }
+   ],
+   "market_cap": 2411168298.0,
+   "shares_outstanding": 14618457.0,
+   "industry": "Pharmaceutical Preparations",
+   "state_of_incorporation": "NV",
+   "hq": "RADNOR, PA",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Smaller reporting company"
+   ],
+   "detected_at": "2026-12-15T21:30:47+09:00"
+  },
   {
    "id": "0001654954-26-010536",
    "company": "RENTOKIL INITIAL PLC /FI",
@@ -15374,163 +15530,6 @@
     "Non-accelerated filer"
    ],
    "detected_at": "2026-12-08T22:55:28+09:00"
-  },
-  {
-   "id": "0001493152-26-055777",
-   "company": "Eightco Holdings Inc.",
-   "ticker": "ORBS",
-   "cik": 1892492,
-   "form": "8-K",
-   "items": [
-    "7.01",
-    "9.01"
-   ],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입"
-   ],
-   "confidence": 59,
-   "summary": "” Eightco has continued to execute its share repurchase program, having repurchased over 66 million shares in 2026 to date.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1892492/000149315226055777/0001493152-26-055777-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1892492/000149315226055777/ex99-1.htm",
-   "filed_at": "2026-12-08T08:45:29-05:00",
-   "filed_kst": "2026-12-08 22:45",
-   "price": 0.52,
-   "change": -0.06,
-   "price_history": [
-    {
-     "date": "2026-12-08",
-     "close": 0.52,
-     "change": -0.06
-    },
-    {
-     "date": "2026-12-07",
-     "close": 0.52,
-     "change": -4.97
-    },
-    {
-     "date": "2026-12-04",
-     "close": 0.54,
-     "change": -7.02
-    }
-   ],
-   "market_cap": 199102833.0,
-   "shares_outstanding": 382890063.0,
-   "industry": "Finance Services",
-   "state_of_incorporation": "TX",
-   "hq": "EASTON, PA",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-08T22:46:07+09:00"
-  },
-  {
-   "id": "0001213900-26-127473",
-   "company": "Quantum Computing Inc.",
-   "ticker": "QUBT",
-   "cik": 1758009,
-   "form": "8-K",
-   "items": [
-    "7.01",
-    "9.01"
-   ],
-   "primary": "대형계약",
-   "primary_key": "contract",
-   "emoji": "📝",
-   "types": [
-    "대형계약"
-   ],
-   "confidence": 55,
-   "summary": "Defense Technology Program $31 million follow-on order with Pacific Scientific EMC marks important milestone for QCi’s expansion in defense and national security markets HOBOKEN, N.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1758009/000121390026127473/0001213900-26-127473-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1758009/000121390026127473/ea031470201ex99-1.htm",
-   "filed_at": "2026-12-08T08:41:10-05:00",
-   "filed_kst": "2026-12-08 22:41",
-   "price": 5.49,
-   "change": -2.58,
-   "price_history": [
-    {
-     "date": "2026-12-07",
-     "close": 5.49,
-     "change": -2.58
-    },
-    {
-     "date": "2026-12-04",
-     "close": 5.63,
-     "change": -9.34
-    },
-    {
-     "date": "2026-12-03",
-     "close": 6.21,
-     "change": 11.89
-    }
-   ],
-   "market_cap": 1245855351.0,
-   "shares_outstanding": 226931758.0,
-   "industry": "Services-Prepackaged Software",
-   "state_of_incorporation": "DE",
-   "hq": "HOBOKEN, NJ",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-08T22:42:17+09:00"
-  },
-  {
-   "id": "0001213900-26-127465",
-   "company": "Aurelion Inc.",
-   "ticker": "AURE",
-   "cik": 1765850,
-   "form": "6-K",
-   "items": [],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입"
-   ],
-   "confidence": 71,
-   "summary": ", DATED DECEMBER 8, 2026 ANNOUNCING UP TO US$4 MILLION SHARE REPURCHASE PROGRAM Exhibit 99.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1765850/000121390026127465/0001213900-26-127465-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1765850/000121390026127465/ea031479901ex99-1.htm",
-   "filed_at": "2026-12-08T08:22:07-05:00",
-   "filed_kst": "2026-12-08 22:22",
-   "price": 0.42,
-   "change": -19.81,
-   "price_history": [
-    {
-     "date": "2026-12-07",
-     "close": 0.42,
-     "change": -19.81
-    },
-    {
-     "date": "2026-12-04",
-     "close": 0.52,
-     "change": -16.13
-    },
-    {
-     "date": "2026-12-03",
-     "close": 0.62,
-     "change": -12.31
-    }
-   ],
-   "market_cap": 3843000.0,
-   "shares_outstanding": 9150000.0,
-   "industry": "Finance Services",
-   "state_of_incorporation": "Cayman Islands",
-   "hq": "HONG KONG",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-08T22:22:42+09:00"
   }
  ]
 }
