@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-15T20:14:29+09:00",
+ "updated_at": "2026-12-15T20:19:20+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001171843-26-008048",
+   "company": "NOVO NORDISK A S",
+   "ticker": "NVO",
+   "cik": 353278,
+   "form": "6-K",
+   "items": [],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 59,
+   "summary": "6-K 1 f6k_121426.htm FORM 6-K UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 ________________ FORM 6-K ________________ REPORT OF FOREIGN PRIVATE ISSUER Pursuant to Rule 13a-16 or 15d-16 of the Securities Exchange Act of 1934 December 14, 2026 ________________ NOVO NORDISK A",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/353278/000117184326008048/0001171843-26-008048-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/353278/000117184326008048/f6k_121426.htm",
+   "filed_at": "2026-12-15T06:17:19-05:00",
+   "filed_kst": "2026-12-15 20:17",
+   "price": 39.51,
+   "change": 0.0,
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "close": 39.51,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-14",
+     "close": 39.51,
+     "change": -2.85
+    },
+    {
+     "date": "2026-12-11",
+     "close": 40.67,
+     "change": 0.25
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Pharmaceutical Preparations",
+   "state_of_incorporation": null,
+   "hq": "BAGSVAERD DENMARK, G7",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-15T20:17:47+09:00"
+  },
   {
    "id": "0001171843-26-008043",
    "company": "NOVARTIS AG",
@@ -15486,59 +15536,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-08T22:04:04+09:00"
-  },
-  {
-   "id": "0001728117-26-000132",
-   "company": "Gossamer Bio, Inc.",
-   "ticker": "GOSS",
-   "cik": 1728117,
-   "form": "8-K",
-   "items": [
-    "3.02"
-   ],
-   "primary": "FDA",
-   "primary_key": "fda",
-   "emoji": "🏛️",
-   "types": [
-    "FDA"
-   ],
-   "confidence": 61,
-   "summary": "008 per Second Closing Pre-Funded Warrant) and (ii) warrants (the “FDA Approval Warrants”) exercisable for an aggregate of 6,684,509 shares of Common Stock (based on a per share price of Common Stock of $14.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1728117/000172811726000132/0001728117-26-000132-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1728117/000172811726000132/goss-20261207.htm",
-   "filed_at": "2026-12-08T08:02:39-05:00",
-   "filed_kst": "2026-12-08 22:02",
-   "price": 10.03,
-   "change": -4.75,
-   "price_history": [
-    {
-     "date": "2026-12-07",
-     "close": 10.03,
-     "change": -4.75
-    },
-    {
-     "date": "2026-12-04",
-     "close": 10.53,
-     "change": 1.45
-    },
-    {
-     "date": "2026-12-03",
-     "close": 10.38,
-     "change": 2.57
-    }
-   ],
-   "market_cap": 61347392.0,
-   "shares_outstanding": 6116390.0,
-   "industry": "Pharmaceutical Preparations",
-   "state_of_incorporation": "DE",
-   "hq": "SAN DIEGO, CA",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company"
-   ],
-   "detected_at": "2026-12-08T22:03:32+09:00"
   }
  ]
 }
