@@ -1,7 +1,61 @@
 {
- "updated_at": "2026-12-16T06:24:36+09:00",
+ "updated_at": "2026-12-16T06:29:08+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001753926-26-002424",
+   "company": "Rocket Lab Corp",
+   "ticker": "RKLB",
+   "cik": 1819994,
+   "form": "8-K",
+   "items": [
+    "7.01",
+    "8.01",
+    "9.01"
+   ],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 63,
+   "summary": "As previously disclosed in the Current Report on Form 8-K filed by the Company with the Securities and Exchange Commission (the “SEC”) on June 29, 2026, the Company entered into an Agreement and Plan of Merger, dated as of June 28, 2026 (the “Merger Agreement”), with Iridium, Ion Merger Sub I, Inc.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1819994/000175392626002424/0001753926-26-002424-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1819994/000175392626002424/g086076_ex99-1.htm",
+   "filed_at": "2026-12-15T16:28:13-05:00",
+   "filed_kst": "2026-12-16 06:28",
+   "price": 57.02,
+   "change": 0.18,
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "close": 57.02,
+     "change": 0.18
+    },
+    {
+     "date": "2026-12-14",
+     "close": 56.92,
+     "change": 1.93
+    },
+    {
+     "date": "2026-12-11",
+     "close": 55.84,
+     "change": -1.46
+    }
+   ],
+   "market_cap": 36037832573.0,
+   "shares_outstanding": 632020915.0,
+   "industry": "Guided Missiles & Space Vehicles & Parts",
+   "state_of_incorporation": null,
+   "hq": "LONG BEACH, CA",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-16T06:29:07+09:00"
+  },
   {
    "id": "0001193125-26-497549",
    "company": "WORTHINGTON ENTERPRISES, INC.",
@@ -15502,56 +15556,6 @@
     "Accelerated filer"
    ],
    "detected_at": "2026-12-09T07:23:21+09:00"
-  },
-  {
-   "id": "0001292814-26-005470",
-   "company": "Nu Holdings Ltd.",
-   "ticker": "NU",
-   "cik": 1691493,
-   "form": "6-K",
-   "items": [],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입"
-   ],
-   "confidence": 67,
-   "summary": "Yes No ( X ) Nu Holdings Authorizes New Share Repurchase Program of up to US$2.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1691493/000129281426005470/0001292814-26-005470-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1691493/000129281426005470/nu20261208_6k.htm",
-   "filed_at": "2026-12-08T17:07:52-05:00",
-   "filed_kst": "2026-12-09 07:07",
-   "price": 12.01,
-   "change": -0.58,
-   "price_history": [
-    {
-     "date": "2026-12-08",
-     "close": 12.01,
-     "change": -0.58
-    },
-    {
-     "date": "2026-12-07",
-     "close": 12.08,
-     "change": 0.75
-    },
-    {
-     "date": "2026-12-04",
-     "close": 11.99,
-     "change": -1.4
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Finance Services",
-   "state_of_incorporation": "Cayman Islands",
-   "hq": "SAO PAULO, SP, D5",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-09T07:08:19+09:00"
   }
  ]
 }
