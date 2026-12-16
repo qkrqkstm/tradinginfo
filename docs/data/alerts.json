@@ -1,7 +1,59 @@
 {
- "updated_at": "2026-12-17T05:39:27+09:00",
+ "updated_at": "2026-12-17T05:44:55+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001628280-26-079649",
+   "company": "JOHN WILEY & SONS, INC.",
+   "ticker": "WLY",
+   "cik": 107140,
+   "form": "8-K",
+   "items": [],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입",
+    "M&A",
+    "파트너십"
+   ],
+   "confidence": 74,
+   "summary": "EX-10.1 2 wiley-creditagreementxed.htm EX-10.1 wiley-creditagreementxed Execution Version Published CUSIP Number: 47805QAV2 Revolver CUSIP Number: 47805QAW0 Term A CUSIP Number: 47805QAX8 CREDIT AGREEMENT dated as of December 15, 2026 among JOHN WILEY & SONS, INC., as Lead Borrower, JOHN WILEY & SON",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/107140/000162828026079649/0001628280-26-079649-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/107140/000162828026079649/wiley-creditagreementxed.htm",
+   "filed_at": "2026-12-16T15:38:54-05:00",
+   "filed_kst": "2026-12-17 05:38",
+   "price": 45.99,
+   "change": 0.0,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "close": 45.99,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-16",
+     "close": 45.99,
+     "change": 1.4
+    },
+    {
+     "date": "2026-12-15",
+     "close": 45.36,
+     "change": -1.56
+    }
+   ],
+   "market_cap": 2800082340.0,
+   "shares_outstanding": 60884591.0,
+   "industry": "Books: Publishing or  Publishing & Printing",
+   "state_of_incorporation": "NY",
+   "hq": "HOBOKEN, NJ",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-17T05:41:06+09:00"
+  },
   {
    "id": "0001654954-26-010580",
    "company": "HSBC HOLDINGS PLC",
@@ -15544,59 +15596,6 @@
    "hq": "LONDON",
    "entity_category": null,
    "detected_at": "2026-12-10T20:03:32+09:00"
-  },
-  {
-   "id": "0001628280-26-078267",
-   "company": "WESTERN ALLIANCE BANCORPORATION",
-   "ticker": "WAL",
-   "cik": 1212545,
-   "form": "8-K",
-   "items": [
-    "8.01",
-    "9.01"
-   ],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입"
-   ],
-   "confidence": 63,
-   "summary": "1 Document Western Alliance Bancorporation Announces $400 Million Share Repurchase Program Repurchases to be executed at a measured pace, balanced with balance sheet growth and capital objectives PHOENIX, Ariz.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1212545/000162828026078267/0001628280-26-078267-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1212545/000162828026078267/ex991sharebuybackprdecembe.htm",
-   "filed_at": "2026-12-09T20:30:24-05:00",
-   "filed_kst": "2026-12-10 10:30",
-   "price": 64.25,
-   "change": -0.57,
-   "price_history": [
-    {
-     "date": "2026-12-09",
-     "close": 64.25,
-     "change": -0.57
-    },
-    {
-     "date": "2026-12-08",
-     "close": 64.62,
-     "change": 0.16
-    },
-    {
-     "date": "2026-12-07",
-     "close": 64.52,
-     "change": -2.39
-    }
-   ],
-   "market_cap": 6910092383.0,
-   "shares_outstanding": 107550076.0,
-   "industry": "State Commercial Banks",
-   "state_of_incorporation": "DE",
-   "hq": "PHOENIX, AZ",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-10T20:02:54+09:00"
   }
  ]
 }
