@@ -1,7 +1,370 @@
 {
- "updated_at": "2026-12-16T20:04:58+09:00",
+ "updated_at": "2026-12-16T20:09:52+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001213900-26-129893",
+   "company": "XTI Aerospace, Inc.",
+   "ticker": "XTIA",
+   "cik": 1529113,
+   "form": "8-K",
+   "items": [
+    "1.01",
+    "3.02",
+    "7.01",
+    "8.01"
+   ],
+   "primary": "대형계약",
+   "primary_key": "contract",
+   "emoji": "📝",
+   "types": [
+    "대형계약"
+   ],
+   "confidence": 55,
+   "summary": "(“UMAC”) for $25.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1529113/000121390026129893/0001213900-26-129893-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1529113/000121390026129893/ea031557001ex99-1.htm",
+   "filed_at": "2026-12-16T06:08:45-05:00",
+   "filed_kst": "2026-12-16 20:08",
+   "price": 0.63,
+   "change": -4.39,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "close": 0.63,
+     "change": -4.39
+    },
+    {
+     "date": "2026-12-14",
+     "close": 0.66,
+     "change": -8.32
+    },
+    {
+     "date": "2026-12-11",
+     "close": 0.72,
+     "change": 8.58
+    }
+   ],
+   "market_cap": 24241007.0,
+   "shares_outstanding": 38477789.0,
+   "industry": "Services-Computer Programming Services",
+   "state_of_incorporation": "NV",
+   "hq": "LAS COLINAS, TX",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Smaller reporting company"
+   ],
+   "detected_at": "2026-12-16T20:09:12+09:00"
+  },
+  {
+   "id": "0001140361-26-048221",
+   "company": "Ingevity Corp",
+   "ticker": "NGVT",
+   "cik": 1653477,
+   "form": "8-K",
+   "items": [],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입",
+    "대형계약"
+   ],
+   "confidence": 77,
+   "summary": "” Share Repurchase Authorization and Use of Proceeds On December 15, 2026, Ingevity’s Board of Directors authorized the repurchase of up to $500 million of the company’s common stock.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1653477/000114036126048221/0001140361-26-048221-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1653477/000114036126048221/ef20087803_ex99-1.htm",
+   "filed_at": "2026-12-16T06:05:20-05:00",
+   "filed_kst": "2026-12-16 20:05",
+   "price": 51.7,
+   "change": -3.97,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "close": 51.7,
+     "change": -3.97
+    },
+    {
+     "date": "2026-12-14",
+     "close": 53.84,
+     "change": -1.55
+    },
+    {
+     "date": "2026-12-11",
+     "close": 54.69,
+     "change": 0.74
+    }
+   ],
+   "market_cap": 1746463482.0,
+   "shares_outstanding": 33780725.0,
+   "industry": "Chemicals & Allied Products",
+   "state_of_incorporation": "DE",
+   "hq": "NORTH CHARLESTON, SC",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-16T20:06:40+09:00"
+  },
+  {
+   "id": "0001213900-26-129889",
+   "company": "Axiom Intelligence Acquisition Corp 1",
+   "ticker": "AXIN",
+   "cik": 2057030,
+   "form": "425",
+   "items": [],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 59,
+   "summary": "Terra Quantum has entered into a business combination agreement with Axiom Intelligence Acquisition Corp 1, an exempted company limited by shares incorporated under the laws of the Cayman Islands (“Axiom”), as further discussed in Axiom’s Current Reports on Form 8-K filed with the Securities",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2057030/000121390026129889/0001213900-26-129889-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2057030/000121390026129889/ea0315685-425_axiom1.htm",
+   "filed_at": "2026-12-16T06:04:15-05:00",
+   "filed_kst": "2026-12-16 20:04",
+   "price": 10.46,
+   "change": 0.1,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "close": 10.46,
+     "change": 0.1
+    },
+    {
+     "date": "2026-12-14",
+     "close": 10.45,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-11",
+     "close": 10.45,
+     "change": 0.1
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Blank Checks",
+   "state_of_incorporation": "Cayman Islands",
+   "hq": "GRAND CAYMAN",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-16T20:05:55+09:00"
+  },
+  {
+   "id": "0001140361-26-048216",
+   "company": "ioneer Ltd",
+   "ticker": "IONR",
+   "cik": 1896084,
+   "form": "6-K",
+   "items": [],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 56,
+   "summary": "Ioneer signed separate offtake agreements with Ford Motor Company and Prime Planet Energy & Solutions (joint venture between Toyota and Panasonic) in 2022 and Korea’s EcoPro Innovation in 2021.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1896084/000114036126048216/0001140361-26-048216-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1896084/000114036126048216/ef20087708_ex99-1.htm",
+   "filed_at": "2026-12-16T06:01:05-05:00",
+   "filed_kst": "2026-12-16 20:01",
+   "price": 1.82,
+   "change": 3.41,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "close": 1.82,
+     "change": 3.41
+    },
+    {
+     "date": "2026-12-14",
+     "close": 1.76,
+     "change": -5.38
+    },
+    {
+     "date": "2026-12-11",
+     "close": 1.86,
+     "change": -3.12
+    }
+   ],
+   "market_cap": 4867833802.0,
+   "shares_outstanding": 2674633957.0,
+   "industry": "Mining & Quarrying of  Nonmetallic Minerals (No Fuels)",
+   "state_of_incorporation": "Australia",
+   "hq": "NORTH SYDNEY, NV",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-16T20:05:53+09:00"
+  },
+  {
+   "id": "0001140361-26-048217",
+   "company": "Borr Drilling Ltd",
+   "ticker": "BORR",
+   "cik": 1715497,
+   "form": "6-K",
+   "items": [],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 56,
+   "summary": "Andrade, most recently Chief Executive Officer of Perfomex, Borr’s former Mexican joint venture, succeeds Magnus Vaaler, who will become Senior Vice President, Treasury & Corporate Finance.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1715497/000114036126048217/0001140361-26-048217-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1715497/000114036126048217/ef20087780_ex99-1.htm",
+   "filed_at": "2026-12-16T06:01:11-05:00",
+   "filed_kst": "2026-12-16 20:01",
+   "price": 4.38,
+   "change": 2.58,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "close": 4.38,
+     "change": 2.58
+    },
+    {
+     "date": "2026-12-14",
+     "close": 4.27,
+     "change": -3.17
+    },
+    {
+     "date": "2026-12-11",
+     "close": 4.41,
+     "change": -3.5
+    }
+   ],
+   "market_cap": 1345603535.0,
+   "shares_outstanding": 307215419.0,
+   "industry": "Drilling Oil & Gas Wells",
+   "state_of_incorporation": "Bermuda",
+   "hq": "HAMILTON, D0",
+   "entity_category": [
+    "Accelerated filer"
+   ],
+   "detected_at": "2026-12-16T20:05:51+09:00"
+  },
+  {
+   "id": "0001193125-26-498362",
+   "company": "HDFC BANK LTD",
+   "ticker": "HDB",
+   "cik": 1144967,
+   "form": "6-K",
+   "items": [],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 56,
+   "summary": "Bharat Anand is a corporate and M&A lawyer with over two decades of experience advising boards, promoters, investors, financial sponsors and family offices on strategy, mergers and acquisitions, private equity transactions, joint ventures, corporate governance and special situations.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1144967/000119312526498362/0001193125-26-498362-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1144967/000119312526498362/d91839dex99.htm",
+   "filed_at": "2026-12-16T06:02:11-05:00",
+   "filed_kst": "2026-12-16 20:02",
+   "price": 28.86,
+   "change": 0.91,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "close": 28.86,
+     "change": 0.91
+    },
+    {
+     "date": "2026-12-14",
+     "close": 28.6,
+     "change": 0.03
+    },
+    {
+     "date": "2026-12-11",
+     "close": 28.59,
+     "change": 3.06
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Commercial Banks, NEC",
+   "state_of_incorporation": "India",
+   "hq": "MUMBAI",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-16T20:05:49+09:00"
+  },
+  {
+   "id": "0001104659-26-137508",
+   "company": "Avalanche Treasury Corp",
+   "ticker": "AVAT",
+   "cik": 2092446,
+   "form": "8-K",
+   "items": [
+    "1.01",
+    "2.03",
+    "8.01",
+    "9.01"
+   ],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 59,
+   "summary": "AVAT intends to use the proceeds of the July 2026 Collateralized Term Loan, as amended by the Amended Loan Term Sheet, for general corporate purposes, which may include repurchases of its common stock under its share repurchase program and working capital.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2092446/000110465926137508/0001104659-26-137508-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2092446/000110465926137508/tm2631994d1_8k.htm",
+   "filed_at": "2026-12-16T06:01:33-05:00",
+   "filed_kst": "2026-12-16 20:01",
+   "price": 0.53,
+   "change": -19.68,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "close": 0.53,
+     "change": -19.68
+    },
+    {
+     "date": "2026-12-14",
+     "close": 0.66,
+     "change": -6.35
+    },
+    {
+     "date": "2026-12-11",
+     "close": 0.71,
+     "change": 2.31
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Finance Services",
+   "state_of_incorporation": "DE",
+   "hq": "WILMINGTON, DE",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-16T20:05:45+09:00"
+  },
   {
    "id": "0001213900-26-129879",
    "company": "Silicon Valley Acquisition Corp.",
@@ -15225,357 +15588,6 @@
     "Non-accelerated filer"
    ],
    "detected_at": "2026-12-09T23:30:50+09:00"
-  },
-  {
-   "id": "0001104659-26-135797",
-   "company": "Canaan Inc.",
-   "ticker": "CAN",
-   "cik": 1780652,
-   "form": "6-K",
-   "items": [],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입"
-   ],
-   "confidence": 63,
-   "summary": "Under its new US$20 million share repurchase program announced on November 10, 2026, Canaan repurchased the equivalent of approximately 445,945 ADSs through open-market trades executed between November 20 and December 8, 2026, at an aggregate cost of approximately US$1.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1780652/000110465926135797/0001104659-26-135797-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1780652/000110465926135797/tm2631565d1_ex99-1.htm",
-   "filed_at": "2026-12-09T09:13:54-05:00",
-   "filed_kst": "2026-12-09 23:13",
-   "price": 1.2,
-   "change": -38.46,
-   "price_history": [
-    {
-     "date": "2026-12-08",
-     "close": 1.2,
-     "change": -38.46
-    },
-    {
-     "date": "2026-12-07",
-     "close": 1.95,
-     "change": -23.23
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Finance Services",
-   "state_of_incorporation": "Cayman Islands",
-   "hq": "SINGAPORE, U0",
-   "entity_category": [
-    "Accelerated filer"
-   ],
-   "detected_at": "2026-12-09T23:14:28+09:00"
-  },
-  {
-   "id": "0001104659-26-135787",
-   "company": "DOMINION ENERGY, INC",
-   "ticker": "D",
-   "cik": 715957,
-   "form": "425",
-   "items": [],
-   "primary": "대형계약",
-   "primary_key": "contract",
-   "emoji": "📝",
-   "types": [
-    "대형계약"
-   ],
-   "confidence": 55,
-   "summary": "· Growing South Carolina jobs and businesses: A five-year South Carolina Supplier Program would make up to $1.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/715957/000110465926135787/0001104659-26-135787-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/715957/000110465926135787/tm2627455d15_425.htm",
-   "filed_at": "2026-12-09T09:02:13-05:00",
-   "filed_kst": "2026-12-09 23:02",
-   "price": 67.79,
-   "change": -1.5,
-   "price_history": [
-    {
-     "date": "2026-12-08",
-     "close": 67.79,
-     "change": -1.5
-    },
-    {
-     "date": "2026-12-07",
-     "close": 68.82,
-     "change": -0.51
-    },
-    {
-     "date": "2026-12-04",
-     "close": 69.17,
-     "change": -0.95
-    }
-   ],
-   "market_cap": 59618281769.0,
-   "shares_outstanding": 879455403.0,
-   "industry": "Electric Services",
-   "state_of_incorporation": "VA",
-   "hq": "RICHMOND, VA",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-09T23:03:14+09:00"
-  },
-  {
-   "id": "0001104659-26-135787",
-   "company": "NEXTERA ENERGY INC",
-   "ticker": "NEE",
-   "cik": 753308,
-   "form": "425",
-   "items": [],
-   "primary": "대형계약",
-   "primary_key": "contract",
-   "emoji": "📝",
-   "types": [
-    "대형계약"
-   ],
-   "confidence": 55,
-   "summary": "· Growing South Carolina jobs and businesses: A five-year South Carolina Supplier Program would make up to $1.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/753308/000110465926135787/0001104659-26-135787-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/753308/000110465926135787/tm2627455d15_425.htm",
-   "filed_at": "2026-12-09T09:02:13-05:00",
-   "filed_kst": "2026-12-09 23:02",
-   "price": 85.39,
-   "change": -1.88,
-   "price_history": [
-    {
-     "date": "2026-12-08",
-     "close": 85.39,
-     "change": -1.88
-    },
-    {
-     "date": "2026-12-07",
-     "close": 87.03,
-     "change": -0.47
-    },
-    {
-     "date": "2026-12-04",
-     "close": 87.44,
-     "change": 0.0
-    }
-   ],
-   "market_cap": 178067306928.0,
-   "shares_outstanding": 2085341456.0,
-   "industry": "Electric Services",
-   "state_of_incorporation": "FL",
-   "hq": "JUNO BEACH, FL",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-09T23:03:12+09:00"
-  },
-  {
-   "id": "0001002638-26-000111",
-   "company": "OPEN TEXT CORP",
-   "ticker": "OTEX",
-   "cik": 1002638,
-   "form": "8-K/A",
-   "items": [],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 60,
-   "summary": "“ Ancillary Agreements ” means the Confidentiality Agreement, the Bill of Sale and Assignment and Assumption Agreement, the License Agreement, the Transition Services Agreement, the IP Assignment Agreement, the Limited Guarantee and the Broomfield Sublease.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1002638/000100263826000111/0001002638-26-000111-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1002638/000100263826000111/exhibit101-smbcpurchaseagr.htm",
-   "filed_at": "2026-12-09T09:01:03-05:00",
-   "filed_kst": "2026-12-09 23:01",
-   "price": 22.73,
-   "change": -0.02,
-   "price_history": [
-    {
-     "date": "2026-12-09",
-     "close": 22.73,
-     "change": -0.02
-    },
-    {
-     "date": "2026-12-08",
-     "close": 22.74,
-     "change": 1.88
-    },
-    {
-     "date": "2026-12-07",
-     "close": 22.32,
-     "change": -0.93
-    }
-   ],
-   "market_cap": 5490202063.0,
-   "shares_outstanding": 241539906.0,
-   "industry": "Services-Computer Integrated Systems Design",
-   "state_of_incorporation": "Ontario, Canada",
-   "hq": "ONTARIO CANADA, A6",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-09T23:02:00+09:00"
-  },
-  {
-   "id": "0001493152-26-055954",
-   "company": "OKYO Pharma Ltd",
-   "ticker": "OKYO",
-   "cik": 1849296,
-   "form": "6-K",
-   "items": [],
-   "primary": "FDA",
-   "primary_key": "fda",
-   "emoji": "🏛️",
-   "types": [
-    "FDA"
-   ],
-   "confidence": 61,
-   "summary": "Dr Jacob holds over 30 patents and is the co-inventor of two pharmaceutical drugs which are FDA approved.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1849296/000149315226055954/0001493152-26-055954-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1849296/000149315226055954/ex99-1.htm",
-   "filed_at": "2026-12-09T09:00:06-05:00",
-   "filed_kst": "2026-12-09 23:00",
-   "price": 1.92,
-   "change": 0.52,
-   "price_history": [
-    {
-     "date": "2026-12-08",
-     "close": 1.92,
-     "change": 0.52
-    },
-    {
-     "date": "2026-12-07",
-     "close": 1.91,
-     "change": -5.91
-    },
-    {
-     "date": "2026-12-04",
-     "close": 2.03,
-     "change": 9.14
-    }
-   ],
-   "market_cap": 100760692.0,
-   "shares_outstanding": 52479527.0,
-   "industry": "Biological Products, (No Diagnostic Substances)",
-   "state_of_incorporation": null,
-   "hq": "LONDON, X0",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-09T23:01:11+09:00"
-  },
-  {
-   "id": "0001178913-26-005608",
-   "company": "PRF Technologies Ltd.",
-   "ticker": "PRFX",
-   "cik": 1801834,
-   "form": "6-K",
-   "items": [],
-   "primary": "탑라인결과",
-   "primary_key": "topline",
-   "emoji": "📊",
-   "types": [
-    "탑라인결과"
-   ],
-   "confidence": 60,
-   "summary": "The trial is expected to enroll approximately 80 patients at six sites, with topline results expected in mid-2027.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1801834/000117891326005608/0001178913-26-005608-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1801834/000117891326005608/exhibit_99-1.htm",
-   "filed_at": "2026-12-09T08:45:54-05:00",
-   "filed_kst": "2026-12-09 22:45",
-   "price": 1.7,
-   "change": 7.59,
-   "price_history": [
-    {
-     "date": "2026-12-08",
-     "close": 1.7,
-     "change": 7.59
-    },
-    {
-     "date": "2026-12-07",
-     "close": 1.58,
-     "change": 12.86
-    },
-    {
-     "date": "2026-12-04",
-     "close": 1.4,
-     "change": -3.45
-    }
-   ],
-   "market_cap": 1412042.0,
-   "shares_outstanding": 830613.0,
-   "industry": "Pharmaceutical Preparations",
-   "state_of_incorporation": "Israel",
-   "hq": "TEL AVIV",
-   "entity_category": [
-    "Non-accelerated filer"
-   ],
-   "detected_at": "2026-12-09T22:46:45+09:00"
-  },
-  {
-   "id": "0001140361-26-047463",
-   "company": "PDS Biotechnology Corp",
-   "ticker": "PDSB",
-   "cik": 1472091,
-   "form": "8-K",
-   "items": [
-    "7.01",
-    "8.01",
-    "9.01"
-   ],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 56,
-   "summary": "The Company intends to pursue strategic partnerships or other externally funded opportunities for the Phase 3 development of PDS0101.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1472091/000114036126047463/0001140361-26-047463-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1472091/000114036126047463/ef20087404_ex99-1.htm",
-   "filed_at": "2026-12-09T08:44:07-05:00",
-   "filed_kst": "2026-12-09 22:44",
-   "price": 0.59,
-   "change": 0.03,
-   "price_history": [
-    {
-     "date": "2026-12-09",
-     "close": 0.59,
-     "change": 0.03
-    },
-    {
-     "date": "2026-12-08",
-     "close": 0.59,
-     "change": -12.07
-    },
-    {
-     "date": "2026-12-07",
-     "close": 0.67,
-     "change": -7.32
-    }
-   ],
-   "market_cap": 61953203.0,
-   "shares_outstanding": 105005429.0,
-   "industry": "Pharmaceutical Preparations",
-   "state_of_incorporation": "DE",
-   "hq": "PRINCETON, NJ",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company"
-   ],
-   "detected_at": "2026-12-09T22:45:39+09:00"
   }
  ]
 }
