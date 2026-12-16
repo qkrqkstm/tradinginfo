@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-16T23:09:22+09:00",
+ "updated_at": "2026-12-16T23:14:22+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001628280-26-079479",
+   "company": "ORGANIGRAM GLOBAL INC.",
+   "ticker": "OGI",
+   "cik": 1620737,
+   "form": "6-K",
+   "items": [],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 63,
+   "summary": "1 • Sanity Group Acquisition: Completed the acquisition of Sanity Group GmbH (\"Sanity Group\"), contributing to record full-year international sales of approximately $89 million, up 239% from $26.",
+   "deal_role": "acquirer",
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1620737/000162828026079479/0001628280-26-079479-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1620737/000162828026079479/finalpr-disclosurecommitte.htm",
+   "filed_at": "2026-12-16T09:12:07-05:00",
+   "filed_kst": "2026-12-16 23:12",
+   "price": 0.57,
+   "change": -0.35,
+   "price_history": [
+    {
+     "date": "2026-12-15",
+     "close": 0.57,
+     "change": -0.35
+    },
+    {
+     "date": "2026-12-14",
+     "close": 0.58,
+     "change": -1.37
+    },
+    {
+     "date": "2026-12-11",
+     "close": 0.58,
+     "change": 0.52
+    }
+   ],
+   "market_cap": 61893730.0,
+   "shares_outstanding": 108585492.0,
+   "industry": "Pharmaceutical Preparations",
+   "state_of_incorporation": "Canada (Federal Level)",
+   "hq": "TORONTO",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-16T23:12:44+09:00"
+  },
   {
    "id": "0001193125-26-498628",
    "company": "Criteo S.A.",
@@ -15568,59 +15618,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-10T07:16:54+09:00"
-  },
-  {
-   "id": "0001488813-26-000110",
-   "company": "Customers Bancorp, Inc.",
-   "ticker": "CUBI",
-   "cik": 1488813,
-   "form": "8-K",
-   "items": [
-    "8.01",
-    "9.01"
-   ],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입"
-   ],
-   "confidence": 59,
-   "summary": "(the “Company”) announced the authorization of a new common stock repurchase program (the “Share Repurchase Program”) to repurchase up to $50 million of the Company’s common stock.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1488813/000148881326000110/0001488813-26-000110-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1488813/000148881326000110/cubi-20261209.htm",
-   "filed_at": "2026-12-09T17:04:15-05:00",
-   "filed_kst": "2026-12-10 07:04",
-   "price": 72.25,
-   "change": -1.0,
-   "price_history": [
-    {
-     "date": "2026-12-09",
-     "close": 72.25,
-     "change": -1.0
-    },
-    {
-     "date": "2026-12-08",
-     "close": 72.98,
-     "change": 0.83
-    },
-    {
-     "date": "2026-12-07",
-     "close": 72.38,
-     "change": 0.77
-    }
-   ],
-   "market_cap": 2409713862.0,
-   "shares_outstanding": 33352441.0,
-   "industry": "State Commercial Banks",
-   "state_of_incorporation": "PA",
-   "hq": "WEST READING, PA",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-10T07:05:33+09:00"
   }
  ]
 }
