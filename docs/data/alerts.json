@@ -1,7 +1,161 @@
 {
- "updated_at": "2026-12-17T06:04:53+09:00",
+ "updated_at": "2026-12-17T06:09:25+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001140361-26-048328",
+   "company": "BRINKS CO",
+   "ticker": "BCO",
+   "cik": 78890,
+   "form": "8-K",
+   "items": [],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A",
+    "파트너십"
+   ],
+   "confidence": 74,
+   "summary": "for up to $5,000,000; and (v) any Asset Dispositions permitted to be effectuated under the Merger Agreement on or prior to the Novus Transactions Closing Date.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/78890/000114036126048328/0001140361-26-048328-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/78890/000114036126048328/ef20087677_4-1.htm",
+   "filed_at": "2026-12-16T16:06:31-05:00",
+   "filed_kst": "2026-12-17 06:06",
+   "price": 123.16,
+   "change": 0.0,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "close": 123.16,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-16",
+     "close": 123.16,
+     "change": -0.03
+    },
+    {
+     "date": "2026-12-15",
+     "close": 123.2,
+     "change": -2.02
+    }
+   ],
+   "market_cap": 5074290405.0,
+   "shares_outstanding": 41200799.0,
+   "industry": "Arrangement of  Transportation of  Freight & Cargo",
+   "state_of_incorporation": "VA",
+   "hq": "RICHMOND, VA",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-17T06:07:36+09:00"
+  },
+  {
+   "id": "0001193125-26-499346",
+   "company": "Public Storage",
+   "ticker": "PSA",
+   "cik": 1393311,
+   "form": "8-K",
+   "items": [
+    "5.02",
+    "7.01",
+    "9.01"
+   ],
+   "primary": "대형계약",
+   "primary_key": "contract",
+   "emoji": "📝",
+   "types": [
+    "대형계약"
+   ],
+   "confidence": 55,
+   "summary": "He will receive an initial annual base salary of $750,000, and he will be eligible to receive a 2027 annual performance-based cash incentive award with a target annual bonus potential of $1.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1393311/000119312526499346/0001193125-26-499346-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1393311/000119312526499346/d104916dex991.htm",
+   "filed_at": "2026-12-16T16:05:59-05:00",
+   "filed_kst": "2026-12-17 06:05",
+   "price": 323.09,
+   "change": 0.0,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "close": 323.09,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-16",
+     "close": 323.09,
+     "change": 1.63
+    },
+    {
+     "date": "2026-12-15",
+     "close": 317.92,
+     "change": -2.08
+    }
+   ],
+   "market_cap": 60367249937.0,
+   "shares_outstanding": 186843449.0,
+   "industry": "Real Estate Investment Trusts",
+   "state_of_incorporation": "MD",
+   "hq": "FRISCO, TX",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-17T06:07:00+09:00"
+  },
+  {
+   "id": "0001104659-26-137869",
+   "company": "Brookfield Infrastructure Partners Inc.",
+   "ticker": "BIP",
+   "cik": 2155396,
+   "form": "6-K/A",
+   "items": [],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A",
+    "파트너십"
+   ],
+   "confidence": 65,
+   "summary": "On July 31, 2025, the partnership completed the acquisition of Colonial.",
+   "deal_role": "acquirer",
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2155396/000110465926137869/0001104659-26-137869-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2155396/000110465926137869/tm2632016d1_ex99-1.htm",
+   "filed_at": "2026-12-16T16:05:07-05:00",
+   "filed_kst": "2026-12-17 06:05",
+   "price": 46.29,
+   "change": -0.49,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "close": 46.29,
+     "change": -0.49
+    },
+    {
+     "date": "2026-12-15",
+     "close": 46.52,
+     "change": -1.0
+    },
+    {
+     "date": "2026-12-14",
+     "close": 46.99,
+     "change": -0.99
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Natural Gas Transmisison & Distribution",
+   "state_of_incorporation": "British Columbia, Canada",
+   "hq": "NEW YORK, NY",
+   "entity_category": null,
+   "detected_at": "2026-12-17T06:06:21+09:00"
+  },
   {
    "id": "0000775215-26-000108",
    "company": "HBT Financial, Inc.",
@@ -15455,154 +15609,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-10T21:02:00+09:00"
-  },
-  {
-   "id": "0001062993-26-006467",
-   "company": "IAMGOLD CORP",
-   "ticker": "IAG",
-   "cik": 1203464,
-   "form": "6-K",
-   "items": [],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입"
-   ],
-   "confidence": 59,
-   "summary": "Since the share buyback program commenced in December 2025, IAMGOLD has returned approximately $656 million to shareholders through share repurchases as of November 30, 2026.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1203464/000106299326006467/0001062993-26-006467-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1203464/000106299326006467/exhibit99-1.htm",
-   "filed_at": "2026-12-10T07:00:19-05:00",
-   "filed_kst": "2026-12-10 21:00",
-   "price": 18.73,
-   "change": 2.74,
-   "price_history": [
-    {
-     "date": "2026-12-09",
-     "close": 18.73,
-     "change": 2.74
-    },
-    {
-     "date": "2026-12-08",
-     "close": 18.23,
-     "change": -1.19
-    },
-    {
-     "date": "2026-12-07",
-     "close": 18.45,
-     "change": -0.11
-    }
-   ],
-   "market_cap": 11072137328.0,
-   "shares_outstanding": 591144545.0,
-   "industry": "Gold and Silver Ores",
-   "state_of_incorporation": "Ontario, Canada",
-   "hq": "TORONTO, A6",
-   "entity_category": null,
-   "detected_at": "2026-12-10T21:01:28+09:00"
-  },
-  {
-   "id": "0001193125-26-492626",
-   "company": "Baidu, Inc.",
-   "ticker": "BIDU",
-   "cik": 1329099,
-   "form": "6-K",
-   "items": [],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입"
-   ],
-   "confidence": 59,
-   "summary": "Alongside the Dividend, the Company continues to evaluate various shareholder return measures and is actively executing share repurchases under its share repurchase program announced in February 2026 to further enhance shareholder value.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1329099/000119312526492626/0001193125-26-492626-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1329099/000119312526492626/d187459dex991.htm",
-   "filed_at": "2026-12-10T06:50:23-05:00",
-   "filed_kst": "2026-12-10 20:50",
-   "price": 64.1,
-   "change": 0.0,
-   "price_history": [
-    {
-     "date": "2026-12-10",
-     "close": 64.1,
-     "change": 0.0
-    },
-    {
-     "date": "2026-12-09",
-     "close": 64.1,
-     "change": 2.28
-    },
-    {
-     "date": "2026-12-08",
-     "close": 62.67,
-     "change": -1.8
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Services-Computer Programming, Data Processing, Etc.",
-   "state_of_incorporation": "Cayman Islands",
-   "hq": "BEIJING",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-10T20:51:03+09:00"
-  },
-  {
-   "id": "0001345099-26-000108",
-   "company": "MESOBLAST LTD",
-   "ticker": "MESO",
-   "cik": 1345099,
-   "form": "6-K",
-   "items": [],
-   "primary": "FDA",
-   "primary_key": "fda",
-   "emoji": "🏛️",
-   "types": [
-    "FDA"
-   ],
-   "confidence": 61,
-   "summary": "RYONCIL is the first allogeneic mesenchymal stromal cell therapy approved by the US Food and Drug Administration (FDA) for any indication and the only product approved for children with steroid-refractory acute graft versus host disease.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1345099/000134509926000108/0001345099-26-000108-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1345099/000134509926000108/form6-kxpressreleasecoverf.htm",
-   "filed_at": "2026-12-10T06:22:22-05:00",
-   "filed_kst": "2026-12-10 20:22",
-   "price": 11.79,
-   "change": 1.46,
-   "price_history": [
-    {
-     "date": "2026-12-09",
-     "close": 11.79,
-     "change": 1.46
-    },
-    {
-     "date": "2026-12-08",
-     "close": 11.62,
-     "change": 1.48
-    },
-    {
-     "date": "2026-12-07",
-     "close": 11.45,
-     "change": -3.62
-    }
-   ],
-   "market_cap": 15290012129.0,
-   "shares_outstanding": 1296862776.0,
-   "industry": "Biological Products, (No Diagnostic Substances)",
-   "state_of_incorporation": "Australia",
-   "hq": "MELBOURNE, VICTORIA, C3",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-10T20:23:03+09:00"
   }
  ]
 }
