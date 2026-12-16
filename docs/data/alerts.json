@@ -1,7 +1,60 @@
 {
- "updated_at": "2026-12-17T01:19:15+09:00",
+ "updated_at": "2026-12-17T01:24:50+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0000913341-26-000056",
+   "company": "C & F FINANCIAL CORP",
+   "ticker": "CFFI",
+   "cik": 913341,
+   "form": "8-K",
+   "items": [
+    "8.01"
+   ],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 59,
+   "summary": "The Corporation’s previous share repurchase program will expire on December 31, 2026.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/913341/000091334126000056/0000913341-26-000056-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/913341/000091334126000056/cffi-20261215x8k.htm",
+   "filed_at": "2026-12-16T11:19:18-05:00",
+   "filed_kst": "2026-12-17 01:19",
+   "price": 93.27,
+   "change": 0.0,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "close": 93.27,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-16",
+     "close": 93.27,
+     "change": -1.72
+    },
+    {
+     "date": "2026-12-15",
+     "close": 94.9,
+     "change": -1.47
+    }
+   ],
+   "market_cap": 303106608.0,
+   "shares_outstanding": 3249776.0,
+   "industry": "State Commercial Banks",
+   "state_of_incorporation": "VA",
+   "hq": "TOANO, VA",
+   "entity_category": [
+    "Accelerated filer",
+    "Smaller reporting company"
+   ],
+   "detected_at": "2026-12-17T01:20:38+09:00"
+  },
   {
    "id": "0001243429-26-000127",
    "company": "ArcelorMittal",
@@ -15550,56 +15603,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-10T20:02:50+09:00"
-  },
-  {
-   "id": "0001213900-26-128110",
-   "company": "Silicon Valley Acquisition Corp.",
-   "ticker": "SVAQ",
-   "cik": 2085659,
-   "form": "425",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 59,
-   "summary": "425 1 ea0315023-425_eigenq.htm FORM 425 Filed by EigenQ, Inc. Pursuant to Rule 425 under the Securities Act of 1933, as amended and deemed filed pursuant to Rule 14a-12 under the Securities Exchange Act of 1934, as amended Subject Company: Silicon Valley Acquisition Corp. (Commission File No. 001-43",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2085659/000121390026128110/0001213900-26-128110-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2085659/000121390026128110/ea0315023-425_eigenq.htm",
-   "filed_at": "2026-12-09T19:26:16-05:00",
-   "filed_kst": "2026-12-10 09:26",
-   "price": 10.29,
-   "change": -0.19,
-   "price_history": [
-    {
-     "date": "2026-12-09",
-     "close": 10.29,
-     "change": -0.19
-    },
-    {
-     "date": "2026-12-08",
-     "close": 10.31,
-     "change": 0.1
-    },
-    {
-     "date": "2026-12-07",
-     "close": 10.3,
-     "change": -0.39
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Services-Prepackaged Software",
-   "state_of_incorporation": "Cayman Islands",
-   "hq": "PALO ALTO, CA",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-10T20:02:13+09:00"
   }
  ]
 }
