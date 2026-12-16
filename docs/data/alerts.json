@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-17T00:34:55+09:00",
+ "updated_at": "2026-12-17T00:39:31+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001174947-26-001047",
+   "company": "ENI SPA",
+   "ticker": "E",
+   "cik": 1002242,
+   "form": "6-K",
+   "items": [],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 59,
+   "summary": "38 From the start on 8 May 2026 of the buyback program, Eni acquired no.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494726001047/0001174947-26-001047-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494726001047/0001174947-26-001047-index-headers.html",
+   "filed_at": "2026-12-16T10:36:45-05:00",
+   "filed_kst": "2026-12-17 00:36",
+   "price": 48.08,
+   "change": -0.0,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "close": 48.08,
+     "change": -0.0
+    },
+    {
+     "date": "2026-12-16",
+     "close": 48.08,
+     "change": -0.64
+    },
+    {
+     "date": "2026-12-15",
+     "close": 48.39,
+     "change": -3.03
+    }
+   ],
+   "market_cap": 151296466681.0,
+   "shares_outstanding": 3146765114.0,
+   "industry": "Crude Petroleum & Natural Gas",
+   "state_of_incorporation": "Italy",
+   "hq": "ROME ITALY",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-17T00:37:58+09:00"
+  },
   {
    "id": "0001193125-26-498652",
    "company": "Xenon Pharmaceuticals Inc.",
@@ -15552,60 +15602,6 @@
     "Smaller reporting company"
    ],
    "detected_at": "2026-12-10T20:02:11+09:00"
-  },
-  {
-   "id": "0000927089-26-000200",
-   "company": "Home Federal Bancorp, Inc. of Louisiana",
-   "ticker": "HFBL",
-   "cik": 1500375,
-   "form": "8-K",
-   "items": [
-    "7.01",
-    "9.01"
-   ],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입"
-   ],
-   "confidence": 67,
-   "summary": "of Louisiana (the “Company”) issued a press release announcing that its Board of Directors had approved a fifteenth stock repurchase program authorizing the repurchase of up to 76,500 shares of the Company’s common stock, representing approximately 2.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1500375/000092708926000200/0000927089-26-000200-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1500375/000092708926000200/hfbil20261209_8k.htm",
-   "filed_at": "2026-12-09T17:24:36-05:00",
-   "filed_kst": "2026-12-10 07:24",
-   "price": 23.94,
-   "change": 6.4,
-   "price_history": [
-    {
-     "date": "2026-12-09",
-     "close": 23.94,
-     "change": 6.4
-    },
-    {
-     "date": "2026-12-08",
-     "close": 22.5,
-     "change": -0.62
-    },
-    {
-     "date": "2026-12-07",
-     "close": 22.64,
-     "change": 1.03
-    }
-   ],
-   "market_cap": 71760581.0,
-   "shares_outstanding": 2997518.0,
-   "industry": "Savings Institution, Federally Chartered",
-   "state_of_incorporation": "LA",
-   "hq": "SHREVEPORT, LA",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company"
-   ],
-   "detected_at": "2026-12-10T07:25:25+09:00"
   }
  ]
 }
