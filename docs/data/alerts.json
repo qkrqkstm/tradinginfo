@@ -1,7 +1,60 @@
 {
- "updated_at": "2026-12-17T05:49:33+09:00",
+ "updated_at": "2026-12-17T05:54:12+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001683168-26-009584",
+   "company": "Glow Holdings, Inc.",
+   "ticker": "GLOH",
+   "cik": 1114859,
+   "form": "8-K",
+   "items": [
+    "1.01",
+    "2.01",
+    "3.02",
+    "7.01"
+   ],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 63,
+   "summary": "Pursuant to the Purchase Agreement, the Company agreed to acquire the Seller’s right, title and interest in technology and intellectual property assets associated with the Quantum Stratos software platform (the “Purchased Assets”).",
+   "deal_role": "acquirer",
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1114859/000168316826009584/0001683168-26-009584-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1114859/000168316826009584/gloh_ex9901.htm",
+   "filed_at": "2026-12-16T15:51:44-05:00",
+   "filed_kst": "2026-12-17 05:51",
+   "price": 0.99,
+   "change": 2.06,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "close": 0.99,
+     "change": 2.06
+    },
+    {
+     "date": "2026-12-15",
+     "close": 0.97,
+     "change": 4.3
+    },
+    {
+     "date": "2026-12-14",
+     "close": 0.93,
+     "change": 3.33
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Services-Prepackaged Software",
+   "state_of_incorporation": "NV",
+   "hq": "LAS VEGAS, NV",
+   "entity_category": null,
+   "detected_at": "2026-12-17T05:52:29+09:00"
+  },
   {
    "id": "0001628280-26-079649",
    "company": "JOHN WILEY & SONS, INC.",
@@ -15548,54 +15601,6 @@
     "Non-accelerated filer"
    ],
    "detected_at": "2026-12-10T20:03:34+09:00"
-  },
-  {
-   "id": "0001193125-26-492546",
-   "company": "Navigator Gas plc",
-   "ticker": "NVGS",
-   "cik": 2152859,
-   "form": "6-K",
-   "items": [],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 56,
-   "summary": "1 Navigator Gas and Milaha Announce Proposed 50/50 Joint Venture to Establish World’s First Mid-Size Ammonia Shipping Pool LONDON and DOHA, December 10, 2026 – Navigator Gas plc (“Navigator Gas” or the “Company”) (NYSE: NVGS) and Qatar Navigation Q.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2152859/000119312526492546/0001193125-26-492546-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2152859/000119312526492546/d152536dex991.htm",
-   "filed_at": "2026-12-10T06:02:19-05:00",
-   "filed_kst": "2026-12-10 20:02",
-   "price": 19.79,
-   "change": 0.61,
-   "price_history": [
-    {
-     "date": "2026-12-09",
-     "close": 19.79,
-     "change": 0.61
-    },
-    {
-     "date": "2026-12-08",
-     "close": 19.67,
-     "change": 1.71
-    },
-    {
-     "date": "2026-12-07",
-     "close": 19.34,
-     "change": 0.94
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Deep Sea Foreign Transportation of  Freight",
-   "state_of_incorporation": "United Kingdom",
-   "hq": "LONDON",
-   "entity_category": null,
-   "detected_at": "2026-12-10T20:03:32+09:00"
   }
  ]
 }
