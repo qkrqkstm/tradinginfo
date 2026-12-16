@@ -1,7 +1,60 @@
 {
- "updated_at": "2026-12-17T06:09:25+09:00",
+ "updated_at": "2026-12-17T06:14:13+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001628280-26-079728",
+   "company": "Fox Corp",
+   "ticker": "FOX",
+   "cik": 1754301,
+   "form": "8-K",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 63,
+   "summary": "On June 14, 2026, Fox Corporation (“FOX” or the “Company”) entered into an Agreement and Plan of Merger (the “Merger Agreement”) with Roku, Inc.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1754301/000162828026079728/0001628280-26-079728-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1754301/000162828026079728/fox-20261216.htm",
+   "filed_at": "2026-12-16T16:12:24-05:00",
+   "filed_kst": "2026-12-17 06:12",
+   "price": 61.59,
+   "change": -0.55,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "close": 61.59,
+     "change": -0.55
+    },
+    {
+     "date": "2026-12-15",
+     "close": 61.93,
+     "change": -0.66
+    },
+    {
+     "date": "2026-12-14",
+     "close": 62.34,
+     "change": -1.35
+    }
+   ],
+   "market_cap": 62.0,
+   "shares_outstanding": 1.0,
+   "industry": "Television Broadcasting Stations",
+   "state_of_incorporation": "DE",
+   "hq": "NEW YORK, NY",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-17T06:13:37+09:00"
+  },
   {
    "id": "0001140361-26-048328",
    "company": "BRINKS CO",
@@ -15555,60 +15608,6 @@
     "Smaller reporting company"
    ],
    "detected_at": "2026-12-10T21:06:27+09:00"
-  },
-  {
-   "id": "0000074260-26-000110",
-   "company": "OLD REPUBLIC INTERNATIONAL CORP",
-   "ticker": "ORI",
-   "cik": 74260,
-   "form": "8-K",
-   "items": [
-    "8.01",
-    "9.01"
-   ],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입",
-    "배당"
-   ],
-   "confidence": 67,
-   "summary": "This special dividend complements our ongoing share repurchase program and reflects our disciplined approach to capital management while continuing to pursue select growth opportunities.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/74260/000007426026000110/0000074260-26-000110-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/74260/000007426026000110/ori-20261210.htm",
-   "filed_at": "2026-12-10T07:01:31-05:00",
-   "filed_kst": "2026-12-10 21:01",
-   "price": 39.41,
-   "change": -0.66,
-   "price_history": [
-    {
-     "date": "2026-12-09",
-     "close": 39.41,
-     "change": -0.66
-    },
-    {
-     "date": "2026-12-08",
-     "close": 39.67,
-     "change": -0.2
-    },
-    {
-     "date": "2026-12-07",
-     "close": 39.75,
-     "change": 0.66
-    }
-   ],
-   "market_cap": 9450836433.0,
-   "shares_outstanding": 239808080.0,
-   "industry": "Surety Insurance",
-   "state_of_incorporation": "DE",
-   "hq": "CHICAGO, IL",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-10T21:02:00+09:00"
   }
  ]
 }
