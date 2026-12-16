@@ -1,7 +1,59 @@
 {
- "updated_at": "2026-12-17T07:14:14+09:00",
+ "updated_at": "2026-12-17T07:19:14+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001437749-26-040059",
+   "company": "StoneBridge Acquisition II Corp",
+   "ticker": "APAC",
+   "cik": 2043630,
+   "form": "425",
+   "items": [],
+   "primary": "주식소각",
+   "primary_key": "retirement",
+   "emoji": "🔥",
+   "types": [
+    "주식소각",
+    "M&A",
+    "파트너십"
+   ],
+   "confidence": 78,
+   "summary": "EX-2.1 2 ex_1059309.htm EXHIBIT 2.1 ex_1059309.htm Exhibit 2.1 BUSINESS COMBINATION AGREEMENT BY AND AMONG STONEBRIDGE ACQUISITION II CORPORATION, MOONSHOT RODEO HOLDINGS LTD, MOONSHOT RODEO - FZCO, AND MOONSHOT RODEO MERGER SUB LTD DATED AS OF DECEMBER 14, 2026 i TABLE OF CONTENTS PAGE ARTICLE I TH",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2043630/000143774926040059/0001437749-26-040059-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2043630/000143774926040059/ex_1059309.htm",
+   "filed_at": "2026-12-16T17:13:43-05:00",
+   "filed_kst": "2026-12-17 07:13",
+   "price": 10.41,
+   "change": 0.58,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "close": 10.41,
+     "change": 0.58
+    },
+    {
+     "date": "2026-12-15",
+     "close": 10.35,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-14",
+     "close": 10.35,
+     "change": 0.0
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Blank Checks",
+   "state_of_incorporation": null,
+   "hq": "NEW YORK, NY",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-17T07:15:38+09:00"
+  },
   {
    "id": "0001437749-26-040058",
    "company": "StoneBridge Acquisition II Corp",
@@ -15540,62 +15592,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-10T22:36:16+09:00"
-  },
-  {
-   "id": "0001493152-26-056111",
-   "company": "MANGOCEUTICALS, INC.",
-   "ticker": "MGRX",
-   "cik": 1938046,
-   "form": "8-K",
-   "items": [
-    "7.01",
-    "9.01"
-   ],
-   "primary": "FDA",
-   "primary_key": "fda",
-   "emoji": "🏛️",
-   "types": [
-    "임상통과",
-    "FDA"
-   ],
-   "confidence": 71,
-   "summary": "No product incorporating the tested formulations has been reviewed or approved by the U.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1938046/000149315226056111/0001493152-26-056111-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1938046/000149315226056111/ex99-1.htm",
-   "filed_at": "2026-12-10T08:30:31-05:00",
-   "filed_kst": "2026-12-10 22:30",
-   "price": 0.29,
-   "change": -6.98,
-   "price_history": [
-    {
-     "date": "2026-12-09",
-     "close": 0.29,
-     "change": -6.98
-    },
-    {
-     "date": "2026-12-08",
-     "close": 0.31,
-     "change": 9.76
-    },
-    {
-     "date": "2026-12-07",
-     "close": 0.29,
-     "change": 22.13
-    }
-   ],
-   "market_cap": 6445082.0,
-   "shares_outstanding": 22224420.0,
-   "industry": "Services-Misc Health & Allied Services, NEC",
-   "state_of_incorporation": "TX",
-   "hq": "DALLAS, TX",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-10T22:31:36+09:00"
   }
  ]
 }
