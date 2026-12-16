@@ -1,7 +1,111 @@
 {
- "updated_at": "2026-12-17T06:14:13+09:00",
+ "updated_at": "2026-12-17T06:19:21+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001193125-26-499382",
+   "company": "SHOE STATION GROUP INC",
+   "ticker": "SHOE",
+   "cik": 895447,
+   "form": "8-K",
+   "items": [
+    "5.05",
+    "8.01",
+    "9.01"
+   ],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 63,
+   "summary": "1 SHOE STATION GROUP DECLARES QUARTERLY CASH DIVIDEND AND ANNOUNCES NEW $50 MILLION SHARE REPURCHASE PROGRAM December 16, 2026 FOR IMMEDIATE RELEASE FORT MILL, S.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/895447/000119312526499382/0001193125-26-499382-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/895447/000119312526499382/shoe-ex99_1.htm",
+   "filed_at": "2026-12-16T16:15:17-05:00",
+   "filed_kst": "2026-12-17 06:15",
+   "price": 11.29,
+   "change": 9.82,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "close": 11.29,
+     "change": 9.82
+    },
+    {
+     "date": "2026-12-15",
+     "close": 10.28,
+     "change": -2.1
+    },
+    {
+     "date": "2026-12-14",
+     "close": 10.5,
+     "change": 3.35
+    }
+   ],
+   "market_cap": 298542272.0,
+   "shares_outstanding": 26443071.0,
+   "industry": "Retail-Shoe Stores",
+   "state_of_incorporation": "IN",
+   "hq": "FORT MILL, SC",
+   "entity_category": [
+    "Accelerated filer"
+   ],
+   "detected_at": "2026-12-17T06:16:21+09:00"
+  },
+  {
+   "id": "0001104659-26-137883",
+   "company": "BlueLinx Holdings Inc.",
+   "ticker": "BXC",
+   "cik": 1301787,
+   "form": "8-K",
+   "items": [],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 56,
+   "summary": "EX-10.2 3 tm2632015d1_ex10-2.htm EXHIBIT 10.2 Exhibit 10.2 BLUELINX HOLDINGS INC. 2021 LONG-TERM INCENTIVE PLAN 2026 RETENTION AWARD PERFORMANCE-BASED RESTRICTED STOCK UNIT AWARD AGREEMENT [RECIPIENT NAME] Target Number of Shares Subject to Award (“Target Award”): [NUMBER] Grant Date: [DAY]-Dec-2026",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1301787/000110465926137883/0001104659-26-137883-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1301787/000110465926137883/tm2632015d1_ex10-2.htm",
+   "filed_at": "2026-12-16T16:15:38-05:00",
+   "filed_kst": "2026-12-17 06:15",
+   "price": 50.72,
+   "change": -0.0,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "close": 50.72,
+     "change": -0.0
+    },
+    {
+     "date": "2026-12-16",
+     "close": 50.72,
+     "change": -0.2
+    },
+    {
+     "date": "2026-12-15",
+     "close": 50.82,
+     "change": -5.29
+    }
+   ],
+   "market_cap": 398889925.0,
+   "shares_outstanding": 7864549.0,
+   "industry": "Wholesale-Lumber, Plywood, Millwork & Wood Panels",
+   "state_of_incorporation": "DE",
+   "hq": "MARIETTA, GA",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-17T06:16:16+09:00"
+  },
   {
    "id": "0001628280-26-079728",
    "company": "Fox Corp",
@@ -15496,118 +15600,6 @@
     "Smaller reporting company"
    ],
    "detected_at": "2026-12-10T21:31:17+09:00"
-  },
-  {
-   "id": "0001628280-26-078279",
-   "company": "CIENA CORP",
-   "ticker": "CIEN",
-   "cik": 936395,
-   "form": "8-K",
-   "items": [
-    "2.02",
-    "8.01",
-    "9.01"
-   ],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입",
-    "가이던스상향"
-   ],
-   "confidence": 71,
-   "summary": "1 Document FOR IMMEDIATE RELEASE Ciena Reports Fiscal Fourth Quarter 2026 and Year-End Financial Results Announces new share repurchase program of up to $5.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/936395/000162828026078279/0001628280-26-078279-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/936395/000162828026078279/ex9912026q4earningspressre.htm",
-   "filed_at": "2026-12-10T07:13:41-05:00",
-   "filed_kst": "2026-12-10 21:13",
-   "price": 264.25,
-   "change": 0.19,
-   "price_history": [
-    {
-     "date": "2026-12-09",
-     "close": 264.25,
-     "change": 0.19
-    },
-    {
-     "date": "2026-12-08",
-     "close": 263.74,
-     "change": -2.46
-    },
-    {
-     "date": "2026-12-07",
-     "close": 270.39,
-     "change": -2.74
-    }
-   ],
-   "market_cap": 37472902731.0,
-   "shares_outstanding": 141808525.0,
-   "industry": "Telephone & Telegraph Apparatus",
-   "state_of_incorporation": "MD",
-   "hq": "HANOVER, MD",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-10T21:14:41+09:00"
-  },
-  {
-   "id": "0001437749-26-039296",
-   "company": "CervoMed Inc.",
-   "ticker": "CRVO",
-   "cik": 1053691,
-   "form": "8-K",
-   "items": [
-    "7.01",
-    "8.01",
-    "9.01"
-   ],
-   "primary": "FDA",
-   "primary_key": "fda",
-   "emoji": "🏛️",
-   "types": [
-    "임상통과",
-    "탑라인결과",
-    "FDA"
-   ],
-   "confidence": 95,
-   "summary": "Neflamapimod has received Fast Track Designation from the FDA for the treatment of DLB, and Orphan Drug Designation for the treatment of frontotemporal dementia, including its nfvPPA subtype.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1053691/000143774926039296/0001437749-26-039296-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1053691/000143774926039296/crvo20261209_8k.htm",
-   "filed_at": "2026-12-10T07:05:11-05:00",
-   "filed_kst": "2026-12-10 21:05",
-   "price": 2.11,
-   "change": 3.94,
-   "price_history": [
-    {
-     "date": "2026-12-09",
-     "close": 2.11,
-     "change": 3.94
-    },
-    {
-     "date": "2026-12-08",
-     "close": 2.03,
-     "change": -0.49
-    },
-    {
-     "date": "2026-12-07",
-     "close": 2.04,
-     "change": -3.32
-    }
-   ],
-   "market_cap": 31921219.0,
-   "shares_outstanding": 15128540.0,
-   "industry": "Pharmaceutical Preparations",
-   "state_of_incorporation": "DE",
-   "hq": "BOSTON, MA",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company"
-   ],
-   "detected_at": "2026-12-10T21:06:27+09:00"
   }
  ]
 }
