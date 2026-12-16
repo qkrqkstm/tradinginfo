@@ -1,7 +1,62 @@
 {
- "updated_at": "2026-12-17T06:59:24+09:00",
+ "updated_at": "2026-12-17T07:05:00+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001104659-26-137927",
+   "company": "Rezolute, Inc.",
+   "ticker": "RZLT",
+   "cik": 1509261,
+   "form": "8-K",
+   "items": [
+    "7.01",
+    "9.01"
+   ],
+   "primary": "임상통과",
+   "primary_key": "clinical",
+   "emoji": "🧪",
+   "types": [
+    "임상통과",
+    "탑라인결과"
+   ],
+   "confidence": 75,
+   "summary": "EX-99.2 3 tm2632058d1_ex99-2.htm EXHIBIT 99.2 Exhibit 99.2 Phase 3 upLIFT Topline Results December 16, 2026 EX-99.1 2 tm2632058d1_ex99-1.htm EXHIBIT 99.1 Exhibit 99.1 Rezolute Announces Positive Results for the Fully Analyzed Primary Efficacy Endpoint from its Completed Phase 3 upLIFT Study of Ersod",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1509261/000110465926137927/0001104659-26-137927-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1509261/000110465926137927/tm2632058d1_ex99-2.htm",
+   "filed_at": "2026-12-16T17:01:26-05:00",
+   "filed_kst": "2026-12-17 07:01",
+   "price": 4.04,
+   "change": 0.25,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "close": 4.04,
+     "change": 0.25
+    },
+    {
+     "date": "2026-12-15",
+     "close": 4.03,
+     "change": -1.95
+    },
+    {
+     "date": "2026-12-14",
+     "close": 4.11,
+     "change": -2.14
+    }
+   ],
+   "market_cap": 390784809.0,
+   "shares_outstanding": 96728913.0,
+   "industry": "Pharmaceutical Preparations",
+   "state_of_incorporation": "NV",
+   "hq": "REDWOOD CITY, CA",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Smaller reporting company"
+   ],
+   "detected_at": "2026-12-17T07:02:12+09:00"
+  },
   {
    "id": "0001213900-26-130159",
    "company": "Turbo Energy, S.A.",
@@ -15538,59 +15593,6 @@
     "Smaller reporting company"
    ],
    "detected_at": "2026-12-10T22:24:32+09:00"
-  },
-  {
-   "id": "0001193125-26-492672",
-   "company": "Hadron Energy, Inc.",
-   "ticker": "HDRN",
-   "cik": 2023730,
-   "form": "8-K",
-   "items": [
-    "8.01",
-    "9.01"
-   ],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 56,
-   "summary": "” “We are also proud to capitalize on our strategic partnerships with NuSource and GSE Solutions, which allow us to advance the assembly of our proprietary MMR reactor demonstration unit and integrated control-room simulation capabilities.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2023730/000119312526492672/0001193125-26-492672-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2023730/000119312526492672/d350256dex991.htm",
-   "filed_at": "2026-12-10T08:10:21-05:00",
-   "filed_kst": "2026-12-10 22:10",
-   "price": 0.22,
-   "change": -0.23,
-   "price_history": [
-    {
-     "date": "2026-12-10",
-     "close": 0.22,
-     "change": -0.23
-    },
-    {
-     "date": "2026-12-09",
-     "close": 0.22,
-     "change": -0.46
-    },
-    {
-     "date": "2026-12-08",
-     "close": 0.22,
-     "change": -16.15
-    }
-   ],
-   "market_cap": 15614284.0,
-   "shares_outstanding": 70974018.0,
-   "industry": "Electric Services",
-   "state_of_incorporation": "DE",
-   "hq": "SAN FRANCISCO, CA",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-10T22:11:18+09:00"
   }
  ]
 }
