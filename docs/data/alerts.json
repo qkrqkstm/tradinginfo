@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-16T20:44:41+09:00",
+ "updated_at": "2026-12-16T20:49:38+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001104659-26-137569",
+   "company": "Tuniu Corp",
+   "ticker": "TOUR",
+   "cik": 1597095,
+   "form": "6-K",
+   "items": [],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 59,
+   "summary": "Share Repurchase Update In August 2025, the Company’s Board of Directors authorized a share repurchase program under which the Company may repurchase up to US$10 million worth of its ordinary shares or American depositary shares (“ADSs”) representing ordinary shares.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1597095/000110465926137569/0001104659-26-137569-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1597095/000110465926137569/tm2632056d1_ex99-1.htm",
+   "filed_at": "2026-12-16T06:47:14-05:00",
+   "filed_kst": "2026-12-16 20:47",
+   "price": 3.84,
+   "change": 0.52,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "close": 3.84,
+     "change": 0.52
+    },
+    {
+     "date": "2026-12-14",
+     "close": 3.82,
+     "change": 1.06
+    },
+    {
+     "date": "2026-12-11",
+     "close": 3.78,
+     "change": 0.0
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Transportation Services",
+   "state_of_incorporation": "Cayman Islands",
+   "hq": "NANJING",
+   "entity_category": [
+    "Non-accelerated filer"
+   ],
+   "detected_at": "2026-12-16T20:47:56+09:00"
+  },
   {
    "id": "0001062993-26-006565",
    "company": "Americas Gold & Silver Corp",
@@ -15539,56 +15589,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-10T03:21:20+09:00"
-  },
-  {
-   "id": "0000863064-26-000047",
-   "company": "RIO TINTO PLC",
-   "ticker": "RIO",
-   "cik": 863064,
-   "form": "6-K",
-   "items": [],
-   "primary": "대형계약",
-   "primary_key": "contract",
-   "emoji": "📝",
-   "types": [
-    "대형계약"
-   ],
-   "confidence": 55,
-   "summary": "2 Stock Exchange announcement dated 9 December 2026 entitled ‘ Rio Tinto announces $2.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/863064/000086306426000047/0000863064-26-000047-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/863064/000086306426000047/form6k20261209.htm",
-   "filed_at": "2026-12-09T12:15:01-05:00",
-   "filed_kst": "2026-12-10 02:15",
-   "price": 80.71,
-   "change": 0.82,
-   "price_history": [
-    {
-     "date": "2026-12-09",
-     "close": 80.71,
-     "change": 0.82
-    },
-    {
-     "date": "2026-12-08",
-     "close": 80.05,
-     "change": 0.16
-    },
-    {
-     "date": "2026-12-07",
-     "close": 79.92,
-     "change": -0.44
-    }
-   ],
-   "market_cap": 101372592443.0,
-   "shares_outstanding": 1256010314.0,
-   "industry": "Metal Mining",
-   "state_of_incorporation": "United Kingdom",
-   "hq": "LONDON, SW1Y 4AD, X0",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-10T02:15:39+09:00"
   }
  ]
 }
