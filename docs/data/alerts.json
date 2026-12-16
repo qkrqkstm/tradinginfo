@@ -1,7 +1,61 @@
 {
- "updated_at": "2026-12-17T07:09:25+09:00",
+ "updated_at": "2026-12-17T07:14:14+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001437749-26-040058",
+   "company": "StoneBridge Acquisition II Corp",
+   "ticker": "APAC",
+   "cik": 2043630,
+   "form": "8-K",
+   "items": [],
+   "primary": "주식소각",
+   "primary_key": "retirement",
+   "emoji": "🔥",
+   "types": [
+    "주식소각",
+    "M&A",
+    "파트너십"
+   ],
+   "confidence": 78,
+   "summary": "EX-2.1 2 ex_1058809.htm EXHIBIT 2.1 ex_1058809.htm Exhibit 2.1 BUSINESS COMBINATION AGREEMENT BY AND AMONG STONEBRIDGE ACQUISITION II CORPORATION, MOONSHOT RODEO HOLDINGS LTD, MOONSHOT RODEO - FZCO, AND MOONSHOT RODEO MERGER SUB LTD DATED AS OF DECEMBER 14, 2026 i TABLE OF CONTENTS PAGE ARTICLE I TH",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2043630/000143774926040058/0001437749-26-040058-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2043630/000143774926040058/ex_1058809.htm",
+   "filed_at": "2026-12-16T17:13:20-05:00",
+   "filed_kst": "2026-12-17 07:13",
+   "price": 10.41,
+   "change": 0.58,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "close": 10.41,
+     "change": 0.58
+    },
+    {
+     "date": "2026-12-15",
+     "close": 10.35,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-14",
+     "close": 10.35,
+     "change": 0.0
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Blank Checks",
+   "state_of_incorporation": null,
+   "hq": "NEW YORK, NY",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Smaller reporting company",
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-17T07:14:09+09:00"
+  },
   {
    "id": "0001213900-26-130177",
    "company": "Solidion Technology Inc.",
@@ -15542,56 +15596,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-10T22:31:36+09:00"
-  },
-  {
-   "id": "0001193125-26-492686",
-   "company": "KAZIA THERAPEUTICS LTD",
-   "ticker": "KZIA",
-   "cik": 1075880,
-   "form": "6-K",
-   "items": [],
-   "primary": "FDA",
-   "primary_key": "fda",
-   "emoji": "🏛️",
-   "types": [
-    "FDA"
-   ],
-   "confidence": 65,
-   "summary": "FDA Fast Track and Orphan Drug designations for glioblastoma, Fast Track designation for PI3K-altered brain metastases with radiation and Rare Pediatric Disease and Orphan Drug designations for select pediatric brain tumors, including diffuse intrinsic pontine glioma and atypica",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1075880/000119312526492686/0001193125-26-492686-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1075880/000119312526492686/d158657dex991.htm",
-   "filed_at": "2026-12-10T08:30:16-05:00",
-   "filed_kst": "2026-12-10 22:30",
-   "price": 4.86,
-   "change": 4.29,
-   "price_history": [
-    {
-     "date": "2026-12-09",
-     "close": 4.86,
-     "change": 4.29
-    },
-    {
-     "date": "2026-12-08",
-     "close": 4.66,
-     "change": -3.32
-    },
-    {
-     "date": "2026-12-07",
-     "close": 4.82,
-     "change": -9.91
-    }
-   ],
-   "market_cap": 30844030017.0,
-   "shares_outstanding": 6346508234.0,
-   "industry": "Pharmaceutical Preparations",
-   "state_of_incorporation": "Australia",
-   "hq": "SYDNEY NSW",
-   "entity_category": [
-    "Accelerated filer"
-   ],
-   "detected_at": "2026-12-10T22:30:54+09:00"
   }
  ]
 }
