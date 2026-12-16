@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-16T22:14:53+09:00",
+ "updated_at": "2026-12-16T22:19:19+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001193125-26-498548",
+   "company": "AppLovin Corp",
+   "ticker": "APP",
+   "cik": 1751008,
+   "form": "8-K",
+   "items": [],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 67,
+   "summary": "We believe the contemplated fully funded all-cash transaction recognizes the value our team has built and offers our shareholders a significant premium.",
+   "deal_role": "target",
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1751008/000119312526498548/0001193125-26-498548-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1751008/000119312526498548/d175026dex991.htm",
+   "filed_at": "2026-12-16T08:16:38-05:00",
+   "filed_kst": "2026-12-16 22:16",
+   "price": 432.54,
+   "change": 0.14,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "close": 432.54,
+     "change": 0.14
+    },
+    {
+     "date": "2026-12-14",
+     "close": 431.93,
+     "change": -3.7
+    },
+    {
+     "date": "2026-12-11",
+     "close": 448.53,
+     "change": 2.32
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Services-Computer Programming, Data Processing, Etc.",
+   "state_of_incorporation": "DE",
+   "hq": "PALO ALTO, CA",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-16T22:17:36+09:00"
+  },
   {
    "id": "0001193125-26-498538",
    "company": "Criteo S.A.",
@@ -15568,60 +15618,6 @@
     "Non-accelerated filer"
    ],
    "detected_at": "2026-12-10T06:45:42+09:00"
-  },
-  {
-   "id": "0001193125-26-492126",
-   "company": "STERIS plc",
-   "ticker": "STE",
-   "cik": 1757898,
-   "form": "8-K",
-   "items": [
-    "2.01",
-    "2.03",
-    "9.01"
-   ],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 59,
-   "summary": "Pursuant to the Purchase Agreement, Purchaser agreed to acquire Xodus (the “Acquisition”) for $2.",
-   "deal_role": "acquirer",
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1757898/000119312526492126/0001193125-26-492126-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1757898/000119312526492126/d155495d8k.htm",
-   "filed_at": "2026-12-09T16:33:38-05:00",
-   "filed_kst": "2026-12-10 06:33",
-   "price": 257.04,
-   "change": -0.0,
-   "price_history": [
-    {
-     "date": "2026-12-09",
-     "close": 257.04,
-     "change": -0.0
-    },
-    {
-     "date": "2026-12-09",
-     "close": 257.04,
-     "change": -0.51
-    },
-    {
-     "date": "2026-12-08",
-     "close": 258.36,
-     "change": -1.04
-    }
-   ],
-   "market_cap": 24960388421.0,
-   "shares_outstanding": 97107020.0,
-   "industry": "Orthopedic, Prosthetic & Surgical Appliances & Supplies",
-   "state_of_incorporation": "Ireland",
-   "hq": "DUBLIN, L2",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-10T06:34:26+09:00"
   }
  ]
 }
