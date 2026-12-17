@@ -1,7 +1,61 @@
 {
- "updated_at": "2026-12-17T23:14:13+09:00",
+ "updated_at": "2026-12-17T23:19:38+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001493152-26-057149",
+   "company": "INVO Fertility, Inc.",
+   "ticker": "IVF",
+   "cik": 1417926,
+   "form": "8-K",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 67,
+   "summary": "1 INVO Fertility Authorizes Share Repurchase Program SARASOTA, Fla.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1417926/000149315226057149/0001493152-26-057149-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1417926/000149315226057149/ex99-1.htm",
+   "filed_at": "2026-12-17T09:18:23-05:00",
+   "filed_kst": "2026-12-17 23:18",
+   "price": 1.45,
+   "change": 3.57,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "close": 1.45,
+     "change": 3.57
+    },
+    {
+     "date": "2026-12-15",
+     "close": 1.4,
+     "change": 11.11
+    },
+    {
+     "date": "2026-12-14",
+     "close": 1.26,
+     "change": 2.44
+    }
+   ],
+   "market_cap": 1729647.0,
+   "shares_outstanding": 1192860.0,
+   "industry": "Surgical & Medical Instruments & Apparatus",
+   "state_of_incorporation": "NV",
+   "hq": "SARASOTA, FL",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Smaller reporting company"
+   ],
+   "detected_at": "2026-12-17T23:19:00+09:00"
+  },
   {
    "id": "0001062993-26-006594",
    "company": "Enertopia Corp.",
@@ -15545,61 +15599,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-11T07:05:35+09:00"
-  },
-  {
-   "id": "0001493152-26-056226",
-   "company": "UMH PROPERTIES, INC.",
-   "ticker": "UMH",
-   "cik": 752642,
-   "form": "8-K",
-   "items": [
-    "1.01",
-    "2.03",
-    "7.01",
-    "9.01"
-   ],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 56,
-   "summary": "Included in the 145 communities are two communities in Florida, containing 363 sites, and one community in Pennsylvania, containing 113 sites, that UMH has an ownership interest in and operates through its joint ventures with Nuveen Real Estate.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/752642/000149315226056226/0001493152-26-056226-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/752642/000149315226056226/ex99-1.htm",
-   "filed_at": "2026-12-10T17:01:34-05:00",
-   "filed_kst": "2026-12-11 07:01",
-   "price": 14.4,
-   "change": 1.34,
-   "price_history": [
-    {
-     "date": "2026-12-10",
-     "close": 14.4,
-     "change": 1.34
-    },
-    {
-     "date": "2026-12-09",
-     "close": 14.21,
-     "change": 0.42
-    },
-    {
-     "date": "2026-12-08",
-     "close": 14.15,
-     "change": -0.28
-    }
-   ],
-   "market_cap": 1234510445.0,
-   "shares_outstanding": 85729892.0,
-   "industry": "Real Estate Investment Trusts",
-   "state_of_incorporation": "MD",
-   "hq": "FREEHOLD, NJ",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-11T07:01:56+09:00"
   }
  ]
 }
