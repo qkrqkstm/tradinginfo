@@ -1,7 +1,583 @@
 {
- "updated_at": "2026-12-17T19:59:47+09:00",
+ "updated_at": "2026-12-17T20:04:43+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001213900-26-130218",
+   "company": "Silicon Valley Acquisition Corp.",
+   "ticker": "SVAQ",
+   "cik": 2085659,
+   "form": "425",
+   "items": [],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 59,
+   "summary": "425 1 ea0315812-425_eigenq.htm FORM 425 Filed by EigenQ, Inc. Pursuant to Rule 425 under the Securities Act of 1933, as amended and deemed filed pursuant to Rule 14a-12 under the Securities Exchange Act of 1934, as amended Subject Company: Silicon Valley Acquisition Corp. (Commission File No. 001-43",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2085659/000121390026130218/0001213900-26-130218-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2085659/000121390026130218/ea0315812-425_eigenq.htm",
+   "filed_at": "2026-12-16T18:58:27-05:00",
+   "filed_kst": "2026-12-17 08:58",
+   "price": 10.32,
+   "change": 0.0,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "close": 10.32,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-15",
+     "close": 10.32,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-14",
+     "close": 10.32,
+     "change": 0.19
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Services-Prepackaged Software",
+   "state_of_incorporation": "Cayman Islands",
+   "hq": "PALO ALTO, CA",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-17T20:03:42+09:00"
+  },
+  {
+   "id": "0001292814-26-005570",
+   "company": "ECOPETROL S.A.",
+   "ticker": "EC",
+   "cik": 1444406,
+   "form": "6-K",
+   "items": [],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 56,
+   "summary": "Ecopetrol will mobilize resources through internally generated cash flow, efficiency initiatives, strategic partnerships, and the potential divestment of non-core assets, subject to market conditions and applicable approvals.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1444406/000129281426005570/0001292814-26-005570-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1444406/000129281426005570/ex99-1.htm",
+   "filed_at": "2026-12-16T21:24:46-05:00",
+   "filed_kst": "2026-12-17 11:24",
+   "price": 12.29,
+   "change": 0.99,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "close": 12.29,
+     "change": 0.99
+    },
+    {
+     "date": "2026-12-15",
+     "close": 12.17,
+     "change": -1.62
+    },
+    {
+     "date": "2026-12-14",
+     "close": 12.37,
+     "change": -2.83
+    }
+   ],
+   "market_cap": 505324177740.0,
+   "shares_outstanding": 41116694690.0,
+   "industry": "Crude Petroleum & Natural Gas",
+   "state_of_incorporation": "Colombia",
+   "hq": "BOGOTA",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-17T20:03:23+09:00"
+  },
+  {
+   "id": "0001564708-26-000284",
+   "company": "NEWS CORP",
+   "ticker": "NWS",
+   "cik": 1564708,
+   "form": "8-K",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 59,
+   "summary": "As previously reported, under News Corporation's (the \"Company's\") stock repurchase program (the \"Repurchase Program\"), the Company is authorized to acquire from time to time up to $1 billion in the aggregate of the Company's outstanding shares of Class A common stock and Class B common stock.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000284/0001564708-26-000284-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000284/appendix3cclassa20261216.htm",
+   "filed_at": "2026-12-16T19:32:39-05:00",
+   "filed_kst": "2026-12-17 09:32",
+   "price": 28.96,
+   "change": -0.31,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "close": 28.96,
+     "change": -0.31
+    },
+    {
+     "date": "2026-12-15",
+     "close": 29.05,
+     "change": -0.51
+    },
+    {
+     "date": "2026-12-14",
+     "close": 29.2,
+     "change": -0.41
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Newspapers: Publishing or  Publishing & Printing",
+   "state_of_incorporation": "DE",
+   "hq": "NEW YORK, NY",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-17T20:03:20+09:00"
+  },
+  {
+   "id": "0001628280-26-079881",
+   "company": "Asana, Inc.",
+   "ticker": "ASAN",
+   "cik": 1477720,
+   "form": "8-K",
+   "items": [
+    "8.01"
+   ],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 67,
+   "summary": "Increase to Stock Repurchase Program On December 15, 2026, the Board of Directors (the “Board”) of Asana, Inc.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1477720/000162828026079881/0001628280-26-079881-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1477720/000162828026079881/asan-20261215.htm",
+   "filed_at": "2026-12-16T19:42:39-05:00",
+   "filed_kst": "2026-12-17 09:42",
+   "price": 7.26,
+   "change": -1.89,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "close": 7.26,
+     "change": -1.89
+    },
+    {
+     "date": "2026-12-15",
+     "close": 7.4,
+     "change": -3.39
+    },
+    {
+     "date": "2026-12-14",
+     "close": 7.66,
+     "change": 0.0
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Services-Prepackaged Software",
+   "state_of_incorporation": "DE",
+   "hq": "SAN FRANCISCO, CA",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-17T20:03:19+09:00"
+  },
+  {
+   "id": "0001069157-26-000053",
+   "company": "EAST WEST BANCORP INC",
+   "ticker": "EWBC",
+   "cik": 1069157,
+   "form": "8-K",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 63,
+   "summary": "(the “Company”) announced that its Board of Directors (the “Board”) authorized the repurchase of up to $500 million of the Company’s common stock, par value $0.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1069157/000106915726000053/0001069157-26-000053-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1069157/000106915726000053/ewbc-20261216.htm",
+   "filed_at": "2026-12-16T21:14:32-05:00",
+   "filed_kst": "2026-12-17 11:14",
+   "price": 110.8,
+   "change": -0.0,
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "close": 110.8,
+     "change": -0.0
+    },
+    {
+     "date": "2026-12-16",
+     "close": 110.8,
+     "change": 2.14
+    },
+    {
+     "date": "2026-12-15",
+     "close": 108.48,
+     "change": -1.79
+    }
+   ],
+   "market_cap": 15183735167.0,
+   "shares_outstanding": 137037321.0,
+   "industry": "State Commercial Banks",
+   "state_of_incorporation": "DE",
+   "hq": "PASADENA, CA",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-17T20:03:16+09:00"
+  },
+  {
+   "id": "0001104659-26-137989",
+   "company": "Swarmer, Inc",
+   "ticker": "SWMR",
+   "cik": 2092574,
+   "form": "8-K",
+   "items": [
+    "1.01",
+    "8.01",
+    "9.01"
+   ],
+   "primary": "대형계약",
+   "primary_key": "contract",
+   "emoji": "📝",
+   "types": [
+    "대형계약"
+   ],
+   "confidence": 55,
+   "summary": "As a result of these agreements, the Company is no longer obligated to pay the $2.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2092574/000110465926137989/0001104659-26-137989-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2092574/000110465926137989/tm2632004d1_8k.htm",
+   "filed_at": "2026-12-16T21:16:12-05:00",
+   "filed_kst": "2026-12-17 11:16",
+   "price": 5.66,
+   "change": -8.12,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "close": 5.66,
+     "change": -8.12
+    },
+    {
+     "date": "2026-12-15",
+     "close": 6.16,
+     "change": 0.16
+    },
+    {
+     "date": "2026-12-14",
+     "close": 6.15,
+     "change": 1.15
+    }
+   ],
+   "market_cap": 109816871.0,
+   "shares_outstanding": 19402274.0,
+   "industry": "Services-Prepackaged Software",
+   "state_of_incorporation": "DE",
+   "hq": "AUSTIN, TX",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Smaller reporting company",
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-17T20:03:14+09:00"
+  },
+  {
+   "id": "0001193125-26-499617",
+   "company": "Capital Bancorp Inc",
+   "ticker": "CBNK",
+   "cik": 1419536,
+   "form": "425",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 59,
+   "summary": "The Merger: Joining a Larger, More Diversified Franchise On September 29, 2026, Capital entered into an Agreement and Plan of Merger with Peoples, a Marietta, Ohio-based financial holding company with total assets of approximately $9.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1419536/000119312526499617/0001193125-26-499617-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1419536/000119312526499617/d128753dex991.htm",
+   "filed_at": "2026-12-16T17:31:28-05:00",
+   "filed_kst": "2026-12-17 07:31",
+   "price": 35.02,
+   "change": -0.57,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "close": 35.02,
+     "change": -0.57
+    },
+    {
+     "date": "2026-12-15",
+     "close": 35.22,
+     "change": -2.41
+    },
+    {
+     "date": "2026-12-14",
+     "close": 36.09,
+     "change": -1.39
+    }
+   ],
+   "market_cap": 572478699.0,
+   "shares_outstanding": 16347193.0,
+   "industry": "National Commercial Banks",
+   "state_of_incorporation": "MD",
+   "hq": "Rockville, MD",
+   "entity_category": [
+    "Accelerated filer"
+   ],
+   "detected_at": "2026-12-17T20:02:26+09:00"
+  },
+  {
+   "id": "0001193125-26-499618",
+   "company": "Capital Bancorp Inc",
+   "ticker": "CBNK",
+   "cik": 1419536,
+   "form": "8-K",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 59,
+   "summary": "The Merger: Joining a Larger, More Diversified Franchise On September 29, 2026, Capital entered into an Agreement and Plan of Merger with Peoples, a Marietta, Ohio-based financial holding company with total assets of approximately $9.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1419536/000119312526499618/0001193125-26-499618-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1419536/000119312526499618/d128753dex991.htm",
+   "filed_at": "2026-12-16T17:31:50-05:00",
+   "filed_kst": "2026-12-17 07:31",
+   "price": 35.02,
+   "change": -0.57,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "close": 35.02,
+     "change": -0.57
+    },
+    {
+     "date": "2026-12-15",
+     "close": 35.22,
+     "change": -2.41
+    },
+    {
+     "date": "2026-12-14",
+     "close": 36.09,
+     "change": -1.39
+    }
+   ],
+   "market_cap": 572478699.0,
+   "shares_outstanding": 16347193.0,
+   "industry": "National Commercial Banks",
+   "state_of_incorporation": "MD",
+   "hq": "Rockville, MD",
+   "entity_category": [
+    "Accelerated filer"
+   ],
+   "detected_at": "2026-12-17T20:02:24+09:00"
+  },
+  {
+   "id": "0001791942-26-000014",
+   "company": "JBS N.V.",
+   "ticker": "JBS",
+   "cik": 1791942,
+   "form": "8-K",
+   "items": [
+    "7.01",
+    "8.01",
+    "9.01"
+   ],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 56,
+   "summary": "The financing represents an important step in preparing JBS Australia’s capital structure for the previously announced strategic partnership with Danantara, supporting greater financial autonomy and access to independent sources of funding.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1791942/000179194226000014/0001791942-26-000014-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1791942/000179194226000014/jbsay-20261214.htm",
+   "filed_at": "2026-12-16T17:40:49-05:00",
+   "filed_kst": "2026-12-17 07:40",
+   "price": 13.74,
+   "change": 2.31,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "close": 13.74,
+     "change": 2.31
+    },
+    {
+     "date": "2026-12-15",
+     "close": 13.43,
+     "change": 3.23
+    },
+    {
+     "date": "2026-12-14",
+     "close": 13.01,
+     "change": 4.08
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Meat Packing Plants",
+   "state_of_incorporation": "Netherlands",
+   "hq": "AMSTELVEEN",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-17T20:02:06+09:00"
+  },
+  {
+   "id": "0001104659-26-137948",
+   "company": "Energy Services of America CORP",
+   "ticker": "ESOA",
+   "cik": 1357971,
+   "form": "8-K",
+   "items": [],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 56,
+   "summary": "EX-99.1 3 tm2632102d1_ex99-1.htm EXHIBIT 99.1 Exhibit 99.1 Energy Services of America Announces Agreement to Acquire Pritchard Electric Expands Industrial Electrical Capabilities and Strengthens Regional Presence HUNTINGTON, W.Va., December 16, 2026 /PRNewswire/ -- Energy Services of America Corpora",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1357971/000110465926137948/0001104659-26-137948-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1357971/000110465926137948/tm2632102d1_ex99-1.htm",
+   "filed_at": "2026-12-16T17:42:21-05:00",
+   "filed_kst": "2026-12-17 07:42",
+   "price": 7.3,
+   "change": 1.67,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "close": 7.3,
+     "change": 1.67
+    },
+    {
+     "date": "2026-12-15",
+     "close": 7.18,
+     "change": -11.03
+    },
+    {
+     "date": "2026-12-14",
+     "close": 8.07,
+     "change": -1.1
+    }
+   ],
+   "market_cap": 138677954.0,
+   "shares_outstanding": 18996980.0,
+   "industry": "Water, Sewer, Pipeline, Comm & Power Line Construction",
+   "state_of_incorporation": "DE",
+   "hq": "HUNTINGTON, WV",
+   "entity_category": [
+    "Accelerated filer",
+    "Smaller reporting company"
+   ],
+   "detected_at": "2026-12-17T20:02:04+09:00"
+  },
+  {
+   "id": "0001587523-26-000039",
+   "company": "Knowles Corp",
+   "ticker": "KN",
+   "cik": 1587523,
+   "form": "8-K",
+   "items": [],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입",
+    "파트너십"
+   ],
+   "confidence": 69,
+   "summary": "“Permitted Equity Derivative Transactions” means any forward purchase, accelerated share repurchase, call option, warrant or other derivative transaction, or combination of the foregoing, with respect to the purchase by the Company of its Equity Interests; provided that the terms, conditions and cov",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1587523/000158752326000039/0001587523-26-000039-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1587523/000158752326000039/exhibit101tokn8k121526.htm",
+   "filed_at": "2026-12-16T17:43:03-05:00",
+   "filed_kst": "2026-12-17 07:43",
+   "price": 33.41,
+   "change": 4.93,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "close": 33.41,
+     "change": 4.93
+    },
+    {
+     "date": "2026-12-15",
+     "close": 31.84,
+     "change": 0.35
+    },
+    {
+     "date": "2026-12-14",
+     "close": 31.73,
+     "change": -3.11
+    }
+   ],
+   "market_cap": 2830528209.0,
+   "shares_outstanding": 84720988.0,
+   "industry": "Household Audio & Video Equipment",
+   "state_of_incorporation": "DE",
+   "hq": "ITASCA, IL",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-17T20:02:02+09:00"
+  },
   {
    "id": "0001437749-26-040059",
    "company": "StoneBridge Acquisition II Corp",
@@ -15012,586 +15588,6 @@
     "Smaller reporting company"
    ],
    "detected_at": "2026-12-11T01:45:37+09:00"
-  },
-  {
-   "id": "0001213900-26-128225",
-   "company": "J-Long Group Ltd",
-   "ticker": "JL",
-   "cik": 1948436,
-   "form": "6-K",
-   "items": [],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 56,
-   "summary": "6-K 1 ea0315054-6k_jlonggroup.htm REPORT OF FOREIGN PRIVATE ISSUER UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 6-K REPORT OF FOREIGN PRIVATE ISSUER PURSUANT TO RULE 13a-16 OR 15d-16 UNDER THE SECURITIES EXCHANGE ACT OF 1934 For the month of December 2026 Commission F",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1948436/000121390026128225/0001213900-26-128225-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1948436/000121390026128225/ea0315054-6k_jlonggroup.htm",
-   "filed_at": "2026-12-10T10:35:15-05:00",
-   "filed_kst": "2026-12-11 00:35",
-   "price": 3.97,
-   "change": 11.2,
-   "price_history": [
-    {
-     "date": "2026-12-10",
-     "close": 3.97,
-     "change": 11.2
-    },
-    {
-     "date": "2026-12-09",
-     "close": 3.57,
-     "change": -14.8
-    },
-    {
-     "date": "2026-12-08",
-     "close": 4.19,
-     "change": 6.62
-    }
-   ],
-   "market_cap": 14933953.0,
-   "shares_outstanding": 3761701.0,
-   "industry": "Retail-Apparel & Accessory Stores",
-   "state_of_incorporation": "Cayman Islands",
-   "hq": "TSUEN WAN, N.T., K3",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-11T00:36:20+09:00"
-  },
-  {
-   "id": "0001140361-26-047622",
-   "company": "Freenome, Inc.",
-   "ticker": "FRNM",
-   "cik": 2017526,
-   "form": "8-K",
-   "items": [
-    "7.01",
-    "8.01",
-    "9.01"
-   ],
-   "primary": "탑라인결과",
-   "primary_key": "topline",
-   "emoji": "📊",
-   "types": [
-    "탑라인결과"
-   ],
-   "confidence": 60,
-   "summary": "1 Freenome Announces Positive Topline Data Highlighting Strong Early-Stage Pancreatic and Liver Cancer Detection – SimpleScreen™ Pancreatic test achieved 90.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2017526/000114036126047622/0001140361-26-047622-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2017526/000114036126047622/ef20087489_ex99-1.htm",
-   "filed_at": "2026-12-10T09:28:06-05:00",
-   "filed_kst": "2026-12-10 23:28",
-   "price": 8.46,
-   "change": -1.4,
-   "price_history": [
-    {
-     "date": "2026-12-09",
-     "close": 8.46,
-     "change": -1.4
-    },
-    {
-     "date": "2026-12-08",
-     "close": 8.58,
-     "change": -5.4
-    },
-    {
-     "date": "2026-12-07",
-     "close": 9.07,
-     "change": -5.82
-    }
-   ],
-   "market_cap": 943298088.0,
-   "shares_outstanding": 111500956.0,
-   "industry": "Services-Medical Laboratories",
-   "state_of_incorporation": "DE",
-   "hq": "BRISBANE, CA",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-10T23:29:03+09:00"
-  },
-  {
-   "id": "0001493152-26-056120",
-   "company": "MICROVISION, INC.",
-   "ticker": "MVIS",
-   "cik": 65770,
-   "form": "8-K",
-   "items": [
-    "7.01",
-    "9.01"
-   ],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 56,
-   "summary": "Throughout 2026, the company has broadened and deepened its product portfolio, expanded its customer base, and established strategic partnerships that position its technology to address a growing range of applications across established and emerging markets.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/65770/000149315226056120/0001493152-26-056120-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/65770/000149315226056120/ex99-1.htm",
-   "filed_at": "2026-12-10T09:25:17-05:00",
-   "filed_kst": "2026-12-10 23:25",
-   "price": 1.0,
-   "change": -0.3,
-   "price_history": [
-    {
-     "date": "2026-12-10",
-     "close": 1.0,
-     "change": -0.3
-    },
-    {
-     "date": "2026-12-09",
-     "close": 1.0,
-     "change": 0.0
-    },
-    {
-     "date": "2026-12-08",
-     "close": 1.0,
-     "change": -4.76
-    }
-   ],
-   "market_cap": 34047688.0,
-   "shares_outstanding": 34047688.0,
-   "industry": "Electronic Components, NEC",
-   "state_of_incorporation": "DE",
-   "hq": "ORLANDO, FL",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company"
-   ],
-   "detected_at": "2026-12-10T23:26:05+09:00"
-  },
-  {
-   "id": "0001193125-26-492745",
-   "company": "Rani Therapeutics Holdings, Inc.",
-   "ticker": "RANI",
-   "cik": 1856725,
-   "form": "8-K",
-   "items": [
-    "1.01"
-   ],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 56,
-   "summary": "01 Entry into a Material Definitive Agreement License Agreement On December 10, 2026, Rani Therapeutics, LLC (“Rani LLC”), a subsidiary of Rani Therapeutics Holdings, Inc.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1856725/000119312526492745/0001193125-26-492745-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1856725/000119312526492745/d140203d8k.htm",
-   "filed_at": "2026-12-10T09:23:53-05:00",
-   "filed_kst": "2026-12-10 23:23",
-   "price": 0.57,
-   "change": 0.05,
-   "price_history": [
-    {
-     "date": "2026-12-10",
-     "close": 0.57,
-     "change": 0.05
-    },
-    {
-     "date": "2026-12-09",
-     "close": 0.57,
-     "change": -0.7
-    },
-    {
-     "date": "2026-12-08",
-     "close": 0.57,
-     "change": -1.88
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Pharmaceutical Preparations",
-   "state_of_incorporation": null,
-   "hq": "FREMONT, CA",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-10T23:24:43+09:00"
-  },
-  {
-   "id": "0001140361-26-047619",
-   "company": "Icon Energy Corp",
-   "ticker": "ICON",
-   "cik": 1995574,
-   "form": "6-K",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 59,
-   "summary": "New Co-Investment Transaction In December 2026, Icon agreed to acquire a non-controlling interest in a 50,000 DWT ECO MR product tanker built in 2012, marking its first exposure to the tanker sector.",
-   "deal_role": "acquirer",
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1995574/000114036126047619/0001140361-26-047619-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1995574/000114036126047619/ef20087461_ex99-1.htm",
-   "filed_at": "2026-12-10T09:17:46-05:00",
-   "filed_kst": "2026-12-10 23:17",
-   "price": 0.78,
-   "change": -6.02,
-   "price_history": [
-    {
-     "date": "2026-12-09",
-     "close": 0.78,
-     "change": -6.02
-    },
-    {
-     "date": "2026-12-08",
-     "close": 0.83,
-     "change": 0.36
-    },
-    {
-     "date": "2026-12-07",
-     "close": 0.83,
-     "change": -1.19
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Deep Sea Foreign Transportation of  Freight",
-   "state_of_incorporation": "Marshall Islands",
-   "hq": "NEA KIFISSIA, ATHENS",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-10T23:18:21+09:00"
-  },
-  {
-   "id": "0001104659-26-136118",
-   "company": "Pioneer Bancorp, Inc./MD",
-   "ticker": "PBFS",
-   "cik": 1769663,
-   "form": "8-K",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 63,
-   "summary": ", a New York corporation and a wholly-owned subsidiary of Pioneer (“ Merger Sub ”), have entered into an Agreement and Plan of Merger, dated as of the same date hereof (as amended or modified from time to time, the “ Merger Agreement ”), pursuant to which, among other things, Merger Sub will be merg",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1769663/000110465926136118/0001104659-26-136118-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1769663/000110465926136118/pbfs-ex99d1.htm",
-   "filed_at": "2026-12-10T09:15:42-05:00",
-   "filed_kst": "2026-12-10 23:15",
-   "price": 17.68,
-   "change": 0.06,
-   "price_history": [
-    {
-     "date": "2026-12-09",
-     "close": 17.68,
-     "change": 0.06
-    },
-    {
-     "date": "2026-12-08",
-     "close": 17.67,
-     "change": 0.06
-    },
-    {
-     "date": "2026-12-07",
-     "close": 17.66,
-     "change": -1.29
-    }
-   ],
-   "market_cap": 439323018.0,
-   "shares_outstanding": 24848587.0,
-   "industry": "Savings Institutions, Not Federally Chartered",
-   "state_of_incorporation": "MD",
-   "hq": "ALBANY, NY",
-   "entity_category": [
-    "Accelerated filer",
-    "Smaller reporting company"
-   ],
-   "detected_at": "2026-12-10T23:16:54+09:00"
-  },
-  {
-   "id": "0001213900-26-128177",
-   "company": "ROBO.AI INC.",
-   "ticker": "AIIO",
-   "cik": 1932737,
-   "form": "6-K",
-   "items": [],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 56,
-   "summary": "AI'S NEUROVIA AI SIGNS STRATEGIC PARTNERSHIP WITH CROSS POINT TARGETING A US$90 MILLION COMMERCIAL OPPORTUNITY IN THE UAE Exhibit 99.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1932737/000121390026128177/0001213900-26-128177-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1932737/000121390026128177/ea031506001ex99-1.htm",
-   "filed_at": "2026-12-10T09:15:23-05:00",
-   "filed_kst": "2026-12-10 23:15",
-   "price": 7.97,
-   "change": -8.6,
-   "price_history": [
-    {
-     "date": "2026-12-09",
-     "close": 7.97,
-     "change": -8.6
-    },
-    {
-     "date": "2026-12-08",
-     "close": 8.72,
-     "change": -10.47
-    },
-    {
-     "date": "2026-12-07",
-     "close": 9.74,
-     "change": -9.9
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Motor Vehicles & Passenger Car Bodies",
-   "state_of_incorporation": "Cayman Islands",
-   "hq": "DUBAI",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-10T23:16:05+09:00"
-  },
-  {
-   "id": "0001185185-26-005917",
-   "company": "Exascale Labs Holdings Inc.",
-   "ticker": "XLAB",
-   "cik": 2109869,
-   "form": "8-K",
-   "items": [
-    "7.01",
-    "9.01"
-   ],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 56,
-   "summary": "AI Data Center Capacity, Expected Online in Q1 2027 Multi-year agreements across three U.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2109869/000118518526005917/0001185185-26-005917-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2109869/000118518526005917/exascalex99-1.htm",
-   "filed_at": "2026-12-10T09:15:31-05:00",
-   "filed_kst": "2026-12-10 23:15",
-   "price": 1.92,
-   "change": 6.98,
-   "price_history": [
-    {
-     "date": "2026-12-09",
-     "close": 1.91,
-     "change": 6.98
-    },
-    {
-     "date": "2026-12-08",
-     "close": 1.79,
-     "change": -5.04
-    },
-    {
-     "date": "2026-12-07",
-     "close": 1.88,
-     "change": 1.34
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Services-Prepackaged Software",
-   "state_of_incorporation": "DE",
-   "hq": "HOUSTON, TX",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-10T23:16:03+09:00"
-  },
-  {
-   "id": "0001079973-26-001602",
-   "company": "Cardio Diagnostics Holdings, Inc.",
-   "ticker": "CDIO",
-   "cik": 1870144,
-   "form": "8-K",
-   "items": [
-    "7.01",
-    "9.01"
-   ],
-   "primary": "FDA",
-   "primary_key": "fda",
-   "emoji": "🏛️",
-   "types": [
-    "파트너십",
-    "FDA"
-   ],
-   "confidence": 67,
-   "summary": ", Circ Cardiovasc Interv 2023 Why NOCAD fits Wha t FDA adds P otential strategic partnerships • Life - threatening condition • Long and costly diagnosis pathway • No FDA - approved test for NOCAD • Feedback and priority review (1) • Scale testing beyond our CLIA lab PLANNED FDA PATHWAY N ext Step fo",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1870144/000107997326001602/0001079973-26-001602-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1870144/000107997326001602/ex99x1.htm",
-   "filed_at": "2026-12-10T09:08:06-05:00",
-   "filed_kst": "2026-12-10 23:08",
-   "price": 1.66,
-   "change": -2.35,
-   "price_history": [
-    {
-     "date": "2026-12-09",
-     "close": 1.66,
-     "change": -2.35
-    },
-    {
-     "date": "2026-12-08",
-     "close": 1.7,
-     "change": 3.03
-    },
-    {
-     "date": "2026-12-07",
-     "close": 1.65,
-     "change": -1.79
-    }
-   ],
-   "market_cap": 4912719.0,
-   "shares_outstanding": 2959469.0,
-   "industry": "In Vitro & In Vivo Diagnostic Substances",
-   "state_of_incorporation": "DE",
-   "hq": "CHICAGO, IL",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-10T23:08:50+09:00"
-  },
-  {
-   "id": "0001213900-26-128161",
-   "company": "IceCure Medical Ltd.",
-   "ticker": "ICCM",
-   "cik": 1584371,
-   "form": "6-K",
-   "items": [],
-   "primary": "임상통과",
-   "primary_key": "clinical",
-   "emoji": "🧪",
-   "types": [
-    "임상통과"
-   ],
-   "confidence": 60,
-   "summary": "htm PRESS RELEASE DATED DECEMBER 10, 2026 TITLED \"ICECURE REPORTS NEW CLINICAL DATA FROM PHASE III BREAST CANCER CRYOABLATION TRIAL PRESENTED AT RSNA 2026: 100% TECHNICAL SUCCESS, NO TUMOR RECURRENCES OBSERVED\" Exhibit 99.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1584371/000121390026128161/0001213900-26-128161-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1584371/000121390026128161/ea031505001ex99-1.htm",
-   "filed_at": "2026-12-10T08:45:52-05:00",
-   "filed_kst": "2026-12-10 22:45",
-   "price": 1.01,
-   "change": -11.4,
-   "price_history": [
-    {
-     "date": "2026-12-09",
-     "close": 1.01,
-     "change": -11.4
-    },
-    {
-     "date": "2026-12-08",
-     "close": 1.14,
-     "change": -8.06
-    },
-    {
-     "date": "2026-12-07",
-     "close": 1.24,
-     "change": 30.53
-    }
-   ],
-   "market_cap": 73853516.0,
-   "shares_outstanding": 73122293.0,
-   "industry": "Surgical & Medical Instruments & Apparatus",
-   "state_of_incorporation": "Israel",
-   "hq": "CAESAREA",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-10T22:50:38+09:00"
-  },
-  {
-   "id": "0001193125-26-492693",
-   "company": "CRH PUBLIC LTD CO",
-   "ticker": "CRH",
-   "cik": 849395,
-   "form": "8-K",
-   "items": [
-    "5.02",
-    "7.01",
-    "9.01"
-   ],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 59,
-   "summary": "Additionally, pursuant to the terms of the merger agreement entered into in connection with the acquisition by the Company of Arcosa, Inc.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/849395/000119312526492693/0001193125-26-492693-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/849395/000119312526492693/d121621dex991.htm",
-   "filed_at": "2026-12-10T08:35:21-05:00",
-   "filed_kst": "2026-12-10 22:35",
-   "price": 95.81,
-   "change": 0.0,
-   "price_history": [
-    {
-     "date": "2026-12-10",
-     "close": 95.81,
-     "change": 0.0
-    },
-    {
-     "date": "2026-12-09",
-     "close": 95.81,
-     "change": 3.38
-    },
-    {
-     "date": "2026-12-08",
-     "close": 92.68,
-     "change": -1.04
-    }
-   ],
-   "market_cap": 63735758253.0,
-   "shares_outstanding": 665230751.0,
-   "industry": "Cement, Hydraulic",
-   "state_of_incorporation": "Ireland",
-   "hq": "DUBLIN 16, L2",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-10T22:36:16+09:00"
   }
  ]
 }
