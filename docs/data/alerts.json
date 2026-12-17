@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-18T06:49:20+09:00",
+ "updated_at": "2026-12-18T06:54:22+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001213900-26-130559",
+   "company": "FG Imperii Acquisition Corp.",
+   "ticker": "FGII",
+   "cik": 2090452,
+   "form": "425",
+   "items": [],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 56,
+   "summary": "Since our founding in 1947, we have empowered clients through strategic partnership, forward-looking insights, and continuous innovation – providing the tools and resources to navigate change and capture opportunity.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2090452/000121390026130559/0001213900-26-130559-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2090452/000121390026130559/ea0315937-425_tzero.htm",
+   "filed_at": "2026-12-17T16:53:28-05:00",
+   "filed_kst": "2026-12-18 06:53",
+   "price": 10.15,
+   "change": 0.1,
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "close": 10.15,
+     "change": 0.1
+    },
+    {
+     "date": "2026-12-16",
+     "close": 10.14,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-15",
+     "close": 10.14,
+     "change": 0.0
+    }
+   ],
+   "market_cap": 293741000.0,
+   "shares_outstanding": 28940000.0,
+   "industry": "Security & Commodity Brokers, Dealers, Exchanges & Services",
+   "state_of_incorporation": "Cayman Islands",
+   "hq": "ITASCA, IL",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-18T06:54:20+09:00"
+  },
   {
    "id": "0001213900-26-130550",
    "company": "Proem Acquisition Corp. I",
@@ -15583,59 +15633,6 @@
     "Non-accelerated filer"
    ],
    "detected_at": "2026-12-11T21:02:12+09:00"
-  },
-  {
-   "id": "0001213900-26-128649",
-   "company": "PhenixFIN Corp",
-   "ticker": "PFX",
-   "cik": 1490349,
-   "form": "8-K",
-   "items": [
-    "2.02",
-    "9.01"
-   ],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입"
-   ],
-   "confidence": 63,
-   "summary": "04 Board of Directors Increases Share Repurchase Program from $35 million to $45 million New York, NY, December 11, 2026 -- PhenixFIN Corporation (NASDAQ: PFX, PFXNZ) (the “Company”), a publicly traded business development company, today announced its financial results for the fi",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1490349/000121390026128649/0001213900-26-128649-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1490349/000121390026128649/ea031500701ex99-1.htm",
-   "filed_at": "2026-12-11T07:00:26-05:00",
-   "filed_kst": "2026-12-11 21:00",
-   "price": 39.02,
-   "change": 0.0,
-   "price_history": [
-    {
-     "date": "2026-12-10",
-     "close": 39.02,
-     "change": 0.0
-    },
-    {
-     "date": "2026-12-09",
-     "close": 39.02,
-     "change": 0.0
-    },
-    {
-     "date": "2026-12-08",
-     "close": 39.02,
-     "change": 2.68
-    }
-   ],
-   "market_cap": 75358272.0,
-   "shares_outstanding": 1931273.0,
-   "industry": null,
-   "state_of_incorporation": "DE",
-   "hq": "NEW YORK, NY",
-   "entity_category": [
-    "Non-accelerated filer"
-   ],
-   "detected_at": "2026-12-11T21:01:32+09:00"
   }
  ]
 }
