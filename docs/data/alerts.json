@@ -1,7 +1,62 @@
 {
- "updated_at": "2026-12-18T06:19:10+09:00",
+ "updated_at": "2026-12-18T06:24:35+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001140361-26-048584",
+   "company": "Cherry Hill Mortgage Investment Corp",
+   "ticker": "CHMI",
+   "cik": 1571776,
+   "form": "8-K",
+   "items": [
+    "5.07",
+    "7.01",
+    "9.01"
+   ],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 55,
+   "summary": "The merger is expected to close on Monday, December 21, 2026, subject to the satisfaction of the remaining customary closing conditions set forth in the merger agreement and discussed in the joint proxy statement/prospectus filed with the SEC on October 8, 2026.",
+   "deal_role": "target",
+   "is_followup": true,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1571776/000114036126048584/0001140361-26-048584-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1571776/000114036126048584/ef20088101_ex99-1.htm",
+   "filed_at": "2026-12-17T16:21:42-05:00",
+   "filed_kst": "2026-12-18 06:21",
+   "price": 2.11,
+   "change": 4.98,
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "close": 2.11,
+     "change": 4.98
+    },
+    {
+     "date": "2026-12-16",
+     "close": 2.01,
+     "change": -0.5
+    },
+    {
+     "date": "2026-12-15",
+     "close": 2.02,
+     "change": -7.34
+    }
+   ],
+   "market_cap": 77959001.0,
+   "shares_outstanding": 36947394.0,
+   "industry": "Real Estate Investment Trusts",
+   "state_of_incorporation": "MD",
+   "hq": "TINTON FALLS, NJ",
+   "entity_category": [
+    "Accelerated filer",
+    "Smaller reporting company"
+   ],
+   "detected_at": "2026-12-18T06:22:35+09:00"
+  },
   {
    "id": "0002035989-26-000097",
    "company": "Amrize Ltd",
@@ -15543,59 +15598,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-11T20:03:06+09:00"
-  },
-  {
-   "id": "0001564708-26-000280",
-   "company": "NEWS CORP",
-   "ticker": "NWS",
-   "cik": 1564708,
-   "form": "8-K",
-   "items": [
-    "8.01",
-    "9.01"
-   ],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입"
-   ],
-   "confidence": 59,
-   "summary": "As previously reported, under News Corporation's (the \"Company's\") stock repurchase program (the \"Repurchase Program\"), the Company is authorized to acquire from time to time up to $1 billion in the aggregate of the Company's outstanding shares of Class A common stock and Class B common stock.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000280/0001564708-26-000280-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000280/appendix3cclassa20261210.htm",
-   "filed_at": "2026-12-10T19:10:14-05:00",
-   "filed_kst": "2026-12-11 09:10",
-   "price": 29.58,
-   "change": -2.73,
-   "price_history": [
-    {
-     "date": "2026-12-10",
-     "close": 29.58,
-     "change": -2.73
-    },
-    {
-     "date": "2026-12-09",
-     "close": 30.41,
-     "change": 0.03
-    },
-    {
-     "date": "2026-12-08",
-     "close": 30.4,
-     "change": 1.74
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Newspapers: Publishing or  Publishing & Printing",
-   "state_of_incorporation": "DE",
-   "hq": "NEW YORK, NY",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-11T20:02:23+09:00"
   }
  ]
 }
