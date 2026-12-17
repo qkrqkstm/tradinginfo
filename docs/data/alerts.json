@@ -1,7 +1,59 @@
 {
- "updated_at": "2026-12-18T06:54:22+09:00",
+ "updated_at": "2026-12-18T06:59:44+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001071236-26-000075",
+   "company": "RED RIVER BANCSHARES INC",
+   "ticker": "RRBI",
+   "cik": 1071236,
+   "form": "8-K",
+   "items": [
+    "8.01"
+   ],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 67,
+   "summary": "(the “Company”) announced that its board of directors has renewed its stock repurchase program for the Company’s common stock, no par value per share (the “Repurchase Program”).",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1071236/000107123626000075/0001071236-26-000075-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1071236/000107123626000075/rrbi-20261217.htm",
+   "filed_at": "2026-12-17T16:56:45-05:00",
+   "filed_kst": "2026-12-18 06:56",
+   "price": 89.95,
+   "change": 0.0,
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "close": 89.95,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-17",
+     "close": 89.95,
+     "change": -0.11
+    },
+    {
+     "date": "2026-12-16",
+     "close": 90.05,
+     "change": 0.31
+    }
+   ],
+   "market_cap": 592240335.0,
+   "shares_outstanding": 6584106.0,
+   "industry": "State Commercial Banks",
+   "state_of_incorporation": "LA",
+   "hq": "ALEXANDRIA, LA",
+   "entity_category": [
+    "Accelerated filer"
+   ],
+   "detected_at": "2026-12-18T06:57:42+09:00"
+  },
   {
    "id": "0001213900-26-130559",
    "company": "FG Imperii Acquisition Corp.",
@@ -15582,57 +15634,6 @@
     "Smaller reporting company"
    ],
    "detected_at": "2026-12-11T21:31:21+09:00"
-  },
-  {
-   "id": "0001213900-26-128650",
-   "company": "Metalpha Technology Holding Ltd",
-   "ticker": "MATH",
-   "cik": 1682241,
-   "form": "6-K",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A",
-    "파트너십"
-   ],
-   "confidence": 65,
-   "summary": "ACQUISITION On May 28, 2026, the Company completed the acquisition of entire equity interests of LSQ Management Limited for US$ 11,875 in cash.",
-   "deal_role": "acquirer",
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1682241/000121390026128650/0001213900-26-128650-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1682241/000121390026128650/ea031323001ex99-1.htm",
-   "filed_at": "2026-12-11T07:01:26-05:00",
-   "filed_kst": "2026-12-11 21:01",
-   "price": 0.89,
-   "change": -10.82,
-   "price_history": [
-    {
-     "date": "2026-12-10",
-     "close": 0.89,
-     "change": -10.82
-    },
-    {
-     "date": "2026-12-09",
-     "close": 1.0,
-     "change": 9.79
-    },
-    {
-     "date": "2026-12-08",
-     "close": 0.91,
-     "change": -2.47
-    }
-   ],
-   "market_cap": 41930780.0,
-   "shares_outstanding": 47113236.0,
-   "industry": "Finance Services",
-   "state_of_incorporation": "Hong Kong",
-   "hq": "WAN CHAI",
-   "entity_category": [
-    "Non-accelerated filer"
-   ],
-   "detected_at": "2026-12-11T21:02:12+09:00"
   }
  ]
 }
