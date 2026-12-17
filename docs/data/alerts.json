@@ -1,7 +1,59 @@
 {
- "updated_at": "2026-12-18T06:39:17+09:00",
+ "updated_at": "2026-12-18T06:44:49+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001213900-26-130550",
+   "company": "Proem Acquisition Corp. I",
+   "ticker": "PAAC",
+   "cik": 2087446,
+   "form": "425",
+   "items": [],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 59,
+   "summary": "(“Astro Digital”), a Delaware corporation, and Proem Acquisition Corp I (Nasdaq: PAAC) (“Proem”), a Cayman Islands exempted company, pursuant to the Merger Agreement, dated as of September 26, 2026, by and among Proem, PAAC Merger Sub I, Inc.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2087446/000121390026130550/0001213900-26-130550-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2087446/000121390026130550/ea0315915-425_proem1.htm",
+   "filed_at": "2026-12-17T16:40:33-05:00",
+   "filed_kst": "2026-12-18 06:40",
+   "price": 10.13,
+   "change": 0.1,
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "close": 10.13,
+     "change": 0.1
+    },
+    {
+     "date": "2026-12-16",
+     "close": 10.12,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-15",
+     "close": 10.12,
+     "change": 0.1
+    }
+   ],
+   "market_cap": 179537363.0,
+   "shares_outstanding": 17723333.0,
+   "industry": "Blank Checks",
+   "state_of_incorporation": "Cayman Islands",
+   "hq": "DALLAS, TX",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Smaller reporting company",
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-18T06:41:17+09:00"
+  },
   {
    "id": "0001171843-26-008141",
    "company": "WESTAMERICA BANCORPORATION",
@@ -15584,61 +15636,6 @@
     "Non-accelerated filer"
    ],
    "detected_at": "2026-12-11T21:01:32+09:00"
-  },
-  {
-   "id": "0001193125-26-493836",
-   "company": "Chewy, Inc.",
-   "ticker": "CHWY",
-   "cik": 1766502,
-   "form": "8-K",
-   "items": [
-    "1.01",
-    "7.01",
-    "9.01"
-   ],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입",
-    "주식소각"
-   ],
-   "confidence": 77,
-   "summary": "25 billion share repurchase program announced in conjunction with the Company’s third quarter fiscal 2026 financial results, which will be unaffected by this transaction.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1766502/000119312526493836/0001193125-26-493836-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1766502/000119312526493836/d192336dex991.htm",
-   "filed_at": "2026-12-11T06:54:24-05:00",
-   "filed_kst": "2026-12-11 20:54",
-   "price": 25.78,
-   "change": -2.27,
-   "price_history": [
-    {
-     "date": "2026-12-10",
-     "close": 25.78,
-     "change": -2.27
-    },
-    {
-     "date": "2026-12-09",
-     "close": 26.38,
-     "change": 28.25
-    },
-    {
-     "date": "2026-12-08",
-     "close": 20.57,
-     "change": 0.83
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Retail-Catalog & Mail-Order Houses",
-   "state_of_incorporation": "DE",
-   "hq": "PLANTATION, FL",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-11T20:55:32+09:00"
   }
  ]
 }
