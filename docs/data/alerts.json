@@ -1,7 +1,60 @@
 {
- "updated_at": "2026-12-17T20:04:43+09:00",
+ "updated_at": "2026-12-17T20:09:33+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001493152-26-057103",
+   "company": "SBC Medical Group Holdings Inc",
+   "ticker": "SBC",
+   "cik": 1930313,
+   "form": "8-K",
+   "items": [
+    "1.01",
+    "5.02"
+   ],
+   "primary": "지수편입",
+   "primary_key": "index",
+   "emoji": "📈",
+   "types": [
+    "지수편입"
+   ],
+   "confidence": 57,
+   "summary": "In September 2024, the Company was listed on Nasdaq, and in June 2025, it was selected for inclusion in the Russell 3000® Index, a broad benchmark of the U.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1930313/000149315226057103/0001493152-26-057103-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1930313/000149315226057103/ex99-1.htm",
+   "filed_at": "2026-12-17T06:04:45-05:00",
+   "filed_kst": "2026-12-17 20:04",
+   "price": 6.05,
+   "change": -4.12,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "close": 6.05,
+     "change": -4.12
+    },
+    {
+     "date": "2026-12-15",
+     "close": 6.31,
+     "change": -3.81
+    },
+    {
+     "date": "2026-12-14",
+     "close": 6.56,
+     "change": 2.18
+    }
+   ],
+   "market_cap": 622224005.0,
+   "shares_outstanding": 102846943.0,
+   "industry": "Services-Offices & Clinics of  Doctors of  Medicine",
+   "state_of_incorporation": "DE",
+   "hq": "IRVINE, CA",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-17T20:05:30+09:00"
+  },
   {
    "id": "0001213900-26-130218",
    "company": "Silicon Valley Acquisition Corp.",
@@ -15531,63 +15584,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-11T02:12:58+09:00"
-  },
-  {
-   "id": "0000058361-26-000083",
-   "company": "LEE ENTERPRISES, Inc",
-   "ticker": "LEE",
-   "cik": 58361,
-   "form": "8-K",
-   "items": [
-    "2.02",
-    "5.08",
-    "7.01",
-    "8.01"
-   ],
-   "primary": "대형계약",
-   "primary_key": "contract",
-   "emoji": "📝",
-   "types": [
-    "대형계약",
-    "가이던스상향"
-   ],
-   "confidence": 64,
-   "summary": "2027 Fiscal Year Outlook: Adjusted EBITDA (1) YOY growth in the low single digits (9) Debt and Liquidity: The Company has $450 million of debt outstanding under our Credit Agreement with BH Finance.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/58361/000005836126000083/0000058361-26-000083-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/58361/000005836126000083/lee-2026927xexx991.htm",
-   "filed_at": "2026-12-10T11:44:54-05:00",
-   "filed_kst": "2026-12-11 01:44",
-   "price": 7.83,
-   "change": 5.95,
-   "price_history": [
-    {
-     "date": "2026-12-10",
-     "close": 7.83,
-     "change": 5.95
-    },
-    {
-     "date": "2026-12-09",
-     "close": 7.39,
-     "change": 4.23
-    },
-    {
-     "date": "2026-12-08",
-     "close": 7.09,
-     "change": -1.66
-    }
-   ],
-   "market_cap": 174546705.0,
-   "shares_outstanding": 22292044.0,
-   "industry": "Newspapers: Publishing or  Publishing & Printing",
-   "state_of_incorporation": "DE",
-   "hq": "DAVENPORT, IA",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company"
-   ],
-   "detected_at": "2026-12-11T01:45:37+09:00"
   }
  ]
 }
