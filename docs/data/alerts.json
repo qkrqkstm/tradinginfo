@@ -1,7 +1,61 @@
 {
- "updated_at": "2026-12-17T21:04:41+09:00",
+ "updated_at": "2026-12-17T21:09:38+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001628280-26-079909",
+   "company": "FACTSET RESEARCH SYSTEMS INC",
+   "ticker": "FDS",
+   "cik": 1013237,
+   "form": "8-K",
+   "items": [
+    "2.02",
+    "5.07",
+    "9.01"
+   ],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 62,
+   "summary": "FactSet's Board of Directors approved $1 billion in share repurchase authority superseding the existing share repurchase authorization.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1013237/000162828026079909/0001628280-26-079909-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1013237/000162828026079909/fdsq12027earningsrelease.htm",
+   "filed_at": "2026-12-17T07:05:24-05:00",
+   "filed_kst": "2026-12-17 21:05",
+   "price": 302.51,
+   "change": -0.0,
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "close": 302.51,
+     "change": -0.0
+    },
+    {
+     "date": "2026-12-16",
+     "close": 302.51,
+     "change": 3.84
+    },
+    {
+     "date": "2026-12-15",
+     "close": 291.32,
+     "change": -2.88
+    }
+   ],
+   "market_cap": 10665189707.0,
+   "shares_outstanding": 35255660.0,
+   "industry": "Services-Computer Programming, Data Processing, Etc.",
+   "state_of_incorporation": "DE",
+   "hq": "NORWALK, CT",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-17T21:06:58+09:00"
+  },
   {
    "id": "0001628280-26-079908",
    "company": "GENERAL MILLS INC",
@@ -15529,59 +15583,6 @@
     "Smaller reporting company"
    ],
    "detected_at": "2026-12-11T06:12:55+09:00"
-  },
-  {
-   "id": "0001193125-26-493188",
-   "company": "GEN Restaurant Group, Inc.",
-   "ticker": "GENK",
-   "cik": 1891856,
-   "form": "8-K",
-   "items": [],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십",
-    "대형계약"
-   ],
-   "confidence": 61,
-   "summary": "It also gives effect to the transfer of five restaurants (Edison, Jacksonville, Mountain View, San Antonio and Sacramento, the “JV Restaurants”) to a joint venture with Chubby Group in which the Company holds 49%.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1891856/000119312526493188/0001193125-26-493188-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1891856/000119312526493188/d129348dex992.htm",
-   "filed_at": "2026-12-10T16:08:14-05:00",
-   "filed_kst": "2026-12-11 06:08",
-   "price": 0.76,
-   "change": 16.59,
-   "price_history": [
-    {
-     "date": "2026-12-10",
-     "close": 0.76,
-     "change": 16.59
-    },
-    {
-     "date": "2026-12-09",
-     "close": 0.65,
-     "change": 3.17
-    },
-    {
-     "date": "2026-12-08",
-     "close": 0.63,
-     "change": -6.24
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Retail-Eating  Places",
-   "state_of_incorporation": "DE",
-   "hq": "CERRITOS, CA",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-11T06:09:01+09:00"
   }
  ]
 }
