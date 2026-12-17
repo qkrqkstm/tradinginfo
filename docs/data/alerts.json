@@ -1,7 +1,60 @@
 {
- "updated_at": "2026-12-18T06:35:11+09:00",
+ "updated_at": "2026-12-18T06:39:17+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001171843-26-008141",
+   "company": "WESTAMERICA BANCORPORATION",
+   "ticker": "WABC",
+   "cik": 311094,
+   "form": "8-K",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 59,
+   "summary": "1 Westamerica Bancorporation Announces Stock Repurchase Plan SAN RAFAEL, Calif.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/311094/000117184326008141/0001171843-26-008141-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/311094/000117184326008141/f8k_121726.htm",
+   "filed_at": "2026-12-17T16:34:33-05:00",
+   "filed_kst": "2026-12-18 06:34",
+   "price": 52.64,
+   "change": 0.63,
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "close": 52.64,
+     "change": 0.63
+    },
+    {
+     "date": "2026-12-16",
+     "close": 52.31,
+     "change": -0.19
+    },
+    {
+     "date": "2026-12-15",
+     "close": 52.41,
+     "change": -2.42
+    }
+   ],
+   "market_cap": 1215843820.0,
+   "shares_outstanding": 23097337.0,
+   "industry": "National Commercial Banks",
+   "state_of_incorporation": "CA",
+   "hq": "SAN RAFAEL, CA",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-18T06:35:37+09:00"
+  },
   {
    "id": "0001193125-26-501423",
    "company": "Ingram Micro Holding Corp",
@@ -15586,42 +15639,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-11T20:55:32+09:00"
-  },
-  {
-   "id": "0001213900-26-128633",
-   "company": "Crown PropTech Acquisitions",
-   "ticker": "CPTKW",
-   "cik": 1827899,
-   "form": "425",
-   "items": [
-    "8.01"
-   ],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 59,
-   "summary": "” CPTK agreed to use reasonable best efforts to qualify the Class A ordinary shares to trade on OTC Markets under the business combination agreement relating to its previously announced proposed business combination (the “Proposed Business Combination”) with Mkango Rare Earths Limited, a BVI busines",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1827899/000121390026128633/0001213900-26-128633-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1827899/000121390026128633/ea0315230-8k425_crown.htm",
-   "filed_at": "2026-12-11T06:20:39-05:00",
-   "filed_kst": "2026-12-11 20:20",
-   "price": null,
-   "change": null,
-   "price_history": [],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Wholesale-Hardware",
-   "state_of_incorporation": "Cayman Islands",
-   "hq": "NEW YORK, NY",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-11T20:21:11+09:00"
   }
  ]
 }
