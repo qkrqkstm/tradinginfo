@@ -1,7 +1,60 @@
 {
- "updated_at": "2026-12-17T21:24:34+09:00",
+ "updated_at": "2026-12-17T21:29:23+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001193125-26-500300",
+   "company": "SAB Biotherapeutics, Inc.",
+   "ticker": "SABS",
+   "cik": 1833214,
+   "form": "8-K",
+   "items": [
+    "7.01",
+    "9.01"
+   ],
+   "primary": "탑라인결과",
+   "primary_key": "topline",
+   "emoji": "📊",
+   "types": [
+    "탑라인결과"
+   ],
+   "confidence": 60,
+   "summary": "EX-99.1 2 sabs-ex99_1.htm EX-99.1 EX-99.1 EXHIBIT 99.1 SAB BIO Completes Enrollment in Pivotal SAFEGUARD Study of SAB-142 in Newly Diagnosed Stage 3 Type 1 Diabetes Enrollment completed in SAFEGUARD as planned in 2026, with 177 participants randomized, reflecting strong interest from the T1D communi",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1833214/000119312526500300/0001193125-26-500300-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1833214/000119312526500300/sabs-ex99_1.htm",
+   "filed_at": "2026-12-17T07:25:03-05:00",
+   "filed_kst": "2026-12-17 21:25",
+   "price": 3.26,
+   "change": 1.56,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "close": 3.26,
+     "change": 1.56
+    },
+    {
+     "date": "2026-12-15",
+     "close": 3.21,
+     "change": 3.55
+    },
+    {
+     "date": "2026-12-14",
+     "close": 3.1,
+     "change": -1.59
+    }
+   ],
+   "market_cap": 293689589.0,
+   "shares_outstanding": 90088831.0,
+   "industry": "Biological Products, (No Diagnostic Substances)",
+   "state_of_incorporation": "DE",
+   "hq": "MIAMI BEACH, FL",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-17T21:25:36+09:00"
+  },
   {
    "id": "0001628280-26-079909",
    "company": "FACTSET RESEARCH SYSTEMS INC",
@@ -15529,60 +15582,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-11T06:16:11+09:00"
-  },
-  {
-   "id": "0000023197-26-000134",
-   "company": "COMTECH TELECOMMUNICATIONS CORP /DE/",
-   "ticker": "CMTL",
-   "cik": 23197,
-   "form": "8-K",
-   "items": [
-    "2.02",
-    "9.01"
-   ],
-   "primary": "대형계약",
-   "primary_key": "contract",
-   "emoji": "📝",
-   "types": [
-    "대형계약"
-   ],
-   "confidence": 55,
-   "summary": "Key contract awards during the first quarter of fiscal 2027 included: • in excess of $46.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/23197/000002319726000134/0000023197-26-000134-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/23197/000002319726000134/fy27q1ex991earningsrelease.htm",
-   "filed_at": "2026-12-10T16:12:03-05:00",
-   "filed_kst": "2026-12-11 06:12",
-   "price": 0.99,
-   "change": 0.02,
-   "price_history": [
-    {
-     "date": "2026-12-10",
-     "close": 0.99,
-     "change": 0.02
-    },
-    {
-     "date": "2026-12-10",
-     "close": 0.99,
-     "change": -0.62
-    },
-    {
-     "date": "2026-12-09",
-     "close": 1.0,
-     "change": 0.0
-    }
-   ],
-   "market_cap": 30637661.0,
-   "shares_outstanding": 30947132.0,
-   "industry": "Radio & Tv Broadcasting & Communications Equipment",
-   "state_of_incorporation": "DE",
-   "hq": "CHANDLER, AZ",
-   "entity_category": [
-    "Accelerated filer",
-    "Smaller reporting company"
-   ],
-   "detected_at": "2026-12-11T06:12:55+09:00"
   }
  ]
 }
