@@ -1,7 +1,58 @@
 {
- "updated_at": "2026-12-17T22:14:32+09:00",
+ "updated_at": "2026-12-17T22:19:31+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001104659-26-138106",
+   "company": "Black Spade Acquisition III Co",
+   "ticker": "BIII",
+   "cik": 2087087,
+   "form": "425",
+   "items": [],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A",
+    "대형계약"
+   ],
+   "confidence": 69,
+   "summary": "Astrum and BIII have entered into a definitive business combination agreement, and the proposed transaction is expected to close by the end of 2026, subject to regulatory and shareholder approvals, and other customary closing conditions.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2087087/000110465926138106/0001104659-26-138106-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2087087/000110465926138106/tm2632180d1_425.htm",
+   "filed_at": "2026-12-17T08:15:17-05:00",
+   "filed_kst": "2026-12-17 22:15",
+   "price": 8.58,
+   "change": -17.02,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "close": 8.58,
+     "change": -17.02
+    },
+    {
+     "date": "2026-12-15",
+     "close": 10.34,
+     "change": 0.1
+    },
+    {
+     "date": "2026-12-14",
+     "close": 10.33,
+     "change": 0.1
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Communications Services, NEC",
+   "state_of_incorporation": "Hong Kong",
+   "hq": "CENTRAL",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-17T22:15:43+09:00"
+  },
   {
    "id": "0001753926-26-002442",
    "company": "CLEARONE INC",
@@ -15541,56 +15592,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-11T06:21:17+09:00"
-  },
-  {
-   "id": "0001104659-26-136256",
-   "company": "Rainier Acquisition Corp",
-   "ticker": "RNAQ",
-   "cik": 2147219,
-   "form": "425",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 59,
-   "summary": "001-43462) This filing relates to the proposed business combination contemplated by that certain Business Combination Agreement, dated as of December 10, 2026, by and among Rainier Acquisition Corporation, a Cayman Islands exempted company (“Rainier”), Rainier Merger Sub, Inc.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2147219/000110465926136256/0001104659-26-136256-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2147219/000110465926136256/tm2631686d3_425.htm",
-   "filed_at": "2026-12-10T16:18:53-05:00",
-   "filed_kst": "2026-12-11 06:18",
-   "price": 10.05,
-   "change": 0.5,
-   "price_history": [
-    {
-     "date": "2026-12-10",
-     "close": 10.05,
-     "change": 0.5
-    },
-    {
-     "date": "2026-12-09",
-     "close": 10.0,
-     "change": 0.0
-    },
-    {
-     "date": "2026-12-08",
-     "close": 10.0,
-     "change": 0.0
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Blank Checks",
-   "state_of_incorporation": "Cayman Islands",
-   "hq": "NEW YORK, NY",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-11T06:19:45+09:00"
   }
  ]
 }
