@@ -1,7 +1,58 @@
 {
- "updated_at": "2026-12-18T06:14:38+09:00",
+ "updated_at": "2026-12-18T06:19:10+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0002035989-26-000097",
+   "company": "Amrize Ltd",
+   "ticker": "AMRZ",
+   "cik": 2035989,
+   "form": "8-K",
+   "items": [],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입",
+    "주식소각"
+   ],
+   "confidence": 73,
+   "summary": "01 per share, repurchased by the Company under its share repurchase program, became effective upon registration of the corresponding amendment to the Company’s Articles of Association with the Commercial Register of the Canton of Zug, Switzerland.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2035989/000203598926000097/0002035989-26-000097-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2035989/000203598926000097/ex31-form8xkxarticlesofa12.htm",
+   "filed_at": "2026-12-17T16:16:12-05:00",
+   "filed_kst": "2026-12-18 06:16",
+   "price": 42.68,
+   "change": 0.09,
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "close": 42.68,
+     "change": 0.09
+    },
+    {
+     "date": "2026-12-16",
+     "close": 42.64,
+     "change": 0.88
+    },
+    {
+     "date": "2026-12-15",
+     "close": 42.27,
+     "change": -0.56
+    }
+   ],
+   "market_cap": 22722464781.0,
+   "shares_outstanding": 532391396.0,
+   "industry": "Cement, Hydraulic",
+   "state_of_incorporation": "Switzerland",
+   "hq": "ZUG",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-18T06:17:21+09:00"
+  },
   {
    "id": "0001104659-26-138454",
    "company": "ACCENDRA HEALTH INC/VA/",
@@ -15545,56 +15596,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-11T20:02:23+09:00"
-  },
-  {
-   "id": "0001193125-26-493606",
-   "company": "MasterBrand, Inc.",
-   "ticker": "MBC",
-   "cik": 1941365,
-   "form": "8-K",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 59,
-   "summary": "“ Acquisition Agreement ” means that certain Agreement and Plan of Merger, dated as of August 5, 2025, among the Borrower, Maple Merger Sub, Inc.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1941365/000119312526493606/0001193125-26-493606-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1941365/000119312526493606/d123351dex101.htm",
-   "filed_at": "2026-12-10T19:40:09-05:00",
-   "filed_kst": "2026-12-11 09:40",
-   "price": 5.89,
-   "change": -8.54,
-   "price_history": [
-    {
-     "date": "2026-12-10",
-     "close": 5.89,
-     "change": -8.54
-    },
-    {
-     "date": "2026-12-09",
-     "close": 6.44,
-     "change": 1.74
-    },
-    {
-     "date": "2026-12-08",
-     "close": 6.33,
-     "change": -2.01
-    }
-   ],
-   "market_cap": 1198891494.0,
-   "shares_outstanding": 203546943.0,
-   "industry": "Wood Household Furniture, (No Upholstered)",
-   "state_of_incorporation": "DE",
-   "hq": "BEACHWOOD, OH",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-11T20:02:21+09:00"
   }
  ]
 }
