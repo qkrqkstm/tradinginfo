@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-17T20:19:18+09:00",
+ "updated_at": "2026-12-17T20:24:18+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001104659-26-138037",
+   "company": "IHS Holding Ltd",
+   "ticker": "IHS",
+   "cik": 1876183,
+   "form": "6-K",
+   "items": [],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 63,
+   "summary": "Form 20-F x Form 40-F ¨ Extension of the End Date under the Merger Agreement As previously disclosed, on August 4, 2026, IHS Holding Limited (the “Company”) held an Extraordinary General Meeting of shareholders (the “EGM”) to consider certain proposals related to the Agreement and Plan of Merger (th",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1876183/000110465926138037/0001104659-26-138037-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1876183/000110465926138037/tm2629304d4_6k.htm",
+   "filed_at": "2026-12-17T06:23:03-05:00",
+   "filed_kst": "2026-12-17 20:23",
+   "price": 8.5,
+   "change": -1.39,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "close": 8.5,
+     "change": -1.39
+    },
+    {
+     "date": "2026-12-15",
+     "close": 8.62,
+     "change": 1.29
+    },
+    {
+     "date": "2026-12-14",
+     "close": 8.51,
+     "change": 0.12
+    }
+   ],
+   "market_cap": 2851930387.0,
+   "shares_outstanding": 335521222.0,
+   "industry": "Radiotelephone Communications",
+   "state_of_incorporation": "Mauritius",
+   "hq": "LONDON",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-17T20:23:46+09:00"
+  },
   {
    "id": "0001493152-26-057103",
    "company": "SBC Medical Group Holdings Inc",
@@ -15528,62 +15578,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-11T03:08:00+09:00"
-  },
-  {
-   "id": "0001193125-26-492920",
-   "company": "CoastalSouth Bancshares, Inc.",
-   "ticker": "COSO",
-   "cik": 1297107,
-   "form": "8-K",
-   "items": [
-    "7.01",
-    "8.01",
-    "9.01"
-   ],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입"
-   ],
-   "confidence": 63,
-   "summary": "Announces Stock Repurchase Plan ATLANTA, GA (December 10, 2026) -- CoastalSouth Bancshares, Inc.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1297107/000119312526492920/0001193125-26-492920-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1297107/000119312526492920/coso-ex99_1.htm",
-   "filed_at": "2026-12-10T12:12:14-05:00",
-   "filed_kst": "2026-12-11 02:12",
-   "price": 26.56,
-   "change": 0.99,
-   "price_history": [
-    {
-     "date": "2026-12-10",
-     "close": 26.56,
-     "change": 0.99
-    },
-    {
-     "date": "2026-12-09",
-     "close": 26.3,
-     "change": -0.08
-    },
-    {
-     "date": "2026-12-08",
-     "close": 26.32,
-     "change": -0.04
-    }
-   ],
-   "market_cap": 310047044.0,
-   "shares_outstanding": 11673458.0,
-   "industry": "State Commercial Banks",
-   "state_of_incorporation": null,
-   "hq": "ATLANTA, GA",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-11T02:12:58+09:00"
   }
  ]
 }
