@@ -1,7 +1,61 @@
 {
- "updated_at": "2026-12-17T21:29:23+09:00",
+ "updated_at": "2026-12-17T21:34:28+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001193125-26-500304",
+   "company": "Climb Bio, Inc.",
+   "ticker": "CLYM",
+   "cik": 1768446,
+   "form": "8-K",
+   "items": [
+    "1.01"
+   ],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 56,
+   "summary": "(the “Company”), and Cancer Research Technology Limited (“CRH”) entered into an amended and restated license agreement (the “Amended and Restated License Agreement”) pursuant to which the parties amended and restated the amended and restated license agreement dated January 11, 2024, by and between T",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1768446/000119312526500304/0001193125-26-500304-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1768446/000119312526500304/clym-20261214.htm",
+   "filed_at": "2026-12-17T07:30:14-05:00",
+   "filed_kst": "2026-12-17 21:30",
+   "price": 12.38,
+   "change": 0.73,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "close": 12.38,
+     "change": 0.73
+    },
+    {
+     "date": "2026-12-15",
+     "close": 12.29,
+     "change": 3.02
+    },
+    {
+     "date": "2026-12-14",
+     "close": 11.93,
+     "change": 1.27
+    }
+   ],
+   "market_cap": 727178644.0,
+   "shares_outstanding": 58738178.0,
+   "industry": "Pharmaceutical Preparations",
+   "state_of_incorporation": "DE",
+   "hq": "WELLESLEY HILLS, MA",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Smaller reporting company",
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-17T21:31:31+09:00"
+  },
   {
    "id": "0001193125-26-500300",
    "company": "SAB Biotherapeutics, Inc.",
@@ -15529,59 +15583,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-11T06:16:13+09:00"
-  },
-  {
-   "id": "0001193125-26-493232",
-   "company": "Madison Square Garden Entertainment Corp.",
-   "ticker": "MSGE",
-   "cik": 1952073,
-   "form": "8-K",
-   "items": [
-    "5.07",
-    "8.01"
-   ],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입"
-   ],
-   "confidence": 59,
-   "summary": "On December 10, 2026, the Board of Directors authorized a share repurchase program to repurchase up to $100 million of the Company’s Class A common stock.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1952073/000119312526493232/0001193125-26-493232-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1952073/000119312526493232/d130067d8k.htm",
-   "filed_at": "2026-12-10T16:15:17-05:00",
-   "filed_kst": "2026-12-11 06:15",
-   "price": 86.53,
-   "change": 0.0,
-   "price_history": [
-    {
-     "date": "2026-12-10",
-     "close": 86.53,
-     "change": 0.0
-    },
-    {
-     "date": "2026-12-10",
-     "close": 86.53,
-     "change": 0.43
-    },
-    {
-     "date": "2026-12-09",
-     "close": 86.16,
-     "change": 1.46
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Services-Miscellaneous Amusement & Recreation",
-   "state_of_incorporation": "NV",
-   "hq": "NEW YORK, NY",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-11T06:16:11+09:00"
   }
  ]
 }
