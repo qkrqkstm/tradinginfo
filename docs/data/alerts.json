@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-17T20:44:16+09:00",
+ "updated_at": "2026-12-17T20:49:42+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001437749-26-040089",
+   "company": "Bullish",
+   "ticker": "BLSH",
+   "cik": 1872195,
+   "form": "6-K",
+   "items": [],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 59,
+   "summary": "In May 2026, Bullish agreed to acquire Equiniti in a $4.",
+   "deal_role": "acquirer",
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1872195/000143774926040089/0001437749-26-040089-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1872195/000143774926040089/ex_1059479.htm",
+   "filed_at": "2026-12-17T06:45:41-05:00",
+   "filed_kst": "2026-12-17 20:45",
+   "price": 22.63,
+   "change": 2.35,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "close": 22.63,
+     "change": 2.35
+    },
+    {
+     "date": "2026-12-15",
+     "close": 22.11,
+     "change": 3.85
+    },
+    {
+     "date": "2026-12-14",
+     "close": 21.29,
+     "change": 0.66
+    }
+   ],
+   "market_cap": 3413371519.0,
+   "shares_outstanding": 150833916.0,
+   "industry": "Finance Services",
+   "state_of_incorporation": "Cayman Islands",
+   "hq": "GEORGE TOWN",
+   "entity_category": [
+    "Non-accelerated filer"
+   ],
+   "detected_at": "2026-12-17T20:46:51+09:00"
+  },
   {
    "id": "0001467373-26-000056",
    "company": "Accenture plc",
@@ -15534,57 +15584,6 @@
     "Smaller reporting company"
    ],
    "detected_at": "2026-12-11T06:04:19+09:00"
-  },
-  {
-   "id": "0001683168-26-009412",
-   "company": "ATHENA GOLD CORP",
-   "ticker": "AHNRF",
-   "cik": 1304409,
-   "form": "6-K",
-   "items": [],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 56,
-   "summary": "Meanwhile, Athena maintains a 20% interest in the Excelsior Springs project, located in the prolific Walker Lane Trend in Nevada, where it is currently being advanced under a joint venture with Mammoth Minerals Limited.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1304409/000168316826009412/0001683168-26-009412-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1304409/000168316826009412/athena_ex9902.htm",
-   "filed_at": "2026-12-10T15:32:20-05:00",
-   "filed_kst": "2026-12-11 05:32",
-   "price": 0.15,
-   "change": 0.0,
-   "price_history": [
-    {
-     "date": "2026-12-09",
-     "close": 0.15,
-     "change": 0.0
-    },
-    {
-     "date": "2026-12-08",
-     "close": 0.15,
-     "change": 0.0
-    },
-    {
-     "date": "2026-12-07",
-     "close": 0.15,
-     "change": 15.38
-    }
-   ],
-   "market_cap": 4735130.0,
-   "shares_outstanding": 31567535.0,
-   "industry": "Gold and Silver Ores",
-   "state_of_incorporation": "British Columbia, Canada",
-   "hq": "TORONTO",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-11T05:33:17+09:00"
   }
  ]
 }
