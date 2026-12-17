@@ -1,7 +1,61 @@
 {
- "updated_at": "2026-12-17T22:59:35+09:00",
+ "updated_at": "2026-12-17T23:04:42+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001062993-26-006594",
+   "company": "Enertopia Corp.",
+   "ticker": "ENRT",
+   "cik": 1346022,
+   "form": "8-K",
+   "items": [
+    "7.01",
+    "9.01"
+   ],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 56,
+   "summary": "Looking Forward Towards 2027, the Company is continuing to explore strategic alternatives which may include without limitation; the sale of the Company merger or other business combinations such as [LEGAL-ENTITY-LIST] or other strategic alliances.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1346022/000106299326006594/0001062993-26-006594-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1346022/000106299326006594/form8k.htm",
+   "filed_at": "2026-12-17T09:02:16-05:00",
+   "filed_kst": "2026-12-17 23:02",
+   "price": 0.02,
+   "change": -33.0,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "close": 0.02,
+     "change": -33.0
+    },
+    {
+     "date": "2026-12-15",
+     "close": 0.03,
+     "change": 1.69
+    },
+    {
+     "date": "2026-12-14",
+     "close": 0.03,
+     "change": 31.7
+    }
+   ],
+   "market_cap": 206788.0,
+   "shares_outstanding": 10339394.0,
+   "industry": "Metal Mining",
+   "state_of_incorporation": "NV",
+   "hq": "KELOWNA, A1",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Smaller reporting company"
+   ],
+   "detected_at": "2026-12-17T23:03:23+09:00"
+  },
   {
    "id": "0001175680-26-000047",
    "company": "CytoDyn Inc.",
@@ -15546,56 +15600,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-11T07:01:56+09:00"
-  },
-  {
-   "id": "0001829126-26-013357",
-   "company": "NEONC TECHNOLOGIES HOLDINGS, INC.",
-   "ticker": "NTHI",
-   "cik": 1979414,
-   "form": "8-K",
-   "items": [],
-   "primary": "임상통과",
-   "primary_key": "clinical",
-   "emoji": "🧪",
-   "types": [
-    "임상통과"
-   ],
-   "confidence": 60,
-   "summary": "Earlier this year, NeOnc reported that the NEO100-01 Phase 2a study met its primary endpoint, with six-month progression-free survival of 48.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1979414/000182912626013357/0001829126-26-013357-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1979414/000182912626013357/neonctechnologies_ex99-2.htm",
-   "filed_at": "2026-12-10T17:00:20-05:00",
-   "filed_kst": "2026-12-11 07:00",
-   "price": 2.88,
-   "change": 23.61,
-   "price_history": [
-    {
-     "date": "2026-12-10",
-     "close": 2.88,
-     "change": 23.61
-    },
-    {
-     "date": "2026-12-09",
-     "close": 2.33,
-     "change": 5.43
-    },
-    {
-     "date": "2026-12-08",
-     "close": 2.21,
-     "change": 15.1
-    }
-   ],
-   "market_cap": 83089693.0,
-   "shares_outstanding": 28850588.0,
-   "industry": "Pharmaceutical Preparations",
-   "state_of_incorporation": "DE",
-   "hq": "CALABASAS, CA",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-11T07:01:21+09:00"
   }
  ]
 }
