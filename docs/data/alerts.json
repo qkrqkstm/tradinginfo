@@ -1,7 +1,60 @@
 {
- "updated_at": "2026-12-17T20:29:41+09:00",
+ "updated_at": "2026-12-17T20:35:01+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001104659-26-138046",
+   "company": "Net Power Inc.",
+   "ticker": "NPWR",
+   "cik": 1845437,
+   "form": "8-K",
+   "items": [
+    "1.01",
+    "9.01"
+   ],
+   "primary": "대형계약",
+   "primary_key": "contract",
+   "emoji": "📝",
+   "types": [
+    "대형계약"
+   ],
+   "confidence": 55,
+   "summary": "2 (as so amended, the “Extension Agreement”), the $3.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1845437/000110465926138046/0001104659-26-138046-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1845437/000110465926138046/tm2632128d1_8k.htm",
+   "filed_at": "2026-12-17T06:32:51-05:00",
+   "filed_kst": "2026-12-17 20:32",
+   "price": 0.78,
+   "change": 0.03,
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "close": 0.78,
+     "change": 0.03
+    },
+    {
+     "date": "2026-12-16",
+     "close": 0.78,
+     "change": 1.55
+    },
+    {
+     "date": "2026-12-15",
+     "close": 0.77,
+     "change": 6.93
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Electrical Industrial Apparatus",
+   "state_of_incorporation": "DE",
+   "hq": "HOUSTON, TX",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-17T20:33:51+09:00"
+  },
   {
    "id": "0001104659-26-138037",
    "company": "IHS Holding Ltd",
@@ -15528,56 +15581,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-11T04:45:56+09:00"
-  },
-  {
-   "id": "0001654954-26-010483",
-   "company": "HSBC HOLDINGS PLC",
-   "ticker": "HSBC",
-   "cik": 1089113,
-   "form": "6-K",
-   "items": [],
-   "primary": "주식소각",
-   "primary_key": "retirement",
-   "emoji": "🔥",
-   "types": [
-    "주식소각"
-   ],
-   "confidence": 59,
-   "summary": "pdf *This represents the Company's issued ordinary share capital and total voting rights following the cancellation of the shares referred to above which have been repurchased today on the UK Venues.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426010483/0001654954-26-010483-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426010483/a8398g.htm",
-   "filed_at": "2026-12-10T13:07:22-05:00",
-   "filed_kst": "2026-12-11 03:07",
-   "price": 80.27,
-   "change": 0.0,
-   "price_history": [
-    {
-     "date": "2026-12-10",
-     "close": 80.27,
-     "change": 0.0
-    },
-    {
-     "date": "2026-12-10",
-     "close": 80.27,
-     "change": -1.87
-    },
-    {
-     "date": "2026-12-09",
-     "close": 81.8,
-     "change": 0.18
-    }
-   ],
-   "market_cap": 1378656503723.0,
-   "shares_outstanding": 17175239862.0,
-   "industry": "Savings Institution, Federally Chartered",
-   "state_of_incorporation": null,
-   "hq": "LONDON, X0",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-11T03:08:00+09:00"
   }
  ]
 }
