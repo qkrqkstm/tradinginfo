@@ -1,7 +1,115 @@
 {
- "updated_at": "2026-12-17T21:59:33+09:00",
+ "updated_at": "2026-12-17T22:05:09+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001437749-26-040093",
+   "company": "Aqua Metals, Inc.",
+   "ticker": "AQMS",
+   "cik": 1621832,
+   "form": "8-K",
+   "items": [
+    "1.01",
+    "2.03",
+    "3.02",
+    "8.01"
+   ],
+   "primary": "FDA",
+   "primary_key": "fda",
+   "emoji": "🏛️",
+   "types": [
+    "M&A",
+    "FDA"
+   ],
+   "confidence": 70,
+   "summary": "brain metastases program through initial readout and the planned FDA pre-market approval (PMA) submission, and to advance the CRS/ICANS program into the clinic.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1621832/000143774926040093/0001437749-26-040093-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1621832/000143774926040093/aqms20261216_8k.htm",
+   "filed_at": "2026-12-17T08:03:06-05:00",
+   "filed_kst": "2026-12-17 22:03",
+   "price": 1.08,
+   "change": 5.88,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "close": 1.08,
+     "change": 5.88
+    },
+    {
+     "date": "2026-12-15",
+     "close": 1.02,
+     "change": -0.97
+    },
+    {
+     "date": "2026-12-14",
+     "close": 1.03,
+     "change": -7.21
+    }
+   ],
+   "market_cap": 3892821.0,
+   "shares_outstanding": 3604464.0,
+   "industry": "Secondary Smelting & Refining of  Nonferrous Metals",
+   "state_of_incorporation": "DE",
+   "hq": "MCCARRAN, NV",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Smaller reporting company"
+   ],
+   "detected_at": "2026-12-17T22:03:39+09:00"
+  },
+  {
+   "id": "0001213900-26-130278",
+   "company": "Radiopharm Theranostics Ltd",
+   "ticker": "RADX",
+   "cik": 1949257,
+   "form": "6-K",
+   "items": [],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 60,
+   "summary": "htm DISPUTE REGARDING LICENSE AGREEMENT Exhibit 99.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1949257/000121390026130278/0001213900-26-130278-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1949257/000121390026130278/ea031584501ex99-1.htm",
+   "filed_at": "2026-12-17T08:00:16-05:00",
+   "filed_kst": "2026-12-17 22:00",
+   "price": 0.7,
+   "change": 8.46,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "close": 0.7,
+     "change": 8.46
+    },
+    {
+     "date": "2026-12-15",
+     "close": 0.65,
+     "change": -0.31
+    },
+    {
+     "date": "2026-12-14",
+     "close": 0.65,
+     "change": -2.25
+    }
+   ],
+   "market_cap": 2480951312.0,
+   "shares_outstanding": 3544216160.0,
+   "industry": "Pharmaceutical Preparations",
+   "state_of_incorporation": "Australia",
+   "hq": "CARLTON VIC",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-17T22:00:58+09:00"
+  },
   {
    "id": "0001193125-26-500304",
    "company": "Climb Bio, Inc.",
@@ -15479,110 +15587,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-11T06:19:10+09:00"
-  },
-  {
-   "id": "0001555280-26-000052",
-   "company": "Zoetis Inc.",
-   "ticker": "ZTS",
-   "cik": 1555280,
-   "form": "8-K",
-   "items": [
-    "7.01",
-    "9.01"
-   ],
-   "primary": "배당",
-   "primary_key": "dividend",
-   "emoji": "💵",
-   "types": [
-    "배당"
-   ],
-   "confidence": 57,
-   "summary": "55 per share for the first quarter of 2027, an increase of 3.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1555280/000155528026000052/0001555280-26-000052-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1555280/000155528026000052/zts-20261210.htm",
-   "filed_at": "2026-12-10T16:18:07-05:00",
-   "filed_kst": "2026-12-11 06:18",
-   "price": 81.82,
-   "change": -1.87,
-   "price_history": [
-    {
-     "date": "2026-12-10",
-     "close": 81.82,
-     "change": -1.87
-    },
-    {
-     "date": "2026-12-09",
-     "close": 83.38,
-     "change": -0.71
-    },
-    {
-     "date": "2026-12-08",
-     "close": 83.98,
-     "change": 0.79
-    }
-   ],
-   "market_cap": 33244787148.0,
-   "shares_outstanding": 406316147.0,
-   "industry": "Pharmaceutical Preparations",
-   "state_of_incorporation": null,
-   "hq": "PARSIPPANY, NJ",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-11T06:19:09+09:00"
-  },
-  {
-   "id": "0001493152-26-056187",
-   "company": "RedCloud Holdings plc",
-   "ticker": "RCT",
-   "cik": 2027360,
-   "form": "6-K",
-   "items": [],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 56,
-   "summary": "RedCloud uses this proprietary transaction data to develop RAID (Real-time AI for Distribution), its prediction model for distribution, and deploys its infrastructure and associated products (“RedAI”) either directly or through joint ventures and local partners.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2027360/000149315226056187/0001493152-26-056187-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2027360/000149315226056187/ex99-1.htm",
-   "filed_at": "2026-12-10T16:15:16-05:00",
-   "filed_kst": "2026-12-11 06:15",
-   "price": 1.18,
-   "change": -26.25,
-   "price_history": [
-    {
-     "date": "2026-12-10",
-     "close": 1.18,
-     "change": -26.25
-    },
-    {
-     "date": "2026-12-09",
-     "close": 1.6,
-     "change": -3.03
-    },
-    {
-     "date": "2026-12-08",
-     "close": 1.65,
-     "change": 3.12
-    }
-   ],
-   "market_cap": 80689126.0,
-   "shares_outstanding": 68380615.0,
-   "industry": "Retail-Retail Stores, NEC",
-   "state_of_incorporation": "United Kingdom",
-   "hq": "LONDON",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-11T06:16:13+09:00"
   }
  ]
 }
