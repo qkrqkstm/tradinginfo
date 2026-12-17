@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-17T23:24:17+09:00",
+ "updated_at": "2026-12-17T23:29:23+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001753926-26-002444",
+   "company": "Rocket Lab Corp",
+   "ticker": "RKLB",
+   "cik": 1819994,
+   "form": "8-K",
+   "items": [],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 67,
+   "summary": "December 17, 2026 – Rocket Lab Corporation (Nasdaq: RKLB) (“Rocket Lab”), a global leader in launch and space systems, today announced it has completed the acquisition of Iridium Communications Inc.",
+   "deal_role": "acquirer",
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1819994/000175392626002444/0001753926-26-002444-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1819994/000175392626002444/g086077_ex99-1.htm",
+   "filed_at": "2026-12-17T09:24:26-05:00",
+   "filed_kst": "2026-12-17 23:24",
+   "price": 53.79,
+   "change": -5.66,
+   "price_history": [
+    {
+     "date": "2026-12-16",
+     "close": 53.79,
+     "change": -5.66
+    },
+    {
+     "date": "2026-12-15",
+     "close": 57.02,
+     "change": 0.18
+    },
+    {
+     "date": "2026-12-14",
+     "close": 56.92,
+     "change": 1.93
+    }
+   ],
+   "market_cap": 33996405018.0,
+   "shares_outstanding": 632020915.0,
+   "industry": "Guided Missiles & Space Vehicles & Parts",
+   "state_of_incorporation": null,
+   "hq": "LONG BEACH, CA",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-17T23:25:30+09:00"
+  },
   {
    "id": "0001493152-26-057149",
    "company": "INVO Fertility, Inc.",
@@ -15549,56 +15599,6 @@
    "hq": "PHILADELPHIA, PA",
    "entity_category": null,
    "detected_at": "2026-12-11T07:07:25+09:00"
-  },
-  {
-   "id": "0001064728-26-000077",
-   "company": "PEABODY ENERGY CORP",
-   "ticker": "BTU",
-   "cik": 1064728,
-   "form": "8-K",
-   "items": [],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 56,
-   "summary": "Quinn served as a mergers and acquisitions advisor to the Board of BHP from April 2021 to April 2022 after serving BHP as President – Joint Ventures Minerals Americas from January 2016 to January 2021.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1064728/000106472826000077/0001064728-26-000077-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1064728/000106472826000077/bryanquinncooemploymenta.htm",
-   "filed_at": "2026-12-10T17:04:18-05:00",
-   "filed_kst": "2026-12-11 07:04",
-   "price": 15.36,
-   "change": -3.88,
-   "price_history": [
-    {
-     "date": "2026-12-10",
-     "close": 15.36,
-     "change": -3.88
-    },
-    {
-     "date": "2026-12-09",
-     "close": 15.98,
-     "change": 4.79
-    },
-    {
-     "date": "2026-12-08",
-     "close": 15.25,
-     "change": -0.13
-    }
-   ],
-   "market_cap": 1872384000.0,
-   "shares_outstanding": 121900000.0,
-   "industry": "Bituminous Coal & Lignite Surface Mining",
-   "state_of_incorporation": "DE",
-   "hq": "ST LOUIS, MO",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-11T07:05:35+09:00"
   }
  ]
 }
