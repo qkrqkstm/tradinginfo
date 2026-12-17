@@ -1,7 +1,162 @@
 {
- "updated_at": "2026-12-18T06:09:15+09:00",
+ "updated_at": "2026-12-18T06:14:38+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001104659-26-138454",
+   "company": "ACCENDRA HEALTH INC/VA/",
+   "ticker": "ACCH",
+   "cik": 75252,
+   "form": "8-K",
+   "items": [
+    "5.02",
+    "7.01",
+    "9.01"
+   ],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 56,
+   "summary": "At Compassus, he helped expand the business with health system partnerships to develop joint ventures in home-based care.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/75252/000110465926138454/0001104659-26-138454-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/75252/000110465926138454/ach-ex99d1.htm",
+   "filed_at": "2026-12-17T16:10:12-05:00",
+   "filed_kst": "2026-12-18 06:10",
+   "price": 0.08,
+   "change": -96.98,
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "close": 0.08,
+     "change": -96.98
+    },
+    {
+     "date": "2026-12-16",
+     "close": 2.65,
+     "change": 51.43
+    }
+   ],
+   "market_cap": 6153947.0,
+   "shares_outstanding": 76924334.0,
+   "industry": "Wholesale-Medical, Dental & Hospital Equipment & Supplies",
+   "state_of_incorporation": "VA",
+   "hq": "GLEN ALLEN, VA",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-18T06:11:13+09:00"
+  },
+  {
+   "id": "0001299709-26-000094",
+   "company": "Axos Financial, Inc.",
+   "ticker": "AX",
+   "cik": 1299709,
+   "form": "8-K",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 67,
+   "summary": "(the “Registrant” or the “Company”) authorized an increase of $100 million to the Company’s existing common stock repurchase program.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1299709/000129970926000094/0001299709-26-000094-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1299709/000129970926000094/ax-20261217.htm",
+   "filed_at": "2026-12-17T16:09:00-05:00",
+   "filed_kst": "2026-12-18 06:09",
+   "price": 78.86,
+   "change": 0.0,
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "close": 78.86,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-17",
+     "close": 78.86,
+     "change": 3.42
+    },
+    {
+     "date": "2026-12-16",
+     "close": 76.26,
+     "change": 1.45
+    }
+   ],
+   "market_cap": 4473019164.0,
+   "shares_outstanding": 56721014.0,
+   "industry": "Savings Institution, Federally Chartered",
+   "state_of_incorporation": "DE",
+   "hq": "LAS VEGAS, NV",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-18T06:10:33+09:00"
+  },
+  {
+   "id": "0001628280-26-080053",
+   "company": "OLD NATIONAL BANCORP /IN/",
+   "ticker": "ONB",
+   "cik": 707179,
+   "form": "8-K",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 71,
+   "summary": "com Old National Bancorp Announces Expanded Share Repurchase Program EVANSVILLE, IND.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/707179/000162828026080053/0001628280-26-080053-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/707179/000162828026080053/ex991sharerepurchaseprogra.htm",
+   "filed_at": "2026-12-17T16:09:40-05:00",
+   "filed_kst": "2026-12-18 06:09",
+   "price": 20.71,
+   "change": 1.02,
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "close": 20.71,
+     "change": 1.02
+    },
+    {
+     "date": "2026-12-16",
+     "close": 20.5,
+     "change": 0.59
+    },
+    {
+     "date": "2026-12-15",
+     "close": 20.38,
+     "change": -2.16
+    }
+   ],
+   "market_cap": 7833723180.0,
+   "shares_outstanding": 378258000.0,
+   "industry": "National Commercial Banks",
+   "state_of_incorporation": "IN",
+   "hq": "EVANSVILLE, IN",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-18T06:10:31+09:00"
+  },
   {
    "id": "0001193125-26-501291",
    "company": "AMDOCS LTD",
@@ -15440,164 +15595,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-11T20:02:21+09:00"
-  },
-  {
-   "id": "0001193125-26-493450",
-   "company": "IMMUTEP Ltd",
-   "ticker": "IMMP",
-   "cik": 1506184,
-   "form": "6-K",
-   "items": [],
-   "primary": "FDA",
-   "primary_key": "fda",
-   "emoji": "🏛️",
-   "types": [
-    "FDA"
-   ],
-   "confidence": 65,
-   "summary": "Next Steps Efti has received Fast Track designation from the U.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1506184/000119312526493450/0001193125-26-493450-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1506184/000119312526493450/d133387dex991.htm",
-   "filed_at": "2026-12-10T17:50:21-05:00",
-   "filed_kst": "2026-12-11 07:50",
-   "price": 2.9,
-   "change": -7.64,
-   "price_history": [
-    {
-     "date": "2026-12-10",
-     "close": 2.9,
-     "change": -7.64
-    },
-    {
-     "date": "2026-12-09",
-     "close": 3.14,
-     "change": 6.08
-    },
-    {
-     "date": "2026-12-08",
-     "close": 2.96,
-     "change": -0.34
-    }
-   ],
-   "market_cap": 4273791787.0,
-   "shares_outstanding": 1473721306.0,
-   "industry": "Pharmaceutical Preparations",
-   "state_of_incorporation": "Australia",
-   "hq": "SYDNEY,, C3",
-   "entity_category": [
-    "Accelerated filer"
-   ],
-   "detected_at": "2026-12-11T20:01:23+09:00"
-  },
-  {
-   "id": "0001437749-26-039399",
-   "company": "Planet 13 Holdings Inc.",
-   "ticker": "PLNH",
-   "cik": 1813452,
-   "form": "425",
-   "items": [
-    "5.07",
-    "8.01"
-   ],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 55,
-   "summary": "(“ Planet 13 ”) voted to approve and adopt the Agreement and Plan of Merger, dated as of July 26, 2026, by and among Vireo Growth Inc.",
-   "deal_role": null,
-   "is_followup": true,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1813452/000143774926039399/0001437749-26-039399-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1813452/000143774926039399/plnh20261209_425.htm",
-   "filed_at": "2026-12-10T17:30:27-05:00",
-   "filed_kst": "2026-12-11 07:30",
-   "price": 0.07,
-   "change": 0.0,
-   "price_history": [
-    {
-     "date": "2026-12-10",
-     "close": 0.07,
-     "change": 0.0
-    },
-    {
-     "date": "2026-12-09",
-     "close": 0.07,
-     "change": 2.82
-    },
-    {
-     "date": "2026-12-08",
-     "close": 0.07,
-     "change": -4.05
-    }
-   ],
-   "market_cap": 23472362.0,
-   "shares_outstanding": 335319455.0,
-   "industry": "Agricultural Production-Crops",
-   "state_of_incorporation": "NV",
-   "hq": "LAS VEGAS, NV",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-11T07:31:17+09:00"
-  },
-  {
-   "id": "0001829126-26-013365",
-   "company": "Hall Chadwick Acquisition Corp",
-   "ticker": "HCAC",
-   "cik": 2079013,
-   "form": "425",
-   "items": [
-    "5.07",
-    "8.01",
-    "9.01"
-   ],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A",
-    "대형계약"
-   ],
-   "confidence": 61,
-   "summary": "” About the Business Combination REEcycle and HCAC entered into a Business Combination agreement dated May 31, 2026, valuing REEcycle at $400 million of total equity consideration, of which up to $50 million is contingent consideration payable only if REEcycle achieves a commercial production milest",
-   "deal_role": null,
-   "is_followup": true,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2079013/000182912626013365/0001829126-26-013365-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2079013/000182912626013365/hallchadwick_ex99-1.htm",
-   "filed_at": "2026-12-10T17:30:36-05:00",
-   "filed_kst": "2026-12-11 07:30",
-   "price": 10.21,
-   "change": -0.1,
-   "price_history": [
-    {
-     "date": "2026-12-10",
-     "close": 10.21,
-     "change": -0.1
-    },
-    {
-     "date": "2026-12-09",
-     "close": 10.22,
-     "change": -0.97
-    },
-    {
-     "date": "2026-12-08",
-     "close": 10.32,
-     "change": 0.0
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Secondary Smelting & Refining of  Nonferrous Metals",
-   "state_of_incorporation": "Cayman Islands",
-   "hq": "GRAND CAYMAN",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-11T07:31:15+09:00"
   }
  ]
 }
