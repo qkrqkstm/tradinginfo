@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-18T04:24:35+09:00",
+ "updated_at": "2026-12-18T04:29:04+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001723464-26-000066",
+   "company": "BIOHARVEST SCIENCES INC.",
+   "ticker": "BHST",
+   "cik": 1723464,
+   "form": "6-K",
+   "items": [],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 56,
+   "summary": "Its CDMO business is advancing multiple high-value development programs , including rare fragrance, novel sweetener and saffron-derived compounds, while pursuing strategic partnerships that can create long-term royalty participation opportunities.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1723464/000172346426000066/0001723464-26-000066-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1723464/000172346426000066/bhsc_ex991.htm",
+   "filed_at": "2026-12-17T14:28:10-05:00",
+   "filed_kst": "2026-12-18 04:28",
+   "price": 0.91,
+   "change": -0.55,
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "close": 0.9,
+     "change": -0.55
+    },
+    {
+     "date": "2026-12-16",
+     "close": 0.91,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-15",
+     "close": 0.91,
+     "change": 0.22
+    }
+   ],
+   "market_cap": 20626826.0,
+   "shares_outstanding": 22666842.0,
+   "industry": "Pharmaceutical Preparations",
+   "state_of_incorporation": "British Columbia, Canada",
+   "hq": "VANCOUVER, A1",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-18T04:29:03+09:00"
+  },
   {
    "id": "0001648416-26-000153",
    "company": "Ferrari N.V.",
@@ -15550,59 +15600,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-11T07:08:02+09:00"
-  },
-  {
-   "id": "0001612630-26-000083",
-   "company": "JOINT Corp",
-   "ticker": "JYNT",
-   "cik": 1612630,
-   "form": "8-K",
-   "items": [
-    "8.01"
-   ],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입"
-   ],
-   "confidence": 63,
-   "summary": "0 million under our previously approved stock repurchase program, pursuant to which we may repurchase shares of our common stock, par value $0.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1612630/000161263026000083/0001612630-26-000083-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1612630/000161263026000083/jynt-20261204.htm",
-   "filed_at": "2026-12-10T17:07:11-05:00",
-   "filed_kst": "2026-12-11 07:07",
-   "price": 6.15,
-   "change": -0.49,
-   "price_history": [
-    {
-     "date": "2026-12-10",
-     "close": 6.15,
-     "change": -0.49
-    },
-    {
-     "date": "2026-12-09",
-     "close": 6.18,
-     "change": 0.32
-    },
-    {
-     "date": "2026-12-08",
-     "close": 6.16,
-     "change": 2.16
-    }
-   ],
-   "market_cap": 84188648.0,
-   "shares_outstanding": 13689211.0,
-   "industry": "Patent Owners & Lessors",
-   "state_of_incorporation": "DE",
-   "hq": "SCOTTSDALE, AZ",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company"
-   ],
-   "detected_at": "2026-12-11T07:08:00+09:00"
   }
  ]
 }
