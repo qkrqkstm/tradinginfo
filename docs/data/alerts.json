@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-18T03:59:45+09:00",
+ "updated_at": "2026-12-18T04:04:37+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001648416-26-000153",
+   "company": "Ferrari N.V.",
+   "ticker": "RACE",
+   "cik": 1648416,
+   "form": "6-K",
+   "items": [],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 63,
+   "summary": ": COMPLETION OF THE THIRD TRANCHE AND ANNOUNCEMENT OF THE FOURTH TRANCHE OF THE MULTI-YEAR SHARE REPURCHASE PROGRAM Maranello (Italy), December 17 2026 – Ferrari N.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1648416/000164841626000153/0001648416-26-000153-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1648416/000164841626000153/fnvbb171226prex.htm",
+   "filed_at": "2026-12-17T13:59:34-05:00",
+   "filed_kst": "2026-12-18 03:59",
+   "price": 389.9,
+   "change": 0.0,
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "close": 389.9,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-17",
+     "close": 389.9,
+     "change": 0.8
+    },
+    {
+     "date": "2026-12-16",
+     "close": 386.82,
+     "change": -1.62
+    }
+   ],
+   "market_cap": 72033202311.0,
+   "shares_outstanding": 184747890.0,
+   "industry": "Motor Vehicles & Passenger Car Bodies",
+   "state_of_incorporation": "Netherlands",
+   "hq": "MARANELLO, L6",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-18T04:01:03+09:00"
+  },
   {
    "id": "0001654954-26-010630",
    "company": "HSBC HOLDINGS PLC",
@@ -15553,54 +15603,6 @@
     "Smaller reporting company"
    ],
    "detected_at": "2026-12-11T07:08:00+09:00"
-  },
-  {
-   "id": "0001104659-26-136283",
-   "company": "FS Credit Opportunities Corp.",
-   "ticker": "FSCO",
-   "cik": 1568194,
-   "form": "425",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 63,
-   "summary": "(NYSE: FSCO) and FS Specialty Lending Fund (NYSE: FSSL) (each, a Fund, and together, the Funds) announced that their boards (the Boards) unanimously approved an agreement and plan of merger (the Merger Agreement) under which FSSL will be merged with and into FSCO in a stock-for-stock merger.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1568194/000110465926136283/0001104659-26-136283-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1568194/000110465926136283/tm2631647d2_425.htm",
-   "filed_at": "2026-12-10T17:06:01-05:00",
-   "filed_kst": "2026-12-11 07:06",
-   "price": 4.97,
-   "change": -1.19,
-   "price_history": [
-    {
-     "date": "2026-12-10",
-     "close": 4.97,
-     "change": -1.19
-    },
-    {
-     "date": "2026-12-09",
-     "close": 5.03,
-     "change": 0.0
-    },
-    {
-     "date": "2026-12-08",
-     "close": 5.03,
-     "change": 0.8
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": null,
-   "state_of_incorporation": "MD",
-   "hq": "PHILADELPHIA, PA",
-   "entity_category": null,
-   "detected_at": "2026-12-11T07:07:28+09:00"
   }
  ]
 }
