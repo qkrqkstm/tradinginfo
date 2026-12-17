@@ -1,7 +1,61 @@
 {
- "updated_at": "2026-12-17T20:39:30+09:00",
+ "updated_at": "2026-12-17T20:44:16+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001467373-26-000056",
+   "company": "Accenture plc",
+   "ticker": "ACN",
+   "cik": 1467373,
+   "form": "8-K",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "primary": "가이던스상향",
+   "primary_key": "guidance",
+   "emoji": "⬆️",
+   "types": [
+    "가이던스상향",
+    "배당"
+   ],
+   "confidence": 57,
+   "summary": "71 per share, a 5% increase Fiscal 2027 Business Outlook Highlights • Company continues to expect full-year revenue growth to be 3% to 6% in local currency • Diluted EPS guidance is now $14.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/0001467373-26-000056-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/q1fy27earnings8-kexhibit.htm",
+   "filed_at": "2026-12-17T06:41:25-05:00",
+   "filed_kst": "2026-12-17 20:41",
+   "price": 220.9,
+   "change": 0.0,
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "close": 220.9,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-16",
+     "close": 220.9,
+     "change": -3.02
+    },
+    {
+     "date": "2026-12-15",
+     "close": 227.78,
+     "change": -2.63
+    }
+   ],
+   "market_cap": 140716865989.0,
+   "shares_outstanding": 637016143.0,
+   "industry": "Services-Business Services, NEC",
+   "state_of_incorporation": "Ireland",
+   "hq": "DUBLIN, L2",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-17T20:42:07+09:00"
+  },
   {
    "id": "0001104659-26-138046",
    "company": "Net Power Inc.",
@@ -15531,56 +15585,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-11T05:33:17+09:00"
-  },
-  {
-   "id": "0001605484-26-000107",
-   "company": "Stellantis N.V.",
-   "ticker": "STLA",
-   "cik": 1605484,
-   "form": "6-K",
-   "items": [],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 56,
-   "summary": "1 Maserati Unveils Bespoke Strategic Plan to Accelerate Product Renewal and Global Growth • Tailored plan, to be executed by a dedicated brand team, combines product renewal, strategic partnerships and optimized global distribution, rooted in Maserati’s distinctive Italian GranTurismo identity • Pro",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000107/0001605484-26-000107-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1605484/000160548426000107/a99112102026_stla.htm",
-   "filed_at": "2026-12-10T14:44:10-05:00",
-   "filed_kst": "2026-12-11 04:44",
-   "price": 3.23,
-   "change": -1.38,
-   "price_history": [
-    {
-     "date": "2026-12-10",
-     "close": 3.22,
-     "change": -1.38
-    },
-    {
-     "date": "2026-12-09",
-     "close": 3.27,
-     "change": 0.93
-    },
-    {
-     "date": "2026-12-08",
-     "close": 3.24,
-     "change": -2.99
-    }
-   ],
-   "market_cap": 9358870723.0,
-   "shares_outstanding": 2897483196.0,
-   "industry": "Motor Vehicles & Passenger Car Bodies",
-   "state_of_incorporation": "Netherlands",
-   "hq": "HOOFDDORP, P7",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-11T04:45:56+09:00"
   }
  ]
 }
