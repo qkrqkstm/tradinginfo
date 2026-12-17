@@ -1,7 +1,61 @@
 {
- "updated_at": "2026-12-18T04:59:26+09:00",
+ "updated_at": "2026-12-18T05:04:41+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001437749-26-040148",
+   "company": "PLUMAS BANCORP",
+   "ticker": "PLBC",
+   "cik": 1168455,
+   "form": "8-K",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 63,
+   "summary": "01 Other Events Plumas Bancorp today announced that its Board of Directors has authorized extension through December 31, 2027, of the existing share repurchase program.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1168455/000143774926040148/0001437749-26-040148-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1168455/000143774926040148/plbc20261217_8k.htm",
+   "filed_at": "2026-12-17T15:00:55-05:00",
+   "filed_kst": "2026-12-18 05:00",
+   "price": 53.36,
+   "change": 2.12,
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "close": 53.36,
+     "change": 2.12
+    },
+    {
+     "date": "2026-12-16",
+     "close": 52.25,
+     "change": -0.99
+    },
+    {
+     "date": "2026-12-15",
+     "close": 52.77,
+     "change": -2.75
+    }
+   ],
+   "market_cap": 370365037.0,
+   "shares_outstanding": 6940874.0,
+   "industry": "Short-Term Business Credit Institutions",
+   "state_of_incorporation": "CA",
+   "hq": "RENO, NV",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Smaller reporting company"
+   ],
+   "detected_at": "2026-12-18T05:01:32+09:00"
+  },
   {
    "id": "0001723464-26-000066",
    "company": "BIOHARVEST SCIENCES INC.",
@@ -15550,56 +15604,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-11T07:08:52+09:00"
-  },
-  {
-   "id": "0001829126-26-013358",
-   "company": "Berto Acquisition Corp.",
-   "ticker": "TACO",
-   "cik": 2033122,
-   "form": "8-K",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 59,
-   "summary": ", a Cayman Islands exempted company (“ Berto ”), entered into a Business Combination Agreement (as amended on November 23, 2026, and as it may be further amended, supplemented or otherwise modified from time to time in accordance with its terms, the “ Business Combination Agreement ”), by and among ",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2033122/000182912626013358/0001829126-26-013358-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2033122/000182912626013358/bertoacquisition_ex99-1.htm",
-   "filed_at": "2026-12-10T17:07:07-05:00",
-   "filed_kst": "2026-12-11 07:07",
-   "price": 10.55,
-   "change": 0.05,
-   "price_history": [
-    {
-     "date": "2026-12-10",
-     "close": 10.56,
-     "change": 0.05
-    },
-    {
-     "date": "2026-12-09",
-     "close": 10.55,
-     "change": 0.0
-    },
-    {
-     "date": "2026-12-08",
-     "close": 10.55,
-     "change": -0.05
-    }
-   ],
-   "market_cap": 395822812.0,
-   "shares_outstanding": 37518750.0,
-   "industry": "Engines & Turbines",
-   "state_of_incorporation": "Cayman Islands",
-   "hq": "LAS VEGAS, NV",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-11T07:08:02+09:00"
   }
  ]
 }
