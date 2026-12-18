@@ -1,7 +1,58 @@
 {
- "updated_at": "2026-12-18T20:09:46+09:00",
+ "updated_at": "2026-12-18T20:14:12+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001213900-26-130661",
+   "company": "Globavend Holdings Ltd",
+   "ticker": "GVH",
+   "cik": 1978527,
+   "form": "6-K",
+   "items": [],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 63,
+   "summary": "Through its wholly owned subsidiary, Risemind Holdings (Cayman) Limited (“Risemind”), Globavend completed the acquisition of a 51% stake in RedPlus Media Group Sdn.",
+   "deal_role": "acquirer",
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1978527/000121390026130661/0001213900-26-130661-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1978527/000121390026130661/ea031479201ex99-1.htm",
+   "filed_at": "2026-12-18T06:10:44-05:00",
+   "filed_kst": "2026-12-18 20:10",
+   "price": 0.75,
+   "change": -0.05,
+   "price_history": [
+    {
+     "date": "2026-12-18",
+     "close": 0.75,
+     "change": -0.05
+    },
+    {
+     "date": "2026-12-17",
+     "close": 0.75,
+     "change": 2.18
+    },
+    {
+     "date": "2026-12-16",
+     "close": 0.73,
+     "change": -6.03
+    }
+   ],
+   "market_cap": 1144585.0,
+   "shares_outstanding": 1526113.0,
+   "industry": "Arrangement of  Transportation of  Freight & Cargo",
+   "state_of_incorporation": "Cayman Islands",
+   "hq": "PERTH, WA",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-18T20:11:12+09:00"
+  },
   {
    "id": "0001104659-26-138792",
    "company": "Amber International Holding Ltd",
@@ -15614,60 +15665,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-12T06:07:00+09:00"
-  },
-  {
-   "id": "0000764478-26-000052",
-   "company": "BEST BUY CO INC",
-   "ticker": "BBY",
-   "cik": 764478,
-   "form": "8-K",
-   "items": [
-    "5.02",
-    "7.01",
-    "9.01"
-   ],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 56,
-   "summary": "bby-20261210 0000764478 False 0000764478 2026-12-10 2026-12-10 UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 or 15(d) of the Securities Exchange Act of 1934 Date of Report (Date of earliest event reported) December 10, 2026 BES",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/764478/000076447826000052/0000764478-26-000052-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/764478/000076447826000052/bby-20261210.htm",
-   "filed_at": "2026-12-11T16:05:29-05:00",
-   "filed_kst": "2026-12-12 06:05",
-   "price": 97.56,
-   "change": 0.0,
-   "price_history": [
-    {
-     "date": "2026-12-11",
-     "close": 97.56,
-     "change": 0.0
-    },
-    {
-     "date": "2026-12-11",
-     "close": 97.56,
-     "change": -1.68
-    },
-    {
-     "date": "2026-12-10",
-     "close": 99.23,
-     "change": -1.67
-    }
-   ],
-   "market_cap": 20358072905.0,
-   "shares_outstanding": 208672334.0,
-   "industry": "Retail-Radio, Tv & Consumer Electronics Stores",
-   "state_of_incorporation": "MN",
-   "hq": "RICHFIELD, MN",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-12T06:06:58+09:00"
   }
  ]
 }
