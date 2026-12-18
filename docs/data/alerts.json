@@ -1,7 +1,115 @@
 {
- "updated_at": "2026-12-19T07:24:30+09:00",
+ "updated_at": "2026-12-19T07:29:30+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001493152-26-057509",
+   "company": "SOAR AI, Inc.",
+   "ticker": "SOAR",
+   "cik": 1853070,
+   "form": "8-K",
+   "items": [
+    "4.01",
+    "9.01"
+   ],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 59,
+   "summary": "The Company’s merger agreement with M2i was subsequently terminated on June 4, 2026, and on September 11, 2026, the Company completed its previously announced merger with Alignment Engine, Inc.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1853070/000149315226057509/0001493152-26-057509-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1853070/000149315226057509/form8-k.htm",
+   "filed_at": "2026-12-18T17:28:42-05:00",
+   "filed_kst": "2026-12-19 07:28",
+   "price": 0.19,
+   "change": 0.05,
+   "price_history": [
+    {
+     "date": "2026-12-18",
+     "close": 0.19,
+     "change": 0.05
+    },
+    {
+     "date": "2026-12-18",
+     "close": 0.19,
+     "change": 2.59
+    },
+    {
+     "date": "2026-12-17",
+     "close": 0.19,
+     "change": 5.0
+    }
+   ],
+   "market_cap": 10911703.0,
+   "shares_outstanding": 57430018.0,
+   "industry": "Air Transportation, Nonscheduled",
+   "state_of_incorporation": "DE",
+   "hq": "NORTH CANTON, OH",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-19T07:29:29+09:00"
+  },
+  {
+   "id": "0001193125-26-503450",
+   "company": "Hess Midstream LP",
+   "ticker": "HESM",
+   "cik": 1789832,
+   "form": "8-K",
+   "items": [
+    "1.01",
+    "1.02",
+    "2.03",
+    "7.01"
+   ],
+   "primary": "대형계약",
+   "primary_key": "contract",
+   "emoji": "📝",
+   "types": [
+    "대형계약"
+   ],
+   "confidence": 55,
+   "summary": "The Credit Agreement will replace the Company and the Partnership’s existing $1.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1789832/000119312526503450/0001193125-26-503450-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1789832/000119312526503450/d113415dex991.htm",
+   "filed_at": "2026-12-18T17:27:43-05:00",
+   "filed_kst": "2026-12-19 07:27",
+   "price": 29.7,
+   "change": 0.95,
+   "price_history": [
+    {
+     "date": "2026-12-18",
+     "close": 29.7,
+     "change": 0.95
+    },
+    {
+     "date": "2026-12-17",
+     "close": 29.42,
+     "change": 0.51
+    },
+    {
+     "date": "2026-12-16",
+     "close": 29.27,
+     "change": 0.55
+    }
+   ],
+   "market_cap": 3812021166.0,
+   "shares_outstanding": 128350881.0,
+   "industry": "Crude Petroleum & Natural Gas",
+   "state_of_incorporation": "DE",
+   "hq": "HOUSTON, TX",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-19T07:28:27+09:00"
+  },
   {
    "id": "0001493152-26-057489",
    "company": "FG Communities Holdings Inc.",
@@ -15560,112 +15668,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-14T21:01:47+09:00"
-  },
-  {
-   "id": "0001645113-26-000091",
-   "company": "NovoCure Ltd",
-   "ticker": "NVCR",
-   "cik": 1645113,
-   "form": "8-K",
-   "items": [
-    "7.01",
-    "9.01"
-   ],
-   "primary": "FDA",
-   "primary_key": "fda",
-   "emoji": "🏛️",
-   "types": [
-    "FDA"
-   ],
-   "confidence": 61,
-   "summary": "TTFields therapy is approved by the U.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1645113/000164511326000091/0001645113-26-000091-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1645113/000164511326000091/nccnpr.htm",
-   "filed_at": "2026-12-14T07:00:02-05:00",
-   "filed_kst": "2026-12-14 21:00",
-   "price": 12.14,
-   "change": 2.32,
-   "price_history": [
-    {
-     "date": "2026-12-11",
-     "close": 12.14,
-     "change": 2.32
-    },
-    {
-     "date": "2026-12-10",
-     "close": 11.86,
-     "change": -1.62
-    },
-    {
-     "date": "2026-12-09",
-     "close": 12.06,
-     "change": -2.51
-    }
-   ],
-   "market_cap": 1419359742.0,
-   "shares_outstanding": 116915959.0,
-   "industry": "Surgical & Medical Instruments & Apparatus",
-   "state_of_incorporation": null,
-   "hq": "ST. HELIER",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-14T21:00:53+09:00"
-  },
-  {
-   "id": "0001564708-26-000281",
-   "company": "NEWS CORP",
-   "ticker": "NWS",
-   "cik": 1564708,
-   "form": "8-K",
-   "items": [
-    "8.01",
-    "9.01"
-   ],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입"
-   ],
-   "confidence": 59,
-   "summary": "As previously reported, under News Corporation's (the \"Company's\") stock repurchase program (the \"Repurchase Program\"), the Company is authorized to acquire from time to time up to $1 billion in the aggregate of the Company's outstanding shares of Class A common stock and Class B common stock.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000281/0001564708-26-000281-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000281/appendix3cclassa20261211.htm",
-   "filed_at": "2026-12-14T06:58:32-05:00",
-   "filed_kst": "2026-12-14 20:58",
-   "price": 29.32,
-   "change": -0.88,
-   "price_history": [
-    {
-     "date": "2026-12-11",
-     "close": 29.32,
-     "change": -0.88
-    },
-    {
-     "date": "2026-12-10",
-     "close": 29.58,
-     "change": -2.73
-    },
-    {
-     "date": "2026-12-09",
-     "close": 30.41,
-     "change": 0.03
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Newspapers: Publishing or  Publishing & Printing",
-   "state_of_incorporation": "DE",
-   "hq": "NEW YORK, NY",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-14T20:59:29+09:00"
   }
  ]
 }
