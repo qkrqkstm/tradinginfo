@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-18T20:04:40+09:00",
+ "updated_at": "2026-12-18T20:09:46+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001104659-26-138792",
+   "company": "Amber International Holding Ltd",
+   "ticker": "AMBR",
+   "cik": 1697818,
+   "form": "6-K",
+   "items": [],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 63,
+   "summary": ", an exempted company incorporated in the Cayman Islands (“ Merger Sub ”), and Amber DWM entered into an Agreement and Plan of Merger, dated November 29, 2024 (as amended from time to time, the “ Merger Agreement ”), pursuant to which Merger Sub merged with and into Amber DWM, with Amber DWM survivi",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1697818/000110465926138792/0001104659-26-138792-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1697818/000110465926138792/tm2632198d1_ex99-2.htm",
+   "filed_at": "2026-12-18T06:07:54-05:00",
+   "filed_kst": "2026-12-18 20:07",
+   "price": 0.65,
+   "change": 0.05,
+   "price_history": [
+    {
+     "date": "2026-12-18",
+     "close": 0.65,
+     "change": 0.05
+    },
+    {
+     "date": "2026-12-17",
+     "close": 0.65,
+     "change": 14.84
+    },
+    {
+     "date": "2026-12-16",
+     "close": 0.57,
+     "change": -7.06
+    }
+   ],
+   "market_cap": 306394567.0,
+   "shares_outstanding": 471376257.0,
+   "industry": "Finance Services",
+   "state_of_incorporation": null,
+   "hq": "SINGAPORE",
+   "entity_category": [
+    "Accelerated filer"
+   ],
+   "detected_at": "2026-12-18T20:08:28+09:00"
+  },
   {
    "id": "0001437749-26-040230",
    "company": "BitVentures Ltd",
@@ -15618,60 +15668,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-12T06:06:58+09:00"
-  },
-  {
-   "id": "0001171843-26-008011",
-   "company": "Sono Group N.V.",
-   "ticker": "SSM",
-   "cik": 1840416,
-   "form": "425",
-   "items": [
-    "5.07",
-    "8.01"
-   ],
-   "primary": "주식소각",
-   "primary_key": "retirement",
-   "emoji": "🔥",
-   "types": [
-    "주식소각",
-    "M&A"
-   ],
-   "confidence": 73,
-   "summary": "Exit Shares will be cancelled by operation of law as a consequence of the Merger taking effect.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1840416/000117184326008011/0001171843-26-008011-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1840416/000117184326008011/f425_121126.htm",
-   "filed_at": "2026-12-11T16:05:05-05:00",
-   "filed_kst": "2026-12-12 06:05",
-   "price": 0.7,
-   "change": 3.72,
-   "price_history": [
-    {
-     "date": "2026-12-11",
-     "close": 0.7,
-     "change": 3.72
-    },
-    {
-     "date": "2026-12-10",
-     "close": 0.67,
-     "change": -2.46
-    },
-    {
-     "date": "2026-12-09",
-     "close": 0.69,
-     "change": 6.64
-    }
-   ],
-   "market_cap": 2866613.0,
-   "shares_outstanding": 4095162.0,
-   "industry": "Finance Services",
-   "state_of_incorporation": "Netherlands",
-   "hq": "MUNICH, 2M",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-12T06:06:16+09:00"
   }
  ]
 }
