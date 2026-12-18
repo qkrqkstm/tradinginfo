@@ -1,7 +1,58 @@
 {
- "updated_at": "2026-12-18T21:59:46+09:00",
+ "updated_at": "2026-12-18T22:04:44+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001213900-26-130685",
+   "company": "Alpha Tau Medical Ltd.",
+   "ticker": "DRTS",
+   "cik": 1871321,
+   "form": "6-K",
+   "items": [],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 56,
+   "summary": "In accordance with the agreement between Alpha Tau and Tolmar, a milestone payment of $20 million is now payable to Alpha Tau following the treatment of the first prostate cancer patient in the ReFOCUS study.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390026130685/0001213900-26-130685-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390026130685/ea031592501ex99-1.htm",
+   "filed_at": "2026-12-18T08:00:08-05:00",
+   "filed_kst": "2026-12-18 22:00",
+   "price": 12.6,
+   "change": 5.09,
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "close": 12.6,
+     "change": 5.09
+    },
+    {
+     "date": "2026-12-16",
+     "close": 11.99,
+     "change": -0.66
+    },
+    {
+     "date": "2026-12-15",
+     "close": 12.07,
+     "change": -3.21
+    }
+   ],
+   "market_cap": 1108922686.0,
+   "shares_outstanding": 88009737.0,
+   "industry": "Surgical & Medical Instruments & Apparatus",
+   "state_of_incorporation": "Israel",
+   "hq": "JERUSALEM, L3",
+   "entity_category": [
+    "Accelerated filer",
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-18T22:00:51+09:00"
+  },
   {
    "id": "0001104659-26-138849",
    "company": "SmartKem, Inc.",
@@ -15612,54 +15663,6 @@
     "Accelerated filer"
    ],
    "detected_at": "2026-12-12T06:16:42+09:00"
-  },
-  {
-   "id": "0000950103-26-019170",
-   "company": "newcleo plc",
-   "ticker": "NWCL",
-   "cik": 2131813,
-   "form": "6-K",
-   "items": [],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 56,
-   "summary": "Through a vertically integrated supply chain and a growing network of strategic partnerships, new cleo is working to turn proven scientific and engineering solutions into deployable nuclear energy assets.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2131813/000095010326019170/0000950103-26-019170-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2131813/000095010326019170/dp258483_ex9901.htm",
-   "filed_at": "2026-12-11T16:13:36-05:00",
-   "filed_kst": "2026-12-12 06:13",
-   "price": 2.09,
-   "change": -3.69,
-   "price_history": [
-    {
-     "date": "2026-12-11",
-     "close": 2.09,
-     "change": -3.69
-    },
-    {
-     "date": "2026-12-10",
-     "close": 2.17,
-     "change": -8.82
-    },
-    {
-     "date": "2026-12-09",
-     "close": 2.38,
-     "change": -0.42
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Fabricated Plate Work (Boiler Shops)",
-   "state_of_incorporation": "United Kingdom",
-   "hq": "LONDON",
-   "entity_category": null,
-   "detected_at": "2026-12-12T06:14:43+09:00"
   }
  ]
 }
