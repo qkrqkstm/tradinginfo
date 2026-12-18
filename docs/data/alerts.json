@@ -1,7 +1,60 @@
 {
- "updated_at": "2026-12-19T03:44:50+09:00",
+ "updated_at": "2026-12-19T03:49:28+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001628280-26-080313",
+   "company": "PROVIDENT FINANCIAL SERVICES INC",
+   "ticker": "PFS",
+   "cik": 1178970,
+   "form": "8-K",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 59,
+   "summary": "The Company’s Board of Directors authorized the Company’s eleventh stock repurchase program.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1178970/000162828026080313/0001628280-26-080313-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1178970/000162828026080313/pfs-20261218.htm",
+   "filed_at": "2026-12-18T13:47:50-05:00",
+   "filed_kst": "2026-12-19 03:47",
+   "price": 19.11,
+   "change": 1.14,
+   "price_history": [
+    {
+     "date": "2026-12-18",
+     "close": 19.11,
+     "change": 1.14
+    },
+    {
+     "date": "2026-12-17",
+     "close": 18.9,
+     "change": 0.96
+    },
+    {
+     "date": "2026-12-16",
+     "close": 18.72,
+     "change": 0.7
+    }
+   ],
+   "market_cap": 2492311294.0,
+   "shares_outstanding": 130419220.0,
+   "industry": "Savings Institution, Federally Chartered",
+   "state_of_incorporation": "DE",
+   "hq": "JERSEY CITY, NJ",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-19T03:48:54+09:00"
+  },
   {
    "id": "0001213900-26-130777",
    "company": "SEALSQ Corp",
@@ -15614,56 +15667,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-14T20:02:16+09:00"
-  },
-  {
-   "id": "0001213900-26-129025",
-   "company": "Silicon Valley Acquisition Corp.",
-   "ticker": "SVAQ",
-   "cik": 2085659,
-   "form": "425",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 59,
-   "summary": "425 1 ea0315321-425_eigenq.htm FORM 425 Filed by EigenQ, Inc. Pursuant to Rule 425 under the Securities Act of 1933, as amended and deemed filed pursuant to Rule 14a-12 under the Securities Exchange Act of 1934, as amended Subject Company: Silicon Valley Acquisition Corp. (Commission File No. 001-43",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2085659/000121390026129025/0001213900-26-129025-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2085659/000121390026129025/ea0315321-425_eigenq.htm",
-   "filed_at": "2026-12-11T18:03:01-05:00",
-   "filed_kst": "2026-12-12 08:03",
-   "price": 10.3,
-   "change": 0.0,
-   "price_history": [
-    {
-     "date": "2026-12-11",
-     "close": 10.3,
-     "change": 0.0
-    },
-    {
-     "date": "2026-12-10",
-     "close": 10.3,
-     "change": 0.1
-    },
-    {
-     "date": "2026-12-09",
-     "close": 10.29,
-     "change": -0.19
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Services-Prepackaged Software",
-   "state_of_incorporation": "Cayman Islands",
-   "hq": "PALO ALTO, CA",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-14T20:01:33+09:00"
   }
  ]
 }
