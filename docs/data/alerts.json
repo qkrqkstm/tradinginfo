@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-19T03:49:28+09:00",
+ "updated_at": "2026-12-19T03:55:01+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001062993-26-006613",
+   "company": "SOL Strategies Inc.",
+   "ticker": "STKE",
+   "cik": 1846839,
+   "form": "6-K",
+   "items": [],
+   "primary": "대형계약",
+   "primary_key": "contract",
+   "emoji": "📝",
+   "types": [
+    "대형계약"
+   ],
+   "confidence": 55,
+   "summary": "EX-99.1 2 exhibit99-1.htm EXHIBIT 99.1 SOL Strategies Inc.: Exhibit 99.1 - Filed by newsfilecorp.com CORRECTION FROM SOURCE: SOL STRATEGIES ANNOUNCES AGREEMENT WITH INVESTOR TO REPAY HALF OF THE CONVERTIBLE NOTE AT FACE VALUE AND US$9 MILLION TOTAL DEBT REDUCTION IN LAST 30 DAYS Debt reduction impro",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1846839/000106299326006613/0001062993-26-006613-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1846839/000106299326006613/exhibit99-1.htm",
+   "filed_at": "2026-12-18T13:52:36-05:00",
+   "filed_kst": "2026-12-19 03:52",
+   "price": 0.68,
+   "change": -0.05,
+   "price_history": [
+    {
+     "date": "2026-12-18",
+     "close": 0.68,
+     "change": -0.05
+    },
+    {
+     "date": "2026-12-18",
+     "close": 0.68,
+     "change": 3.42
+    },
+    {
+     "date": "2026-12-17",
+     "close": 0.65,
+     "change": 23.86
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Finance Services",
+   "state_of_incorporation": "Ontario, Canada",
+   "hq": "TORONTO",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-19T03:53:17+09:00"
+  },
   {
    "id": "0001628280-26-080313",
    "company": "PROVIDENT FINANCIAL SERVICES INC",
@@ -15617,56 +15667,6 @@
     "Smaller reporting company"
    ],
    "detected_at": "2026-12-14T20:04:27+09:00"
-  },
-  {
-   "id": "0001213900-26-129034",
-   "company": "Burtech Acquisition Corp II",
-   "ticker": "BRKH",
-   "cik": 2098707,
-   "form": "425",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 63,
-   "summary": ": 001-43311 Date: December 10, 2026 As previously disclosed, on December 9, 2026, Burtech Acquisition Corp II, a Cayman Islands exempted company (“BRKH”), entered into an Agreement and Plan of Merger (as it may be amended and/or restated from time to time, the “Merger Agreement”), with Lia Invest, L",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2098707/000121390026129034/0001213900-26-129034-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2098707/000121390026129034/ea0315338-425_burtech2.htm",
-   "filed_at": "2026-12-11T18:20:36-05:00",
-   "filed_kst": "2026-12-12 08:20",
-   "price": 10.12,
-   "change": -0.2,
-   "price_history": [
-    {
-     "date": "2026-12-11",
-     "close": 10.12,
-     "change": -0.2
-    },
-    {
-     "date": "2026-12-10",
-     "close": 10.14,
-     "change": -0.49
-    },
-    {
-     "date": "2026-12-09",
-     "close": 10.19,
-     "change": 0.0
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Blank Checks",
-   "state_of_incorporation": "Cayman Islands",
-   "hq": "CORAL GABLES, FL",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-14T20:02:16+09:00"
   }
  ]
 }
