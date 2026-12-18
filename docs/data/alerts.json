@@ -1,7 +1,60 @@
 {
- "updated_at": "2026-12-19T00:09:21+09:00",
+ "updated_at": "2026-12-19T00:15:00+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0000080661-26-000396",
+   "company": "PROGRESSIVE CORP/OH/",
+   "ticker": "PGR",
+   "cik": 80661,
+   "form": "8-K",
+   "items": [
+    "7.01",
+    "9.01"
+   ],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 59,
+   "summary": "On December 18, 2026, The Progressive Corporation (“Progressive”) issued a press release announcing it had entered into a definitive agreement pursuant to which Progressive has agreed to acquire Fetch Pet Insurance.",
+   "deal_role": "acquirer",
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/80661/000008066126000396/0000080661-26-000396-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/80661/000008066126000396/pgr-20261218.htm",
+   "filed_at": "2026-12-18T10:12:10-05:00",
+   "filed_kst": "2026-12-19 00:12",
+   "price": 227.89,
+   "change": 0.92,
+   "price_history": [
+    {
+     "date": "2026-12-18",
+     "close": 227.89,
+     "change": 0.92
+    },
+    {
+     "date": "2026-12-17",
+     "close": 225.81,
+     "change": 1.18
+    },
+    {
+     "date": "2026-12-16",
+     "close": 223.17,
+     "change": 1.29
+    }
+   ],
+   "market_cap": 132030846061.0,
+   "shares_outstanding": 579362175.0,
+   "industry": "Fire, Marine & Casualty Insurance",
+   "state_of_incorporation": "OH",
+   "hq": "MAYFIELD VILLAGE, OH",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-19T00:13:07+09:00"
+  },
   {
    "id": "0001062993-26-006611",
    "company": "SOL Strategies Inc.",
@@ -15616,59 +15669,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-12T07:14:53+09:00"
-  },
-  {
-   "id": "0001104659-26-136574",
-   "company": "Hoyne Bancorp, Inc.",
-   "ticker": "HYNE",
-   "cik": 2073153,
-   "form": "8-K",
-   "items": [
-    "8.01",
-    "9.01"
-   ],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입"
-   ],
-   "confidence": 67,
-   "summary": "1 Hoyne Bancorp Announces Authorization of Stock Repurchase Program Chicago, IL, December 11, 2026 - Hoyne Bancorp, Inc.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2073153/000110465926136574/0001104659-26-136574-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2073153/000110465926136574/tm2631752d1_ex99-1.htm",
-   "filed_at": "2026-12-11T16:30:42-05:00",
-   "filed_kst": "2026-12-12 06:30",
-   "price": 16.86,
-   "change": 1.44,
-   "price_history": [
-    {
-     "date": "2026-12-11",
-     "close": 16.86,
-     "change": 1.44
-    },
-    {
-     "date": "2026-12-10",
-     "close": 16.62,
-     "change": -1.42
-    },
-    {
-     "date": "2026-12-09",
-     "close": 16.86,
-     "change": 2.46
-    }
-   ],
-   "market_cap": 136514375.0,
-   "shares_outstanding": 8096938.0,
-   "industry": "Savings Institutions, Not Federally Chartered",
-   "state_of_incorporation": "DE",
-   "hq": "OAK PARK, IL",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-12T06:32:20+09:00"
   }
  ]
 }
