@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-18T23:04:58+09:00",
+ "updated_at": "2026-12-18T23:09:42+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001062993-26-006611",
+   "company": "SOL Strategies Inc.",
+   "ticker": "STKE",
+   "cik": 1846839,
+   "form": "6-K",
+   "items": [],
+   "primary": "대형계약",
+   "primary_key": "contract",
+   "emoji": "📝",
+   "types": [
+    "대형계약"
+   ],
+   "confidence": 55,
+   "summary": "EX-99.1 2 exhibit99-1.htm EXHIBIT 99.1 SOL Strategies Inc.: Exhibit 99.1 - Filed by newsfilecorp.com SOL STRATEGIES ANNOUNCES AGREEMENT WITH INVESTOR TO REPAY HALF OF THE CONVERTIBLE NOTE AT FACE VALUE AND US$9 MILLION TOTAL DEBT REDUCTION IN LAST 30 DAYS Debt reduction improves net cash position wi",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1846839/000106299326006611/0001062993-26-006611-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1846839/000106299326006611/exhibit99-1.htm",
+   "filed_at": "2026-12-18T09:07:09-05:00",
+   "filed_kst": "2026-12-18 23:07",
+   "price": 0.65,
+   "change": 23.86,
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "close": 0.65,
+     "change": 23.86
+    },
+    {
+     "date": "2026-12-16",
+     "close": 0.53,
+     "change": -5.88
+    },
+    {
+     "date": "2026-12-15",
+     "close": 0.56,
+     "change": -6.5
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Finance Services",
+   "state_of_incorporation": "Ontario, Canada",
+   "hq": "TORONTO",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-18T23:07:47+09:00"
+  },
   {
    "id": "0001712184-26-000178",
    "company": "Liberty Latin America Ltd.",
@@ -15619,57 +15669,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-12T06:32:20+09:00"
-  },
-  {
-   "id": "0001104659-26-136568",
-   "company": "51Talk Online Education Group",
-   "ticker": "COE",
-   "cik": 1659494,
-   "form": "6-K/A",
-   "items": [],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입",
-    "가이던스상향"
-   ],
-   "confidence": 63,
-   "summary": "Reflecting our confidence in the business and our strong cash generation, our board has approved a new share repurchase program of up to US$10 million over the next 12 months.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1659494/000110465926136568/0001104659-26-136568-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1659494/000110465926136568/tm2631749d1_ex99-1.htm",
-   "filed_at": "2026-12-11T16:30:22-05:00",
-   "filed_kst": "2026-12-12 06:30",
-   "price": 10.15,
-   "change": 3.36,
-   "price_history": [
-    {
-     "date": "2026-12-11",
-     "close": 10.15,
-     "change": 3.36
-    },
-    {
-     "date": "2026-12-10",
-     "close": 9.82,
-     "change": -13.78
-    },
-    {
-     "date": "2026-12-09",
-     "close": 11.39,
-     "change": 17.79
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Services-Educational Services",
-   "state_of_incorporation": "Cayman Islands",
-   "hq": "SINGAPORE",
-   "entity_category": [
-    "Non-accelerated filer"
-   ],
-   "detected_at": "2026-12-12T06:31:33+09:00"
   }
  ]
 }
