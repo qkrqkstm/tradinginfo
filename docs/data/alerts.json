@@ -1,7 +1,58 @@
 {
- "updated_at": "2026-12-19T02:19:53+09:00",
+ "updated_at": "2026-12-19T02:24:30+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001213900-26-130777",
+   "company": "SEALSQ Corp",
+   "ticker": "LAES",
+   "cik": 1951222,
+   "form": "6-K",
+   "items": [],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 60,
+   "summary": "Our priority is now to convert these opportunities into qualified designs, commercial orders, licensing agreements and sustainable revenue growth.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1951222/000121390026130777/0001213900-26-130777-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1951222/000121390026130777/ea031600601ex99-1.htm",
+   "filed_at": "2026-12-18T12:23:44-05:00",
+   "filed_kst": "2026-12-19 02:23",
+   "price": 2.81,
+   "change": -2.93,
+   "price_history": [
+    {
+     "date": "2026-12-18",
+     "close": 2.82,
+     "change": -2.93
+    },
+    {
+     "date": "2026-12-17",
+     "close": 2.9,
+     "change": -3.33
+    },
+    {
+     "date": "2026-12-16",
+     "close": 3.0,
+     "change": -25.09
+    }
+   ],
+   "market_cap": 538185612.0,
+   "shares_outstanding": 191525129.0,
+   "industry": "Semiconductors & Related Devices",
+   "state_of_incorporation": "Virgin Islands, British",
+   "hq": "GRAND-LANCY",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-19T02:24:29+09:00"
+  },
   {
    "id": "0001185185-26-006136",
    "company": "Premium Catering (Holdings) Ltd",
@@ -15613,61 +15664,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-14T20:01:33+09:00"
-  },
-  {
-   "id": "0001829126-26-013399",
-   "company": "GalaxyEdge Acquisition Corp",
-   "ticker": "GLED",
-   "cik": 2091484,
-   "form": "425",
-   "items": [
-    "1.01",
-    "9.01"
-   ],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 63,
-   "summary": "As previously disclosed, on May 1, 2026, GalaxyEdge Acquisition Corporation, a Cayman Islands exempted company (“GLED”), entered into an Agreement and Plan of Merger (the “Merger Agreement”) with Rongcheng Group Limited, a Cayman Islands exempted company (the “Company”), GuanJing Inc.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2091484/000182912626013399/0001829126-26-013399-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2091484/000182912626013399/galaxyedge_425.htm",
-   "filed_at": "2026-12-11T17:15:34-05:00",
-   "filed_kst": "2026-12-12 07:15",
-   "price": 10.11,
-   "change": -0.98,
-   "price_history": [
-    {
-     "date": "2026-12-11",
-     "close": 10.11,
-     "change": -0.98
-    },
-    {
-     "date": "2026-12-10",
-     "close": 10.21,
-     "change": 0.89
-    },
-    {
-     "date": "2026-12-09",
-     "close": 10.12,
-     "change": -0.59
-    }
-   ],
-   "market_cap": 161583075.0,
-   "shares_outstanding": 15982500.0,
-   "industry": "Blank Checks",
-   "state_of_incorporation": "Cayman Islands",
-   "hq": "NEW YORK, NY",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-12T07:16:35+09:00"
   }
  ]
 }
