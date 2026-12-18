@@ -1,7 +1,62 @@
 {
- "updated_at": "2026-12-18T22:44:39+09:00",
+ "updated_at": "2026-12-18T22:49:56+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001104659-26-138905",
+   "company": "Cytosorbents Corp",
+   "ticker": "CTSO",
+   "cik": 1175151,
+   "form": "8-K",
+   "items": [
+    "7.01",
+    "8.01",
+    "9.01"
+   ],
+   "primary": "FDA",
+   "primary_key": "fda",
+   "emoji": "🏛️",
+   "types": [
+    "FDA"
+   ],
+   "confidence": 61,
+   "summary": "CytoSorb has also received FDA Emergency Use Authorization in the United States for use in adult critically ill COVID-19 patients with impending or confirmed respiratory failure.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1175151/000110465926138905/0001104659-26-138905-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1175151/000110465926138905/tm2632295d1_ex99-1.htm",
+   "filed_at": "2026-12-18T08:44:37-05:00",
+   "filed_kst": "2026-12-18 22:44",
+   "price": 3.43,
+   "change": 3.94,
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "close": 3.43,
+     "change": 3.94
+    },
+    {
+     "date": "2026-12-16",
+     "close": 3.3,
+     "change": -2.94
+    },
+    {
+     "date": "2026-12-15",
+     "close": 3.4,
+     "change": 1.49
+    }
+   ],
+   "market_cap": 10814409.0,
+   "shares_outstanding": 3152889.0,
+   "industry": "Surgical & Medical Instruments & Apparatus",
+   "state_of_incorporation": "DE",
+   "hq": "PRINCETON, NJ",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Smaller reporting company"
+   ],
+   "detected_at": "2026-12-18T22:46:10+09:00"
+  },
   {
    "id": "0001213900-26-130694",
    "company": "Burtech Acquisition Corp II",
@@ -15611,58 +15666,6 @@
     "Accelerated filer"
    ],
    "detected_at": "2026-12-12T06:19:40+09:00"
-  },
-  {
-   "id": "0001213900-26-128934",
-   "company": "IceCure Medical Ltd.",
-   "ticker": "ICCM",
-   "cik": 1584371,
-   "form": "6-K",
-   "items": [],
-   "primary": "주식소각",
-   "primary_key": "retirement",
-   "emoji": "🔥",
-   "types": [
-    "주식소각",
-    "M&A"
-   ],
-   "confidence": 73,
-   "summary": "(2) Payment shall take the form of (check applicable box): ☐ in lawful money of the United States; or ☐ if permitted the cancellation of such number of Warrant Shares as is necessary, in accordance with the formula set forth in subsection 2(c), to exercise this Warrant with respect to the maximum nu",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1584371/000121390026128934/0001213900-26-128934-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1584371/000121390026128934/ea031518401ex99-1.htm",
-   "filed_at": "2026-12-11T16:18:12-05:00",
-   "filed_kst": "2026-12-12 06:18",
-   "price": 0.8,
-   "change": 0.01,
-   "price_history": [
-    {
-     "date": "2026-12-11",
-     "close": 0.8,
-     "change": 0.01
-    },
-    {
-     "date": "2026-12-11",
-     "close": 0.8,
-     "change": -24.44
-    },
-    {
-     "date": "2026-12-10",
-     "close": 1.06,
-     "change": 4.95
-    }
-   ],
-   "market_cap": 58497834.0,
-   "shares_outstanding": 73122293.0,
-   "industry": "Surgical & Medical Instruments & Apparatus",
-   "state_of_incorporation": "Israel",
-   "hq": "CAESAREA",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-12T06:19:06+09:00"
   }
  ]
 }
