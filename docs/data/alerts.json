@@ -1,7 +1,58 @@
 {
- "updated_at": "2026-12-19T02:09:15+09:00",
+ "updated_at": "2026-12-19T02:14:39+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001185185-26-006136",
+   "company": "Premium Catering (Holdings) Ltd",
+   "ticker": "PC",
+   "cik": 1998056,
+   "form": "6-K",
+   "items": [],
+   "primary": "주식소각",
+   "primary_key": "retirement",
+   "emoji": "🔥",
+   "types": [
+    "주식소각"
+   ],
+   "confidence": 59,
+   "summary": "6 PROPOSAL 1 — CANCELLATION OF AUTHORIZED CLASS B ORDINARY SHARES AND ADOPTION OF SINGLE-CLASS MEMORANDUM AND ARTICLES OF ASSOCIATION We are asking our shareholders to approve (i) the re-designation of all 100,000,000,000 authorised but unissued Class B ordinary shares of",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1998056/000118518526006136/0001185185-26-006136-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1998056/000118518526006136/premiumex99-1.htm",
+   "filed_at": "2026-12-18T12:13:12-05:00",
+   "filed_kst": "2026-12-19 02:13",
+   "price": 9.4,
+   "change": 0.0,
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "close": 9.4,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-16",
+     "close": 9.4,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-15",
+     "close": 9.4,
+     "change": 0.0
+    }
+   ],
+   "market_cap": 150400000.0,
+   "shares_outstanding": 16000000.0,
+   "industry": "Retail-Eating  Places",
+   "state_of_incorporation": "Cayman Islands",
+   "hq": "SINGAPORE, U0",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-19T02:14:06+09:00"
+  },
   {
    "id": "0001213900-26-130746",
    "company": "SB FINANCIAL GROUP, INC.",
@@ -15617,61 +15668,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-12T07:16:35+09:00"
-  },
-  {
-   "id": "0001829126-26-013398",
-   "company": "GalaxyEdge Acquisition Corp",
-   "ticker": "GLED",
-   "cik": 2091484,
-   "form": "8-K",
-   "items": [
-    "1.01",
-    "9.01"
-   ],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 63,
-   "summary": "As previously disclosed, on May 1, 2026, GalaxyEdge Acquisition Corporation, a Cayman Islands exempted company (“GLED”), entered into an Agreement and Plan of Merger (the “Merger Agreement”) with Rongcheng Group Limited, a Cayman Islands exempted company (the “Company”), GuanJing Inc.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2091484/000182912626013398/0001829126-26-013398-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2091484/000182912626013398/galaxyedge_8k.htm",
-   "filed_at": "2026-12-11T17:15:23-05:00",
-   "filed_kst": "2026-12-12 07:15",
-   "price": 10.11,
-   "change": -0.98,
-   "price_history": [
-    {
-     "date": "2026-12-11",
-     "close": 10.11,
-     "change": -0.98
-    },
-    {
-     "date": "2026-12-10",
-     "close": 10.21,
-     "change": 0.89
-    },
-    {
-     "date": "2026-12-09",
-     "close": 10.12,
-     "change": -0.59
-    }
-   ],
-   "market_cap": 161583075.0,
-   "shares_outstanding": 15982500.0,
-   "industry": "Blank Checks",
-   "state_of_incorporation": "Cayman Islands",
-   "hq": "NEW YORK, NY",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-12T07:16:31+09:00"
   }
  ]
 }
