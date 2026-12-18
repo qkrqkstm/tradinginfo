@@ -1,7 +1,115 @@
 {
- "updated_at": "2026-12-18T22:59:25+09:00",
+ "updated_at": "2026-12-18T23:04:58+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001712184-26-000178",
+   "company": "Liberty Latin America Ltd.",
+   "ticker": "LILA",
+   "cik": 1712184,
+   "form": "8-K",
+   "items": [
+    "7.01",
+    "9.01"
+   ],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 63,
+   "summary": "1 PRESS RELEASE 2026 SHARE BUYBACK ANNOUNCEMENT pressreleasedateddecembe JUNE 18, 2019 LIBERTY LATIN AMERICA ANNOUNCES NEW $100 MILLION SHARE BUYBACK PROGRAM AMID ACTIVE REPURCHASES Denver, Colorado – December 18, 2026: Liberty Latin America Ltd.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1712184/000171218426000178/0001712184-26-000178-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1712184/000171218426000178/lila-20261218.htm",
+   "filed_at": "2026-12-18T09:02:45-05:00",
+   "filed_kst": "2026-12-18 23:02",
+   "price": 10.1,
+   "change": 4.12,
+   "price_history": [
+    {
+     "date": "2026-12-17",
+     "close": 10.1,
+     "change": 4.12
+    },
+    {
+     "date": "2026-12-16",
+     "close": 9.7,
+     "change": 0.31
+    },
+    {
+     "date": "2026-12-15",
+     "close": 9.67,
+     "change": -1.53
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Cable & Other Pay Television Services",
+   "state_of_incorporation": "Bermuda",
+   "hq": "DENVER, CO",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-18T23:03:19+09:00"
+  },
+  {
+   "id": "0001193125-26-502195",
+   "company": "Intercontinental Exchange, Inc.",
+   "ticker": "ICE",
+   "cik": 1571949,
+   "form": "8-K",
+   "items": [
+    "2.01",
+    "7.01",
+    "8.01",
+    "9.01"
+   ],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 63,
+   "summary": "☐ Introductory Note This Current Report on Form 8-K is being filed in connection with the completion of the transactions contemplated by the previously announced Agreement and Plan of Merger, dated as of July 29, 2026 (the “ Merger Agreement ”), among Intercontinental Exchange, Inc.",
+   "deal_role": "target",
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1571949/000119312526502195/0001193125-26-502195-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1571949/000119312526502195/d130585dex991.htm",
+   "filed_at": "2026-12-18T09:00:11-05:00",
+   "filed_kst": "2026-12-18 23:00",
+   "price": 173.97,
+   "change": -0.0,
+   "price_history": [
+    {
+     "date": "2026-12-18",
+     "close": 173.97,
+     "change": -0.0
+    },
+    {
+     "date": "2026-12-17",
+     "close": 173.97,
+     "change": 0.22
+    },
+    {
+     "date": "2026-12-16",
+     "close": 173.59,
+     "change": -1.07
+    }
+   ],
+   "market_cap": 97224597936.0,
+   "shares_outstanding": 558858412.0,
+   "industry": "Security & Commodity Brokers, Dealers, Exchanges & Services",
+   "state_of_incorporation": "DE",
+   "hq": "ATLANTA, GA",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-18T23:01:02+09:00"
+  },
   {
    "id": "0001104659-26-138905",
    "company": "Cytosorbents Corp",
@@ -15562,110 +15670,6 @@
     "Non-accelerated filer"
    ],
    "detected_at": "2026-12-12T06:31:33+09:00"
-  },
-  {
-   "id": "0001376474-26-000747",
-   "company": "ZenaTech, Inc.",
-   "ticker": "ZENA",
-   "cik": 1997403,
-   "form": "6-K",
-   "items": [],
-   "primary": "대형계약",
-   "primary_key": "contract",
-   "emoji": "📝",
-   "types": [
-    "대형계약"
-   ],
-   "confidence": 55,
-   "summary": "Recent DaaS wins include approximately US$1.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1997403/000137647426000747/0001376474-26-000747-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1997403/000137647426000747/zt_ex99z2.htm",
-   "filed_at": "2026-12-11T16:29:06-05:00",
-   "filed_kst": "2026-12-12 06:29",
-   "price": 0.38,
-   "change": 0.11,
-   "price_history": [
-    {
-     "date": "2026-12-11",
-     "close": 0.38,
-     "change": 0.11
-    },
-    {
-     "date": "2026-12-11",
-     "close": 0.38,
-     "change": -3.18
-    },
-    {
-     "date": "2026-12-10",
-     "close": 0.39,
-     "change": -2.26
-    }
-   ],
-   "market_cap": 18247936.0,
-   "shares_outstanding": 48020885.0,
-   "industry": "Services-Prepackaged Software",
-   "state_of_incorporation": "Canada (Federal Level)",
-   "hq": "VANCOUVER, A1",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-12T06:30:46+09:00"
-  },
-  {
-   "id": "0001104659-26-136559",
-   "company": "McEwen Inc.",
-   "ticker": "MUX",
-   "cik": 314203,
-   "form": "8-K",
-   "items": [
-    "7.01",
-    "9.01"
-   ],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 60,
-   "summary": "In September 2025, McEwen Copper signed a collaboration agreement with the International Finance Corporation (“IFC”), a member of the World Bank Group, to align Los Azules with the IFC Performance Standards on Environmental and Social Sustainability.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/314203/000110465926136559/0001104659-26-136559-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/314203/000110465926136559/tm2631697d1_ex99-1.htm",
-   "filed_at": "2026-12-11T16:19:12-05:00",
-   "filed_kst": "2026-12-12 06:19",
-   "price": 9.79,
-   "change": 4.04,
-   "price_history": [
-    {
-     "date": "2026-12-11",
-     "close": 9.79,
-     "change": 4.04
-    },
-    {
-     "date": "2026-12-10",
-     "close": 9.41,
-     "change": -8.82
-    },
-    {
-     "date": "2026-12-09",
-     "close": 10.32,
-     "change": 3.3
-    }
-   ],
-   "market_cap": 603074740.0,
-   "shares_outstanding": 61601097.0,
-   "industry": "Gold and Silver Ores",
-   "state_of_incorporation": "CO",
-   "hq": "TORONTO",
-   "entity_category": [
-    "Accelerated filer"
-   ],
-   "detected_at": "2026-12-12T06:19:40+09:00"
   }
  ]
 }
