@@ -1,7 +1,61 @@
 {
- "updated_at": "2026-12-19T00:49:23+09:00",
+ "updated_at": "2026-12-19T00:54:45+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001213900-26-130746",
+   "company": "SB FINANCIAL GROUP, INC.",
+   "ticker": "SBFG",
+   "cik": 767405,
+   "form": "8-K",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 59,
+   "summary": "Announces Authorization of Share Repurchase Program of up to 300,000 Common Shares DEFIANCE, Ohio, December 18, 2026 -- SB Financial Group, Inc.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/767405/000121390026130746/0001213900-26-130746-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/767405/000121390026130746/ea031599901ex99-1.htm",
+   "filed_at": "2026-12-18T10:53:30-05:00",
+   "filed_kst": "2026-12-19 00:53",
+   "price": 26.63,
+   "change": -0.11,
+   "price_history": [
+    {
+     "date": "2026-12-18",
+     "close": 26.63,
+     "change": -0.11
+    },
+    {
+     "date": "2026-12-17",
+     "close": 26.66,
+     "change": 1.64
+    },
+    {
+     "date": "2026-12-16",
+     "close": 26.23,
+     "change": 0.31
+    }
+   ],
+   "market_cap": 166334335.0,
+   "shares_outstanding": 6246126.0,
+   "industry": "State Commercial Banks",
+   "state_of_incorporation": "OH",
+   "hq": "DEFIANCE, OH",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Smaller reporting company"
+   ],
+   "detected_at": "2026-12-19T00:54:14+09:00"
+  },
   {
    "id": "0000080661-26-000396",
    "company": "PROGRESSIVE CORP/OH/",
@@ -15618,57 +15672,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-12T07:16:31+09:00"
-  },
-  {
-   "id": "0001193125-26-494643",
-   "company": "WhiteHawk Minerals Corp.",
-   "ticker": "WHK",
-   "cik": 1921603,
-   "form": "8-K",
-   "items": [],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 56,
-   "summary": "EX-2.1 2 whk-ex2_1.htm EX-2.1 EX-2.1 Exhibit 2.1 Execution Version PURCHASE AND SALE AGREEMENT by and between Three Rivers Royalty II, LLC as Seller, and WhiteHawk Income MARCELLUS LLC as Buyer Dated as of December 8, 2026 TABLE OF CONTENTS Page Article 1 Definitions 1 1.1 Definitions 1 Article 2 Pu",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1921603/000119312526494643/0001193125-26-494643-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1921603/000119312526494643/whk-ex2_1.htm",
-   "filed_at": "2026-12-11T17:13:49-05:00",
-   "filed_kst": "2026-12-12 07:13",
-   "price": 25.55,
-   "change": -0.85,
-   "price_history": [
-    {
-     "date": "2026-12-11",
-     "close": 25.55,
-     "change": -0.85
-    },
-    {
-     "date": "2026-12-10",
-     "close": 25.77,
-     "change": -0.12
-    },
-    {
-     "date": "2026-12-09",
-     "close": 25.8,
-     "change": -0.73
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Crude Petroleum & Natural Gas",
-   "state_of_incorporation": "DE",
-   "hq": "PHILADELPHIA, PA",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-12T07:14:53+09:00"
   }
  ]
 }
