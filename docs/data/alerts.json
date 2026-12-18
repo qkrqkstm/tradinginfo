@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-19T06:09:14+09:00",
+ "updated_at": "2026-12-19T06:14:49+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001140361-26-048852",
+   "company": "Elevra Lithium Ltd",
+   "ticker": "ELVR",
+   "cik": 1739016,
+   "form": "6-K",
+   "items": [],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 56,
+   "summary": "com About Elevra Lithium Elevra Lithium Limited is a North American lithium producer (ASX:ELV; NASDAQ:ELVR) with projects in Québec, Canada, United States, and a joint venture in Western Australia.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1739016/000114036126048852/0001140361-26-048852-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1739016/000114036126048852/ef20088182_6k.htm",
+   "filed_at": "2026-12-18T16:10:15-05:00",
+   "filed_kst": "2026-12-19 06:10",
+   "price": 20.53,
+   "change": 0.2,
+   "price_history": [
+    {
+     "date": "2026-12-18",
+     "close": 20.53,
+     "change": 0.2
+    },
+    {
+     "date": "2026-12-17",
+     "close": 20.49,
+     "change": 5.4
+    },
+    {
+     "date": "2026-12-16",
+     "close": 19.44,
+     "change": 6.64
+    }
+   ],
+   "market_cap": 3983149075.0,
+   "shares_outstanding": 194016029.0,
+   "industry": "Mining & Quarrying of  Nonmetallic Minerals (No Fuels)",
+   "state_of_incorporation": "Australia",
+   "hq": "BRISBANE",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-19T06:11:42+09:00"
+  },
   {
    "id": "0001193125-26-503222",
    "company": "Silence Therapeutics plc",
@@ -15618,59 +15668,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-14T20:24:50+09:00"
-  },
-  {
-   "id": "0001178913-26-005674",
-   "company": "Silexion Therapeutics Corp",
-   "ticker": "SLXN",
-   "cik": 2022416,
-   "form": "8-K",
-   "items": [
-    "7.01",
-    "9.01"
-   ],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 64,
-   "summary": "Announcement of Strategic Collaboration with NeuroSense On December 11, 2026, Silexion Therapeutics Corp and NeuroSense Therapeutics Ltd.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2022416/000117891326005674/0001178913-26-005674-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2022416/000117891326005674/zk2636630.htm",
-   "filed_at": "2026-12-14T06:11:59-05:00",
-   "filed_kst": "2026-12-14 20:11",
-   "price": 1.63,
-   "change": -17.26,
-   "price_history": [
-    {
-     "date": "2026-12-11",
-     "close": 1.63,
-     "change": -17.26
-    },
-    {
-     "date": "2026-12-10",
-     "close": 1.97,
-     "change": -13.97
-    },
-    {
-     "date": "2026-12-09",
-     "close": 2.29,
-     "change": 11.71
-    }
-   ],
-   "market_cap": 1058731.0,
-   "shares_outstanding": 649528.0,
-   "industry": "Biological Products, (No Diagnostic Substances)",
-   "state_of_incorporation": "Cayman Islands",
-   "hq": "RAMAT GAN, L3",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-14T20:12:46+09:00"
   }
  ]
 }
