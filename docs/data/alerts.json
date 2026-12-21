@@ -1,7 +1,60 @@
 {
- "updated_at": "2026-12-22T06:14:50+09:00",
+ "updated_at": "2026-12-22T06:19:26+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001493152-26-057669",
+   "company": "Reliance Global Group, Inc.",
+   "ticker": "XGPU",
+   "cik": 1812727,
+   "form": "8-K/A",
+   "items": [
+    "9.01"
+   ],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 59,
+   "summary": ", a wholly owned subsidiary of the Company, completed the acquisition of the Oblivus GPU cloud computing platform and related assets from Skyportal Inc.",
+   "deal_role": "acquirer",
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1812727/000149315226057669/0001493152-26-057669-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1812727/000149315226057669/form8-ka.htm",
+   "filed_at": "2026-12-21T16:15:36-05:00",
+   "filed_kst": "2026-12-22 06:15",
+   "price": 1.27,
+   "change": -2.31,
+   "price_history": [
+    {
+     "date": "2026-12-21",
+     "close": 1.27,
+     "change": -2.31
+    },
+    {
+     "date": "2026-12-18",
+     "close": 1.3,
+     "change": -1.52
+    },
+    {
+     "date": "2026-12-17",
+     "close": 1.32,
+     "change": 6.45
+    }
+   ],
+   "market_cap": 2242015.0,
+   "shares_outstanding": 1765366.0,
+   "industry": "Insurance Agents, Brokers & Service",
+   "state_of_incorporation": "FL",
+   "hq": "LAKEWOOD, NJ",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Smaller reporting company"
+   ],
+   "detected_at": "2026-12-22T06:16:55+09:00"
+  },
   {
    "id": "0001738827-26-000093",
    "company": "KLX Energy Services Holdings, Inc.",
@@ -15567,59 +15620,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-15T07:21:51+09:00"
-  },
-  {
-   "id": "0001213900-26-129377",
-   "company": "Elmet Group Co.",
-   "ticker": "ELMT",
-   "cik": 2101698,
-   "form": "8-K",
-   "items": [
-    "8.01",
-    "9.01"
-   ],
-   "primary": "대형계약",
-   "primary_key": "contract",
-   "emoji": "📝",
-   "types": [
-    "대형계약"
-   ],
-   "confidence": 55,
-   "summary": "On December 14, 2026, the Department of War waived certain of the Subsequent Closing Conditions and Deliveries (as described in the Investment Agreement) associated with the remaining equity investment tranches and funded the entirety of the remaining $250 million contemplated by the Investment Agre",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026129377/0001213900-26-129377-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2101698/000121390026129377/ea0315469-8k_elmet.htm",
-   "filed_at": "2026-12-14T17:20:14-05:00",
-   "filed_kst": "2026-12-15 07:20",
-   "price": 17.26,
-   "change": -2.21,
-   "price_history": [
-    {
-     "date": "2026-12-14",
-     "close": 17.26,
-     "change": -2.21
-    },
-    {
-     "date": "2026-12-11",
-     "close": 17.65,
-     "change": 0.97
-    },
-    {
-     "date": "2026-12-10",
-     "close": 17.48,
-     "change": -3.21
-    }
-   ],
-   "market_cap": 529207859.0,
-   "shares_outstanding": 30660942.0,
-   "industry": "Miscellaneous Fabricated Metal Products",
-   "state_of_incorporation": "DE",
-   "hq": "PORTLAND, ME",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-15T07:21:13+09:00"
   }
  ]
 }
