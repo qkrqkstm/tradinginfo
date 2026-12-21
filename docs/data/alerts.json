@@ -1,7 +1,58 @@
 {
- "updated_at": "2026-12-21T21:39:51+09:00",
+ "updated_at": "2026-12-21T21:44:29+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001193125-26-504223",
+   "company": "SOLV Energy, Inc.",
+   "ticker": "MWH",
+   "cik": 2065636,
+   "form": "8-K",
+   "items": [],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A",
+    "파트너십"
+   ],
+   "confidence": 65,
+   "summary": "For purposes of this definition, (1) a Person or group shall not be deemed to beneficially own Capital Stock or voting power subject to a stock or asset purchase agreement, merger agreement or similar agreement (or voting or similar agreement related thereto) until the consummation of the acquisitio",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2065636/000119312526504223/0001193125-26-504223-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2065636/000119312526504223/d347439dex991.htm",
+   "filed_at": "2026-12-21T07:40:25-05:00",
+   "filed_kst": "2026-12-21 21:40",
+   "price": 29.14,
+   "change": -1.39,
+   "price_history": [
+    {
+     "date": "2026-12-18",
+     "close": 29.14,
+     "change": -1.39
+    },
+    {
+     "date": "2026-12-17",
+     "close": 29.55,
+     "change": 6.87
+    },
+    {
+     "date": "2026-12-16",
+     "close": 27.65,
+     "change": 4.7
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Heavy Construction Other Than Bldg Const - Contractors",
+   "state_of_incorporation": "DE",
+   "hq": "SAN DIEGO, CA",
+   "entity_category": [
+    "Non-accelerated filer"
+   ],
+   "detected_at": "2026-12-21T21:41:06+09:00"
+  },
   {
    "id": "0001140361-26-048934",
    "company": "Corebridge Financial, Inc.",
@@ -15593,56 +15644,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-15T06:03:47+09:00"
-  },
-  {
-   "id": "0001104659-26-136927",
-   "company": "MATERIALISE NV",
-   "ticker": "MTLS",
-   "cik": 1091223,
-   "form": "6-K",
-   "items": [],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입"
-   ],
-   "confidence": 59,
-   "summary": "14 December 2026 – Materialise NV (Euronext: MTLS) (Nasdaq: MTLS) (“Materialise”) (“the Company”) hereby discloses certain information in relation to its share buyback program announced on 30 October 2025, in accordance with Article 8:4 of the Royal Decree of 29 April 2019 implementing the Belgian C",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1091223/000110465926136927/0001104659-26-136927-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1091223/000110465926136927/tm2631836d1_ex99-1.htm",
-   "filed_at": "2026-12-14T16:01:07-05:00",
-   "filed_kst": "2026-12-15 06:01",
-   "price": 5.98,
-   "change": -0.83,
-   "price_history": [
-    {
-     "date": "2026-12-14",
-     "close": 5.98,
-     "change": -0.83
-    },
-    {
-     "date": "2026-12-11",
-     "close": 6.03,
-     "change": 1.01
-    },
-    {
-     "date": "2026-12-10",
-     "close": 5.97,
-     "change": -2.29
-    }
-   ],
-   "market_cap": 353221772.0,
-   "shares_outstanding": 59067186.0,
-   "industry": "Services-Prepackaged Software",
-   "state_of_incorporation": null,
-   "hq": "LEVUEN",
-   "entity_category": [
-    "Accelerated filer"
-   ],
-   "detected_at": "2026-12-15T06:02:29+09:00"
   }
  ]
 }
