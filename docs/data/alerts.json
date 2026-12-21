@@ -1,7 +1,60 @@
 {
- "updated_at": "2026-12-21T21:34:30+09:00",
+ "updated_at": "2026-12-21T21:39:51+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001140361-26-048934",
+   "company": "Corebridge Financial, Inc.",
+   "ticker": "CRBG",
+   "cik": 1889539,
+   "form": "425",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 63,
+   "summary": ", a Delaware corporation (“Corebridge”), entered into an Agreement and Plan of Merger (the “Merger Agreement”), by and among Corebridge, Equitable Holdings, Inc.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1889539/000114036126048934/0001140361-26-048934-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1889539/000114036126048934/ef20088187_ex99-1.htm",
+   "filed_at": "2026-12-21T07:34:29-05:00",
+   "filed_kst": "2026-12-21 21:34",
+   "price": 31.63,
+   "change": 0.76,
+   "price_history": [
+    {
+     "date": "2026-12-18",
+     "close": 31.63,
+     "change": 0.76
+    },
+    {
+     "date": "2026-12-17",
+     "close": 31.39,
+     "change": 1.92
+    },
+    {
+     "date": "2026-12-16",
+     "close": 30.8,
+     "change": 2.05
+    }
+   ],
+   "market_cap": 13868993065.0,
+   "shares_outstanding": 438475911.0,
+   "industry": "Life Insurance",
+   "state_of_incorporation": "DE",
+   "hq": "HOUSTON, TX",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-21T21:36:03+09:00"
+  },
   {
    "id": "0000950142-26-003344",
    "company": "Equitable Holdings, Inc.",
@@ -15590,59 +15643,6 @@
     "Accelerated filer"
    ],
    "detected_at": "2026-12-15T06:02:29+09:00"
-  },
-  {
-   "id": "0001493152-26-056655",
-   "company": "YUNHONG GREEN CTI LTD.",
-   "ticker": "YHGJ",
-   "cik": 1042187,
-   "form": "8-K",
-   "items": [
-    "1.02"
-   ],
-   "primary": "대형계약",
-   "primary_key": "contract",
-   "emoji": "📝",
-   "types": [
-    "대형계약"
-   ],
-   "confidence": 55,
-   "summary": "As of September 30, 2026, approximately $5.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1042187/000149315226056655/0001493152-26-056655-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1042187/000149315226056655/form8-k.htm",
-   "filed_at": "2026-12-14T15:59:38-05:00",
-   "filed_kst": "2026-12-15 05:59",
-   "price": 3.49,
-   "change": -1.13,
-   "price_history": [
-    {
-     "date": "2026-12-14",
-     "close": 3.49,
-     "change": -1.13
-    },
-    {
-     "date": "2026-12-11",
-     "close": 3.53,
-     "change": 8.95
-    },
-    {
-     "date": "2026-12-10",
-     "close": 3.24,
-     "change": 0.93
-    }
-   ],
-   "market_cap": 9106262.0,
-   "shares_outstanding": 2609244.0,
-   "industry": "Fabricated Rubber Products, NEC",
-   "state_of_incorporation": "IL",
-   "hq": "BARRINGTON, IL",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company"
-   ],
-   "detected_at": "2026-12-15T06:00:56+09:00"
   }
  ]
 }
