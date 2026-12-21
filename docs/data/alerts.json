@@ -1,7 +1,158 @@
 {
- "updated_at": "2026-12-22T07:24:50+09:00",
+ "updated_at": "2026-12-22T07:29:15+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001213900-26-131463",
+   "company": "Silicon Valley Acquisition Corp.",
+   "ticker": "SVAQ",
+   "cik": 2085659,
+   "form": "425",
+   "items": [],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 59,
+   "summary": "425 1 ea0316219-425_eigenq.htm FORM 425 Filed by EigenQ, Inc. Pursuant to Rule 425 under the Securities Act of 1933, as amended and deemed filed pursuant to Rule 14a-12 under the Securities Exchange Act of 1934, as amended Subject Company: Silicon Valley Acquisition Corp. (Commission File No. 001-43",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2085659/000121390026131463/0001213900-26-131463-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2085659/000121390026131463/ea0316219-425_eigenq.htm",
+   "filed_at": "2026-12-21T17:28:30-05:00",
+   "filed_kst": "2026-12-22 07:28",
+   "price": 6.71,
+   "change": -35.17,
+   "price_history": [
+    {
+     "date": "2026-12-21",
+     "close": 6.71,
+     "change": -35.17
+    },
+    {
+     "date": "2026-12-18",
+     "close": 10.35,
+     "change": 0.29
+    },
+    {
+     "date": "2026-12-17",
+     "close": 10.32,
+     "change": 0.0
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Services-Prepackaged Software",
+   "state_of_incorporation": "Cayman Islands",
+   "hq": "PALO ALTO, CA",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-22T07:29:13+09:00"
+  },
+  {
+   "id": "0001193125-26-505718",
+   "company": "Shoals Technologies Group, Inc.",
+   "ticker": "SHLS",
+   "cik": 1831651,
+   "form": "425",
+   "items": [],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 59,
+   "summary": "Where Things Stand The merger agreement has been signed, but the transaction has not closed.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1831651/000119312526505718/0001193125-26-505718-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1831651/000119312526505718/d292581d425.htm",
+   "filed_at": "2026-12-21T17:26:13-05:00",
+   "filed_kst": "2026-12-22 07:26",
+   "price": 7.05,
+   "change": 1.59,
+   "price_history": [
+    {
+     "date": "2026-12-21",
+     "close": 7.05,
+     "change": 1.59
+    },
+    {
+     "date": "2026-12-18",
+     "close": 6.94,
+     "change": -2.12
+    },
+    {
+     "date": "2026-12-17",
+     "close": 7.09,
+     "change": 7.91
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Semiconductors & Related Devices",
+   "state_of_incorporation": "DE",
+   "hq": "PORTLAND, TN",
+   "entity_category": [
+    "Accelerated filer"
+   ],
+   "detected_at": "2026-12-22T07:26:49+09:00"
+  },
+  {
+   "id": "0001104659-26-139730",
+   "company": "XWELL, Inc.",
+   "ticker": "XWEL",
+   "cik": 1410428,
+   "form": "8-K",
+   "items": [],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 56,
+   "summary": "Nothing in this Agreement shall be construed to create a partnership, joint venture, or employer-employee relationship.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1410428/000110465926139730/0001104659-26-139730-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1410428/000110465926139730/tm2632453d1_ex10-2.htm",
+   "filed_at": "2026-12-21T17:25:32-05:00",
+   "filed_kst": "2026-12-22 07:25",
+   "price": 0.54,
+   "change": -2.38,
+   "price_history": [
+    {
+     "date": "2026-12-21",
+     "close": 0.54,
+     "change": -2.38
+    },
+    {
+     "date": "2026-12-18",
+     "close": 0.55,
+     "change": -6.78
+    },
+    {
+     "date": "2026-12-17",
+     "close": 0.59,
+     "change": 3.51
+    }
+   ],
+   "market_cap": 5735277.0,
+   "shares_outstanding": 10620883.0,
+   "industry": "Services-Personal Services",
+   "state_of_incorporation": "DE",
+   "hq": "NEW YORK, NY",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Smaller reporting company"
+   ],
+   "detected_at": "2026-12-22T07:26:11+09:00"
+  },
   {
    "id": "0001493152-26-057696",
    "company": "Diginex Ltd",
@@ -15469,159 +15620,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-15T20:07:38+09:00"
-  },
-  {
-   "id": "0001185185-26-006020",
-   "company": "Eshallgo International Inc",
-   "ticker": "EHGO",
-   "cik": 1879754,
-   "form": "6-K",
-   "items": [],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 56,
-   "summary": ", where she leads government relations, strategic public affairs, and policy initiatives, oversees applications for government grants and national certifications, coordinates the development of industry standards and compliance frameworks, and cultivates strategic partnerships with government author",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1879754/000118518526006020/0001185185-26-006020-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1879754/000118518526006020/ehgoex10-1.htm",
-   "filed_at": "2026-12-15T06:00:32-05:00",
-   "filed_kst": "2026-12-15 20:00",
-   "price": 2.25,
-   "change": -3.43,
-   "price_history": [
-    {
-     "date": "2026-12-14",
-     "close": 2.25,
-     "change": -3.43
-    },
-    {
-     "date": "2026-12-11",
-     "close": 2.33,
-     "change": 2.64
-    },
-    {
-     "date": "2026-12-10",
-     "close": 2.27,
-     "change": -15.93
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Services-Equipment Rental & Leasing, NEC",
-   "state_of_incorporation": "Cayman Islands",
-   "hq": "SHANGHAI",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-15T20:06:57+09:00"
-  },
-  {
-   "id": "0001058090-26-000112",
-   "company": "CHIPOTLE MEXICAN GRILL INC",
-   "ticker": "CMG",
-   "cik": 1058090,
-   "form": "8-K",
-   "items": [
-    "7.01"
-   ],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입"
-   ],
-   "confidence": 63,
-   "summary": "Chipotle has had a share repurchase program in place since 2008.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809026000112/0001058090-26-000112-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1058090/000105809026000112/cmg-20261211.htm",
-   "filed_at": "2026-12-14T21:40:39-05:00",
-   "filed_kst": "2026-12-15 11:40",
-   "price": 37.69,
-   "change": 0.0,
-   "price_history": [
-    {
-     "date": "2026-12-15",
-     "close": 37.69,
-     "change": 0.0
-    },
-    {
-     "date": "2026-12-14",
-     "close": 37.69,
-     "change": -5.8
-    },
-    {
-     "date": "2026-12-11",
-     "close": 40.01,
-     "change": 1.55
-    }
-   ],
-   "market_cap": 47676907750.0,
-   "shares_outstanding": 1264975000.0,
-   "industry": "Retail-Eating  Places",
-   "state_of_incorporation": null,
-   "hq": "NEWPORT BEACH, CA",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-15T20:06:54+09:00"
-  },
-  {
-   "id": "0001104659-26-137088",
-   "company": "Navitas Semiconductor Corp",
-   "ticker": "NVTS",
-   "cik": 1821769,
-   "form": "8-K",
-   "items": [],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 56,
-   "summary": "1 NAVITAS SEMICONDUCTOR – PRESS RELEASE Navitas and X-FAB Announce Long-Term Strategic Partnership to Boost U.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1821769/000110465926137088/0001104659-26-137088-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1821769/000110465926137088/tm2631838d1_ex99-1.htm",
-   "filed_at": "2026-12-14T21:50:22-05:00",
-   "filed_kst": "2026-12-15 11:50",
-   "price": 6.66,
-   "change": -4.31,
-   "price_history": [
-    {
-     "date": "2026-12-14",
-     "close": 6.66,
-     "change": -4.31
-    },
-    {
-     "date": "2026-12-11",
-     "close": 6.96,
-     "change": 0.87
-    },
-    {
-     "date": "2026-12-10",
-     "close": 6.9,
-     "change": -5.87
-    }
-   ],
-   "market_cap": 1221828189.0,
-   "shares_outstanding": 183457686.0,
-   "industry": "Semiconductors & Related Devices",
-   "state_of_incorporation": "DE",
-   "hq": "TORRANCE, CA",
-   "entity_category": [
-    "Non-accelerated filer"
-   ],
-   "detected_at": "2026-12-15T20:06:52+09:00"
   }
  ]
 }
