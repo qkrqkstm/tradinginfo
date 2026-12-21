@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-22T06:59:27+09:00",
+ "updated_at": "2026-12-22T07:04:42+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001104659-26-139699",
+   "company": "COMMUNITY FINANCIAL SYSTEM, INC.",
+   "ticker": "CBU",
+   "cik": 723188,
+   "form": "8-K",
+   "items": [],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 67,
+   "summary": "01 Other Events On December 16, 2026, the Company’s Board of Directors approved its annual stock repurchase program authorizing the repurchase, at the discretion of senior management and subject to approval by the Company’s regulators, of up to 2,619,000 shares of the Company’s common stock during t",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/723188/000110465926139699/0001104659-26-139699-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/723188/000110465926139699/tm2632382d1_ex10-1.htm",
+   "filed_at": "2026-12-21T17:00:59-05:00",
+   "filed_kst": "2026-12-22 07:00",
+   "price": 52.7,
+   "change": -0.6,
+   "price_history": [
+    {
+     "date": "2026-12-21",
+     "close": 52.7,
+     "change": -0.6
+    },
+    {
+     "date": "2026-12-18",
+     "close": 53.02,
+     "change": 0.72
+    },
+    {
+     "date": "2026-12-17",
+     "close": 52.64,
+     "change": 0.25
+    }
+   ],
+   "market_cap": 2760387845.0,
+   "shares_outstanding": 52379276.0,
+   "industry": "National Commercial Banks",
+   "state_of_incorporation": "DE",
+   "hq": "SYRACUSE, NY",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-22T07:01:38+09:00"
+  },
   {
    "id": "0001213900-26-131428",
    "company": "YD Bio Ltd",
@@ -15574,57 +15624,6 @@
     "Smaller reporting company"
    ],
    "detected_at": "2026-12-15T20:06:50+09:00"
-  },
-  {
-   "id": "0001217160-26-000096",
-   "company": "Pacific Booker Minerals Inc.",
-   "ticker": "PBMLF",
-   "cik": 1319150,
-   "form": "6-K",
-   "items": [],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십",
-    "대형계약"
-   ],
-   "confidence": 66,
-   "summary": "EX-99.2 3 pacificbooker2026infocircula.htm INFORMATION CIRCULAR Information Circular PACIFIC BOOKER MINERALS INC. INFORMATION CIRCULAR as at September 21, 2026 This information circular (the “Information Circular”) is furnished in connection with the solicitation of proxies by the management of Paci",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1319150/000121716026000096/0001217160-26-000096-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1319150/000121716026000096/pacificbooker2026infocircula.htm",
-   "filed_at": "2026-12-14T20:31:46-05:00",
-   "filed_kst": "2026-12-15 10:31",
-   "price": 2.27,
-   "change": 7.08,
-   "price_history": [
-    {
-     "date": "2026-12-15",
-     "close": 2.27,
-     "change": 7.08
-    },
-    {
-     "date": "2026-12-14",
-     "close": 2.12,
-     "change": -6.61
-    },
-    {
-     "date": "2026-12-11",
-     "close": 2.27,
-     "change": -7.35
-    }
-   ],
-   "market_cap": 38174520.0,
-   "shares_outstanding": 16816969.0,
-   "industry": "Metal Mining",
-   "state_of_incorporation": "British Columbia, Canada",
-   "hq": "VANCOUVER, A1",
-   "entity_category": [
-    "Non-accelerated filer"
-   ],
-   "detected_at": "2026-12-15T20:06:14+09:00"
   }
  ]
 }
