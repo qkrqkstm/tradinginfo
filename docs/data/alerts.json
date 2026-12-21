@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-22T00:44:34+09:00",
+ "updated_at": "2026-12-22T00:50:00+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001104659-26-139478",
+   "company": "BANCO BILBAO VIZCAYA ARGENTARIA, S.A.",
+   "ticker": "BBVA",
+   "cik": 842180,
+   "form": "6-K",
+   "items": [],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 59,
+   "summary": "6-K 1 tm2630783d5_6k.htm FORM 6-K UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, D.C. 20549 FORM 6-K REPORT OF FOREIGN ISSUER PURSUANT TO RULE 13a-16 OR 15d-16 UNDER THE SECURITIES EXCHANGE ACT OF 1934 For the month of December, 2026 Commission file number: 1-10110 BANCO BILBAO VIZCAYA",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/842180/000110465926139478/0001104659-26-139478-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/842180/000110465926139478/tm2630783d5_6k.htm",
+   "filed_at": "2026-12-21T10:48:10-05:00",
+   "filed_kst": "2026-12-22 00:48",
+   "price": 22.66,
+   "change": -0.0,
+   "price_history": [
+    {
+     "date": "2026-12-21",
+     "close": 22.66,
+     "change": -0.0
+    },
+    {
+     "date": "2026-12-21",
+     "close": 22.66,
+     "change": 1.84
+    },
+    {
+     "date": "2026-12-18",
+     "close": 22.25,
+     "change": -0.27
+    }
+   ],
+   "market_cap": 129365230742.0,
+   "shares_outstanding": 5708968700.0,
+   "industry": "Commercial Banks, NEC",
+   "state_of_incorporation": null,
+   "hq": "MADRID, U3",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-22T00:48:46+09:00"
+  },
   {
    "id": "0001104659-26-139435",
    "company": "Hesai Group",
@@ -15576,58 +15626,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-15T06:56:00+09:00"
-  },
-  {
-   "id": "0001140361-26-048037",
-   "company": "DoorDash, Inc.",
-   "ticker": "DASH",
-   "cik": 1792789,
-   "form": "8-K",
-   "items": [
-    "5.07"
-   ],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 55,
-   "summary": ", a Nevada corporation (the “ Company ”), entered into an Agreement and Plan of Merger (the “ Merger Agreement ”) with Maplebear Inc.",
-   "deal_role": null,
-   "is_followup": true,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1792789/000114036126048037/0001140361-26-048037-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1792789/000114036126048037/ef20087580_8k.htm",
-   "filed_at": "2026-12-14T16:54:29-05:00",
-   "filed_kst": "2026-12-15 06:54",
-   "price": 172.4,
-   "change": 0.0,
-   "price_history": [
-    {
-     "date": "2026-12-14",
-     "close": 172.4,
-     "change": 0.0
-    },
-    {
-     "date": "2026-12-14",
-     "close": 172.4,
-     "change": 0.02
-    },
-    {
-     "date": "2026-12-11",
-     "close": 172.37,
-     "change": 3.6
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Services-Business Services, NEC",
-   "state_of_incorporation": "NV",
-   "hq": "SAN FRANCISCO, CA",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-15T06:55:27+09:00"
   }
  ]
 }
