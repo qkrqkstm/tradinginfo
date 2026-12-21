@@ -1,7 +1,408 @@
 {
- "updated_at": "2026-12-21T20:05:15+09:00",
+ "updated_at": "2026-12-21T20:14:43+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001193125-26-503767",
+   "company": "Targa Resources Corp.",
+   "ticker": "TRGP",
+   "cik": 1389170,
+   "form": "425",
+   "items": [
+    "1.01",
+    "2.03",
+    "9.01"
+   ],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 63,
+   "summary": "(“Kinetik”) and Kinetik Holdings LP (“Kinetik Opco”) pursuant to the Agreement and Plan of Merger, dated as of November 29, 2026 (the “Merger Agreement”), among Targa, Takeout Merger Sub I Inc.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1389170/000119312526503767/0001193125-26-503767-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1389170/000119312526503767/d160598d425.htm",
+   "filed_at": "2026-12-21T06:13:03-05:00",
+   "filed_kst": "2026-12-21 20:13",
+   "price": 305.66,
+   "change": -0.0,
+   "price_history": [
+    {
+     "date": "2026-12-21",
+     "close": 305.66,
+     "change": -0.0
+    },
+    {
+     "date": "2026-12-18",
+     "close": 305.66,
+     "change": 2.25
+    },
+    {
+     "date": "2026-12-17",
+     "close": 298.92,
+     "change": 2.9
+    }
+   ],
+   "market_cap": 65580579002.0,
+   "shares_outstanding": 214554011.0,
+   "industry": "Natural Gas Transmission",
+   "state_of_incorporation": null,
+   "hq": "HOUSTON, TX",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-21T20:13:35+09:00"
+  },
+  {
+   "id": "0001213900-26-131100",
+   "company": "Constellation Acquisition Corp I",
+   "ticker": "CSTAF",
+   "cik": 1834032,
+   "form": "425",
+   "items": [
+    "1.01",
+    "9.01"
+   ],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 59,
+   "summary": ", a Nevada corporation (“ HiTech ”), entered into a business combination agreement (the “ Business Combination Agreement ” and the transactions contemplated thereby, the “ Business Combination ”).",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1834032/000121390026131100/0001213900-26-131100-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1834032/000121390026131100/ea0316104-8k425_constell1.htm",
+   "filed_at": "2026-12-21T06:11:00-05:00",
+   "filed_kst": "2026-12-21 20:11",
+   "price": 13.05,
+   "change": 0.0,
+   "price_history": [
+    {
+     "date": "2026-12-18",
+     "close": 13.05,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-17",
+     "close": 13.05,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-16",
+     "close": 13.05,
+     "change": 0.0
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Blank Checks",
+   "state_of_incorporation": "Cayman Islands",
+   "hq": "NEW YORK, NY",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-21T20:12:01+09:00"
+  },
+  {
+   "id": "0001104659-26-139321",
+   "company": "Archrock, Inc.",
+   "ticker": "AROC",
+   "cik": 1389050,
+   "form": "8-K",
+   "items": [
+    "5.02",
+    "7.01",
+    "8.01",
+    "9.01"
+   ],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 59,
+   "summary": "01 Other Events On December 14, 2026, the Board approved an extension of the Company’s share repurchase program (the “Share Repurchase Program”) upon expiry of the previous authorization on December 31, 2026, for an additional 12-month period through December 31, 2027.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1389050/000110465926139321/0001104659-26-139321-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1389050/000110465926139321/tm2632274d1_ex99-1.htm",
+   "filed_at": "2026-12-21T06:10:26-05:00",
+   "filed_kst": "2026-12-21 20:10",
+   "price": 27.53,
+   "change": 1.18,
+   "price_history": [
+    {
+     "date": "2026-12-18",
+     "close": 27.53,
+     "change": 1.18
+    },
+    {
+     "date": "2026-12-17",
+     "close": 27.21,
+     "change": 2.49
+    },
+    {
+     "date": "2026-12-16",
+     "close": 26.55,
+     "change": 2.39
+    }
+   ],
+   "market_cap": 4827496721.0,
+   "shares_outstanding": 175354040.0,
+   "industry": "Natural Gas Transmission",
+   "state_of_incorporation": null,
+   "hq": "HOUSTON, TX",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-21T20:11:23+09:00"
+  },
+  {
+   "id": "0001193125-26-503755",
+   "company": "Translational Development Acquisition Corp.",
+   "ticker": "TDAC",
+   "cik": 1926599,
+   "form": "425",
+   "items": [],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 59,
+   "summary": "Proposed Deal Terms and Financing The parties are pursuing amendments to the business combination agreement, including a possible reduction in ProLogium’s valuation from $3.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1926599/000119312526503755/0001193125-26-503755-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1926599/000119312526503755/d115895d425.htm",
+   "filed_at": "2026-12-21T06:05:17-05:00",
+   "filed_kst": "2026-12-21 20:05",
+   "price": 10.94,
+   "change": 0.09,
+   "price_history": [
+    {
+     "date": "2026-12-18",
+     "close": 10.94,
+     "change": 0.09
+    },
+    {
+     "date": "2026-12-17",
+     "close": 10.93,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-16",
+     "close": 10.93,
+     "change": 0.0
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Blank Checks",
+   "state_of_incorporation": null,
+   "hq": "NEW YORK, NY",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-21T20:10:51+09:00"
+  },
+  {
+   "id": "0001193125-26-503755",
+   "company": "Prologium Holding Inc.",
+   "ticker": "PRLG",
+   "cik": 2137754,
+   "form": "425",
+   "items": [],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 59,
+   "summary": "Proposed Deal Terms and Financing The parties are pursuing amendments to the business combination agreement, including a possible reduction in ProLogium’s valuation from $3.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2137754/000119312526503755/0001193125-26-503755-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2137754/000119312526503755/d115895d425.htm",
+   "filed_at": "2026-12-21T06:05:17-05:00",
+   "filed_kst": "2026-12-21 20:05",
+   "price": null,
+   "change": null,
+   "price_history": [],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Miscellaneous Electrical Machinery, Equipment & Supplies",
+   "state_of_incorporation": "Cayman Islands",
+   "hq": "TAOYUAN CITY",
+   "entity_category": null,
+   "detected_at": "2026-12-21T20:10:49+09:00"
+  },
+  {
+   "id": "0001104659-26-139312",
+   "company": "Spark I Acquisition Corp",
+   "ticker": "SPKLF",
+   "cik": 1884046,
+   "form": "425",
+   "items": [
+    "8.01"
+   ],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 63,
+   "summary": "425 1 tm2632301d1_8k.htm 425 UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 Date of Report (Date of earliest event reported): December 21, 2026 SPARK I ACQUISITION CORPORATION (Exa",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1884046/000110465926139312/0001104659-26-139312-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1884046/000110465926139312/tm2632301d1_8k.htm",
+   "filed_at": "2026-12-21T06:06:49-05:00",
+   "filed_kst": "2026-12-21 20:06",
+   "price": 11.89,
+   "change": 0.0,
+   "price_history": [
+    {
+     "date": "2026-12-18",
+     "close": 11.89,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-17",
+     "close": 11.89,
+     "change": 0.17
+    },
+    {
+     "date": "2026-12-16",
+     "close": 11.87,
+     "change": -0.25
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Miscellaneous Electrical Machinery, Equipment & Supplies",
+   "state_of_incorporation": "DE",
+   "hq": "PALO ALTO, CA",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-21T20:10:48+09:00"
+  },
+  {
+   "id": "0001104659-26-139308",
+   "company": "Spark I Acquisition Corp",
+   "ticker": "SPKLF",
+   "cik": 1884046,
+   "form": "8-K",
+   "items": [
+    "8.01"
+   ],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 63,
+   "summary": "false 0001884046 0001884046 2026-12-21 2026-12-21 0001884046 SPKLU:UnitseachconsistingofoneClassAordinaryshare0.0001parvalueandonehalfofoneredeemablewarrantMember 2026-12-21 2026-12-21 0001884046 us-gaap:CommonClassAMember 2026-12-21 2026-12-21 0001884046 SPKLU:Redeemablewarrantseachwarrantexercisab",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1884046/000110465926139308/0001104659-26-139308-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1884046/000110465926139308/tm2632301d1_8k.htm",
+   "filed_at": "2026-12-21T06:05:17-05:00",
+   "filed_kst": "2026-12-21 20:05",
+   "price": 11.89,
+   "change": 0.0,
+   "price_history": [
+    {
+     "date": "2026-12-18",
+     "close": 11.89,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-17",
+     "close": 11.89,
+     "change": 0.17
+    },
+    {
+     "date": "2026-12-16",
+     "close": 11.87,
+     "change": -0.25
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Miscellaneous Electrical Machinery, Equipment & Supplies",
+   "state_of_incorporation": "DE",
+   "hq": "PALO ALTO, CA",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-21T20:10:43+09:00"
+  },
+  {
+   "id": "0001213900-26-131099",
+   "company": "Constellation Acquisition Corp I",
+   "ticker": "CSTAF",
+   "cik": 1834032,
+   "form": "8-K",
+   "items": [
+    "1.01",
+    "9.01"
+   ],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 59,
+   "summary": ", a Nevada corporation (“ HiTech ”), entered into a business combination agreement (the “ Business Combination Agreement ” and the transactions contemplated thereby, the “ Business Combination ”).",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1834032/000121390026131099/0001213900-26-131099-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1834032/000121390026131099/ea0316104-8k425_constell1.htm",
+   "filed_at": "2026-12-21T06:09:56-05:00",
+   "filed_kst": "2026-12-21 20:09",
+   "price": 13.05,
+   "change": 0.0,
+   "price_history": [
+    {
+     "date": "2026-12-18",
+     "close": 13.05,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-17",
+     "close": 13.05,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-16",
+     "close": 13.05,
+     "change": 0.0
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Blank Checks",
+   "state_of_incorporation": "Cayman Islands",
+   "hq": "NEW YORK, NY",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-21T20:10:40+09:00"
+  },
   {
    "id": "0001178913-26-005789",
    "company": "Perion Network Ltd.",
@@ -15238,430 +15639,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-14T22:02:04+09:00"
-  },
-  {
-   "id": "0001171843-26-008027",
-   "company": "Legend Biotech Corp",
-   "ticker": "LEGN",
-   "cik": 1801198,
-   "form": "6-K",
-   "items": [],
-   "primary": "FDA",
-   "primary_key": "fda",
-   "emoji": "🏛️",
-   "types": [
-    "파트너십",
-    "FDA"
-   ],
-   "confidence": 80,
-   "summary": "In December 2017, Legend Biotech entered into an exclusive worldwide license and collaboration agreement with Janssen Biotech, Inc.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1801198/000117184326008027/0001171843-26-008027-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1801198/000117184326008027/exh_991.htm",
-   "filed_at": "2026-12-14T08:00:11-05:00",
-   "filed_kst": "2026-12-14 22:00",
-   "price": 16.79,
-   "change": 2.38,
-   "price_history": [
-    {
-     "date": "2026-12-11",
-     "close": 16.79,
-     "change": 2.38
-    },
-    {
-     "date": "2026-12-10",
-     "close": 16.4,
-     "change": -3.59
-    },
-    {
-     "date": "2026-12-09",
-     "close": 17.01,
-     "change": 0.77
-    }
-   ],
-   "market_cap": 6210392136.0,
-   "shares_outstanding": 369886369.0,
-   "industry": "Pharmaceutical Preparations",
-   "state_of_incorporation": "Cayman Islands",
-   "hq": "SOMERSET, NJ",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-14T22:00:57+09:00"
-  },
-  {
-   "id": "0001213900-26-129123",
-   "company": "ASCENTAGE PHARMA GROUP INTERNATIONAL",
-   "ticker": "AAPG",
-   "cik": 2023311,
-   "form": "6-K",
-   "items": [],
-   "primary": "FDA",
-   "primary_key": "fda",
-   "emoji": "🏛️",
-   "types": [
-    "파트너십",
-    "FDA"
-   ],
-   "confidence": 76,
-   "summary": "FDA has granted four Orphan Drug Designations (ODDs) for olverembatinib for the treatment of CML, acute myeloid leukemia (AML), ALL, and GIST.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2023311/000121390026129123/0001213900-26-129123-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2023311/000121390026129123/ea031536201ex99-2.htm",
-   "filed_at": "2026-12-14T08:00:25-05:00",
-   "filed_kst": "2026-12-14 22:00",
-   "price": 16.14,
-   "change": -0.31,
-   "price_history": [
-    {
-     "date": "2026-12-11",
-     "close": 16.14,
-     "change": -0.31
-    },
-    {
-     "date": "2026-12-10",
-     "close": 16.19,
-     "change": -1.64
-    },
-    {
-     "date": "2026-12-09",
-     "close": 16.46,
-     "change": 0.61
-    }
-   ],
-   "market_cap": 6025420179.0,
-   "shares_outstanding": 373322192.0,
-   "industry": "Pharmaceutical Preparations",
-   "state_of_incorporation": "Cayman Islands",
-   "hq": "SUZHOU , JIANGSU",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-14T22:00:55+09:00"
-  },
-  {
-   "id": "0001104659-26-136765",
-   "company": "ELUTIA INC.",
-   "ticker": "ELUT",
-   "cik": 1708527,
-   "form": "8-K",
-   "items": [
-    "7.01",
-    "8.01",
-    "9.01"
-   ],
-   "primary": "FDA",
-   "primary_key": "fda",
-   "emoji": "🏛️",
-   "types": [
-    "FDA"
-   ],
-   "confidence": 61,
-   "summary": "Food and Drug Administration (FDA) has granted 510(k) clearance for Unity™ (NXT-41), its engineered extracellular matrix (eECM) and the foundation of NXT-41x, Elutia's antibiotic-eluting surgical matrix for plastic and reconstructive surgery.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1708527/000110465926136765/0001104659-26-136765-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1708527/000110465926136765/elut-ex99d1.htm",
-   "filed_at": "2026-12-14T08:00:09-05:00",
-   "filed_kst": "2026-12-14 22:00",
-   "price": 0.85,
-   "change": 0.04,
-   "price_history": [
-    {
-     "date": "2026-12-14",
-     "close": 0.85,
-     "change": 0.04
-    },
-    {
-     "date": "2026-12-11",
-     "close": 0.85,
-     "change": -6.48
-    },
-    {
-     "date": "2026-12-10",
-     "close": 0.91,
-     "change": -10.78
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Biological Products, (No Diagnostic Substances)",
-   "state_of_incorporation": "DE",
-   "hq": "SILVER SPRING, MD",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company"
-   ],
-   "detected_at": "2026-12-14T22:00:51+09:00"
-  },
-  {
-   "id": "0000048287-26-000152",
-   "company": "HNI CORP",
-   "ticker": "HNI",
-   "cik": 48287,
-   "form": "8-K",
-   "items": [
-    "7.01",
-    "8.01",
-    "9.01"
-   ],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입",
-    "대형계약"
-   ],
-   "confidence": 77,
-   "summary": "On December 14, 2026, HNI Corporation (the “Corporation”) issued a press release announcing that it had entered into an accelerated share repurchase agreement with a financial institution to repurchase $50 million of the Corporation’s common stock under the Corporation’s existing share repurchase au",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/48287/000004828726000152/0000048287-26-000152-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/48287/000004828726000152/hni-20261214.htm",
-   "filed_at": "2026-12-14T07:35:43-05:00",
-   "filed_kst": "2026-12-14 21:35",
-   "price": 50.3,
-   "change": 1.23,
-   "price_history": [
-    {
-     "date": "2026-12-11",
-     "close": 50.3,
-     "change": 1.23
-    },
-    {
-     "date": "2026-12-10",
-     "close": 49.69,
-     "change": -3.51
-    },
-    {
-     "date": "2026-12-09",
-     "close": 51.5,
-     "change": 0.76
-    }
-   ],
-   "market_cap": 3635348097.0,
-   "shares_outstanding": 72273322.0,
-   "industry": "Office Furniture (No Wood)",
-   "state_of_incorporation": "IA",
-   "hq": "MUSCATINE, IA",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-14T21:36:54+09:00"
-  },
-  {
-   "id": "0000879407-26-000086",
-   "company": "ARROWHEAD PHARMACEUTICALS, INC.",
-   "ticker": "ARWR",
-   "cik": 879407,
-   "form": "8-K",
-   "items": [
-    "1.01",
-    "7.01",
-    "9.01"
-   ],
-   "primary": "FDA",
-   "primary_key": "fda",
-   "emoji": "🏛️",
-   "types": [
-    "FDA"
-   ],
-   "confidence": 77,
-   "summary": "1 PRESS RELEASE December 14 , 2026 Arrowhead Pharmaceuticals Sells FDA Priority Review Voucher for $210 Million PASADENA, Calif.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/879407/000087940726000086/0000879407-26-000086-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/879407/000087940726000086/arwr-202612148kex991.htm",
-   "filed_at": "2026-12-14T07:30:46-05:00",
-   "filed_kst": "2026-12-14 21:30",
-   "price": 46.85,
-   "change": 0.0,
-   "price_history": [
-    {
-     "date": "2026-12-14",
-     "close": 46.85,
-     "change": 0.0
-    },
-    {
-     "date": "2026-12-11",
-     "close": 46.85,
-     "change": -0.51
-    },
-    {
-     "date": "2026-12-10",
-     "close": 47.09,
-     "change": -4.89
-    }
-   ],
-   "market_cap": 6623090987.0,
-   "shares_outstanding": 141368004.0,
-   "industry": "Pharmaceutical Preparations",
-   "state_of_incorporation": "DE",
-   "hq": "PASADENA, CA",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-14T21:32:11+09:00"
-  },
-  {
-   "id": "0001104659-26-136758",
-   "company": "Black Spade Acquisition III Co",
-   "ticker": "BIII",
-   "cik": 2087087,
-   "form": "425",
-   "items": [
-    "1.01",
-    "9.01"
-   ],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 59,
-   "summary": ", a private company limited by shares incorporated under the laws of Singapore and a direct wholly-owned subsidiary of Astrum (“ Astrum Singapore ”), entered into a Business Combination Agreement (as amended, restated, modified or supplemented from time to time, the “ BCA ”); WHEREAS , on the terms ",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2087087/000110465926136758/0001104659-26-136758-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2087087/000110465926136758/tm2631840d1_ex10-1.htm",
-   "filed_at": "2026-12-14T07:30:55-05:00",
-   "filed_kst": "2026-12-14 21:30",
-   "price": 10.32,
-   "change": 0.0,
-   "price_history": [
-    {
-     "date": "2026-12-11",
-     "close": 10.32,
-     "change": 0.0
-    },
-    {
-     "date": "2026-12-10",
-     "close": 10.32,
-     "change": 0.1
-    },
-    {
-     "date": "2026-12-09",
-     "close": 10.31,
-     "change": 0.0
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Communications Services, NEC",
-   "state_of_incorporation": "Hong Kong",
-   "hq": "CENTRAL",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-14T21:31:30+09:00"
-  },
-  {
-   "id": "0001493152-26-056589",
-   "company": "Applied Digital Corp.",
-   "ticker": "APLD",
-   "cik": 1144879,
-   "form": "8-K",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A",
-    "파트너십"
-   ],
-   "confidence": 69,
-   "summary": "Notwithstanding anything to the contrary in this definition or any provision of Rule 13d-3 of the Exchange Act, (i) a Person or group shall not be deemed to beneficially own Capital Stock (x) to be acquired by such Person or group pursuant to a stock or asset purchase agreement, merger agreement, op",
-   "deal_role": "target",
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226056589/0001493152-26-056589-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226056589/ex4-1.htm",
-   "filed_at": "2026-12-14T07:30:26-05:00",
-   "filed_kst": "2026-12-14 21:30",
-   "price": 10.66,
-   "change": -8.38,
-   "price_history": [
-    {
-     "date": "2026-12-11",
-     "close": 10.66,
-     "change": -8.38
-    },
-    {
-     "date": "2026-12-10",
-     "close": 11.64,
-     "change": -10.8
-    },
-    {
-     "date": "2026-12-09",
-     "close": 13.05,
-     "change": 1.01
-    }
-   ],
-   "market_cap": 3223446912.0,
-   "shares_outstanding": 302387140.0,
-   "industry": "Services-Computer Processing & Data Preparation",
-   "state_of_incorporation": "NV",
-   "hq": "DALLAS, TX",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-14T21:31:27+09:00"
-  },
-  {
-   "id": "0001104659-26-136756",
-   "company": "Black Spade Acquisition III Co",
-   "ticker": "BIII",
-   "cik": 2087087,
-   "form": "8-K",
-   "items": [
-    "1.01",
-    "9.01"
-   ],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 59,
-   "summary": "Securities and Exchange Commission (the “SEC”), on August 27, 2026, Black Spade Acquisition III Co, an exempted company incorporated with limited liability under the laws of the Cayman Islands (“Black Spade III”), entered into a business combination agreement (as amended by the First Amendment to Bu",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2087087/000110465926136756/0001104659-26-136756-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2087087/000110465926136756/tm2631840d1_8k.htm",
-   "filed_at": "2026-12-14T07:30:26-05:00",
-   "filed_kst": "2026-12-14 21:30",
-   "price": 10.32,
-   "change": 0.0,
-   "price_history": [
-    {
-     "date": "2026-12-11",
-     "close": 10.32,
-     "change": 0.0
-    },
-    {
-     "date": "2026-12-10",
-     "close": 10.32,
-     "change": 0.1
-    },
-    {
-     "date": "2026-12-09",
-     "close": 10.31,
-     "change": 0.0
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Communications Services, NEC",
-   "state_of_incorporation": "Hong Kong",
-   "hq": "CENTRAL",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-14T21:31:25+09:00"
   }
  ]
 }
