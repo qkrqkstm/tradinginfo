@@ -1,7 +1,58 @@
 {
- "updated_at": "2026-12-21T21:59:39+09:00",
+ "updated_at": "2026-12-21T22:04:46+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001493152-26-057576",
+   "company": "Gamehaus Holdings Inc.",
+   "ticker": "GMHS",
+   "cik": 2000530,
+   "form": "6-K",
+   "items": [],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 59,
+   "summary": "In November 2026, Gamehaus completed the acquisition of a majority stake in Anamana, an AI-native micro-serial platform.",
+   "deal_role": "acquirer",
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2000530/000149315226057576/0001493152-26-057576-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2000530/000149315226057576/ex99-1.htm",
+   "filed_at": "2026-12-21T08:00:24-05:00",
+   "filed_kst": "2026-12-21 22:00",
+   "price": 5.24,
+   "change": 3.97,
+   "price_history": [
+    {
+     "date": "2026-12-18",
+     "close": 5.24,
+     "change": 3.97
+    },
+    {
+     "date": "2026-12-17",
+     "close": 5.04,
+     "change": 17.21
+    },
+    {
+     "date": "2026-12-16",
+     "close": 4.3,
+     "change": -7.73
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Services-Computer Processing & Data Preparation",
+   "state_of_incorporation": "Cayman Islands",
+   "hq": "SHANGHAI, F4",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-21T22:01:37+09:00"
+  },
   {
    "id": "0001193125-26-504223",
    "company": "SOLV Energy, Inc.",
@@ -15589,61 +15640,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-15T06:04:35+09:00"
-  },
-  {
-   "id": "0001193125-26-495901",
-   "company": "Erasca, Inc.",
-   "ticker": "ERAS",
-   "cik": 1761918,
-   "form": "8-K",
-   "items": [
-    "1.01",
-    "3.02",
-    "8.01",
-    "9.01"
-   ],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 64,
-   "summary": "Apeiron License Agreement for Ex-PRC Rights On December 14, 2026, Erasca, Inc.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1761918/000119312526495901/0001193125-26-495901-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1761918/000119312526495901/eras-ex99_1.htm",
-   "filed_at": "2026-12-14T16:02:22-05:00",
-   "filed_kst": "2026-12-15 06:02",
-   "price": 18.19,
-   "change": 0.55,
-   "price_history": [
-    {
-     "date": "2026-12-14",
-     "close": 18.19,
-     "change": 0.55
-    },
-    {
-     "date": "2026-12-11",
-     "close": 18.09,
-     "change": -3.05
-    },
-    {
-     "date": "2026-12-10",
-     "close": 18.66,
-     "change": 3.55
-    }
-   ],
-   "market_cap": 6383897207.0,
-   "shares_outstanding": 350956416.0,
-   "industry": "Pharmaceutical Preparations",
-   "state_of_incorporation": "DE",
-   "hq": "SAN DIEGO, CA",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-15T06:03:47+09:00"
   }
  ]
 }
