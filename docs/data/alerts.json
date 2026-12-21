@@ -1,7 +1,55 @@
 {
- "updated_at": "2026-12-21T21:19:36+09:00",
+ "updated_at": "2026-12-21T21:24:35+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001213900-26-131119",
+   "company": "Pasqal Holding SA",
+   "ticker": "PSQL",
+   "cik": 2119292,
+   "form": "6-K",
+   "items": [],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 56,
+   "summary": "EX-99.1 2 ea031610601ex99-1.htm PRESS RELEASE OF PASQAL, DATED DECEMBER 21, 2026 Exhibit 99.1 Pasqal and FPT to Deploy Vietnam’s First 100+ Qubit Quantum Computer and Advance the Quantum Computing Ecosystem Across Asia FPT selects Pasqal’s neutral-atom technology for its AI Factory, combining quantu",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2119292/000121390026131119/0001213900-26-131119-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2119292/000121390026131119/ea031610601ex99-1.htm",
+   "filed_at": "2026-12-21T07:19:44-05:00",
+   "filed_kst": "2026-12-21 21:19",
+   "price": 7.41,
+   "change": 5.86,
+   "price_history": [
+    {
+     "date": "2026-12-18",
+     "close": 7.41,
+     "change": 5.86
+    },
+    {
+     "date": "2026-12-17",
+     "close": 7.0,
+     "change": 3.4
+    },
+    {
+     "date": "2026-12-16",
+     "close": 6.77,
+     "change": 3.83
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Services-Computer Processing & Data Preparation",
+   "state_of_incorporation": "France",
+   "hq": "75002 PARIS",
+   "entity_category": null,
+   "detected_at": "2026-12-21T21:20:39+09:00"
+  },
   {
    "id": "0001933414-26-000146",
    "company": "Mineralys Therapeutics, Inc.",
@@ -15590,56 +15638,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-15T03:44:06+09:00"
-  },
-  {
-   "id": "0001628280-26-078748",
-   "company": "ERICSSON LM TELEPHONE CO",
-   "ticker": "ERIC",
-   "cik": 717826,
-   "form": "6-K",
-   "items": [],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입"
-   ],
-   "confidence": 59,
-   "summary": "96 The share repurchases are a part of the share buyback program of up to SEK 15,000,000,000 which Ericsson announced on April 16, 2026 and which runs between April 23, 2026 and March 31, 2027, at the latest.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/717826/000162828026078748/0001628280-26-078748-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/717826/000162828026078748/sharebuybacksinericssondur.htm",
-   "filed_at": "2026-12-14T09:26:53-05:00",
-   "filed_kst": "2026-12-14 23:26",
-   "price": 10.03,
-   "change": 0.3,
-   "price_history": [
-    {
-     "date": "2026-12-11",
-     "close": 10.03,
-     "change": 0.3
-    },
-    {
-     "date": "2026-12-10",
-     "close": 10.0,
-     "change": -4.58
-    },
-    {
-     "date": "2026-12-09",
-     "close": 10.48,
-     "change": -0.57
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Radio & Tv Broadcasting & Communications Equipment",
-   "state_of_incorporation": "Sweden",
-   "hq": "STOCKHOLM SWEDEN, V7",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-14T23:27:26+09:00"
   }
  ]
 }
