@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-22T02:54:44+09:00",
+ "updated_at": "2026-12-22T02:59:43+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001654954-26-010689",
+   "company": "UNILEVER PLC",
+   "ticker": "UL",
+   "cik": 217410,
+   "form": "6-K",
+   "items": [],
+   "primary": "주식소각",
+   "primary_key": "retirement",
+   "emoji": "🔥",
+   "types": [
+    "주식소각"
+   ],
+   "confidence": 59,
+   "summary": "htm CANCELLATION OF TREASURY SHARES a2066i UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/217410/000165495426010689/0001654954-26-010689-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/217410/000165495426010689/a2066i.htm",
+   "filed_at": "2026-12-21T12:57:34-05:00",
+   "filed_kst": "2026-12-22 02:57",
+   "price": 64.18,
+   "change": 0.45,
+   "price_history": [
+    {
+     "date": "2026-12-21",
+     "close": 64.18,
+     "change": 0.45
+    },
+    {
+     "date": "2026-12-18",
+     "close": 63.89,
+     "change": -0.23
+    },
+    {
+     "date": "2026-12-17",
+     "close": 64.04,
+     "change": -0.68
+    }
+   ],
+   "market_cap": 139976916752.0,
+   "shares_outstanding": 2181005247.0,
+   "industry": "Soap, Detergents, Cleang Preparations, Perfumes, Cosmetics",
+   "state_of_incorporation": null,
+   "hq": "LONDON",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-22T02:57:54+09:00"
+  },
   {
    "id": "0001104659-26-139478",
    "company": "BANCO BILBAO VIZCAYA ARGENTARIA, S.A.",
@@ -15574,58 +15624,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-15T07:01:02+09:00"
-  },
-  {
-   "id": "0001104659-26-136989",
-   "company": "ANI PHARMACEUTICALS INC",
-   "ticker": "ANIP",
-   "cik": 1023024,
-   "form": "8-K",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A",
-    "파트너십",
-    "대형계약"
-   ],
-   "confidence": 70,
-   "summary": "“ Acquisition Agreement ” shall mean that certain Agreement and Plan of Merger, dated as of June 21, 2024, by and among, the Lead Borrower, ANIP Merger Sub INC.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1023024/000110465926136989/0001104659-26-136989-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1023024/000110465926136989/tm2631782d1_ex10-1.htm",
-   "filed_at": "2026-12-14T16:54:58-05:00",
-   "filed_kst": "2026-12-15 06:54",
-   "price": 72.95,
-   "change": 0.0,
-   "price_history": [
-    {
-     "date": "2026-12-14",
-     "close": 72.95,
-     "change": 0.0
-    },
-    {
-     "date": "2026-12-14",
-     "close": 72.95,
-     "change": 3.18
-    },
-    {
-     "date": "2026-12-11",
-     "close": 70.7,
-     "change": 0.77
-    }
-   ],
-   "market_cap": 1781602408.0,
-   "shares_outstanding": 24422240.0,
-   "industry": "Pharmaceutical Preparations",
-   "state_of_incorporation": "DE",
-   "hq": "PRINCETON, NJ",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-15T06:56:00+09:00"
   }
  ]
 }
