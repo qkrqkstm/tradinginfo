@@ -1,7 +1,58 @@
 {
- "updated_at": "2026-12-21T20:14:43+09:00",
+ "updated_at": "2026-12-21T20:19:24+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001213900-26-131104",
+   "company": "Hotel101 Global Holdings Corp.",
+   "ticker": "HBNB",
+   "cik": 2054507,
+   "form": "6-K",
+   "items": [],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 60,
+   "summary": "The expansion of Hotel101 toward its long-term goal to operate in 100 countries globally is expected to be driven mainly by joint ventures and, in the future, license agreements with local developers in various countries worldwide.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2054507/000121390026131104/0001213900-26-131104-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2054507/000121390026131104/ea031611401ex99-1.htm",
+   "filed_at": "2026-12-21T06:14:56-05:00",
+   "filed_kst": "2026-12-21 20:14",
+   "price": 4.95,
+   "change": -0.02,
+   "price_history": [
+    {
+     "date": "2026-12-21",
+     "close": 4.95,
+     "change": -0.02
+    },
+    {
+     "date": "2026-12-18",
+     "close": 4.95,
+     "change": 2.76
+    },
+    {
+     "date": "2026-12-17",
+     "close": 4.82,
+     "change": -0.21
+    }
+   ],
+   "market_cap": 1158460311.0,
+   "shares_outstanding": 234032386.0,
+   "industry": "Hotels & Motels",
+   "state_of_incorporation": "Cayman Islands",
+   "hq": "SINGAPORE",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-21T20:15:39+09:00"
+  },
   {
    "id": "0001193125-26-503767",
    "company": "Targa Resources Corp.",
@@ -15584,61 +15635,6 @@
     "Smaller reporting company"
    ],
    "detected_at": "2026-12-14T22:07:33+09:00"
-  },
-  {
-   "id": "0001104659-26-136768",
-   "company": "MultiSensor AI Holdings, Inc.",
-   "ticker": "MSAI",
-   "cik": 1863990,
-   "form": "8-K",
-   "items": [
-    "8.01",
-    "9.01"
-   ],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입"
-   ],
-   "confidence": 67,
-   "summary": "1 MultiSensor AI Board Authorizes $1 Million Share Repurchase Program ALPHARETTA, GA, December 14, 2026 – MultiSensor AI Holdings, Inc.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1863990/000110465926136768/0001104659-26-136768-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1863990/000110465926136768/msai-ex99d1.htm",
-   "filed_at": "2026-12-14T08:01:15-05:00",
-   "filed_kst": "2026-12-14 22:01",
-   "price": 2.27,
-   "change": 9.93,
-   "price_history": [
-    {
-     "date": "2026-12-11",
-     "close": 2.27,
-     "change": 9.93
-    },
-    {
-     "date": "2026-12-10",
-     "close": 2.07,
-     "change": -9.43
-    },
-    {
-     "date": "2026-12-09",
-     "close": 2.28,
-     "change": -2.56
-    }
-   ],
-   "market_cap": 5035491.0,
-   "shares_outstanding": 2218278.0,
-   "industry": "Optical Instruments & Lenses",
-   "state_of_incorporation": "DE",
-   "hq": "HOUSTON, TX",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-14T22:02:04+09:00"
   }
  ]
 }
