@@ -1,7 +1,314 @@
 {
- "updated_at": "2026-12-21T22:59:48+09:00",
+ "updated_at": "2026-12-21T23:04:35+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001193125-26-504464",
+   "company": "Werewolf Therapeutics, Inc.",
+   "ticker": "HOWL",
+   "cik": 1785530,
+   "form": "425",
+   "items": [
+    "8.01"
+   ],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 63,
+   "summary": ", a Delaware corporation (“Ambros”), entered into an Agreement and Plan of Merger (the “Merger Agreement”), pursuant to which, upon the terms and subject to the conditions set forth therein, Merger Sub will merge with and into Ambros (the “Merger”), with Ambros continuing as the surviving corporatio",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526504464/0001193125-26-504464-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526504464/d188052d425.htm",
+   "filed_at": "2026-12-21T09:02:26-05:00",
+   "filed_kst": "2026-12-21 23:02",
+   "price": 1.0,
+   "change": -1.96,
+   "price_history": [
+    {
+     "date": "2026-12-18",
+     "close": 1.0,
+     "change": -1.96
+    },
+    {
+     "date": "2026-12-17",
+     "close": 1.02,
+     "change": 3.13
+    },
+    {
+     "date": "2026-12-16",
+     "close": 0.99,
+     "change": -1.0
+    }
+   ],
+   "market_cap": 48599066.0,
+   "shares_outstanding": 48599066.0,
+   "industry": "Pharmaceutical Preparations",
+   "state_of_incorporation": "DE",
+   "hq": "WALTHAM, MA",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-21T23:03:28+09:00"
+  },
+  {
+   "id": "0001654954-26-010676",
+   "company": "VOX ROYALTY CORP.",
+   "ticker": "VOXR",
+   "cik": 1907909,
+   "form": "6-K",
+   "items": [],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 59,
+   "summary": "Agreed to acquire the Kalman copper-gold 2.",
+   "deal_role": "acquirer",
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/0001654954-26-010676-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1907909/000165495426010676/voxr_ex991.htm",
+   "filed_at": "2026-12-21T09:00:35-05:00",
+   "filed_kst": "2026-12-21 23:00",
+   "price": 3.99,
+   "change": -0.99,
+   "price_history": [
+    {
+     "date": "2026-12-18",
+     "close": 3.99,
+     "change": -0.99
+    },
+    {
+     "date": "2026-12-17",
+     "close": 4.03,
+     "change": 1.77
+    },
+    {
+     "date": "2026-12-16",
+     "close": 3.96,
+     "change": -1.74
+    }
+   ],
+   "market_cap": 272776131.0,
+   "shares_outstanding": 68364945.0,
+   "industry": "Gold and Silver Ores",
+   "state_of_incorporation": "Ontario, Canada",
+   "hq": "WESTMINSTER, CO",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-21T23:01:39+09:00"
+  },
+  {
+   "id": "0001650107-26-000165",
+   "company": "COCA-COLA EUROPACIFIC PARTNERS plc",
+   "ticker": "CCEP",
+   "cik": 1650107,
+   "form": "6-K",
+   "items": [],
+   "primary": "주식소각",
+   "primary_key": "retirement",
+   "emoji": "🔥",
+   "types": [
+    "주식소각"
+   ],
+   "confidence": 59,
+   "summary": "The repurchased ordinary shares will be cancelled.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1650107/000165010726000165/0001650107-26-000165-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1650107/000165010726000165/a20261221ccepform6-kweekly.htm",
+   "filed_at": "2026-12-21T09:01:08-05:00",
+   "filed_kst": "2026-12-21 23:01",
+   "price": 116.08,
+   "change": -0.0,
+   "price_history": [
+    {
+     "date": "2026-12-21",
+     "close": 116.08,
+     "change": -0.0
+    },
+    {
+     "date": "2026-12-18",
+     "close": 116.08,
+     "change": -0.67
+    },
+    {
+     "date": "2026-12-17",
+     "close": 116.86,
+     "change": -0.37
+    }
+   ],
+   "market_cap": 52129966840.0,
+   "shares_outstanding": 449086551.0,
+   "industry": "Bottled & Canned Soft Drinks & Carbonated Waters",
+   "state_of_incorporation": "United Kingdom",
+   "hq": "UXBRIDGE",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-21T23:01:37+09:00"
+  },
+  {
+   "id": "0001185185-26-006164",
+   "company": "Exascale Labs Holdings Inc.",
+   "ticker": "XLAB",
+   "cik": 2109869,
+   "form": "8-K",
+   "items": [
+    "7.01",
+    "9.01"
+   ],
+   "primary": "대형계약",
+   "primary_key": "contract",
+   "emoji": "📝",
+   "types": [
+    "대형계약"
+   ],
+   "confidence": 55,
+   "summary": "1 Exascale and SUNON Establish Partner-Owned Model With $8.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2109869/000118518526006164/0001185185-26-006164-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2109869/000118518526006164/exascaleex99-1.htm",
+   "filed_at": "2026-12-21T09:00:53-05:00",
+   "filed_kst": "2026-12-21 23:00",
+   "price": 2.33,
+   "change": -6.8,
+   "price_history": [
+    {
+     "date": "2026-12-18",
+     "close": 2.33,
+     "change": -6.8
+    },
+    {
+     "date": "2026-12-17",
+     "close": 2.5,
+     "change": 19.62
+    },
+    {
+     "date": "2026-12-16",
+     "close": 2.09,
+     "change": -4.57
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Services-Prepackaged Software",
+   "state_of_incorporation": "DE",
+   "hq": "HOUSTON, TX",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-21T23:01:35+09:00"
+  },
+  {
+   "id": "0001185185-26-006163",
+   "company": "Decent Holding Inc.",
+   "ticker": "DXST",
+   "cik": 1958133,
+   "form": "6-K",
+   "items": [],
+   "primary": "대형계약",
+   "primary_key": "contract",
+   "emoji": "📝",
+   "types": [
+    "대형계약"
+   ],
+   "confidence": 55,
+   "summary": "Considering the initial deployment of 4,400 AI-powered health management devices across 22 centers, representing approximately US$3.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1958133/000118518526006163/0001185185-26-006163-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1958133/000118518526006163/dxstex99-3.htm",
+   "filed_at": "2026-12-21T09:00:21-05:00",
+   "filed_kst": "2026-12-21 23:00",
+   "price": 1.01,
+   "change": 19.67,
+   "price_history": [
+    {
+     "date": "2026-12-18",
+     "close": 1.01,
+     "change": 19.67
+    },
+    {
+     "date": "2026-12-17",
+     "close": 0.84,
+     "change": 25.97
+    },
+    {
+     "date": "2026-12-16",
+     "close": 0.67,
+     "change": -0.74
+    }
+   ],
+   "market_cap": 15150000.0,
+   "shares_outstanding": 15000000.0,
+   "industry": "Sanitary Services",
+   "state_of_incorporation": null,
+   "hq": "SHANDONG PROVINCE, F4",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-21T23:00:59+09:00"
+  },
+  {
+   "id": "0001193125-26-504460",
+   "company": "Werewolf Therapeutics, Inc.",
+   "ticker": "HOWL",
+   "cik": 1785530,
+   "form": "8-K",
+   "items": [
+    "8.01"
+   ],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 63,
+   "summary": ", a Delaware corporation (“Ambros”), entered into an Agreement and Plan of Merger (the “Merger Agreement”), pursuant to which, upon the terms and subject to the conditions set forth therein, Merger Sub will merge with and into Ambros (the “Merger”), with Ambros continuing as the surviving corporatio",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526504460/0001193125-26-504460-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526504460/d188052d8k.htm",
+   "filed_at": "2026-12-21T09:00:19-05:00",
+   "filed_kst": "2026-12-21 23:00",
+   "price": 1.0,
+   "change": -1.96,
+   "price_history": [
+    {
+     "date": "2026-12-18",
+     "close": 1.0,
+     "change": -1.96
+    },
+    {
+     "date": "2026-12-17",
+     "close": 1.02,
+     "change": 3.13
+    },
+    {
+     "date": "2026-12-16",
+     "close": 0.99,
+     "change": -1.0
+    }
+   ],
+   "market_cap": 48599066.0,
+   "shares_outstanding": 48599066.0,
+   "industry": "Pharmaceutical Preparations",
+   "state_of_incorporation": "DE",
+   "hq": "WALTHAM, MA",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-21T23:00:55+09:00"
+  },
   {
    "id": "0001104659-26-139429",
    "company": "MAXCYTE, INC.",
@@ -15317,322 +15624,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-15T06:40:52+09:00"
-  },
-  {
-   "id": "0001104659-26-136979",
-   "company": "GeoPark Ltd",
-   "ticker": "GPRK",
-   "cik": 1464591,
-   "form": "6-K",
-   "items": [],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 56,
-   "summary": "2 Where applicable, final activity levels remain subject to ongoing discussions and alignment with joint venture partners, in line with standard governance processes across operated and non-operated blocks.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1464591/000110465926136979/0001104659-26-136979-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1464591/000110465926136979/gprk-20261214x6k.htm",
-   "filed_at": "2026-12-14T16:36:58-05:00",
-   "filed_kst": "2026-12-15 06:36",
-   "price": 7.91,
-   "change": -4.24,
-   "price_history": [
-    {
-     "date": "2026-12-14",
-     "close": 7.91,
-     "change": -4.24
-    },
-    {
-     "date": "2026-12-11",
-     "close": 8.26,
-     "change": -4.29
-    },
-    {
-     "date": "2026-12-10",
-     "close": 8.63,
-     "change": -3.58
-    }
-   ],
-   "market_cap": 409003936.0,
-   "shares_outstanding": 51707198.0,
-   "industry": "Crude Petroleum & Natural Gas",
-   "state_of_incorporation": "Bermuda",
-   "hq": "BOGOTA, F8",
-   "entity_category": [
-    "Accelerated filer"
-   ],
-   "detected_at": "2026-12-15T06:38:04+09:00"
-  },
-  {
-   "id": "0001104659-26-136974",
-   "company": "Vireo Growth Inc.",
-   "ticker": "VREOF",
-   "cik": 1771706,
-   "form": "8-K",
-   "items": [
-    "2.01",
-    "2.03",
-    "7.01",
-    "8.01"
-   ],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입",
-    "M&A"
-   ],
-   "confidence": 77,
-   "summary": "(“Vireo” or the “Company”) (CSE: VREO; OTCQX: VREOF), a leading vertically integrated cannabis company and agricultural markets platform, today announced an amendment to its share buyback program (“Buyback Program”) pursuant to a normal course issuer bid (“NCIB”).",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1771706/000110465926136974/0001104659-26-136974-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1771706/000110465926136974/tm2629831d1_ex99-1.htm",
-   "filed_at": "2026-12-14T16:33:06-05:00",
-   "filed_kst": "2026-12-15 06:33",
-   "price": 5.55,
-   "change": 13.96,
-   "price_history": [
-    {
-     "date": "2026-12-14",
-     "close": 5.55,
-     "change": 13.96
-    },
-    {
-     "date": "2026-12-11",
-     "close": 4.87,
-     "change": 1.35
-    },
-    {
-     "date": "2026-12-10",
-     "close": 4.8,
-     "change": -10.02
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Pharmaceutical Preparations",
-   "state_of_incorporation": "British Columbia, Canada",
-   "hq": "MINNEAPOLIS, MN",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-15T06:33:57+09:00"
-  },
-  {
-   "id": "0001776985-26-000089",
-   "company": "BioNTech SE",
-   "ticker": "BNTX",
-   "cik": 1776985,
-   "form": "6-K",
-   "items": [],
-   "primary": "FDA",
-   "primary_key": "fda",
-   "emoji": "🏛️",
-   "types": [
-    "FDA",
-    "대형계약"
-   ],
-   "confidence": 71,
-   "summary": "Food and Drug Administration Rare Pediatric Disease Priority Review Voucher from Scholar Rock, Inc.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000089/0001776985-26-000089-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1776985/000177698526000089/form6-kprvclosing14dec2026.htm",
-   "filed_at": "2026-12-14T16:32:31-05:00",
-   "filed_kst": "2026-12-15 06:32",
-   "price": 87.38,
-   "change": 0.0,
-   "price_history": [
-    {
-     "date": "2026-12-14",
-     "close": 87.38,
-     "change": 0.0
-    },
-    {
-     "date": "2026-12-14",
-     "close": 87.38,
-     "change": -0.92
-    },
-    {
-     "date": "2026-12-11",
-     "close": 88.19,
-     "change": -1.23
-    }
-   ],
-   "market_cap": 22097026726.0,
-   "shares_outstanding": 252884261.0,
-   "industry": "Biological Products, (No Diagnostic Substances)",
-   "state_of_incorporation": "Germany",
-   "hq": "MAINZ, 2M",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-15T06:33:24+09:00"
-  },
-  {
-   "id": "0001193125-26-496036",
-   "company": "Scholar Rock Holding Corp",
-   "ticker": "SRRK",
-   "cik": 1727196,
-   "form": "8-K",
-   "items": [
-    "2.01"
-   ],
-   "primary": "FDA",
-   "primary_key": "fda",
-   "emoji": "🏛️",
-   "types": [
-    "FDA"
-   ],
-   "confidence": 61,
-   "summary": "On December 8, 2026, the Company, through Scholar Rock, completed the previously disclosed sale (the “PRV Sale”) of its Rare Pediatric Disease Priority Review Voucher (“PRV”) to BioNTech US Inc.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1727196/000119312526496036/0001193125-26-496036-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1727196/000119312526496036/srrk-20261214.htm",
-   "filed_at": "2026-12-14T16:30:15-05:00",
-   "filed_kst": "2026-12-15 06:30",
-   "price": 47.57,
-   "change": -0.4,
-   "price_history": [
-    {
-     "date": "2026-12-14",
-     "close": 47.57,
-     "change": -0.4
-    },
-    {
-     "date": "2026-12-11",
-     "close": 47.76,
-     "change": -1.73
-    },
-    {
-     "date": "2026-12-10",
-     "close": 48.6,
-     "change": -4.29
-    }
-   ],
-   "market_cap": 5803753018.0,
-   "shares_outstanding": 122004478.0,
-   "industry": "Biological Products, (No Diagnostic Substances)",
-   "state_of_incorporation": "DE",
-   "hq": "CAMBRIDGE, MA",
-   "entity_category": [
-    "Non-accelerated filer"
-   ],
-   "detected_at": "2026-12-15T06:31:27+09:00"
-  },
-  {
-   "id": "0001477333-26-000063",
-   "company": "Cloudflare, Inc.",
-   "ticker": "NET",
-   "cik": 1477333,
-   "form": "8-K",
-   "items": [
-    "1.01",
-    "7.01",
-    "8.01",
-    "9.01"
-   ],
-   "primary": "대형계약",
-   "primary_key": "contract",
-   "emoji": "📝",
-   "types": [
-    "대형계약"
-   ],
-   "confidence": 55,
-   "summary": "The deal consists of a $7.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000063/0001477333-26-000063-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1477333/000147733326000063/cloud-20261210.htm",
-   "filed_at": "2026-12-14T16:21:14-05:00",
-   "filed_kst": "2026-12-15 06:21",
-   "price": 311.54,
-   "change": -0.0,
-   "price_history": [
-    {
-     "date": "2026-12-14",
-     "close": 311.54,
-     "change": -0.0
-    },
-    {
-     "date": "2026-12-14",
-     "close": 311.54,
-     "change": 0.68
-    },
-    {
-     "date": "2026-12-11",
-     "close": 309.43,
-     "change": -6.48
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Services-Prepackaged Software",
-   "state_of_incorporation": "DE",
-   "hq": "SAN FRANCISCO, CA",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-15T06:21:59+09:00"
-  },
-  {
-   "id": "0001956827-26-000031",
-   "company": "Abivax S.A.",
-   "ticker": "ABVX",
-   "cik": 1956827,
-   "form": "6-K",
-   "items": [],
-   "primary": "FDA",
-   "primary_key": "fda",
-   "emoji": "🏛️",
-   "types": [
-    "탑라인결과",
-    "FDA"
-   ],
-   "confidence": 76,
-   "summary": "He also played a key role in building global supply chains to support successful commercial launches and securing the first-ever FDA approval of an allogeneic cellular therapy.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1956827/000195682726000031/0001956827-26-000031-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1956827/000195682726000031/abvx-20260930.htm",
-   "filed_at": "2026-12-14T16:19:35-05:00",
-   "filed_kst": "2026-12-15 06:19",
-   "price": 71.27,
-   "change": 0.0,
-   "price_history": [
-    {
-     "date": "2026-12-14",
-     "close": 71.27,
-     "change": 0.0
-    },
-    {
-     "date": "2026-12-14",
-     "close": 71.27,
-     "change": -1.01
-    },
-    {
-     "date": "2026-12-11",
-     "close": 72.0,
-     "change": 0.11
-    }
-   ],
-   "market_cap": 5597290083.0,
-   "shares_outstanding": 78536412.0,
-   "industry": "Pharmaceutical Preparations",
-   "state_of_incorporation": "France",
-   "hq": "PARIS",
-   "entity_category": [
-    "Accelerated filer",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-15T06:20:38+09:00"
   }
  ]
 }
