@@ -1,7 +1,62 @@
 {
- "updated_at": "2026-12-22T07:29:15+09:00",
+ "updated_at": "2026-12-22T07:34:47+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001437749-26-040494",
+   "company": "Boxlight Corp",
+   "ticker": "BOXL",
+   "cik": 1624512,
+   "form": "8-K",
+   "items": [
+    "1.01",
+    "5.02",
+    "9.01"
+   ],
+   "primary": "대형계약",
+   "primary_key": "contract",
+   "emoji": "📝",
+   "types": [
+    "대형계약"
+   ],
+   "confidence": 55,
+   "summary": "Astor is a lender to the Company under a $10 million inventory finance agreement, the holder of 106,250 shares of the Company’s Series E Convertible Preferred Stock, and the beneficial owner of 167,290 shares of the Company’s Class A Common Stock as of December 21, 2026.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1624512/000143774926040494/0001437749-26-040494-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1624512/000143774926040494/ex_1055538.htm",
+   "filed_at": "2026-12-21T17:30:06-05:00",
+   "filed_kst": "2026-12-22 07:30",
+   "price": 0.15,
+   "change": -1.95,
+   "price_history": [
+    {
+     "date": "2026-12-21",
+     "close": 0.15,
+     "change": -1.95
+    },
+    {
+     "date": "2026-12-18",
+     "close": 0.15,
+     "change": 4.76
+    },
+    {
+     "date": "2026-12-17",
+     "close": 0.15,
+     "change": 11.36
+    }
+   ],
+   "market_cap": 126683.0,
+   "shares_outstanding": 844556.0,
+   "industry": "Services-Educational Services",
+   "state_of_incorporation": "NV",
+   "hq": "DULUTH, GA",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Smaller reporting company"
+   ],
+   "detected_at": "2026-12-22T07:30:48+09:00"
+  },
   {
    "id": "0001213900-26-131463",
    "company": "Silicon Valley Acquisition Corp.",
@@ -15569,57 +15624,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-15T20:17:47+09:00"
-  },
-  {
-   "id": "0001171843-26-008043",
-   "company": "NOVARTIS AG",
-   "ticker": "NVS",
-   "cik": 1114448,
-   "form": "6-K",
-   "items": [],
-   "primary": "FDA",
-   "primary_key": "fda",
-   "emoji": "🏛️",
-   "types": [
-    "임상통과",
-    "FDA"
-   ],
-   "confidence": 76,
-   "summary": "com/novartisnews PRESS RELEASE Novartis receives FDA approval for Khondaya ® (ianalumab), first targeted treatment for Sjögren's disease Ad hoc announcement pursuant to Art.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326008043/0001171843-26-008043-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1114448/000117184326008043/f6k_121526.htm",
-   "filed_at": "2026-12-15T06:05:05-05:00",
-   "filed_kst": "2026-12-15 20:05",
-   "price": 149.52,
-   "change": -0.0,
-   "price_history": [
-    {
-     "date": "2026-12-15",
-     "close": 149.52,
-     "change": -0.0
-    },
-    {
-     "date": "2026-12-14",
-     "close": 149.52,
-     "change": -1.44
-    },
-    {
-     "date": "2026-12-11",
-     "close": 151.71,
-     "change": -0.25
-    }
-   ],
-   "market_cap": 285306839044.0,
-   "shares_outstanding": 1908151679.0,
-   "industry": "Pharmaceutical Preparations",
-   "state_of_incorporation": "Switzerland",
-   "hq": "BASEL, V8",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-15T20:07:38+09:00"
   }
  ]
 }
