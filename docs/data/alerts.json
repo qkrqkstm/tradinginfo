@@ -1,7 +1,163 @@
 {
- "updated_at": "2026-12-21T22:29:41+09:00",
+ "updated_at": "2026-12-21T22:34:38+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0000950103-26-019549",
+   "company": "Helus Pharma Inc.",
+   "ticker": "HELP",
+   "cik": 1833141,
+   "form": "6-K",
+   "items": [],
+   "primary": "FDA",
+   "primary_key": "fda",
+   "emoji": "🏛️",
+   "types": [
+    "FDA"
+   ],
+   "confidence": 61,
+   "summary": "Helus Pharma is currently developing HLP003, a proprietary NSA in Phase 3 clinical development for the adjunctive treatment of major depressive disorder, which has received Breakthrough Therapy Designation from the U.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1833141/000095010326019549/0000950103-26-019549-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1833141/000095010326019549/dp258899_ex9901.htm",
+   "filed_at": "2026-12-21T08:30:19-05:00",
+   "filed_kst": "2026-12-21 22:30",
+   "price": 8.13,
+   "change": -3.79,
+   "price_history": [
+    {
+     "date": "2026-12-18",
+     "close": 8.13,
+     "change": -3.79
+    },
+    {
+     "date": "2026-12-17",
+     "close": 8.45,
+     "change": 3.81
+    },
+    {
+     "date": "2026-12-16",
+     "close": 8.14,
+     "change": 0.25
+    }
+   ],
+   "market_cap": 175617821.0,
+   "shares_outstanding": 21601208.0,
+   "industry": "Pharmaceutical Preparations",
+   "state_of_incorporation": "British Columbia, Canada",
+   "hq": "TORONTO",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-21T22:31:23+09:00"
+  },
+  {
+   "id": "0001104659-26-139405",
+   "company": "COLONY BANKCORP INC",
+   "ticker": "CBAN",
+   "cik": 711669,
+   "form": "8-K",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 67,
+   "summary": "5 MILLION SHARE STOCK REPURCHASE PLAN ​ FITZGERALD, GA.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/711669/000110465926139405/0001104659-26-139405-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/711669/000110465926139405/cban-ex99d1.htm",
+   "filed_at": "2026-12-21T08:30:34-05:00",
+   "filed_kst": "2026-12-21 22:30",
+   "price": 16.87,
+   "change": -0.53,
+   "price_history": [
+    {
+     "date": "2026-12-18",
+     "close": 16.87,
+     "change": -0.53
+    },
+    {
+     "date": "2026-12-17",
+     "close": 16.96,
+     "change": 0.71
+    },
+    {
+     "date": "2026-12-16",
+     "close": 16.84,
+     "change": 0.9
+    }
+   ],
+   "market_cap": 460492630.0,
+   "shares_outstanding": 27296540.0,
+   "industry": "State Commercial Banks",
+   "state_of_incorporation": "GA",
+   "hq": "FITZGERALD, GA",
+   "entity_category": [
+    "Accelerated filer"
+   ],
+   "detected_at": "2026-12-21T22:31:18+09:00"
+  },
+  {
+   "id": "0001104659-26-139404",
+   "company": "Adagene Inc.",
+   "ticker": "ADAG",
+   "cik": 1818838,
+   "form": "6-K",
+   "items": [],
+   "primary": "FDA",
+   "primary_key": "fda",
+   "emoji": "🏛️",
+   "types": [
+    "파트너십",
+    "임상통과",
+    "FDA"
+   ],
+   "confidence": 82,
+   "summary": "Adagene’s internally developed pipeline includes muzastotug (ADG126), a masked anti-CTLA-4 SAFEbody with FDA Fast Track designation.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1818838/000110465926139404/0001104659-26-139404-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1818838/000110465926139404/tm2632418d1_ex99-1.htm",
+   "filed_at": "2026-12-21T08:30:10-05:00",
+   "filed_kst": "2026-12-21 22:30",
+   "price": 1.29,
+   "change": -3.01,
+   "price_history": [
+    {
+     "date": "2026-12-18",
+     "close": 1.29,
+     "change": -3.01
+    },
+    {
+     "date": "2026-12-17",
+     "close": 1.33,
+     "change": 1.53
+    },
+    {
+     "date": "2026-12-16",
+     "close": 1.31,
+     "change": 8.26
+    }
+   ],
+   "market_cap": 76409271.0,
+   "shares_outstanding": 59231993.0,
+   "industry": "Pharmaceutical Preparations",
+   "state_of_incorporation": "Cayman Islands",
+   "hq": "JIANGSU, F4",
+   "entity_category": [
+    "Accelerated filer",
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-21T22:30:44+09:00"
+  },
   {
    "id": "0001538716-26-000139",
    "company": "Oportun Financial Corp",
@@ -15484,167 +15640,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-15T06:16:36+09:00"
-  },
-  {
-   "id": "0001034842-26-000064",
-   "company": "RIGEL PHARMACEUTICALS INC",
-   "ticker": "RIGL",
-   "cik": 1034842,
-   "form": "8-K",
-   "items": [
-    "8.01",
-    "9.01"
-   ],
-   "primary": "FDA",
-   "primary_key": "fda",
-   "emoji": "🏛️",
-   "types": [
-    "FDA"
-   ],
-   "confidence": 65,
-   "summary": "R289 was previously granted Orphan Drug designation for the treatment of myelodysplastic syndromes and granted Fast Track designation for the treatment of previously-treated transfusion dependent lower-risk MDS by the FDA.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1034842/000103484226000064/0001034842-26-000064-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1034842/000103484226000064/rigl-ex991prr289datapresen.htm",
-   "filed_at": "2026-12-14T16:14:50-05:00",
-   "filed_kst": "2026-12-15 06:14",
-   "price": 38.08,
-   "change": -0.0,
-   "price_history": [
-    {
-     "date": "2026-12-14",
-     "close": 38.08,
-     "change": -0.0
-    },
-    {
-     "date": "2026-12-14",
-     "close": 38.08,
-     "change": -6.69
-    },
-    {
-     "date": "2026-12-11",
-     "close": 40.81,
-     "change": 0.72
-    }
-   ],
-   "market_cap": 717045334.0,
-   "shares_outstanding": 18829972.0,
-   "industry": "Pharmaceutical Preparations",
-   "state_of_incorporation": "DE",
-   "hq": "SOUTH SAN FRANCISCO, CA",
-   "entity_category": [
-    "Accelerated filer"
-   ],
-   "detected_at": "2026-12-15T06:15:39+09:00"
-  },
-  {
-   "id": "0001104659-26-136938",
-   "company": "TRICO BANCSHARES /",
-   "ticker": "TCBK",
-   "cik": 356171,
-   "form": "8-K",
-   "items": [
-    "7.01",
-    "8.01",
-    "9.01"
-   ],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 59,
-   "summary": "The companies expect to complete the transaction on January 1, 2027, subject to the satisfaction or waiver of the remaining customary closing conditions set forth in the merger agreement.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/356171/000110465926136938/0001104659-26-136938-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/356171/000110465926136938/tm2631814d1_ex99-1.htm",
-   "filed_at": "2026-12-14T16:13:03-05:00",
-   "filed_kst": "2026-12-15 06:13",
-   "price": 44.64,
-   "change": -0.65,
-   "price_history": [
-    {
-     "date": "2026-12-14",
-     "close": 44.64,
-     "change": -0.65
-    },
-    {
-     "date": "2026-12-11",
-     "close": 44.93,
-     "change": -2.22
-    },
-    {
-     "date": "2026-12-10",
-     "close": 45.95,
-     "change": -1.01
-    }
-   ],
-   "market_cap": 1426990363.0,
-   "shares_outstanding": 31966630.0,
-   "industry": "State Commercial Banks",
-   "state_of_incorporation": "CA",
-   "hq": "CHICO, CA",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-15T06:13:57+09:00"
-  },
-  {
-   "id": "0001104659-26-136936",
-   "company": "FIRST HAWAIIAN, INC.",
-   "ticker": "FHB",
-   "cik": 36377,
-   "form": "8-K",
-   "items": [
-    "7.01",
-    "8.01",
-    "9.01"
-   ],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 59,
-   "summary": "The companies expect to complete the transaction on January 1, 2027, subject to the satisfaction or waiver of the remaining customary closing conditions set forth in the merger agreement.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/36377/000110465926136936/0001104659-26-136936-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/36377/000110465926136936/tm2631807d1_ex99-1.htm",
-   "filed_at": "2026-12-14T16:12:28-05:00",
-   "filed_kst": "2026-12-15 06:12",
-   "price": 21.26,
-   "change": -1.16,
-   "price_history": [
-    {
-     "date": "2026-12-14",
-     "close": 21.26,
-     "change": -1.16
-    },
-    {
-     "date": "2026-12-11",
-     "close": 21.51,
-     "change": -2.05
-    },
-    {
-     "date": "2026-12-10",
-     "close": 21.96,
-     "change": -1.08
-    }
-   ],
-   "market_cap": 2586945544.0,
-   "shares_outstanding": 121681352.0,
-   "industry": "State Commercial Banks",
-   "state_of_incorporation": "DE",
-   "hq": "HONOLULU, HI",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-15T06:13:14+09:00"
   }
  ]
 }
