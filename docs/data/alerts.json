@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-21T23:04:35+09:00",
+ "updated_at": "2026-12-21T23:09:28+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0000947871-26-001112",
+   "company": "STMicroelectronics N.V.",
+   "ticker": "STM",
+   "cik": 932787,
+   "form": "6-K",
+   "items": [],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 59,
+   "summary": "(\"ST\") (NYSE: STM), a global semiconductor leader serving customers across the spectrum of electronics applications, today completed the acquisition of Portugal-based PICadvanced, a photonics specialist with expertise spanning photonic integrated circuit (PIC) and electronic integrated circuit (EIC)",
+   "deal_role": "acquirer",
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/932787/000094787126001112/0000947871-26-001112-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/932787/000094787126001112/ss7187411_6k.htm",
+   "filed_at": "2026-12-21T09:08:30-05:00",
+   "filed_kst": "2026-12-21 23:08",
+   "price": 47.07,
+   "change": 1.27,
+   "price_history": [
+    {
+     "date": "2026-12-18",
+     "close": 47.07,
+     "change": 1.27
+    },
+    {
+     "date": "2026-12-17",
+     "close": 46.48,
+     "change": 6.02
+    },
+    {
+     "date": "2026-12-16",
+     "close": 43.84,
+     "change": 9.71
+    }
+   ],
+   "market_cap": 41834316915.0,
+   "shares_outstanding": 888768152.0,
+   "industry": "Semiconductors & Related Devices",
+   "state_of_incorporation": "Netherlands",
+   "hq": "SCHIPHOL AIRPORT, P7",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-21T23:09:27+09:00"
+  },
   {
    "id": "0001193125-26-504464",
    "company": "Werewolf Therapeutics, Inc.",
@@ -15574,56 +15624,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-15T06:42:42+09:00"
-  },
-  {
-   "id": "0001292814-26-005530",
-   "company": "TELEFONICA BRASIL S.A.",
-   "ticker": "VIV",
-   "cik": 1066119,
-   "form": "6-K",
-   "items": [],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입"
-   ],
-   "confidence": 59,
-   "summary": "Given the Company's Share Buyback Program in effect, the value per share may be subject to change, considering the Company's shareholding position to be verified on December 28, 2026.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1066119/000129281426005530/0001292814-26-005530-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1066119/000129281426005530/viv20261214_6k.htm",
-   "filed_at": "2026-12-14T16:39:05-05:00",
-   "filed_kst": "2026-12-15 06:39",
-   "price": 12.16,
-   "change": 0.66,
-   "price_history": [
-    {
-     "date": "2026-12-14",
-     "close": 12.16,
-     "change": 0.66
-    },
-    {
-     "date": "2026-12-11",
-     "close": 12.08,
-     "change": 1.0
-    },
-    {
-     "date": "2026-12-10",
-     "close": 11.96,
-     "change": -3.39
-    }
-   ],
-   "market_cap": 38858573240.0,
-   "shares_outstanding": 3195606352.0,
-   "industry": "Telephone Communications (No Radiotelephone)",
-   "state_of_incorporation": null,
-   "hq": "SAO PAULO-SP, D5",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-15T06:40:52+09:00"
   }
  ]
 }
