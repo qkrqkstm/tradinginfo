@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-22T07:14:44+09:00",
+ "updated_at": "2026-12-22T07:19:37+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001493152-26-057696",
+   "company": "Diginex Ltd",
+   "ticker": "DGNX",
+   "cik": 2010499,
+   "form": "6-K",
+   "items": [],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 59,
+   "summary": "6-K 1 form6-k.htm 6-K UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 Form 6-K REPORT OF FOREIGN PRIVATE ISSUER PURSUANT TO RULE 13a-16 OR 15d-16 UNDER THE SECURITIES EXCHANGE ACT OF 1934 For the month of December 2026 Commission File Number: 001-42459 DIGINEX LIMITED (Exact ",
+   "deal_role": "acquirer",
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2010499/000149315226057696/0001493152-26-057696-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2010499/000149315226057696/form6-k.htm",
+   "filed_at": "2026-12-21T17:15:06-05:00",
+   "filed_kst": "2026-12-22 07:15",
+   "price": 9.53,
+   "change": 67.19,
+   "price_history": [
+    {
+     "date": "2026-12-21",
+     "close": 9.53,
+     "change": 67.19
+    },
+    {
+     "date": "2026-12-18",
+     "close": 5.7,
+     "change": 11.98
+    },
+    {
+     "date": "2026-12-17",
+     "close": 5.09,
+     "change": 17.01
+    }
+   ],
+   "market_cap": 277610139.0,
+   "shares_outstanding": 29130130.0,
+   "industry": "Services-Computer Processing & Data Preparation",
+   "state_of_incorporation": "Cayman Islands",
+   "hq": "LONDON",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-22T07:15:37+09:00"
+  },
   {
    "id": "0001104659-26-139699",
    "company": "COMMUNITY FINANCIAL SYSTEM, INC.",
@@ -15572,58 +15622,6 @@
     "Non-accelerated filer"
    ],
    "detected_at": "2026-12-15T20:06:52+09:00"
-  },
-  {
-   "id": "0001437749-26-039771",
-   "company": "Superplanet, Inc.",
-   "ticker": "SUPA",
-   "cik": 1621672,
-   "form": "8-K",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A",
-    "파트너십"
-   ],
-   "confidence": 65,
-   "summary": "Any pro forma condensed combined financial statements and the pro forma combined financial statements and any other pro forma financial statements or data with respect to any entity to be acquired by the Company (each, an “ Acquired Entity ”) included or incorporated by reference in the Commission D",
-   "deal_role": "target",
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1621672/000143774926039771/0001437749-26-039771-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1621672/000143774926039771/ex_1057814.htm",
-   "filed_at": "2026-12-14T21:56:20-05:00",
-   "filed_kst": "2026-12-15 11:56",
-   "price": 3.06,
-   "change": -9.73,
-   "price_history": [
-    {
-     "date": "2026-12-14",
-     "close": 3.06,
-     "change": -9.73
-    },
-    {
-     "date": "2026-12-11",
-     "close": 3.39,
-     "change": -1.17
-    },
-    {
-     "date": "2026-12-10",
-     "close": 3.43,
-     "change": -0.58
-    }
-   ],
-   "market_cap": 11671755.0,
-   "shares_outstanding": 3814299.0,
-   "industry": "Services-Computer Integrated Systems Design",
-   "state_of_incorporation": "DE",
-   "hq": "SANTA MONICA, CA",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company"
-   ],
-   "detected_at": "2026-12-15T20:06:50+09:00"
   }
  ]
 }
