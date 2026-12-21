@@ -1,7 +1,58 @@
 {
- "updated_at": "2026-12-22T03:29:42+09:00",
+ "updated_at": "2026-12-22T03:34:37+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001683168-26-009697",
+   "company": "ATHENA GOLD CORP",
+   "ticker": "AHNRF",
+   "cik": 1304409,
+   "form": "6-K",
+   "items": [],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 56,
+   "summary": "Meanwhile, Athena maintains a 20% interest in the Excelsior Springs project, located in the prolific Walker Lane Trend in Nevada, where it is currently being advanced under a joint venture with Mammoth Minerals Limited.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1304409/000168316826009697/0001683168-26-009697-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1304409/000168316826009697/athenagold_ex9901.htm",
+   "filed_at": "2026-12-21T13:33:34-05:00",
+   "filed_kst": "2026-12-22 03:33",
+   "price": 0.13,
+   "change": 6.67,
+   "price_history": [
+    {
+     "date": "2026-12-21",
+     "close": 0.13,
+     "change": 6.67
+    },
+    {
+     "date": "2026-12-18",
+     "close": 0.12,
+     "change": -7.69
+    },
+    {
+     "date": "2026-12-17",
+     "close": 0.13,
+     "change": 0.0
+    }
+   ],
+   "market_cap": 4103780.0,
+   "shares_outstanding": 31567535.0,
+   "industry": "Gold and Silver Ores",
+   "state_of_incorporation": "British Columbia, Canada",
+   "hq": "TORONTO",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-22T03:34:05+09:00"
+  },
   {
    "id": "0001654954-26-010689",
    "company": "UNILEVER PLC",
@@ -15572,58 +15623,6 @@
     "Smaller reporting company"
    ],
    "detected_at": "2026-12-15T07:01:05+09:00"
-  },
-  {
-   "id": "0001213900-26-129358",
-   "company": "SAIHEAT Ltd",
-   "ticker": "SAIH",
-   "cik": 1847075,
-   "form": "6-K",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A",
-    "파트너십"
-   ],
-   "confidence": 70,
-   "summary": "Backed by strategic partnerships with leading industry enterprises, the Company has built a closed-loop service system covering the entire design process and now serves several core entities across six segments, including reactor physics, thermal-hydraulic analysis, nuc",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1847075/000121390026129358/0001213900-26-129358-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1847075/000121390026129358/ea030895301ex99-1.htm",
-   "filed_at": "2026-12-14T17:00:23-05:00",
-   "filed_kst": "2026-12-15 07:00",
-   "price": 23.31,
-   "change": -3.68,
-   "price_history": [
-    {
-     "date": "2026-12-14",
-     "close": 23.31,
-     "change": -3.68
-    },
-    {
-     "date": "2026-12-11",
-     "close": 24.2,
-     "change": -0.82
-    },
-    {
-     "date": "2026-12-10",
-     "close": 24.4,
-     "change": -0.2
-    }
-   ],
-   "market_cap": 335974000.0,
-   "shares_outstanding": 14413299.0,
-   "industry": "Finance Services",
-   "state_of_incorporation": null,
-   "hq": "NEW YORK, NY",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-15T07:01:02+09:00"
   }
  ]
 }
