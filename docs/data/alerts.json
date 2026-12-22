@@ -1,7 +1,59 @@
 {
- "updated_at": "2026-12-23T07:24:25+09:00",
+ "updated_at": "2026-12-23T07:29:21+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001628280-26-080962",
+   "company": "Arcutis Biotherapeutics, Inc.",
+   "ticker": "ARQT",
+   "cik": 1787306,
+   "form": "8-K",
+   "items": [
+    "8.01"
+   ],
+   "primary": "FDA",
+   "primary_key": "fda",
+   "emoji": "🏛️",
+   "types": [
+    "FDA"
+   ],
+   "confidence": 61,
+   "summary": "The automatic 30-month stay of FDA approval of Padagis’s ANDA for ZORYVE cream 0.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1787306/000162828026080962/0001628280-26-080962-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1787306/000162828026080962/arqt-20261222.htm",
+   "filed_at": "2026-12-22T17:25:30-05:00",
+   "filed_kst": "2026-12-23 07:25",
+   "price": 33.76,
+   "change": 0.0,
+   "price_history": [
+    {
+     "date": "2026-12-22",
+     "close": 33.76,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-22",
+     "close": 33.76,
+     "change": -0.74
+    },
+    {
+     "date": "2026-12-21",
+     "close": 34.01,
+     "change": 2.78
+    }
+   ],
+   "market_cap": 4269121914.0,
+   "shares_outstanding": 126455033.0,
+   "industry": "Pharmaceutical Preparations",
+   "state_of_incorporation": "DE",
+   "hq": "WESTLAKE VILLAGE, CA",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-23T07:26:23+09:00"
+  },
   {
    "id": "0001213900-26-131993",
    "company": "Silicon Valley Acquisition Corp.",
@@ -15552,59 +15604,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-16T20:05:45+09:00"
-  },
-  {
-   "id": "0001213900-26-129879",
-   "company": "Silicon Valley Acquisition Corp.",
-   "ticker": "SVAQ",
-   "cik": 2085659,
-   "form": "425",
-   "items": [
-    "8.01",
-    "9.01"
-   ],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 59,
-   "summary": "(“EigenQ”), a cybersecurity and quantum technology company developing secure, trusted digital infrastructure at the intersection of cybersecurity, AI and quantum technologies, which has entered into a definitive business combination agreement with Silicon Valley Acquisition Corp.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2085659/000121390026129879/0001213900-26-129879-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2085659/000121390026129879/ea031566901ex99-1.htm",
-   "filed_at": "2026-12-15T21:46:23-05:00",
-   "filed_kst": "2026-12-16 11:46",
-   "price": 10.32,
-   "change": 0.19,
-   "price_history": [
-    {
-     "date": "2026-12-14",
-     "close": 10.32,
-     "change": 0.19
-    },
-    {
-     "date": "2026-12-11",
-     "close": 10.3,
-     "change": 0.0
-    },
-    {
-     "date": "2026-12-10",
-     "close": 10.3,
-     "change": 0.1
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Services-Prepackaged Software",
-   "state_of_incorporation": "Cayman Islands",
-   "hq": "PALO ALTO, CA",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-16T20:04:58+09:00"
   }
  ]
 }
