@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-23T03:24:16+09:00",
+ "updated_at": "2026-12-23T03:29:33+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001654954-26-010761",
+   "company": "HSBC HOLDINGS PLC",
+   "ticker": "HSBC",
+   "cik": 1089113,
+   "form": "6-K",
+   "items": [],
+   "primary": "주식소각",
+   "primary_key": "retirement",
+   "emoji": "🔥",
+   "types": [
+    "주식소각"
+   ],
+   "confidence": 59,
+   "summary": "pdf *This represents the Company's issued ordinary share capital and total voting rights following the cancellation of the shares referred to above which have been repurchased today on the UK Venues.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426010761/0001654954-26-010761-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426010761/a4198i.htm",
+   "filed_at": "2026-12-22T13:29:06-05:00",
+   "filed_kst": "2026-12-23 03:29",
+   "price": 77.16,
+   "change": -0.0,
+   "price_history": [
+    {
+     "date": "2026-12-22",
+     "close": 77.16,
+     "change": -0.0
+    },
+    {
+     "date": "2026-12-22",
+     "close": 77.16,
+     "change": 0.25
+    },
+    {
+     "date": "2026-12-21",
+     "close": 76.97,
+     "change": 1.29
+    }
+   ],
+   "market_cap": 1325241507752.0,
+   "shares_outstanding": 17175239862.0,
+   "industry": "Savings Institution, Federally Chartered",
+   "state_of_incorporation": null,
+   "hq": "LONDON, X0",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-23T03:29:32+09:00"
+  },
   {
    "id": "0001213900-26-131788",
    "company": "Silicon Valley Acquisition Corp.",
@@ -15577,58 +15627,6 @@
     "Smaller reporting company"
    ],
    "detected_at": "2026-12-16T06:24:33+09:00"
-  },
-  {
-   "id": "0000950103-26-019310",
-   "company": "Iridium Communications Inc.",
-   "ticker": "IRDM",
-   "cik": 1418819,
-   "form": "8-K",
-   "items": [
-    "8.01"
-   ],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 63,
-   "summary": "As previously disclosed in the Current Report on Form 8-K filed by the Company with the Securities and Exchange Commission (the “SEC”) on June 29, 2026, the Company entered into an Agreement and Plan of Merger, dated as of June 28, 2026 (the “Merger Agreement”), with Rocket Lab, Ion Merger Sub I, In",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1418819/000095010326019310/0000950103-26-019310-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1418819/000095010326019310/dp258595_8k.htm",
-   "filed_at": "2026-12-15T16:22:46-05:00",
-   "filed_kst": "2026-12-16 06:22",
-   "price": 48.09,
-   "change": 4.45,
-   "price_history": [
-    {
-     "date": "2026-12-15",
-     "close": 48.09,
-     "change": 4.45
-    },
-    {
-     "date": "2026-12-14",
-     "close": 46.04,
-     "change": 0.79
-    },
-    {
-     "date": "2026-12-11",
-     "close": 45.68,
-     "change": -0.54
-    }
-   ],
-   "market_cap": 5105161255.0,
-   "shares_outstanding": 106158479.0,
-   "industry": "Communications Services, NEC",
-   "state_of_incorporation": "DE",
-   "hq": "MCLEAN, VA",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-16T06:23:28+09:00"
   }
  ]
 }
