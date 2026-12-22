@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-22T21:39:13+09:00",
+ "updated_at": "2026-12-22T21:44:55+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001654954-26-010727",
+   "company": "RENTOKIL INITIAL PLC /FI",
+   "ticker": "RTO",
+   "cik": 930157,
+   "form": "6-K",
+   "items": [],
+   "primary": "주식소각",
+   "primary_key": "retirement",
+   "emoji": "🔥",
+   "types": [
+    "주식소각"
+   ],
+   "confidence": 59,
+   "summary": "Following the cancellation of the repurchased shares, the Company has 2,508,463,848 ordinary shares in issue.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/930157/000165495426010727/0001654954-26-010727-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/930157/000165495426010727/a2235i.htm",
+   "filed_at": "2026-12-22T07:43:27-05:00",
+   "filed_kst": "2026-12-22 21:43",
+   "price": 24.38,
+   "change": 1.75,
+   "price_history": [
+    {
+     "date": "2026-12-21",
+     "close": 24.38,
+     "change": 1.75
+    },
+    {
+     "date": "2026-12-18",
+     "close": 23.96,
+     "change": 0.63
+    },
+    {
+     "date": "2026-12-17",
+     "close": 23.81,
+     "change": 0.72
+    }
+   ],
+   "market_cap": 61584852396.0,
+   "shares_outstanding": 2526039885.0,
+   "industry": "Services-Management Services",
+   "state_of_incorporation": "United Kingdom",
+   "hq": "CRAWLEY",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-22T21:44:11+09:00"
+  },
   {
    "id": "0001104659-26-139856",
    "company": "SmartKem, Inc.",
@@ -15578,44 +15628,6 @@
     "Accelerated filer"
    ],
    "detected_at": "2026-12-16T06:03:02+09:00"
-  },
-  {
-   "id": "0001628280-26-079178",
-   "company": "Ares Real Estate Income Trust Inc.",
-   "ticker": "ZARE",
-   "cik": 1327978,
-   "form": "8-K",
-   "items": [
-    "5.02",
-    "8.01",
-    "9.01"
-   ],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 56,
-   "summary": "EX-99.1 2 are-20261130ex991.htm EX-99.1 Document Exhibit 99.1 CONSENT OF INDEPENDENT VALUATION ADVISOR We hereby consent to the references to our name and the description of our role in the valuation process described under the heading “November 30, 2026 NAV Per Share” in the Current Report on Form ",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1327978/000162828026079178/0001628280-26-079178-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1327978/000162828026079178/are-20261130ex991.htm",
-   "filed_at": "2026-12-15T14:21:06-05:00",
-   "filed_kst": "2026-12-16 04:21",
-   "price": null,
-   "change": null,
-   "price_history": [],
-   "market_cap": null,
-   "shares_outstanding": 182786610.0,
-   "industry": "Real Estate Investment Trusts",
-   "state_of_incorporation": "MD",
-   "hq": "DENVER, CO",
-   "entity_category": [
-    "Non-accelerated filer"
-   ],
-   "detected_at": "2026-12-16T04:21:42+09:00"
   }
  ]
 }
