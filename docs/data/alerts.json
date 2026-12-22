@@ -1,7 +1,112 @@
 {
- "updated_at": "2026-12-23T06:14:55+09:00",
+ "updated_at": "2026-12-23T06:19:35+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001213900-26-131943",
+   "company": "McKinley Acquisition Corp",
+   "ticker": "MKLY",
+   "cik": 2067592,
+   "form": "425",
+   "items": [],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A",
+    "대형계약"
+   ],
+   "confidence": 69,
+   "summary": "On July 30, 2026, Space-Eyes and McKinley entered into a definitive business combination agreement.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2067592/000121390026131943/0001213900-26-131943-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2067592/000121390026131943/ea0316221-425_mckinley.htm",
+   "filed_at": "2026-12-22T16:17:35-05:00",
+   "filed_kst": "2026-12-23 06:17",
+   "price": 10.41,
+   "change": 0.0,
+   "price_history": [
+    {
+     "date": "2026-12-22",
+     "close": 10.41,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-21",
+     "close": 10.41,
+     "change": 0.19
+    },
+    {
+     "date": "2026-12-18",
+     "close": 10.39,
+     "change": 0.05
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Services-Prepackaged Software",
+   "state_of_incorporation": "Cayman Islands",
+   "hq": "NEEDHAM, MA",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-23T06:18:25+09:00"
+  },
+  {
+   "id": "0000795266-26-000085",
+   "company": "KB HOME",
+   "ticker": "KBH",
+   "cik": 795266,
+   "form": "8-K",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입",
+    "파트너십"
+   ],
+   "confidence": 69,
+   "summary": "0 million remained available under the Company’s current common stock repurchase authorization.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/795266/000079526626000085/0000795266-26-000085-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/795266/000079526626000085/exh991kbh-earningsrelease1.htm",
+   "filed_at": "2026-12-22T16:15:29-05:00",
+   "filed_kst": "2026-12-23 06:15",
+   "price": 38.74,
+   "change": -0.0,
+   "price_history": [
+    {
+     "date": "2026-12-22",
+     "close": 38.74,
+     "change": -0.0
+    },
+    {
+     "date": "2026-12-22",
+     "close": 38.74,
+     "change": 2.76
+    },
+    {
+     "date": "2026-12-21",
+     "close": 37.7,
+     "change": -4.61
+    }
+   ],
+   "market_cap": 2353948393.0,
+   "shares_outstanding": 60762736.0,
+   "industry": "Operative Builders",
+   "state_of_incorporation": "DE",
+   "hq": "LOS ANGELES, CA",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-23T06:17:02+09:00"
+  },
   {
    "id": "0001104659-26-140084",
    "company": "BWX Technologies, Inc.",
@@ -15514,113 +15619,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-16T06:41:48+09:00"
-  },
-  {
-   "id": "0001171843-26-008070",
-   "company": "Edesa Biotech, Inc.",
-   "ticker": "EDSA",
-   "cik": 1540159,
-   "form": "8-K",
-   "items": [
-    "2.02",
-    "9.01"
-   ],
-   "primary": "FDA",
-   "primary_key": "fda",
-   "emoji": "🏛️",
-   "types": [
-    "파트너십",
-    "탑라인결과",
-    "FDA"
-   ],
-   "confidence": 90,
-   "summary": "\"We welcomed new investors, launched our Phase 2 study in vitiligo, partnered with a leading pharmaceutical company in Japan for paridiprubart and received orphan drug designation in Europe.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1540159/000117184326008070/0001171843-26-008070-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1540159/000117184326008070/exh_991.htm",
-   "filed_at": "2026-12-15T16:40:16-05:00",
-   "filed_kst": "2026-12-16 06:40",
-   "price": 2.0,
-   "change": -7.83,
-   "price_history": [
-    {
-     "date": "2026-12-15",
-     "close": 2.0,
-     "change": -7.83
-    },
-    {
-     "date": "2026-12-14",
-     "close": 2.17,
-     "change": -2.25
-    },
-    {
-     "date": "2026-12-11",
-     "close": 2.22,
-     "change": 2.3
-    }
-   ],
-   "market_cap": 19282062.0,
-   "shares_outstanding": 9641031.0,
-   "industry": "Pharmaceutical Preparations",
-   "state_of_incorporation": "British Columbia, Canada",
-   "hq": "TORONTO",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company"
-   ],
-   "detected_at": "2026-12-16T06:41:13+09:00"
-  },
-  {
-   "id": "0001656472-26-000079",
-   "company": "Cronos Group Inc.",
-   "ticker": "CRON",
-   "cik": 1656472,
-   "form": "8-K/A",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A",
-    "파트너십"
-   ],
-   "confidence": 60,
-   "summary": "agreed to acquire 100% of the issued and outstanding shares of CanAdelaar for upfront cash consideration of €57,500, subject to customary adjustments, together with contingent deferred purchase price equal to 50% of CanAdelaar’s normalized EBITDA for each of t",
-   "deal_role": "acquirer",
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1656472/000165647226000079/0001656472-26-000079-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1656472/000165647226000079/canadelaar8kfilingproforma.htm",
-   "filed_at": "2026-12-15T16:40:25-05:00",
-   "filed_kst": "2026-12-16 06:40",
-   "price": 2.99,
-   "change": -1.97,
-   "price_history": [
-    {
-     "date": "2026-12-15",
-     "close": 2.99,
-     "change": -1.97
-    },
-    {
-     "date": "2026-12-14",
-     "close": 3.05,
-     "change": 0.99
-    },
-    {
-     "date": "2026-12-11",
-     "close": 3.02,
-     "change": -0.98
-    }
-   ],
-   "market_cap": 1095749184.0,
-   "shares_outstanding": 366471299.0,
-   "industry": "Medicinal Chemicals & Botanical Products",
-   "state_of_incorporation": "British Columbia, Canada",
-   "hq": "STAYNER, A6",
-   "entity_category": [
-    "Accelerated filer"
-   ],
-   "detected_at": "2026-12-16T06:41:10+09:00"
   }
  ]
 }
