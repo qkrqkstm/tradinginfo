@@ -1,7 +1,58 @@
 {
- "updated_at": "2026-12-23T00:59:14+09:00",
+ "updated_at": "2026-12-23T01:04:35+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001213900-26-131732",
+   "company": "Creative Global Technology Holdings Ltd",
+   "ticker": "CGTL",
+   "cik": 1967822,
+   "form": "6-K",
+   "items": [],
+   "primary": "주식소각",
+   "primary_key": "retirement",
+   "emoji": "🔥",
+   "types": [
+    "주식소각",
+    "파트너십"
+   ],
+   "confidence": 65,
+   "summary": "No shares will be cancelled, consolidated or issued as a result of the Redomiciliation, and each shareholder will hold the same number and class of shares, representing the same percentage of the Company’s issued shares, immediately after the Redomiciliation as i",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1967822/000121390026131732/0001213900-26-131732-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1967822/000121390026131732/ea031618001ex99-1.htm",
+   "filed_at": "2026-12-22T11:00:41-05:00",
+   "filed_kst": "2026-12-23 01:00",
+   "price": 1.91,
+   "change": -2.05,
+   "price_history": [
+    {
+     "date": "2026-12-22",
+     "close": 1.91,
+     "change": -2.05
+    },
+    {
+     "date": "2026-12-21",
+     "close": 1.95,
+     "change": -6.25
+    },
+    {
+     "date": "2026-12-18",
+     "close": 2.08,
+     "change": 42.47
+    }
+   ],
+   "market_cap": 40945625.0,
+   "shares_outstanding": 21437500.0,
+   "industry": "Wholesale-Computers & Peripheral Equipment & Software",
+   "state_of_incorporation": "Cayman Islands",
+   "hq": "HONG KONG, K3",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-23T01:01:22+09:00"
+  },
   {
    "id": "0001026655-26-000083",
    "company": "CORE MOLDING TECHNOLOGIES INC",
@@ -15582,58 +15633,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-16T06:17:09+09:00"
-  },
-  {
-   "id": "0001104659-26-137338",
-   "company": "Option Care Health, Inc.",
-   "ticker": "OPCH",
-   "cik": 1014739,
-   "form": "8-K",
-   "items": [
-    "5.07"
-   ],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 55,
-   "summary": "Proposal 1 - The Merger Proposal To adopt the Agreement and Plan of Merger, dated as of October 5, 2026 (as it may be amended, supplemented or otherwise modified from time to time, the “ Merger Agreement ”), by and among the Company, Onyx Bidco LLC, a Delaware limited liability company (“ Parent ”),",
-   "deal_role": null,
-   "is_followup": true,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1014739/000110465926137338/0001104659-26-137338-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1014739/000110465926137338/tm2631885d1_8k.htm",
-   "filed_at": "2026-12-15T16:15:40-05:00",
-   "filed_kst": "2026-12-16 06:15",
-   "price": 31.47,
-   "change": -0.19,
-   "price_history": [
-    {
-     "date": "2026-12-15",
-     "close": 31.47,
-     "change": -0.19
-    },
-    {
-     "date": "2026-12-14",
-     "close": 31.53,
-     "change": -0.1
-    },
-    {
-     "date": "2026-12-11",
-     "close": 31.56,
-     "change": 0.06
-    }
-   ],
-   "market_cap": 4714196685.0,
-   "shares_outstanding": 149799704.0,
-   "industry": "Services-Home Health Care Services",
-   "state_of_incorporation": "DE",
-   "hq": "BANNOCKBURN, IL",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-16T06:17:06+09:00"
   }
  ]
 }
