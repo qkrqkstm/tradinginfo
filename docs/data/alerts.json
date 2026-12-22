@@ -1,7 +1,58 @@
 {
- "updated_at": "2026-12-22T20:39:26+09:00",
+ "updated_at": "2026-12-22T20:44:38+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001193125-26-506101",
+   "company": "Lufax Holding Ltd",
+   "ticker": "LU",
+   "cik": 1816007,
+   "form": "6-K",
+   "items": [],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입",
+    "파트너십"
+   ],
+   "confidence": 70,
+   "summary": "EX-99.2 3 d106623dex992.htm EX-99.2 EX-99.2 Exhibit 99.2 Hong Kong Exchanges and Clearing Limited and The Stock Exchange of Hong Kong Limited take no responsibility for the contents of this announcement, make no representation as to its accuracy or completeness and expressly disclaim any liability w",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1816007/000119312526506101/0001193125-26-506101-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1816007/000119312526506101/d106623dex992.htm",
+   "filed_at": "2026-12-22T06:43:04-05:00",
+   "filed_kst": "2026-12-22 20:43",
+   "price": 7.82,
+   "change": 0.39,
+   "price_history": [
+    {
+     "date": "2026-12-21",
+     "close": 7.82,
+     "change": 0.39
+    },
+    {
+     "date": "2026-12-18",
+     "close": 7.79,
+     "change": -1.02
+    },
+    {
+     "date": "2026-12-17",
+     "close": 7.87,
+     "change": 0.77
+    }
+   ],
+   "market_cap": 13555002932.0,
+   "shares_outstanding": 1733376334.0,
+   "industry": "Finance Services",
+   "state_of_incorporation": "Cayman Islands",
+   "hq": "SHANGHAI",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-22T20:43:30+09:00"
+  },
   {
    "id": "0001654954-26-010712",
    "company": "ASTRAZENECA PLC",
@@ -15562,61 +15613,6 @@
     "Accelerated filer"
    ],
    "detected_at": "2026-12-15T22:31:11+09:00"
-  },
-  {
-   "id": "0001193125-26-496751",
-   "company": "Kyverna Therapeutics, Inc.",
-   "ticker": "KYTX",
-   "cik": 1994702,
-   "form": "8-K",
-   "items": [
-    "8.01",
-    "9.01"
-   ],
-   "primary": "FDA",
-   "primary_key": "fda",
-   "emoji": "🏛️",
-   "types": [
-    "FDA"
-   ],
-   "confidence": 77,
-   "summary": "1 Kyverna Therapeutics Announces FDA Acceptance and Priority Review of BLA for Miv-cel in Stiff Person Syndrome PDUFA target action date set for June 15, 2027 Miv-cel has the potential to be the first and only approved therapy for SPS and the first CAR T-cell therapy for an autoimmune disease",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1994702/000119312526496751/0001193125-26-496751-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1994702/000119312526496751/kytx-ex99_1.htm",
-   "filed_at": "2026-12-15T08:30:15-05:00",
-   "filed_kst": "2026-12-15 22:30",
-   "price": 3.96,
-   "change": -13.54,
-   "price_history": [
-    {
-     "date": "2026-12-14",
-     "close": 3.96,
-     "change": -13.54
-    },
-    {
-     "date": "2026-12-11",
-     "close": 4.58,
-     "change": -0.65
-    },
-    {
-     "date": "2026-12-10",
-     "close": 4.61,
-     "change": -2.12
-    }
-   ],
-   "market_cap": 250359001.0,
-   "shares_outstanding": 63221970.0,
-   "industry": "Biological Products, (No Diagnostic Substances)",
-   "state_of_incorporation": "DE",
-   "hq": "EMERYVILLE, CA",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-15T22:31:09+09:00"
   }
  ]
 }
