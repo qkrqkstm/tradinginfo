@@ -1,7 +1,59 @@
 {
- "updated_at": "2026-12-23T07:14:47+09:00",
+ "updated_at": "2026-12-23T07:19:16+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001185185-26-006199",
+   "company": "Newbury Street II Acquisition Corp",
+   "ticker": "NTWO",
+   "cik": 2028027,
+   "form": "425",
+   "items": [],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 56,
+   "summary": "● In October of this year, FORT expanded its strategic partnership with Agility Robotics to advance the safety infrastructure for Digit 5, Agility’s next-generation humanoid robot.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2028027/000118518526006199/0001185185-26-006199-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2028027/000118518526006199/ntwo2425122226.htm",
+   "filed_at": "2026-12-22T17:15:18-05:00",
+   "filed_kst": "2026-12-23 07:15",
+   "price": 11.05,
+   "change": -0.09,
+   "price_history": [
+    {
+     "date": "2026-12-22",
+     "close": 11.05,
+     "change": -0.09
+    },
+    {
+     "date": "2026-12-21",
+     "close": 11.06,
+     "change": 1.0
+    },
+    {
+     "date": "2026-12-18",
+     "close": 10.95,
+     "change": 0.18
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Electrical Industrial Apparatus",
+   "state_of_incorporation": "Cayman Islands",
+   "hq": "BOSTON, MA",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Smaller reporting company",
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-23T07:16:27+09:00"
+  },
   {
    "id": "0001062993-26-006660",
    "company": "HIVE Digital Technologies Ltd.",
@@ -15558,59 +15610,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-16T20:04:50+09:00"
-  },
-  {
-   "id": "0001213900-26-129877",
-   "company": "Axiom Intelligence Acquisition Corp 1",
-   "ticker": "AXIN",
-   "cik": 2057030,
-   "form": "8-K",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A",
-    "파트너십"
-   ],
-   "confidence": 65,
-   "summary": "In addition, today Terra Quantum and Axiom executed the first amendment (the “First Amendment”) to the business combination agreement, initially executed on May 26, 2026 (the “Initial BCA” and together with the First Amendment, the “Business Combination Agreement”).",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2057030/000121390026129877/0001213900-26-129877-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2057030/000121390026129877/ea031542101ex99-1.htm",
-   "filed_at": "2026-12-15T21:45:52-05:00",
-   "filed_kst": "2026-12-16 11:45",
-   "price": 10.46,
-   "change": 0.1,
-   "price_history": [
-    {
-     "date": "2026-12-16",
-     "close": 10.46,
-     "change": 0.1
-    },
-    {
-     "date": "2026-12-14",
-     "close": 10.45,
-     "change": 0.0
-    },
-    {
-     "date": "2026-12-11",
-     "close": 10.45,
-     "change": 0.1
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Blank Checks",
-   "state_of_incorporation": "Cayman Islands",
-   "hq": "GRAND CAYMAN",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-16T20:04:49+09:00"
   }
  ]
 }
