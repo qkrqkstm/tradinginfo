@@ -1,7 +1,61 @@
 {
- "updated_at": "2026-12-23T06:29:35+09:00",
+ "updated_at": "2026-12-23T06:34:55+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001193125-26-506922",
+   "company": "Millrose Properties, Inc.",
+   "ticker": "MRP",
+   "cik": 2017206,
+   "form": "8-K",
+   "items": [
+    "7.01",
+    "8.01",
+    "9.01"
+   ],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 63,
+   "summary": "The Company intends to prioritize earnings in excess of this level for share repurchases under its previously announced $250 million share repurchase authorization, rather than retaining earnings for the purpose of expanding its balance sheet.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2017206/000119312526506922/0001193125-26-506922-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2017206/000119312526506922/ck0002017206-ex99_1.htm",
+   "filed_at": "2026-12-22T16:32:05-05:00",
+   "filed_kst": "2026-12-23 06:32",
+   "price": 22.85,
+   "change": 0.35,
+   "price_history": [
+    {
+     "date": "2026-12-22",
+     "close": 22.85,
+     "change": 0.35
+    },
+    {
+     "date": "2026-12-21",
+     "close": 22.77,
+     "change": 2.29
+    },
+    {
+     "date": "2026-12-18",
+     "close": 22.26,
+     "change": 0.36
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Real Estate",
+   "state_of_incorporation": "MD",
+   "hq": "CHEVY CHASE, MD",
+   "entity_category": [
+    "Non-accelerated filer"
+   ],
+   "detected_at": "2026-12-23T06:33:10+09:00"
+  },
   {
    "id": "0001104659-26-140115",
    "company": "Amplify Energy Corp.",
@@ -15558,59 +15612,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-16T07:21:29+09:00"
-  },
-  {
-   "id": "0001628280-26-079354",
-   "company": "Ascend Wellness Holdings, Inc.",
-   "ticker": "AAWH",
-   "cik": 1756390,
-   "form": "8-K",
-   "items": [
-    "8.01",
-    "9.01"
-   ],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입"
-   ],
-   "confidence": 59,
-   "summary": "(the “Company”) has received authorization from the Company’s Board of Directors to implement a share buyback program (“Buyback Program”) to purchase up to $5.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1756390/000162828026079354/0001628280-26-079354-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1756390/000162828026079354/aawh-20261215.htm",
-   "filed_at": "2026-12-15T16:52:56-05:00",
-   "filed_kst": "2026-12-16 06:52",
-   "price": 0.27,
-   "change": -0.66,
-   "price_history": [
-    {
-     "date": "2026-12-15",
-     "close": 0.27,
-     "change": -0.66
-    },
-    {
-     "date": "2026-12-14",
-     "close": 0.27,
-     "change": -3.89
-    },
-    {
-     "date": "2026-12-11",
-     "close": 0.28,
-     "change": -1.74
-    }
-   ],
-   "market_cap": 54923852.0,
-   "shares_outstanding": 203421675.0,
-   "industry": "Medicinal Chemicals & Botanical Products",
-   "state_of_incorporation": "DE",
-   "hq": "ROCHELLE PARK, NJ",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-16T06:53:31+09:00"
   }
  ]
 }
