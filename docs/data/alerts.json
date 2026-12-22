@@ -1,7 +1,107 @@
 {
- "updated_at": "2026-12-22T22:34:27+09:00",
+ "updated_at": "2026-12-22T22:39:13+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001437749-26-040535",
+   "company": "FULLER H B CO",
+   "ticker": "FUL",
+   "cik": 39368,
+   "form": "8-K",
+   "items": [],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 59,
+   "summary": "Fuller Company (NYSE: FUL), the world’s largest pureplay adhesives company, today announced that it has completed the acquisition of Advanced Medical Solutions Group plc (“AMS”), following all required shareholder, regulatory, and court approvals.",
+   "deal_role": "acquirer",
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/39368/000143774926040535/0001437749-26-040535-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/39368/000143774926040535/ex_1061346.htm",
+   "filed_at": "2026-12-22T08:37:11-05:00",
+   "filed_kst": "2026-12-22 22:37",
+   "price": 46.79,
+   "change": 2.68,
+   "price_history": [
+    {
+     "date": "2026-12-21",
+     "close": 46.79,
+     "change": 2.68
+    },
+    {
+     "date": "2026-12-18",
+     "close": 45.57,
+     "change": -0.26
+    },
+    {
+     "date": "2026-12-17",
+     "close": 45.69,
+     "change": 0.07
+    }
+   ],
+   "market_cap": 2518664478.0,
+   "shares_outstanding": 53829119.0,
+   "industry": "Adhesives & Sealants",
+   "state_of_incorporation": "MN",
+   "hq": "ST PAUL, MN",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-22T22:37:56+09:00"
+  },
+  {
+   "id": "0001140361-26-049145",
+   "company": "NEIGHBORHOOD INTELLIGENCE, INC.",
+   "ticker": "NXH",
+   "cik": 1130713,
+   "form": "8-K",
+   "items": [],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 59,
+   "summary": "In addition, under the $25 million share repurchase program announced on November 16, 2026, the Company has repurchased approximately 6.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1130713/000114036126049145/0001140361-26-049145-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1130713/000114036126049145/ef20088299_ex99-1.htm",
+   "filed_at": "2026-12-22T08:35:19-05:00",
+   "filed_kst": "2026-12-22 22:35",
+   "price": 1.18,
+   "change": -7.09,
+   "price_history": [
+    {
+     "date": "2026-12-21",
+     "close": 1.18,
+     "change": -7.09
+    },
+    {
+     "date": "2026-12-18",
+     "close": 1.27,
+     "change": 15.45
+    },
+    {
+     "date": "2026-12-17",
+     "close": 1.1,
+     "change": 3.77
+    }
+   ],
+   "market_cap": 129820305.0,
+   "shares_outstanding": 110017208.0,
+   "industry": "Retail-Catalog & Mail-Order Houses",
+   "state_of_incorporation": "DE",
+   "hq": "BRENTWOOD, TN",
+   "entity_category": [
+    "Accelerated filer"
+   ],
+   "detected_at": "2026-12-22T22:36:01+09:00"
+  },
   {
    "id": "0001437749-26-040534",
    "company": "Clene Inc.",
@@ -15529,113 +15629,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-16T06:09:23+09:00"
-  },
-  {
-   "id": "0001570585-26-000169",
-   "company": "Liberty Global Ltd.",
-   "ticker": "LBTYA",
-   "cik": 1570585,
-   "form": "8-K",
-   "items": [
-    "7.01",
-    "9.01"
-   ],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 56,
-   "summary": "The business generates aggregate revenue of $22 billion, including approximately $13 billion from the nonconsolidated VMO2 joint venture and $9 billion* from consolidated operations.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1570585/000157058526000169/0001570585-26-000169-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1570585/000157058526000169/ex991q42026earningscalltim.htm",
-   "filed_at": "2026-12-15T16:07:38-05:00",
-   "filed_kst": "2026-12-16 06:07",
-   "price": 11.58,
-   "change": 1.58,
-   "price_history": [
-    {
-     "date": "2026-12-15",
-     "close": 11.58,
-     "change": 1.58
-    },
-    {
-     "date": "2026-12-14",
-     "close": 11.4,
-     "change": -1.55
-    },
-    {
-     "date": "2026-12-11",
-     "close": 11.58,
-     "change": 4.23
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Cable & Other Pay Television Services",
-   "state_of_incorporation": null,
-   "hq": "HAMILTON, D0",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-16T06:08:49+09:00"
-  },
-  {
-   "id": "0000726728-26-000070",
-   "company": "REALTY INCOME CORP",
-   "ticker": "O",
-   "cik": 726728,
-   "form": "8-K",
-   "items": [
-    "7.01",
-    "9.01"
-   ],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십",
-    "배당"
-   ],
-   "confidence": 59,
-   "summary": "The Reorganization is not expected to have any material adverse impact on shareholders, noteholders, lenders, joint venture partners, limited partners, or other stakeholders.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/726728/000072672826000070/0000726728-26-000070-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/726728/000072672826000070/o-20261215.htm",
-   "filed_at": "2026-12-15T16:07:36-05:00",
-   "filed_kst": "2026-12-16 06:07",
-   "price": 58.49,
-   "change": -0.0,
-   "price_history": [
-    {
-     "date": "2026-12-15",
-     "close": 58.49,
-     "change": -0.0
-    },
-    {
-     "date": "2026-12-15",
-     "close": 58.49,
-     "change": -1.1
-    },
-    {
-     "date": "2026-12-14",
-     "close": 59.14,
-     "change": 0.6
-    }
-   ],
-   "market_cap": 55623817338.0,
-   "shares_outstanding": 950997048.0,
-   "industry": "Real Estate Investment Trusts",
-   "state_of_incorporation": "MD",
-   "hq": "SAN DIEGO, CA",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-16T06:08:11+09:00"
   }
  ]
 }
