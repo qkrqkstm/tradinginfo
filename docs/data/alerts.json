@@ -1,7 +1,61 @@
 {
- "updated_at": "2026-12-23T07:04:43+09:00",
+ "updated_at": "2026-12-23T07:09:55+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001062993-26-006660",
+   "company": "HIVE Digital Technologies Ltd.",
+   "ticker": "HIVE",
+   "cik": 1720424,
+   "form": "8-K",
+   "items": [
+    "7.01",
+    "8.01",
+    "9.01"
+   ],
+   "primary": "지수편입",
+   "primary_key": "index",
+   "emoji": "📈",
+   "types": [
+    "지수편입"
+   ],
+   "confidence": 61,
+   "summary": "On December 22, 2026, the Company announced that, effective as of December 14, 2026, it has been added to the Russell 2000 and Russell 3000 Indexes.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1720424/000106299326006660/0001062993-26-006660-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1720424/000106299326006660/form8k.htm",
+   "filed_at": "2026-12-22T17:08:01-05:00",
+   "filed_kst": "2026-12-23 07:08",
+   "price": 1.52,
+   "change": 2.01,
+   "price_history": [
+    {
+     "date": "2026-12-22",
+     "close": 1.52,
+     "change": 2.01
+    },
+    {
+     "date": "2026-12-21",
+     "close": 1.49,
+     "change": -5.7
+    },
+    {
+     "date": "2026-12-18",
+     "close": 1.58,
+     "change": 8.22
+    }
+   ],
+   "market_cap": 420854907.0,
+   "shares_outstanding": 276878228.0,
+   "industry": "Finance Services",
+   "state_of_incorporation": "British Columbia, Canada",
+   "hq": "VANCOUVER, A1",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-23T07:08:51+09:00"
+  },
   {
    "id": "0001213900-26-131975",
    "company": "reAlpha Tech Corp.",
@@ -15557,61 +15611,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-16T20:04:49+09:00"
-  },
-  {
-   "id": "0001528396-26-000086",
-   "company": "Guidewire Software, Inc.",
-   "ticker": "GWRE",
-   "cik": 1528396,
-   "form": "8-K",
-   "items": [
-    "1.01",
-    "2.03",
-    "7.01",
-    "8.01"
-   ],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 59,
-   "summary": "Transaction Details Guidewire completed the acquisition of hyperexponential for a base purchase price of $1.",
-   "deal_role": "acquirer",
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1528396/000152839626000086/0001528396-26-000086-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1528396/000152839626000086/hxclosingannouncement-1226.htm",
-   "filed_at": "2026-12-16T06:00:51-05:00",
-   "filed_kst": "2026-12-16 20:00",
-   "price": 133.5,
-   "change": -1.66,
-   "price_history": [
-    {
-     "date": "2026-12-16",
-     "close": 133.5,
-     "change": -1.66
-    },
-    {
-     "date": "2026-12-14",
-     "close": 135.75,
-     "change": 4.46
-    },
-    {
-     "date": "2026-12-11",
-     "close": 129.96,
-     "change": -1.92
-    }
-   ],
-   "market_cap": 11031281620.0,
-   "shares_outstanding": 82631323.0,
-   "industry": "Services-Prepackaged Software",
-   "state_of_incorporation": "DE",
-   "hq": "SAN MATEO, CA",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-16T20:04:46+09:00"
   }
  ]
 }
