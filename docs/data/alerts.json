@@ -1,7 +1,58 @@
 {
- "updated_at": "2026-12-22T22:39:13+09:00",
+ "updated_at": "2026-12-22T22:44:58+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001104659-26-139912",
+   "company": "AAR CORP",
+   "ticker": "AIR",
+   "cik": 1750,
+   "form": "8-K",
+   "items": [],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A",
+    "파트너십"
+   ],
+   "confidence": 68,
+   "summary": "(NYSE: AIR), the leading parts, repair, and software platform in the aviation aftermarket, today announced that it has completed the acquisition of a controlling interest in MRO Holdings, a leading global provider of aircraft maintenance, repair, and overhaul (MRO).",
+   "deal_role": "acquirer",
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/0001104659-26-139912-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1750/000110465926139912/tm2632182d2_ex99-1.htm",
+   "filed_at": "2026-12-22T08:39:05-05:00",
+   "filed_kst": "2026-12-22 22:39",
+   "price": 111.9,
+   "change": -0.0,
+   "price_history": [
+    {
+     "date": "2026-12-22",
+     "close": 111.9,
+     "change": -0.0
+    },
+    {
+     "date": "2026-12-21",
+     "close": 111.9,
+     "change": 2.69
+    },
+    {
+     "date": "2026-12-18",
+     "close": 108.97,
+     "change": -0.03
+    }
+   ],
+   "market_cap": 4497732211.0,
+   "shares_outstanding": 40194211.0,
+   "industry": "Aircraft & Parts",
+   "state_of_incorporation": "DE",
+   "hq": "WOOD DALE, IL",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-22T22:40:40+09:00"
+  },
   {
    "id": "0001437749-26-040535",
    "company": "FULLER H B CO",
@@ -15576,59 +15627,6 @@
     "Non-accelerated filer"
    ],
    "detected_at": "2026-12-16T06:12:41+09:00"
-  },
-  {
-   "id": "0000860731-26-000060",
-   "company": "TYLER TECHNOLOGIES INC",
-   "ticker": "TYL",
-   "cik": 860731,
-   "form": "8-K",
-   "items": [
-    "8.01",
-    "9.01"
-   ],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입"
-   ],
-   "confidence": 63,
-   "summary": "Tyler’s share repurchase program was originally announced in October 2002 and was amended at various times from 2003 through 2026.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/860731/000086073126000060/0000860731-26-000060-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/860731/000086073126000060/tyl-20261215.htm",
-   "filed_at": "2026-12-15T16:08:40-05:00",
-   "filed_kst": "2026-12-16 06:08",
-   "price": 398.4,
-   "change": 0.0,
-   "price_history": [
-    {
-     "date": "2026-12-15",
-     "close": 398.4,
-     "change": 0.0
-    },
-    {
-     "date": "2026-12-15",
-     "close": 398.4,
-     "change": -3.1
-    },
-    {
-     "date": "2026-12-14",
-     "close": 411.16,
-     "change": -0.6
-    }
-   ],
-   "market_cap": 15840194362.0,
-   "shares_outstanding": 39759524.0,
-   "industry": "Services-Prepackaged Software",
-   "state_of_incorporation": "DE",
-   "hq": "PLANO, TX",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-16T06:09:23+09:00"
   }
  ]
 }
