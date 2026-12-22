@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-22T20:24:38+09:00",
+ "updated_at": "2026-12-22T20:29:41+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001654954-26-010712",
+   "company": "ASTRAZENECA PLC",
+   "ticker": "AZN",
+   "cik": 901832,
+   "form": "6-K",
+   "items": [],
+   "primary": "임상통과",
+   "primary_key": "clinical",
+   "emoji": "🧪",
+   "types": [
+    "임상통과"
+   ],
+   "confidence": 60,
+   "summary": "6-K 1 a2165i.htm SAPHNELO MET PRIMARY ENDPOINT IN PHIII CLE TRIAL a2165i FORM 6-K SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 Report of Foreign Issuer Pursuant to Rule 13a-16 or 15d-16 of the Securities Exchange Act of 1934 For the month of December 2026 Commission File Number: 001-119",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010712/0001654954-26-010712-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/901832/000165495426010712/a2165i.htm",
+   "filed_at": "2026-12-22T06:27:34-05:00",
+   "filed_kst": "2026-12-22 20:27",
+   "price": 173.85,
+   "change": -0.0,
+   "price_history": [
+    {
+     "date": "2026-12-22",
+     "close": 173.85,
+     "change": -0.0
+    },
+    {
+     "date": "2026-12-21",
+     "close": 173.85,
+     "change": 0.32
+    },
+    {
+     "date": "2026-12-18",
+     "close": 173.3,
+     "change": -1.37
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Pharmaceutical Preparations",
+   "state_of_incorporation": "United Kingdom",
+   "hq": "CAMBRIDGE",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-22T20:28:00+09:00"
+  },
   {
    "id": "0001213900-26-131630",
    "company": "Yimutian Inc.",
@@ -15567,61 +15617,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-15T22:31:09+09:00"
-  },
-  {
-   "id": "0001213900-26-129482",
-   "company": "MoonLake Immunotherapeutics",
-   "ticker": "MLTX",
-   "cik": 1821586,
-   "form": "8-K",
-   "items": [
-    "7.01",
-    "8.01",
-    "9.01"
-   ],
-   "primary": "FDA",
-   "primary_key": "fda",
-   "emoji": "🏛️",
-   "types": [
-    "탑라인결과",
-    "FDA"
-   ],
-   "confidence": 84,
-   "summary": "Jorge Santos da Silva, Founder and Chief Executive Officer of MoonLake Immunotherapeutics, said: “The FDA’s acceptance of our BLA and the clarity of the timeline towards potential launch is a defining moment for MoonLake and is an exciting step forward for the HS community.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1821586/000121390026129482/0001213900-26-129482-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1821586/000121390026129482/ea031547201ex99-1.htm",
-   "filed_at": "2026-12-15T08:15:14-05:00",
-   "filed_kst": "2026-12-15 22:15",
-   "price": 14.02,
-   "change": -0.57,
-   "price_history": [
-    {
-     "date": "2026-12-14",
-     "close": 14.02,
-     "change": -0.57
-    },
-    {
-     "date": "2026-12-11",
-     "close": 14.1,
-     "change": 1.55
-    },
-    {
-     "date": "2026-12-10",
-     "close": 13.89,
-     "change": -2.01
-    }
-   ],
-   "market_cap": 1193195724.0,
-   "shares_outstanding": 85106685.0,
-   "industry": "Pharmaceutical Preparations",
-   "state_of_incorporation": "Cayman Islands",
-   "hq": "ZUG, V8",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-15T22:15:44+09:00"
   }
  ]
 }
