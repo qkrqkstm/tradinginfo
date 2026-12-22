@@ -1,7 +1,60 @@
 {
- "updated_at": "2026-12-22T22:49:41+09:00",
+ "updated_at": "2026-12-22T22:54:24+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001493152-26-057795",
+   "company": "CDT Equity Inc.",
+   "ticker": "CDT",
+   "cik": 1896212,
+   "form": "8-K",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 56,
+   "summary": "(NASDAQ: CDT) is a data-driven biopharmaceutical development company focused on identifying, enhancing, and advancing high-potential therapeutic assets through scientific innovation and strategic partnerships.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1896212/000149315226057795/0001493152-26-057795-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1896212/000149315226057795/ex99-1.htm",
+   "filed_at": "2026-12-22T08:51:23-05:00",
+   "filed_kst": "2026-12-22 22:51",
+   "price": 1.35,
+   "change": -11.18,
+   "price_history": [
+    {
+     "date": "2026-12-21",
+     "close": 1.35,
+     "change": -11.18
+    },
+    {
+     "date": "2026-12-18",
+     "close": 1.52,
+     "change": -9.52
+    },
+    {
+     "date": "2026-12-17",
+     "close": 1.68,
+     "change": -40.0
+    }
+   ],
+   "market_cap": 2565194.0,
+   "shares_outstanding": 1900144.0,
+   "industry": "Pharmaceutical Preparations",
+   "state_of_incorporation": "DE",
+   "hq": "NAPLES, FL",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-22T22:52:34+09:00"
+  },
   {
    "id": "0001104659-26-139912",
    "company": "AAR CORP",
@@ -15577,56 +15630,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-16T06:13:23+09:00"
-  },
-  {
-   "id": "0001062993-26-006552",
-   "company": "MICROMEM TECHNOLOGIES INC",
-   "ticker": "MMTIF",
-   "cik": 1085921,
-   "form": "6-K",
-   "items": [],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 56,
-   "summary": "Enters Collaboration Agreement with Ultimate Energy Oil Recovery Services Toronto, Ontario and New York, New York, December 15, 2026 - Micromem Technologies Inc.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1085921/000106299326006552/0001062993-26-006552-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1085921/000106299326006552/exhibit99-1.htm",
-   "filed_at": "2026-12-15T16:12:27-05:00",
-   "filed_kst": "2026-12-16 06:12",
-   "price": 0.01,
-   "change": 4.0,
-   "price_history": [
-    {
-     "date": "2026-12-15",
-     "close": 0.01,
-     "change": 4.0
-    },
-    {
-     "date": "2026-12-14",
-     "close": 0.01,
-     "change": 0.0
-    },
-    {
-     "date": "2026-12-11",
-     "close": 0.01,
-     "change": 0.0
-    }
-   ],
-   "market_cap": 6160904.0,
-   "shares_outstanding": 616090414.0,
-   "industry": "Services-Computer Programming Services",
-   "state_of_incorporation": "Ontario, Canada",
-   "hq": "TORONTO",
-   "entity_category": [
-    "Non-accelerated filer"
-   ],
-   "detected_at": "2026-12-16T06:12:41+09:00"
   }
  ]
 }
