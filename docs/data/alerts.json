@@ -1,7 +1,60 @@
 {
- "updated_at": "2026-12-23T06:54:25+09:00",
+ "updated_at": "2026-12-23T06:59:18+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001104659-26-140155",
+   "company": "Bridgewater Bancshares Inc",
+   "ticker": "BWB",
+   "cik": 1341317,
+   "form": "8-K",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 63,
+   "summary": "Announces New Stock Repurchase Program ​ St.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1341317/000110465926140155/0001104659-26-140155-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1341317/000110465926140155/bwb-ex99d1.htm",
+   "filed_at": "2026-12-22T16:54:20-05:00",
+   "filed_kst": "2026-12-23 06:54",
+   "price": 18.24,
+   "change": -0.11,
+   "price_history": [
+    {
+     "date": "2026-12-22",
+     "close": 18.24,
+     "change": -0.11
+    },
+    {
+     "date": "2026-12-21",
+     "close": 18.26,
+     "change": 0.22
+    },
+    {
+     "date": "2026-12-18",
+     "close": 18.22,
+     "change": -0.76
+    }
+   ],
+   "market_cap": 510979956.0,
+   "shares_outstanding": 28014252.0,
+   "industry": "State Commercial Banks",
+   "state_of_incorporation": "MN",
+   "hq": "ST. LOUIS PARK, MN",
+   "entity_category": [
+    "Accelerated filer"
+   ],
+   "detected_at": "2026-12-23T06:55:36+09:00"
+  },
   {
    "id": "0000062234-26-000051",
    "company": "MARCUS CORP",
@@ -15561,59 +15614,6 @@
     "Smaller reporting company"
    ],
    "detected_at": "2026-12-16T20:03:01+09:00"
-  },
-  {
-   "id": "0001628280-26-079401",
-   "company": "HOME BANCORP, INC.",
-   "ticker": "HBCP",
-   "cik": 1436425,
-   "form": "8-K",
-   "items": [
-    "7.01",
-    "9.01"
-   ],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입"
-   ],
-   "confidence": 63,
-   "summary": "com) Board of Directors approved a new share repurchase program (the “2026 Repurchase Plan”).",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1436425/000162828026079401/0001628280-26-079401-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1436425/000162828026079401/hbcp-20261215.htm",
-   "filed_at": "2026-12-15T18:48:39-05:00",
-   "filed_kst": "2026-12-16 08:48",
-   "price": 53.71,
-   "change": -1.49,
-   "price_history": [
-    {
-     "date": "2026-12-16",
-     "close": 53.71,
-     "change": -1.49
-    },
-    {
-     "date": "2026-12-14",
-     "close": 54.52,
-     "change": -1.92
-    },
-    {
-     "date": "2026-12-11",
-     "close": 55.59,
-     "change": -1.47
-    }
-   ],
-   "market_cap": 417816643.0,
-   "shares_outstanding": 7779122.0,
-   "industry": "Savings Institutions, Not Federally Chartered",
-   "state_of_incorporation": "LA",
-   "hq": "LAFAYETTE, LA",
-   "entity_category": [
-    "Accelerated filer"
-   ],
-   "detected_at": "2026-12-16T20:02:59+09:00"
   }
  ]
 }
