@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-23T06:49:20+09:00",
+ "updated_at": "2026-12-23T06:54:25+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0000062234-26-000051",
+   "company": "MARCUS CORP",
+   "ticker": "MCS",
+   "cik": 62234,
+   "form": "8-K",
+   "items": [],
+   "primary": "대형계약",
+   "primary_key": "contract",
+   "emoji": "📝",
+   "types": [
+    "대형계약"
+   ],
+   "confidence": 55,
+   "summary": "1 MARCUS CORPORATION ANNOUNCES $300 MILLION AMENDED AND RESTATED CREDIT AGREEMENT New five-year agreement increases credit facility capacity, reduces borrowing costs, and enhances financial flexibility MILWAUKEE, December 22, 2026 – Marcus Corporation (NYSE: MCS) announced today that it",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/62234/000006223426000051/0000062234-26-000051-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/62234/000006223426000051/mcs8-k12172026xex991.htm",
+   "filed_at": "2026-12-22T16:51:08-05:00",
+   "filed_kst": "2026-12-23 06:51",
+   "price": 25.04,
+   "change": 1.46,
+   "price_history": [
+    {
+     "date": "2026-12-22",
+     "close": 25.04,
+     "change": 1.46
+    },
+    {
+     "date": "2026-12-21",
+     "close": 24.68,
+     "change": -0.04
+    },
+    {
+     "date": "2026-12-18",
+     "close": 24.69,
+     "change": -1.52
+    }
+   ],
+   "market_cap": 476345585.0,
+   "shares_outstanding": 19023386.0,
+   "industry": "Services-Motion Picture Theaters",
+   "state_of_incorporation": "WI",
+   "hq": "MILWAUKEE, WI",
+   "entity_category": [
+    "Accelerated filer"
+   ],
+   "detected_at": "2026-12-23T06:51:54+09:00"
+  },
   {
    "id": "0000102212-26-000047",
    "company": "UNIVEST FINANCIAL Corp",
@@ -15564,60 +15614,6 @@
     "Accelerated filer"
    ],
    "detected_at": "2026-12-16T20:02:59+09:00"
-  },
-  {
-   "id": "0001537435-26-000100",
-   "company": "TECOGEN INC.",
-   "ticker": "TGEN",
-   "cik": 1537435,
-   "form": "8-K",
-   "items": [
-    "8.01",
-    "9.01"
-   ],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 56,
-   "summary": "01 tecogenopusbloomcapitalp On Tuesday, December 15, 2026 at 5:25PM ET Opus Bloom Capital and Tecogen Announce Strategic Partnership to Deploy $150 Million for AI Infrastructure Up to $150 million program lets data centers add capacity per kilowatt with no upfront capital.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1537435/000153743526000100/0001537435-26-000100-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1537435/000153743526000100/tgen-20261215.htm",
-   "filed_at": "2026-12-15T18:59:22-05:00",
-   "filed_kst": "2026-12-16 08:59",
-   "price": 1.66,
-   "change": -7.78,
-   "price_history": [
-    {
-     "date": "2026-12-16",
-     "close": 1.66,
-     "change": -7.78
-    },
-    {
-     "date": "2026-12-14",
-     "close": 1.8,
-     "change": -1.1
-    },
-    {
-     "date": "2026-12-11",
-     "close": 1.82,
-     "change": -1.09
-    }
-   ],
-   "market_cap": 50111785.0,
-   "shares_outstanding": 30187822.0,
-   "industry": "Air-Cond & Warm Air Heatg Equip & Comm & Indl Refrig Equip",
-   "state_of_incorporation": "DE",
-   "hq": "NORTH BILLERICA, MA",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company"
-   ],
-   "detected_at": "2026-12-16T20:02:52+09:00"
   }
  ]
 }
