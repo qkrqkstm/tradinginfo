@@ -1,7 +1,58 @@
 {
- "updated_at": "2026-12-22T21:54:20+09:00",
+ "updated_at": "2026-12-22T21:59:20+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001654954-26-010732",
+   "company": "Wise Group plc",
+   "ticker": "WSE",
+   "cik": 2099039,
+   "form": "6-K",
+   "items": [],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입",
+    "대형계약"
+   ],
+   "confidence": 69,
+   "summary": "9000 NASDAQ The repurchases form part of the Company's share buyback program announced on July 21, 2026 (the \"Buyback\").",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2099039/000165495426010732/0001654954-26-010732-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2099039/000165495426010732/a2236i.htm",
+   "filed_at": "2026-12-22T07:56:48-05:00",
+   "filed_kst": "2026-12-22 21:56",
+   "price": 12.27,
+   "change": 2.76,
+   "price_history": [
+    {
+     "date": "2026-12-21",
+     "close": 12.27,
+     "change": 2.76
+    },
+    {
+     "date": "2026-12-18",
+     "close": 11.94,
+     "change": 0.08
+    },
+    {
+     "date": "2026-12-17",
+     "close": 11.93,
+     "change": 0.42
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Services-Business Services, NEC",
+   "state_of_incorporation": "Jersey",
+   "hq": "LONDON",
+   "entity_category": [
+    "Non-accelerated filer"
+   ],
+   "detected_at": "2026-12-22T21:57:45+09:00"
+  },
   {
    "id": "0001654954-26-010727",
    "company": "RENTOKIL INITIAL PLC /FI",
@@ -15574,60 +15625,6 @@
     "Smaller reporting company"
    ],
    "detected_at": "2026-12-16T06:03:10+09:00"
-  },
-  {
-   "id": "0001437749-26-039871",
-   "company": "NWPX Infrastructure, Inc.",
-   "ticker": "NWPX",
-   "cik": 1001385,
-   "form": "8-K",
-   "items": [
-    "5.02",
-    "8.01",
-    "9.01"
-   ],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입"
-   ],
-   "confidence": 59,
-   "summary": "01 OTHER EVENTS On December 10, 2026, the Board of Directors of the Company authorized a new share repurchase program of up to $20 million of its outstanding common stock.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1001385/000143774926039871/0001437749-26-039871-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1001385/000143774926039871/nwpx20260928_8k.htm",
-   "filed_at": "2026-12-15T16:02:16-05:00",
-   "filed_kst": "2026-12-16 06:02",
-   "price": 82.75,
-   "change": -1.0,
-   "price_history": [
-    {
-     "date": "2026-12-15",
-     "close": 82.75,
-     "change": -1.0
-    },
-    {
-     "date": "2026-12-14",
-     "close": 83.59,
-     "change": -2.62
-    },
-    {
-     "date": "2026-12-11",
-     "close": 85.84,
-     "change": 2.09
-    }
-   ],
-   "market_cap": 796882666.0,
-   "shares_outstanding": 9630002.0,
-   "industry": "Steel Pipe & Tubes",
-   "state_of_incorporation": "OR",
-   "hq": "VANCOUVER, WA",
-   "entity_category": [
-    "Accelerated filer"
-   ],
-   "detected_at": "2026-12-16T06:03:02+09:00"
   }
  ]
 }
