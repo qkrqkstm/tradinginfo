@@ -1,7 +1,116 @@
 {
- "updated_at": "2026-12-23T06:34:55+09:00",
+ "updated_at": "2026-12-23T06:39:43+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0000102212-26-000047",
+   "company": "UNIVEST FINANCIAL Corp",
+   "ticker": "UVSP",
+   "cik": 102212,
+   "form": "8-K",
+   "items": [
+    "5.02",
+    "8.01",
+    "9.01"
+   ],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 59,
+   "summary": "On December 10, 2026, the Board of Directors of the Corporation approved an increase of 2,000,000 shares available for repurchase under the Corporation’s share repurchase program, or approximately 7.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/102212/000010221226000047/0000102212-26-000047-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/102212/000010221226000047/supplementalexecutiveret.htm",
+   "filed_at": "2026-12-22T16:34:52-05:00",
+   "filed_kst": "2026-12-23 06:34",
+   "price": 34.56,
+   "change": -0.0,
+   "price_history": [
+    {
+     "date": "2026-12-22",
+     "close": 34.56,
+     "change": -0.0
+    },
+    {
+     "date": "2026-12-22",
+     "close": 34.56,
+     "change": -0.12
+    },
+    {
+     "date": "2026-12-21",
+     "close": 34.6,
+     "change": 0.06
+    }
+   ],
+   "market_cap": 938093046.0,
+   "shares_outstanding": 27143896.0,
+   "industry": "State Commercial Banks",
+   "state_of_incorporation": "PA",
+   "hq": "SOUDERTON, PA",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-23T06:36:06+09:00"
+  },
+  {
+   "id": "0001628280-26-080928",
+   "company": "Sprout Social, Inc.",
+   "ticker": "SPT",
+   "cik": 1517375,
+   "form": "8-K",
+   "items": [
+    "3.03",
+    "5.03",
+    "8.01",
+    "9.01"
+   ],
+   "primary": "주식소각",
+   "primary_key": "retirement",
+   "emoji": "🔥",
+   "types": [
+    "주식소각"
+   ],
+   "confidence": 59,
+   "summary": "spt-20261217 0001517375 false 12/31 0001517375 2026-12-17 2026-12-17 UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 Date of report (Date of earliest event reported): December 17, 2",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1517375/000162828026080928/0001628280-26-080928-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1517375/000162828026080928/spt-20261217.htm",
+   "filed_at": "2026-12-22T16:35:16-05:00",
+   "filed_kst": "2026-12-23 06:35",
+   "price": 9.25,
+   "change": -0.32,
+   "price_history": [
+    {
+     "date": "2026-12-22",
+     "close": 9.25,
+     "change": -0.32
+    },
+    {
+     "date": "2026-12-21",
+     "close": 9.28,
+     "change": 0.11
+    },
+    {
+     "date": "2026-12-18",
+     "close": 9.27,
+     "change": -2.01
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Services-Prepackaged Software",
+   "state_of_incorporation": "DE",
+   "hq": "CHICAGO, IL",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-23T06:36:04+09:00"
+  },
   {
    "id": "0001193125-26-506922",
    "company": "Millrose Properties, Inc.",
@@ -15509,109 +15618,6 @@
     "Smaller reporting company"
    ],
    "detected_at": "2026-12-16T20:02:52+09:00"
-  },
-  {
-   "id": "0001213900-26-129817",
-   "company": "Silicon Valley Acquisition Corp.",
-   "ticker": "SVAQ",
-   "cik": 2085659,
-   "form": "425",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 59,
-   "summary": "425 1 ea0315659-425_eigenq.htm FORM 425 Filed by EigenQ, Inc. Pursuant to Rule 425 under the Securities Act of 1933, as amended and deemed filed pursuant to Rule 14a-12 under the Securities Exchange Act of 1934, as amended Subject Company: Silicon Valley Acquisition Corp. (Commission File No. 001-43",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2085659/000121390026129817/0001213900-26-129817-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2085659/000121390026129817/ea0315659-425_eigenq.htm",
-   "filed_at": "2026-12-15T18:18:30-05:00",
-   "filed_kst": "2026-12-16 08:18",
-   "price": 10.32,
-   "change": 0.19,
-   "price_history": [
-    {
-     "date": "2026-12-14",
-     "close": 10.32,
-     "change": 0.19
-    },
-    {
-     "date": "2026-12-11",
-     "close": 10.3,
-     "change": 0.0
-    },
-    {
-     "date": "2026-12-10",
-     "close": 10.3,
-     "change": 0.1
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Services-Prepackaged Software",
-   "state_of_incorporation": "Cayman Islands",
-   "hq": "PALO ALTO, CA",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-16T20:02:07+09:00"
-  },
-  {
-   "id": "0000916540-26-000031",
-   "company": "DARLING INGREDIENTS INC.",
-   "ticker": "DAR",
-   "cik": 916540,
-   "form": "8-K",
-   "items": [
-    "7.01",
-    "9.01"
-   ],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 56,
-   "summary": "(the “Company”) issued a press release (the “Press Release”) announcing that it and Tessenderlo Group NV (“Tessenderlo”) have mutually agreed not to proceed with the previously announced proposed joint venture to combine their respective collagen and gelatin businesses, Rousselot and PB Leiner.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/916540/000091654026000031/0000916540-26-000031-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/916540/000091654026000031/dar-20261215.htm",
-   "filed_at": "2026-12-15T17:20:51-05:00",
-   "filed_kst": "2026-12-16 07:20",
-   "price": 46.33,
-   "change": -0.0,
-   "price_history": [
-    {
-     "date": "2026-12-15",
-     "close": 46.33,
-     "change": -0.0
-    },
-    {
-     "date": "2026-12-15",
-     "close": 46.33,
-     "change": -1.34
-    },
-    {
-     "date": "2026-12-14",
-     "close": 46.96,
-     "change": -0.21
-    }
-   ],
-   "market_cap": 7178141561.0,
-   "shares_outstanding": 154935065.0,
-   "industry": "Fats & Oils",
-   "state_of_incorporation": "DE",
-   "hq": "IRVING, TX",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-16T07:21:29+09:00"
   }
  ]
 }
