@@ -1,7 +1,60 @@
 {
- "updated_at": "2026-12-23T03:44:14+09:00",
+ "updated_at": "2026-12-23T03:49:39+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001628280-26-080816",
+   "company": "SenesTech, Inc.",
+   "ticker": "SNES",
+   "cik": 1680378,
+   "form": "8-K",
+   "items": [
+    "1.01"
+   ],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 56,
+   "summary": "Professional shall be acting as an independent contractor to Company and nothing in this Agreement shall be deemed to create a relationship of employer-employee, principal-agent, partner, or a joint venture between Professional or its employees and agents and Company.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1680378/000162828026080816/0001628280-26-080816-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1680378/000162828026080816/snes-20261217xexx101.htm",
+   "filed_at": "2026-12-22T13:49:00-05:00",
+   "filed_kst": "2026-12-23 03:49",
+   "price": 0.6,
+   "change": 2.55,
+   "price_history": [
+    {
+     "date": "2026-12-22",
+     "close": 0.6,
+     "change": 2.55
+    },
+    {
+     "date": "2026-12-21",
+     "close": 0.59,
+     "change": -3.44
+    },
+    {
+     "date": "2026-12-18",
+     "close": 0.61,
+     "change": 7.02
+    }
+   ],
+   "market_cap": 4094329.0,
+   "shares_outstanding": 6823881.0,
+   "industry": "Agricultural Chemicals",
+   "state_of_incorporation": "DE",
+   "hq": "SURPRISE, AZ",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Smaller reporting company"
+   ],
+   "detected_at": "2026-12-23T03:49:39+09:00"
+  },
   {
    "id": "0001654954-26-010761",
    "company": "HSBC HOLDINGS PLC",
@@ -15573,60 +15626,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-16T06:24:35+09:00"
-  },
-  {
-   "id": "0001663577-26-000416",
-   "company": "Stewards, Inc.",
-   "ticker": "SWRD",
-   "cik": 1795851,
-   "form": "8-K",
-   "items": [
-    "5.05",
-    "9.01"
-   ],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 56,
-   "summary": "In some cases, legitimate joint ventures with competitors may permit exceptions to these rules, but our Chief Legal Officer must review all such proposed ventures in advance.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000416/0001663577-26-000416-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1795851/000166357726000416/ex14_1.htm",
-   "filed_at": "2026-12-15T16:24:00-05:00",
-   "filed_kst": "2026-12-16 06:24",
-   "price": 2.27,
-   "change": 3.65,
-   "price_history": [
-    {
-     "date": "2026-12-15",
-     "close": 2.27,
-     "change": 3.65
-    },
-    {
-     "date": "2026-12-14",
-     "close": 2.19,
-     "change": 2.34
-    },
-    {
-     "date": "2026-12-11",
-     "close": 2.14,
-     "change": 0.94
-    }
-   ],
-   "market_cap": 498987600.0,
-   "shares_outstanding": 219818326.0,
-   "industry": "Short-Term Business Credit Institutions",
-   "state_of_incorporation": "NV",
-   "hq": "LAUDERHILL, FL",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company"
-   ],
-   "detected_at": "2026-12-16T06:24:33+09:00"
   }
  ]
 }
