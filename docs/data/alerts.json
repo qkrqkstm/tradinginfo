@@ -1,7 +1,61 @@
 {
- "updated_at": "2026-12-24T07:04:29+09:00",
+ "updated_at": "2026-12-24T07:09:08+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001493152-26-058209",
+   "company": "SRX Global Inc.",
+   "ticker": "SRXH",
+   "cik": 1471727,
+   "form": "8-K",
+   "items": [
+    "2.02"
+   ],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입",
+    "M&A"
+   ],
+   "confidence": 68,
+   "summary": "● As previously announced on November 24, 2026, the share repurchase program remains temporarily suspended.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1471727/000149315226058209/0001493152-26-058209-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1471727/000149315226058209/ex99-1.htm",
+   "filed_at": "2026-12-23T17:06:30-05:00",
+   "filed_kst": "2026-12-24 07:06",
+   "price": 0.47,
+   "change": -13.52,
+   "price_history": [
+    {
+     "date": "2026-12-23",
+     "close": 0.47,
+     "change": -13.52
+    },
+    {
+     "date": "2026-12-21",
+     "close": 0.54,
+     "change": -4.76
+    },
+    {
+     "date": "2026-12-18",
+     "close": 0.57,
+     "change": -4.55
+    }
+   ],
+   "market_cap": 10751628.0,
+   "shares_outstanding": 22875805.0,
+   "industry": "Beverages",
+   "state_of_incorporation": "DE",
+   "hq": "TAMPA, FL",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Smaller reporting company"
+   ],
+   "detected_at": "2026-12-24T07:07:25+09:00"
+  },
   {
    "id": "0001104659-26-140659",
    "company": "Irenic Acquisition Corp.",
@@ -15520,59 +15574,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-17T06:03:37+09:00"
-  },
-  {
-   "id": "0001493152-26-057027",
-   "company": "MIRA PHARMACEUTICALS, INC.",
-   "ticker": "MIRA",
-   "cik": 1904286,
-   "form": "8-K",
-   "items": [
-    "7.01",
-    "9.01"
-   ],
-   "primary": "임상통과",
-   "primary_key": "clinical",
-   "emoji": "🧪",
-   "types": [
-    "임상통과"
-   ],
-   "confidence": 64,
-   "summary": "● Preservation of lean body mass , with no statistically significant reduction in lean tissue observed.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1904286/000149315226057027/0001493152-26-057027-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1904286/000149315226057027/ex99-1.htm",
-   "filed_at": "2026-12-16T16:01:13-05:00",
-   "filed_kst": "2026-12-17 06:01",
-   "price": 0.11,
-   "change": -16.79,
-   "price_history": [
-    {
-     "date": "2026-12-16",
-     "close": 0.11,
-     "change": -16.79
-    },
-    {
-     "date": "2026-12-15",
-     "close": 0.13,
-     "change": -2.24
-    },
-    {
-     "date": "2026-12-14",
-     "close": 0.13,
-     "change": -4.29
-    }
-   ],
-   "market_cap": 4622430.0,
-   "shares_outstanding": 42022087.0,
-   "industry": "Pharmaceutical Preparations",
-   "state_of_incorporation": "FL",
-   "hq": "MIAMI, FL",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-17T06:02:10+09:00"
   }
  ]
 }
