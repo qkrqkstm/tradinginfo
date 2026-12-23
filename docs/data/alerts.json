@@ -1,7 +1,60 @@
 {
- "updated_at": "2026-12-24T06:09:33+09:00",
+ "updated_at": "2026-12-24T06:14:19+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001193125-26-508575",
+   "company": "Research Alliance Corp III",
+   "ticker": "RACC",
+   "cik": 2118032,
+   "form": "8-K",
+   "items": [],
+   "primary": "탑라인결과",
+   "primary_key": "topline",
+   "emoji": "📊",
+   "types": [
+    "주식소각",
+    "M&A",
+    "파트너십",
+    "탑라인결과"
+   ],
+   "confidence": 94,
+   "summary": "OHBP expects initial top-line data in early 2029, and, if the trial is successful, a new drug application submission in the second half of 2029.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2118032/000119312526508575/0001193125-26-508575-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2118032/000119312526508575/d25705dex991.htm",
+   "filed_at": "2026-12-23T16:13:42-05:00",
+   "filed_kst": "2026-12-24 06:13",
+   "price": 10.6,
+   "change": 18.7,
+   "price_history": [
+    {
+     "date": "2026-12-23",
+     "close": 10.6,
+     "change": 18.7
+    },
+    {
+     "date": "2026-12-21",
+     "close": 8.93,
+     "change": -1.98
+    },
+    {
+     "date": "2026-12-18",
+     "close": 9.11,
+     "change": 1.11
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Pharmaceutical Preparations",
+   "state_of_incorporation": "Cayman Islands",
+   "hq": "NEW YORK, NY",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-24T06:14:18+09:00"
+  },
   {
    "id": "0001104659-26-140601",
    "company": "Swarmer, Inc",
@@ -15495,56 +15548,6 @@
     "Smaller reporting company"
    ],
    "detected_at": "2026-12-16T23:01:59+09:00"
-  },
-  {
-   "id": "0001193125-26-498574",
-   "company": "Criteo S.A.",
-   "ticker": "CRTO",
-   "cik": 1576427,
-   "form": "425",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 63,
-   "summary": "What happens next The contemplated transaction is expected to close in mid-2027, subject to prior consultation with our French works council, approval by the Board of the definitive merger agreement, and customary closing conditions, including shareholder and regulatory approvals.",
-   "deal_role": "target",
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498574/0001193125-26-498574-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498574/d182469d425.htm",
-   "filed_at": "2026-12-16T08:31:49-05:00",
-   "filed_kst": "2026-12-16 22:31",
-   "price": 25.04,
-   "change": -1.88,
-   "price_history": [
-    {
-     "date": "2026-12-15",
-     "close": 25.04,
-     "change": -1.88
-    },
-    {
-     "date": "2026-12-14",
-     "close": 25.52,
-     "change": 3.78
-    },
-    {
-     "date": "2026-12-11",
-     "close": 24.59,
-     "change": 7.9
-    }
-   ],
-   "market_cap": 1232329553.0,
-   "shares_outstanding": 49214439.0,
-   "industry": "Services-Advertising Agencies",
-   "state_of_incorporation": "Luxembourg",
-   "hq": "LUXEMBOURG",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-16T22:32:32+09:00"
   }
  ]
 }
