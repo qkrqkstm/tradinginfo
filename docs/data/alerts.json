@@ -1,7 +1,45 @@
 {
- "updated_at": "2026-12-23T23:09:22+09:00",
+ "updated_at": "2026-12-23T23:14:46+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001628280-26-081044",
+   "company": "Hometown Financial Group, Inc./MD",
+   "ticker": "HFG",
+   "cik": 2152644,
+   "form": "8-K",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 63,
+   "summary": "Primary Bank shareholders will vote on the Agreement and Plan of Merger, dated July 6, 2026, by and among Hometown Financial Group, MHC, Hometown Financial Group, Inc.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2152644/000162828026081044/0001628280-26-081044-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2152644/000162828026081044/hfg-20261223.htm",
+   "filed_at": "2026-12-23T09:11:22-05:00",
+   "filed_kst": "2026-12-23 23:11",
+   "price": null,
+   "change": null,
+   "price_history": [],
+   "market_cap": null,
+   "shares_outstanding": 0.0,
+   "industry": "Savings Institutions, Not Federally Chartered",
+   "state_of_incorporation": "MD",
+   "hq": "EASTHAMPTON, MA",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-23T23:12:07+09:00"
+  },
   {
    "id": "0000950103-26-019701",
    "company": "Penumbra Inc",
@@ -15547,62 +15585,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-16T21:06:11+09:00"
-  },
-  {
-   "id": "0001193125-26-498453",
-   "company": "ABM INDUSTRIES INC /DE/",
-   "ticker": "ABM",
-   "cik": 771497,
-   "form": "8-K",
-   "items": [
-    "2.02",
-    "8.01",
-    "9.01"
-   ],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입",
-    "가이던스상향",
-    "배당"
-   ],
-   "confidence": 71,
-   "summary": "0 million of remaining availability under its share repurchase program.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/771497/000119312526498453/0001193125-26-498453-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/771497/000119312526498453/abm-ex99_1.htm",
-   "filed_at": "2026-12-16T07:05:28-05:00",
-   "filed_kst": "2026-12-16 21:05",
-   "price": 52.52,
-   "change": -1.07,
-   "price_history": [
-    {
-     "date": "2026-12-16",
-     "close": 52.52,
-     "change": -1.07
-    },
-    {
-     "date": "2026-12-14",
-     "close": 53.09,
-     "change": -0.77
-    },
-    {
-     "date": "2026-12-11",
-     "close": 53.5,
-     "change": -1.05
-    }
-   ],
-   "market_cap": 3078438372.0,
-   "shares_outstanding": 58614592.0,
-   "industry": "Services-To Dwellings & Other Buildings",
-   "state_of_incorporation": "DE",
-   "hq": "NEW YORK, NY",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-16T21:06:10+09:00"
   }
  ]
 }
