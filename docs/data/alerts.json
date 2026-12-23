@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-24T05:59:43+09:00",
+ "updated_at": "2026-12-24T06:04:55+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001193125-26-508522",
+   "company": "Tamboran Resources Corp",
+   "ticker": "TBN",
+   "cik": 1997652,
+   "form": "8-K",
+   "items": [],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 56,
+   "summary": "shale, international and offshore upstream oil and gas, spanning asset development, operations, capital allocation, major project oversight and joint venture management.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1997652/000119312526508522/0001193125-26-508522-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1997652/000119312526508522/d42626dex991.htm",
+   "filed_at": "2026-12-23T16:00:52-05:00",
+   "filed_kst": "2026-12-24 06:00",
+   "price": 20.99,
+   "change": -0.38,
+   "price_history": [
+    {
+     "date": "2026-12-23",
+     "close": 20.99,
+     "change": -0.38
+    },
+    {
+     "date": "2026-12-21",
+     "close": 21.07,
+     "change": 0.77
+    },
+    {
+     "date": "2026-12-18",
+     "close": 20.91,
+     "change": 0.87
+    }
+   ],
+   "market_cap": 733810526.0,
+   "shares_outstanding": 34960006.0,
+   "industry": "Crude Petroleum & Natural Gas",
+   "state_of_incorporation": "DE",
+   "hq": "BARANGAROO, C3",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-24T06:01:56+09:00"
+  },
   {
    "id": "0001193125-26-508360",
    "company": "Inland Real Estate Income Trust, Inc.",
@@ -15487,60 +15537,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-16T22:11:44+09:00"
-  },
-  {
-   "id": "0001193125-26-498535",
-   "company": "Criteo S.A.",
-   "ticker": "CRTO",
-   "cik": 1576427,
-   "form": "425",
-   "items": [
-    "1.01",
-    "8.01",
-    "9.01"
-   ],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 63,
-   "summary": "425 1 d169843d425.htm 425 425 UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 Date of Report (Date of earliest event reported): December 16, 2026 CRITEO S.A. (Exact name of registra",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498535/0001193125-26-498535-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498535/d169843d425.htm",
-   "filed_at": "2026-12-16T08:09:12-05:00",
-   "filed_kst": "2026-12-16 22:09",
-   "price": 25.04,
-   "change": -1.88,
-   "price_history": [
-    {
-     "date": "2026-12-16",
-     "close": 25.04,
-     "change": -1.88
-    },
-    {
-     "date": "2026-12-14",
-     "close": 25.52,
-     "change": 3.78
-    },
-    {
-     "date": "2026-12-11",
-     "close": 24.59,
-     "change": 7.9
-    }
-   ],
-   "market_cap": 1232329553.0,
-   "shares_outstanding": 49214439.0,
-   "industry": "Services-Advertising Agencies",
-   "state_of_incorporation": "Luxembourg",
-   "hq": "LUXEMBOURG",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-16T22:11:01+09:00"
   }
  ]
 }
