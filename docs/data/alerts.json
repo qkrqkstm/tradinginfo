@@ -1,7 +1,59 @@
 {
- "updated_at": "2026-12-24T06:34:56+09:00",
+ "updated_at": "2026-12-24T06:39:44+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001213900-26-132538",
+   "company": "Datasea Intelligent Technology Ltd.",
+   "ticker": "DTSS",
+   "cik": 2110423,
+   "form": "8-K12B",
+   "items": [
+    "8.01"
+   ],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 63,
+   "summary": ", a business company incorporated under the laws of the British Virgin Islands (the “BVI”) and, immediately prior to the Redomicile (as defined below), a wholly owned subsidiary of Datasea (“DIT”), entered into a merger agreement and plan of merger (the “Merger Agreement”).",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2110423/000121390026132538/0001213900-26-132538-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2110423/000121390026132538/ea0316456-6k_datasea.htm",
+   "filed_at": "2026-12-23T16:36:34-05:00",
+   "filed_kst": "2026-12-24 06:36",
+   "price": 0.9,
+   "change": -19.68,
+   "price_history": [
+    {
+     "date": "2026-12-23",
+     "close": 0.9,
+     "change": -19.68
+    },
+    {
+     "date": "2026-12-21",
+     "close": 1.12,
+     "change": 1.82
+    },
+    {
+     "date": "2026-12-18",
+     "close": 1.1,
+     "change": -10.57
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Services-Prepackaged Software",
+   "state_of_incorporation": "Virgin Islands, British",
+   "hq": "BEIJING",
+   "entity_category": [
+    "Non-accelerated filer"
+   ],
+   "detected_at": "2026-12-24T06:37:45+09:00"
+  },
   {
    "id": "0001104659-26-140629",
    "company": "Baosheng Media Group Holdings Ltd",
@@ -15518,59 +15570,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-17T03:04:00+09:00"
-  },
-  {
-   "id": "0000913341-26-000056",
-   "company": "C & F FINANCIAL CORP",
-   "ticker": "CFFI",
-   "cik": 913341,
-   "form": "8-K",
-   "items": [
-    "8.01"
-   ],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입"
-   ],
-   "confidence": 59,
-   "summary": "The Corporation’s previous share repurchase program will expire on December 31, 2026.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/913341/000091334126000056/0000913341-26-000056-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/913341/000091334126000056/cffi-20261215x8k.htm",
-   "filed_at": "2026-12-16T11:19:18-05:00",
-   "filed_kst": "2026-12-17 01:19",
-   "price": 93.27,
-   "change": 0.0,
-   "price_history": [
-    {
-     "date": "2026-12-16",
-     "close": 93.27,
-     "change": 0.0
-    },
-    {
-     "date": "2026-12-16",
-     "close": 93.27,
-     "change": -1.72
-    },
-    {
-     "date": "2026-12-15",
-     "close": 94.9,
-     "change": -1.47
-    }
-   ],
-   "market_cap": 303106608.0,
-   "shares_outstanding": 3249776.0,
-   "industry": "State Commercial Banks",
-   "state_of_incorporation": "VA",
-   "hq": "TOANO, VA",
-   "entity_category": [
-    "Accelerated filer",
-    "Smaller reporting company"
-   ],
-   "detected_at": "2026-12-17T01:20:38+09:00"
   }
  ]
 }
