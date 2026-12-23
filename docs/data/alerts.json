@@ -1,7 +1,61 @@
 {
- "updated_at": "2026-12-23T22:39:37+09:00",
+ "updated_at": "2026-12-23T22:44:24+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001140361-26-049341",
+   "company": "Baldwin Insurance Group, Inc.",
+   "ticker": "BWIN",
+   "cik": 1781755,
+   "form": "8-K",
+   "items": [
+    "1.01",
+    "8.01",
+    "9.01"
+   ],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 63,
+   "summary": ", a Delaware corporation (the “ Company ”), entered into an Agreement and Plan of Merger (the “ Merger Agreement ”) by and among the Company, The Baldwin Insurance Group Holdings, LLC, a Delaware limited liability company (“ OpCo LLC ”), Square Acquisition Parent, Inc.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1781755/000114036126049341/0001140361-26-049341-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1781755/000114036126049341/ef20088420_8k.htm",
+   "filed_at": "2026-12-23T08:40:35-05:00",
+   "filed_kst": "2026-12-23 22:40",
+   "price": 32.36,
+   "change": 0.15,
+   "price_history": [
+    {
+     "date": "2026-12-23",
+     "close": 32.36,
+     "change": 0.15
+    },
+    {
+     "date": "2026-12-21",
+     "close": 32.31,
+     "change": 0.25
+    },
+    {
+     "date": "2026-12-18",
+     "close": 32.23,
+     "change": 0.0
+    }
+   ],
+   "market_cap": 1099856987.0,
+   "shares_outstanding": 33988164.0,
+   "industry": "Insurance Agents, Brokers & Service",
+   "state_of_incorporation": "DE",
+   "hq": "TAMPA, FL",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-23T22:41:22+09:00"
+  },
   {
    "id": "0001292814-26-005606",
    "company": "PETROBRAS - PETROLEO BRASILEIRO SA",
@@ -15556,56 +15610,6 @@
     "Non-accelerated filer"
    ],
    "detected_at": "2026-12-16T20:47:56+09:00"
-  },
-  {
-   "id": "0001062993-26-006565",
-   "company": "Americas Gold & Silver Corp",
-   "ticker": "USAS",
-   "cik": 1286973,
-   "form": "6-K",
-   "items": [],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 56,
-   "summary": "Through a 51/49 joint venture, the Company is developing a fully integrated domestic antimony supply chain-from mine to finished product-to help strengthen America's critical mineral independence.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1286973/000106299326006565/0001062993-26-006565-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1286973/000106299326006565/exhibit99-1.htm",
-   "filed_at": "2026-12-16T06:31:51-05:00",
-   "filed_kst": "2026-12-16 20:31",
-   "price": 1.77,
-   "change": 0.57,
-   "price_history": [
-    {
-     "date": "2026-12-16",
-     "close": 1.77,
-     "change": 0.57
-    },
-    {
-     "date": "2026-12-14",
-     "close": 1.76,
-     "change": -7.85
-    },
-    {
-     "date": "2026-12-11",
-     "close": 1.91,
-     "change": -1.55
-    }
-   ],
-   "market_cap": 567141244.0,
-   "shares_outstanding": 320418782.0,
-   "industry": "Metal Mining",
-   "state_of_incorporation": "Canada (Federal Level)",
-   "hq": "TORONTO",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-16T20:32:20+09:00"
   }
  ]
 }
