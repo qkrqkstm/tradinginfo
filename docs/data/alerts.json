@@ -1,7 +1,58 @@
 {
- "updated_at": "2026-12-24T06:49:19+09:00",
+ "updated_at": "2026-12-24T06:54:12+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001493152-26-058190",
+   "company": "JUPITER NEUROSCIENCES, INC.",
+   "ticker": "JUNS",
+   "cik": 1679628,
+   "form": "8-K/A",
+   "items": [],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A",
+    "파트너십"
+   ],
+   "confidence": 74,
+   "summary": "1 Execution Version AGREEMENT AND PLAN OF MERGER among: JUPITER NEUROSCIENCES, INC.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1679628/000149315226058190/0001493152-26-058190-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1679628/000149315226058190/ex2-1.htm",
+   "filed_at": "2026-12-23T16:52:38-05:00",
+   "filed_kst": "2026-12-24 06:52",
+   "price": 2.94,
+   "change": 36.74,
+   "price_history": [
+    {
+     "date": "2026-12-23",
+     "close": 2.94,
+     "change": 36.74
+    },
+    {
+     "date": "2026-12-21",
+     "close": 2.15,
+     "change": -32.81
+    },
+    {
+     "date": "2026-12-18",
+     "close": 3.2,
+     "change": 219.68
+    }
+   ],
+   "market_cap": 3876452.0,
+   "shares_outstanding": 1318521.0,
+   "industry": "Pharmaceutical Preparations",
+   "state_of_incorporation": "DE",
+   "hq": "JUPITER, FL",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-24T06:53:28+09:00"
+  },
   {
    "id": "0001213900-26-132538",
    "company": "Datasea Intelligent Technology Ltd.",
@@ -15520,56 +15571,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-17T03:40:33+09:00"
-  },
-  {
-   "id": "0000947871-26-001106",
-   "company": "STMicroelectronics N.V.",
-   "ticker": "STM",
-   "cik": 932787,
-   "form": "6-K",
-   "items": [],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 56,
-   "summary": "EX-4.1 2 ss7174419_ex0401.htm WARRANT TO PURCHASE ORDINARY SHARES [Certain identified information in this document has been omitted because it is both (i) not material and (ii) is of a type that is treated as private and confidential, and has been marked with \"[***]\" to indicate where omissions have",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/932787/000094787126001106/0000947871-26-001106-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/932787/000094787126001106/ss7174419_ex0401.htm",
-   "filed_at": "2026-12-16T13:03:28-05:00",
-   "filed_kst": "2026-12-17 03:03",
-   "price": 42.99,
-   "change": -0.0,
-   "price_history": [
-    {
-     "date": "2026-12-16",
-     "close": 42.99,
-     "change": -0.0
-    },
-    {
-     "date": "2026-12-16",
-     "close": 42.99,
-     "change": 7.58
-    },
-    {
-     "date": "2026-12-15",
-     "close": 39.96,
-     "change": 0.99
-    }
-   ],
-   "market_cap": 38208142854.0,
-   "shares_outstanding": 888768152.0,
-   "industry": "Semiconductors & Related Devices",
-   "state_of_incorporation": "Netherlands",
-   "hq": "SCHIPHOL AIRPORT, P7",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-17T03:04:00+09:00"
   }
  ]
 }
