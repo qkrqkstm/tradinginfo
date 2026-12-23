@@ -1,7 +1,60 @@
 {
- "updated_at": "2026-12-23T21:29:40+09:00",
+ "updated_at": "2026-12-23T21:34:42+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001104659-26-140295",
+   "company": "Graf Global Corp.",
+   "ticker": "TONT",
+   "cik": 1897463,
+   "form": "8-K",
+   "items": [
+    "1.01",
+    "9.01"
+   ],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 59,
+   "summary": "In connection with the issuance of the Promised Securities, the Investor shall be entitled to the registration rights (i) granted under the Registration Rights Agreement substantially in the form attached as Exhibit C to the Business Combination Agreement dated as of June 12, 2026, by and among the ",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1897463/000110465926140295/0001104659-26-140295-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1897463/000110465926140295/tm2618324d39_ex10-1.htm",
+   "filed_at": "2026-12-23T07:30:38-05:00",
+   "filed_kst": "2026-12-23 21:30",
+   "price": 10.91,
+   "change": -1.27,
+   "price_history": [
+    {
+     "date": "2026-12-21",
+     "close": 10.91,
+     "change": -1.27
+    },
+    {
+     "date": "2026-12-18",
+     "close": 11.05,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-17",
+     "close": 11.05,
+     "change": 0.0
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Services-Amusement & Recreation Services",
+   "state_of_incorporation": "Cayman Islands",
+   "hq": "THE WOODLANDS, TX",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-23T21:31:24+09:00"
+  },
   {
    "id": "0001171843-26-008244",
    "company": "NOVO NORDISK A S",
@@ -15554,56 +15607,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-16T20:30:43+09:00"
-  },
-  {
-   "id": "0001193125-26-498388",
-   "company": "KB Financial Group Inc.",
-   "ticker": "KB",
-   "cik": 1445930,
-   "form": "6-K",
-   "items": [],
-   "primary": "주식소각",
-   "primary_key": "retirement",
-   "emoji": "🔥",
-   "types": [
-    "주식소각"
-   ],
-   "confidence": 59,
-   "summary": "Form 20-F ☒ Form 40-F ☐ Update on Resolution for Cancellation of Treasury Shares On December 16, 2026, KB Financial Group Inc.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1445930/000119312526498388/0001193125-26-498388-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1445930/000119312526498388/d127135d6k.htm",
-   "filed_at": "2026-12-16T06:13:06-05:00",
-   "filed_kst": "2026-12-16 20:13",
-   "price": 99.95,
-   "change": -7.16,
-   "price_history": [
-    {
-     "date": "2026-12-16",
-     "close": 99.95,
-     "change": -7.16
-    },
-    {
-     "date": "2026-12-14",
-     "close": 107.66,
-     "change": -0.24
-    },
-    {
-     "date": "2026-12-11",
-     "close": 107.92,
-     "change": -4.06
-    }
-   ],
-   "market_cap": 35840842814.0,
-   "shares_outstanding": 358587722.0,
-   "industry": "Commercial Banks, NEC",
-   "state_of_incorporation": "Korea, Republic of",
-   "hq": "SEOUL, M5",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-16T20:14:16+09:00"
   }
  ]
 }
