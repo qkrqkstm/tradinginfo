@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-24T06:19:33+09:00",
+ "updated_at": "2026-12-24T06:24:19+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001084765-26-000087",
+   "company": "RESOURCES CONNECTION, INC.",
+   "ticker": "RGP",
+   "cik": 1084765,
+   "form": "8-K",
+   "items": [],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 60,
+   "summary": "Seller (with respect to the Business) and the Company have complied in all material respects with all license and other Contract terms applicable to any training, validation or test data used by the Company in connection with AI, including (i) any end user license agreement or other terms that gover",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1084765/000108476526000087/0001084765-26-000087-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1084765/000108476526000087/countsy-purchaseagreemente.htm",
+   "filed_at": "2026-12-23T16:21:07-05:00",
+   "filed_kst": "2026-12-24 06:21",
+   "price": 2.02,
+   "change": -5.61,
+   "price_history": [
+    {
+     "date": "2026-12-23",
+     "close": 2.02,
+     "change": -5.61
+    },
+    {
+     "date": "2026-12-21",
+     "close": 2.14,
+     "change": 2.39
+    },
+    {
+     "date": "2026-12-18",
+     "close": 2.09,
+     "change": 2.45
+    }
+   ],
+   "market_cap": 70096630.0,
+   "shares_outstanding": 34701302.0,
+   "industry": "Services-Business Services, NEC",
+   "state_of_incorporation": "DE",
+   "hq": "DALLAS, TX",
+   "entity_category": [
+    "Accelerated filer"
+   ],
+   "detected_at": "2026-12-24T06:21:57+09:00"
+  },
   {
    "id": "0001874315-26-000062",
    "company": "Satellogic Inc.",
@@ -15517,44 +15567,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-17T00:37:58+09:00"
-  },
-  {
-   "id": "0001193125-26-498652",
-   "company": "Xenon Pharmaceuticals Inc.",
-   "ticker": "XENE",
-   "cik": 1582313,
-   "form": "8-K",
-   "items": [
-    "7.01",
-    "9.01"
-   ],
-   "primary": "임상통과",
-   "primary_key": "clinical",
-   "emoji": "🧪",
-   "types": [
-    "임상통과",
-    "탑라인결과"
-   ],
-   "confidence": 83,
-   "summary": "1 Xenon Announces Positive Topline Data from Phase 3 X-NOVA2 Trial of Azetukalner in Major Depressive Disorder • X-NOVA2 met primary endpoint with statistically significant -3.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1582313/000119312526498652/0001193125-26-498652-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1582313/000119312526498652/d155590dex992.htm",
-   "filed_at": "2026-12-16T09:18:04-05:00",
-   "filed_kst": "2026-12-16 23:18",
-   "price": null,
-   "change": null,
-   "price_history": [],
-   "market_cap": null,
-   "shares_outstanding": 98284734.0,
-   "industry": "Pharmaceutical Preparations",
-   "state_of_incorporation": "British Columbia, Canada",
-   "hq": "BURNABY",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-16T23:18:38+09:00"
   }
  ]
 }
