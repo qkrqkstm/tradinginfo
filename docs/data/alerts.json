@@ -1,7 +1,58 @@
 {
- "updated_at": "2026-12-24T01:14:26+09:00",
+ "updated_at": "2026-12-24T01:19:47+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001171843-26-008256",
+   "company": "Foremost Clean Energy Ltd.",
+   "ticker": "FMST",
+   "cik": 1935418,
+   "form": "6-K",
+   "items": [],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 56,
+   "summary": "(“ Denison ”) to increase its interest to up to 70% in eight prospective uranium properties (other than Hatchet Lake, in which Foremost can earn up to 51%), and a minority (20%) ownership interest in the GR and Blackwing joint ventures with Denison.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1935418/000117184326008256/0001171843-26-008256-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1935418/000117184326008256/exh_991.htm",
+   "filed_at": "2026-12-23T11:15:53-05:00",
+   "filed_kst": "2026-12-24 01:15",
+   "price": 0.27,
+   "change": -3.64,
+   "price_history": [
+    {
+     "date": "2026-12-23",
+     "close": 0.26,
+     "change": -3.64
+    },
+    {
+     "date": "2026-12-21",
+     "close": 0.28,
+     "change": -5.17
+    },
+    {
+     "date": "2026-12-18",
+     "close": 0.29,
+     "change": -6.15
+    }
+   ],
+   "market_cap": 4395757.0,
+   "shares_outstanding": 16280580.0,
+   "industry": "Miscellaneous Metal Ores",
+   "state_of_incorporation": "British Columbia, Canada",
+   "hq": "VANCOUVER",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-24T01:16:54+09:00"
+  },
   {
    "id": "0001062993-26-006675",
    "company": "SEABRIDGE GOLD INC",
@@ -15505,61 +15556,6 @@
     "Smaller reporting company"
    ],
    "detected_at": "2026-12-16T22:01:58+09:00"
-  },
-  {
-   "id": "0001493152-26-056961",
-   "company": "XCF Global, Inc.",
-   "ticker": "SAFX",
-   "cik": 2019793,
-   "form": "8-K",
-   "items": [
-    "5.02",
-    "7.01",
-    "8.01",
-    "9.01"
-   ],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 56,
-   "summary": "” With Reno as its operating foundation, XCF intends to pursue repeatable growth through selective brownfield redevelopment, modular greenfield opportunities and strategic partnerships, while prioritizing capital efficiency and measurable investment returns.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2019793/000149315226056961/0001493152-26-056961-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2019793/000149315226056961/ex99-2.htm",
-   "filed_at": "2026-12-16T08:00:37-05:00",
-   "filed_kst": "2026-12-16 22:00",
-   "price": 0.15,
-   "change": -9.88,
-   "price_history": [
-    {
-     "date": "2026-12-16",
-     "close": 0.15,
-     "change": -9.88
-    },
-    {
-     "date": "2026-12-14",
-     "close": 0.16,
-     "change": -10.0
-    },
-    {
-     "date": "2026-12-11",
-     "close": 0.18,
-     "change": -4.76
-    }
-   ],
-   "market_cap": 90491976.0,
-   "shares_outstanding": 603279837.0,
-   "industry": "Industrial Organic Chemicals",
-   "state_of_incorporation": "DE",
-   "hq": "HOUSTON, TX",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-16T22:01:13+09:00"
   }
  ]
 }
