@@ -1,7 +1,60 @@
 {
- "updated_at": "2026-12-24T07:09:08+09:00",
+ "updated_at": "2026-12-24T07:14:13+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001726978-26-000103",
+   "company": "Goosehead Insurance, Inc.",
+   "ticker": "GSHD",
+   "cik": 1726978,
+   "form": "8-K",
+   "items": [
+    "2.02",
+    "9.01"
+   ],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 63,
+   "summary": "6 million remained available under the share repurchase authorization.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1726978/000172697826000103/0001726978-26-000103-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1726978/000172697826000103/a20260930-earningsrelease1.htm",
+   "filed_at": "2026-12-23T17:12:55-05:00",
+   "filed_kst": "2026-12-24 07:12",
+   "price": 40.92,
+   "change": 0.0,
+   "price_history": [
+    {
+     "date": "2026-12-23",
+     "close": 40.92,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-23",
+     "close": 40.92,
+     "change": 1.56
+    },
+    {
+     "date": "2026-12-21",
+     "close": 40.29,
+     "change": -0.67
+    }
+   ],
+   "market_cap": 865347066.0,
+   "shares_outstanding": 21147289.0,
+   "industry": "Insurance Agents, Brokers & Service",
+   "state_of_incorporation": "DE",
+   "hq": "WESTLAKE, TX",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-24T07:13:39+09:00"
+  },
   {
    "id": "0001493152-26-058209",
    "company": "SRX Global Inc.",
@@ -15522,58 +15575,6 @@
     "Accelerated filer"
    ],
    "detected_at": "2026-12-17T06:04:53+09:00"
-  },
-  {
-   "id": "0000930420-26-000104",
-   "company": "KFORCE INC",
-   "ticker": "KFRC",
-   "cik": 930420,
-   "form": "8-K",
-   "items": [
-    "8.01"
-   ],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입"
-   ],
-   "confidence": 59,
-   "summary": "(\"the Firm\") entered into a corporate stock trading plan (the “Plan”) for the purpose of repurchasing the Firm's outstanding common stock in accordance with the share repurchase program authorized by the Firm’s Board of Directors.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/930420/000093042026000104/0000930420-26-000104-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/930420/000093042026000104/kfrc-20261214.htm",
-   "filed_at": "2026-12-16T16:02:27-05:00",
-   "filed_kst": "2026-12-17 06:02",
-   "price": 48.94,
-   "change": 0.0,
-   "price_history": [
-    {
-     "date": "2026-12-16",
-     "close": 48.94,
-     "change": 0.0
-    },
-    {
-     "date": "2026-12-16",
-     "close": 48.94,
-     "change": 1.47
-    },
-    {
-     "date": "2026-12-15",
-     "close": 48.23,
-     "change": -4.08
-    }
-   ],
-   "market_cap": 876417520.0,
-   "shares_outstanding": 17908000.0,
-   "industry": "Services-Help Supply Services",
-   "state_of_incorporation": "FL",
-   "hq": "TAMPA, FL",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-17T06:03:37+09:00"
   }
  ]
 }
