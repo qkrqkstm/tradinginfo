@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-24T03:24:16+09:00",
+ "updated_at": "2026-12-24T03:29:49+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001062993-26-006677",
+   "company": "ENDEAVOUR SILVER CORP",
+   "ticker": "EXK",
+   "cik": 1277866,
+   "form": "6-K",
+   "items": [],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 56,
+   "summary": "EX-99.2 3 exhibit99-2.htm EXHIBIT 99.2 Endeavour Silver Corp.: Exhibit 99.2 - Filed by newsfilecorp.com Execution Version ARRANGEMENT AGREEMENT FIRST MAJESTIC SILVER CORP. - and - ENDEAVOUR SILVER CORP. ______________________________________ December 15, 2026 ______________________________________ T",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1277866/000106299326006677/0001062993-26-006677-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1277866/000106299326006677/exhibit99-2.htm",
+   "filed_at": "2026-12-23T13:28:42-05:00",
+   "filed_kst": "2026-12-24 03:28",
+   "price": 8.39,
+   "change": -0.0,
+   "price_history": [
+    {
+     "date": "2026-12-23",
+     "close": 8.39,
+     "change": -0.0
+    },
+    {
+     "date": "2026-12-23",
+     "close": 8.39,
+     "change": -4.31
+    },
+    {
+     "date": "2026-12-21",
+     "close": 8.77,
+     "change": 2.1
+    }
+   ],
+   "market_cap": 2200897211.0,
+   "shares_outstanding": 262323863.0,
+   "industry": "Gold and Silver Ores",
+   "state_of_incorporation": "British Columbia, Canada",
+   "hq": "VANCOUVER",
+   "entity_category": [
+    "Accelerated filer"
+   ],
+   "detected_at": "2026-12-24T03:29:48+09:00"
+  },
   {
    "id": "0001654954-26-010809",
    "company": "HSBC HOLDINGS PLC",
@@ -15505,56 +15555,6 @@
     "Smaller reporting company"
    ],
    "detected_at": "2026-12-16T22:10:58+09:00"
-  },
-  {
-   "id": "0001193125-26-498526",
-   "company": "Criteo S.A.",
-   "ticker": "CRTO",
-   "cik": 1576427,
-   "form": "8-K",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 67,
-   "summary": "We believe the contemplated fully funded all-cash transaction recognizes the value our team has built and offers our shareholders a significant premium.",
-   "deal_role": "target",
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498526/0001193125-26-498526-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1576427/000119312526498526/d169843dex991.htm",
-   "filed_at": "2026-12-16T08:05:21-05:00",
-   "filed_kst": "2026-12-16 22:05",
-   "price": 25.04,
-   "change": -1.88,
-   "price_history": [
-    {
-     "date": "2026-12-16",
-     "close": 25.04,
-     "change": -1.88
-    },
-    {
-     "date": "2026-12-14",
-     "close": 25.52,
-     "change": 3.78
-    },
-    {
-     "date": "2026-12-11",
-     "close": 24.59,
-     "change": 7.9
-    }
-   ],
-   "market_cap": 1232329553.0,
-   "shares_outstanding": 49214439.0,
-   "industry": "Services-Advertising Agencies",
-   "state_of_incorporation": "Luxembourg",
-   "hq": "LUXEMBOURG",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-16T22:10:57+09:00"
   }
  ]
 }
