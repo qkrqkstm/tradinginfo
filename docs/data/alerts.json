@@ -1,7 +1,111 @@
 {
- "updated_at": "2026-12-24T06:29:23+09:00",
+ "updated_at": "2026-12-24T06:34:56+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001104659-26-140629",
+   "company": "Baosheng Media Group Holdings Ltd",
+   "ticker": "BAOS",
+   "cik": 1811216,
+   "form": "6-K",
+   "items": [],
+   "primary": "주식소각",
+   "primary_key": "retirement",
+   "emoji": "🔥",
+   "types": [
+    "주식소각"
+   ],
+   "confidence": 59,
+   "summary": "immediately following the Subdivision, the authorized share capital of the Company be altered by the cancellation of such number of unissued ordinary shares of US$0.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1811216/000110465926140629/0001104659-26-140629-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1811216/000110465926140629/tm2632308d1_ex99-1.htm",
+   "filed_at": "2026-12-23T16:30:11-05:00",
+   "filed_kst": "2026-12-24 06:30",
+   "price": 0.14,
+   "change": -5.2,
+   "price_history": [
+    {
+     "date": "2026-12-23",
+     "close": 0.14,
+     "change": -5.2
+    },
+    {
+     "date": "2026-12-21",
+     "close": 0.15,
+     "change": 4.11
+    },
+    {
+     "date": "2026-12-18",
+     "close": 0.15,
+     "change": 2.1
+    }
+   ],
+   "market_cap": 214828.0,
+   "shares_outstanding": 1534487.0,
+   "industry": "Services-Business Services, NEC",
+   "state_of_incorporation": "Cayman Islands",
+   "hq": "BEIJING",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-24T06:31:42+09:00"
+  },
+  {
+   "id": "0001829126-26-013781",
+   "company": "Southland Holdings, Inc.",
+   "ticker": "SLND",
+   "cik": 1883814,
+   "form": "8-K",
+   "items": [
+    "1.01",
+    "9.01"
+   ],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 56,
+   "summary": "EX-10.1 2 southland_ex10-1.htm EXHIBIT 10.1 Exhibit 10.1 THIRD AMENDMENT TO FINANCIAL ASSISTANCE AGREEMENT This THIRD AMENDMENT TO FINANCIAL ASSISTANCE AGREEMENT (this “ Amendment ”) is entered into as of December 18, 2026, by and among (i) Berkshire Hathaway Specialty Insurance Company (“ Berkshire",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1883814/000182912626013781/0001829126-26-013781-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1883814/000182912626013781/southland_ex10-1.htm",
+   "filed_at": "2026-12-23T16:30:29-05:00",
+   "filed_kst": "2026-12-24 06:30",
+   "price": 0.44,
+   "change": -2.56,
+   "price_history": [
+    {
+     "date": "2026-12-23",
+     "close": 0.44,
+     "change": -2.56
+    },
+    {
+     "date": "2026-12-21",
+     "close": 0.45,
+     "change": -5.66
+    },
+    {
+     "date": "2026-12-18",
+     "close": 0.48,
+     "change": 1.06
+    }
+   ],
+   "market_cap": 23986664.0,
+   "shares_outstanding": 54515146.0,
+   "industry": "Heavy Construction Other Than Bldg Const - Contractors",
+   "state_of_incorporation": "DE",
+   "hq": "GRAPEVINE, TX",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-24T06:31:38+09:00"
+  },
   {
    "id": "0001084765-26-000087",
    "company": "RESOURCES CONNECTION, INC.",
@@ -15467,106 +15571,6 @@
     "Smaller reporting company"
    ],
    "detected_at": "2026-12-17T01:20:38+09:00"
-  },
-  {
-   "id": "0001243429-26-000127",
-   "company": "ArcelorMittal",
-   "ticker": "MT",
-   "cik": 1243429,
-   "form": "6-K",
-   "items": [],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 56,
-   "summary": "It is the largest steel producer in Europe, among the largest in the Americas, and has a growing presence in Asia through its joint venture AM/NS India.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1243429/000124342926000127/0001243429-26-000127-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1243429/000124342926000127/exhibit991121626.htm",
-   "filed_at": "2026-12-16T10:55:42-05:00",
-   "filed_kst": "2026-12-17 00:55",
-   "price": 56.21,
-   "change": -1.0,
-   "price_history": [
-    {
-     "date": "2026-12-16",
-     "close": 56.21,
-     "change": -1.0
-    },
-    {
-     "date": "2026-12-15",
-     "close": 56.78,
-     "change": -0.77
-    },
-    {
-     "date": "2026-12-14",
-     "close": 57.22,
-     "change": -3.03
-    }
-   ],
-   "market_cap": 42782882286.0,
-   "shares_outstanding": 761125819.0,
-   "industry": "Steel Works, Blast Furnaces & Rolling Mills (Coke Ovens)",
-   "state_of_incorporation": null,
-   "hq": "GRAND DUCHY OF LUXEMBOURG, N4",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-17T00:56:18+09:00"
-  },
-  {
-   "id": "0001174947-26-001047",
-   "company": "ENI SPA",
-   "ticker": "E",
-   "cik": 1002242,
-   "form": "6-K",
-   "items": [],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입"
-   ],
-   "confidence": 59,
-   "summary": "38 From the start on 8 May 2026 of the buyback program, Eni acquired no.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494726001047/0001174947-26-001047-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494726001047/0001174947-26-001047-index-headers.html",
-   "filed_at": "2026-12-16T10:36:45-05:00",
-   "filed_kst": "2026-12-17 00:36",
-   "price": 48.08,
-   "change": -0.0,
-   "price_history": [
-    {
-     "date": "2026-12-16",
-     "close": 48.08,
-     "change": -0.0
-    },
-    {
-     "date": "2026-12-16",
-     "close": 48.08,
-     "change": -0.64
-    },
-    {
-     "date": "2026-12-15",
-     "close": 48.39,
-     "change": -3.03
-    }
-   ],
-   "market_cap": 151296466681.0,
-   "shares_outstanding": 3146765114.0,
-   "industry": "Crude Petroleum & Natural Gas",
-   "state_of_incorporation": "Italy",
-   "hq": "ROME ITALY",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-17T00:37:58+09:00"
   }
  ]
 }
