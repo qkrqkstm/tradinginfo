@@ -1,7 +1,60 @@
 {
- "updated_at": "2026-12-23T20:04:59+09:00",
+ "updated_at": "2026-12-23T20:09:25+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001213900-26-132090",
+   "company": "Silicon Valley Acquisition Corp.",
+   "ticker": "SVAQ",
+   "cik": 2085659,
+   "form": "425",
+   "items": [
+    "7.01",
+    "9.01"
+   ],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 59,
+   "summary": ", a Cayman Islands exempted company (“SVAQ”, and following the Business Combination Closing, “PubCo”), entered into a Business Combination Agreement (as amended by that certain Amendment No.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2085659/000121390026132090/0001213900-26-132090-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2085659/000121390026132090/ea0316354-425_eigenq.htm",
+   "filed_at": "2026-12-23T06:08:23-05:00",
+   "filed_kst": "2026-12-23 20:08",
+   "price": 6.89,
+   "change": 2.68,
+   "price_history": [
+    {
+     "date": "2026-12-23",
+     "close": 6.89,
+     "change": 2.68
+    },
+    {
+     "date": "2026-12-21",
+     "close": 6.71,
+     "change": -35.17
+    },
+    {
+     "date": "2026-12-18",
+     "close": 10.35,
+     "change": 0.29
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Services-Prepackaged Software",
+   "state_of_incorporation": "Cayman Islands",
+   "hq": "PALO ALTO, CA",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-23T20:08:50+09:00"
+  },
   {
    "id": "0001046179-26-000884",
    "company": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
@@ -15553,62 +15606,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-16T20:11:47+09:00"
-  },
-  {
-   "id": "0001213900-26-129893",
-   "company": "XTI Aerospace, Inc.",
-   "ticker": "XTIA",
-   "cik": 1529113,
-   "form": "8-K",
-   "items": [
-    "1.01",
-    "3.02",
-    "7.01",
-    "8.01"
-   ],
-   "primary": "대형계약",
-   "primary_key": "contract",
-   "emoji": "📝",
-   "types": [
-    "대형계약"
-   ],
-   "confidence": 55,
-   "summary": "(“UMAC”) for $25.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1529113/000121390026129893/0001213900-26-129893-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1529113/000121390026129893/ea031557001ex99-1.htm",
-   "filed_at": "2026-12-16T06:08:45-05:00",
-   "filed_kst": "2026-12-16 20:08",
-   "price": 0.63,
-   "change": -4.39,
-   "price_history": [
-    {
-     "date": "2026-12-16",
-     "close": 0.63,
-     "change": -4.39
-    },
-    {
-     "date": "2026-12-14",
-     "close": 0.66,
-     "change": -8.32
-    },
-    {
-     "date": "2026-12-11",
-     "close": 0.72,
-     "change": 8.58
-    }
-   ],
-   "market_cap": 24241007.0,
-   "shares_outstanding": 38477789.0,
-   "industry": "Services-Computer Programming Services",
-   "state_of_incorporation": "NV",
-   "hq": "LAS COLINAS, TX",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company"
-   ],
-   "detected_at": "2026-12-16T20:09:12+09:00"
   }
  ]
 }
