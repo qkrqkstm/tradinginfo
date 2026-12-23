@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-24T01:59:40+09:00",
+ "updated_at": "2026-12-24T02:05:02+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001174947-26-001060",
+   "company": "ENI SPA",
+   "ticker": "E",
+   "cik": 1002242,
+   "form": "6-K",
+   "items": [],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 59,
+   "summary": "78 From the start on 8 May 2026 of the buyback program, Eni acquired no.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494726001060/0001174947-26-001060-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494726001060/0001174947-26-001060-index-headers.html",
+   "filed_at": "2026-12-23T12:02:45-05:00",
+   "filed_kst": "2026-12-24 02:02",
+   "price": 52.23,
+   "change": 0.93,
+   "price_history": [
+    {
+     "date": "2026-12-23",
+     "close": 52.23,
+     "change": 0.93
+    },
+    {
+     "date": "2026-12-21",
+     "close": 51.75,
+     "change": 2.48
+    },
+    {
+     "date": "2026-12-18",
+     "close": 50.5,
+     "change": 1.36
+    }
+   ],
+   "market_cap": 164355541904.0,
+   "shares_outstanding": 3146765114.0,
+   "industry": "Crude Petroleum & Natural Gas",
+   "state_of_incorporation": "Italy",
+   "hq": "ROME ITALY",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-24T02:03:17+09:00"
+  },
   {
    "id": "0001171843-26-008256",
    "company": "Foremost Clean Energy Ltd.",
@@ -15503,59 +15553,6 @@
    "hq": "VANCOUVER",
    "entity_category": null,
    "detected_at": "2026-12-16T22:02:01+09:00"
-  },
-  {
-   "id": "0001140361-26-048243",
-   "company": "LIFECORE BIOMEDICAL, INC. DE",
-   "ticker": "LFCR",
-   "cik": 1005286,
-   "form": "8-K",
-   "items": [
-    "8.01"
-   ],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 63,
-   "summary": "(the “Company” or “Lifecore”) entered into an Agreement and Plan of Merger (the “Merger Agreement”) with Lifecore Inc.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1005286/000114036126048243/0001140361-26-048243-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1005286/000114036126048243/ef20087781_8k.htm",
-   "filed_at": "2026-12-16T08:01:12-05:00",
-   "filed_kst": "2026-12-16 22:01",
-   "price": 6.45,
-   "change": -0.15,
-   "price_history": [
-    {
-     "date": "2026-12-14",
-     "close": 6.45,
-     "change": -0.15
-    },
-    {
-     "date": "2026-12-11",
-     "close": 6.46,
-     "change": -0.46
-    },
-    {
-     "date": "2026-12-10",
-     "close": 6.49,
-     "change": 0.15
-    }
-   ],
-   "market_cap": 244492707.0,
-   "shares_outstanding": 37905846.0,
-   "industry": "Pharmaceutical Preparations",
-   "state_of_incorporation": "DE",
-   "hq": "CHASKA, MN",
-   "entity_category": [
-    "Accelerated filer",
-    "Smaller reporting company"
-   ],
-   "detected_at": "2026-12-16T22:01:58+09:00"
   }
  ]
 }
