@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-23T20:39:13+09:00",
+ "updated_at": "2026-12-23T20:44:22+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001171843-26-008244",
+   "company": "NOVO NORDISK A S",
+   "ticker": "NVO",
+   "cik": 353278,
+   "form": "6-K",
+   "items": [],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 59,
+   "summary": "6-K 1 f6k_122326.htm FORM 6-K UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 ________________ FORM 6-K ________________ REPORT OF FOREIGN PRIVATE ISSUER Pursuant to Rule 13a-16 or 15d-16 of the Securities Exchange Act of 1934 December 23, 2026 ________________ NOVO NORDISK A",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/353278/000117184326008244/0001171843-26-008244-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/353278/000117184326008244/f6k_122326.htm",
+   "filed_at": "2026-12-23T06:43:18-05:00",
+   "filed_kst": "2026-12-23 20:43",
+   "price": 38.77,
+   "change": 1.65,
+   "price_history": [
+    {
+     "date": "2026-12-23",
+     "close": 38.77,
+     "change": 1.65
+    },
+    {
+     "date": "2026-12-21",
+     "close": 38.14,
+     "change": -0.91
+    },
+    {
+     "date": "2026-12-18",
+     "close": 38.49,
+     "change": -4.28
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Pharmaceutical Preparations",
+   "state_of_incorporation": null,
+   "hq": "BAGSVAERD DENMARK, G7",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-23T20:43:51+09:00"
+  },
   {
    "id": "0001213900-26-132090",
    "company": "Silicon Valley Acquisition Corp.",
@@ -15554,58 +15604,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-16T20:14:16+09:00"
-  },
-  {
-   "id": "0001493152-26-056944",
-   "company": "Clinuvel Pharmaceuticals Ltd",
-   "ticker": "CUVL",
-   "cik": 1290877,
-   "form": "6-K",
-   "items": [],
-   "primary": "임상통과",
-   "primary_key": "clinical",
-   "emoji": "🧪",
-   "types": [
-    "임상통과",
-    "탑라인결과"
-   ],
-   "confidence": 79,
-   "summary": "1 A S X A N N O U N C E M E N T ASX : CUV | Nasdaq : CUVL | Börse Frankfurt: UR9 SCENESSE ® in vitiligo: CUV105 topline results SCENESSE ® and adjunct NB-UVB therapy did not provide statistically significant benefit over NB-UVB monotherapy Executive Summary ● Topline results from non-registration CU",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1290877/000149315226056944/0001493152-26-056944-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1290877/000149315226056944/ex99-1.htm",
-   "filed_at": "2026-12-16T06:10:58-05:00",
-   "filed_kst": "2026-12-16 20:10",
-   "price": 5.16,
-   "change": -5.84,
-   "price_history": [
-    {
-     "date": "2026-12-16",
-     "close": 5.16,
-     "change": -5.84
-    },
-    {
-     "date": "2026-12-14",
-     "close": 5.48,
-     "change": 1.48
-    },
-    {
-     "date": "2026-12-11",
-     "close": 5.4,
-     "change": 0.75
-    }
-   ],
-   "market_cap": 260207954.0,
-   "shares_outstanding": 50427898.0,
-   "industry": "Pharmaceutical Preparations",
-   "state_of_incorporation": "Australia",
-   "hq": "MELBOURNE, VICTORIA",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-16T20:11:47+09:00"
   }
  ]
 }
