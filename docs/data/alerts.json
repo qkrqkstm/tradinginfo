@@ -1,7 +1,47 @@
 {
- "updated_at": "2026-12-24T05:04:59+09:00",
+ "updated_at": "2026-12-24T05:09:36+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001193125-26-508360",
+   "company": "Inland Real Estate Income Trust, Inc.",
+   "ticker": "INRE",
+   "cik": 1528985,
+   "form": "8-K",
+   "items": [],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 60,
+   "summary": "EX-10.1 2 ireit-ex10_1.htm EX-10.1 EX-10.1 Exhibit 10.1 FIFTH Amended and Restated Business Management Agreement THIS FIFTH AMENDED AND RESTATED BUSINESS MANAGEMENT AGREEMENT (this “ Agreement ”), dated as of December 21, 2026 and effective as of April 1, 2027, is entered into by and between Inland ",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1528985/000119312526508360/0001193125-26-508360-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1528985/000119312526508360/ireit-ex10_1.htm",
+   "filed_at": "2026-12-23T15:04:36-05:00",
+   "filed_kst": "2026-12-24 05:04",
+   "price": 10.1,
+   "change": 2.54,
+   "price_history": [
+    {
+     "date": "2026-12-22",
+     "close": 10.1,
+     "change": 2.54
+    }
+   ],
+   "market_cap": 363163619.0,
+   "shares_outstanding": 35956794.0,
+   "industry": "Real Estate Investment Trusts",
+   "state_of_incorporation": "MD",
+   "hq": "DOWNERS GROVE, IL",
+   "entity_category": [
+    "Non-accelerated filer"
+   ],
+   "detected_at": "2026-12-24T05:05:31+09:00"
+  },
   {
    "id": "0001062993-26-006677",
    "company": "ENDEAVOUR SILVER CORP",
@@ -15501,60 +15541,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-16T22:11:01+09:00"
-  },
-  {
-   "id": "0001140361-26-048245",
-   "company": "PDS Biotechnology Corp",
-   "ticker": "PDSB",
-   "cik": 1472091,
-   "form": "8-K",
-   "items": [
-    "8.01",
-    "9.01"
-   ],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 56,
-   "summary": "The Company intends to pursue strategic partnerships or other externally funded opportunities for the Phase 3 development of PDS0101.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1472091/000114036126048245/0001140361-26-048245-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1472091/000114036126048245/ef20087797_ex99-1.htm",
-   "filed_at": "2026-12-16T08:05:13-05:00",
-   "filed_kst": "2026-12-16 22:05",
-   "price": 0.51,
-   "change": -16.53,
-   "price_history": [
-    {
-     "date": "2026-12-16",
-     "close": 0.51,
-     "change": -16.53
-    },
-    {
-     "date": "2026-12-14",
-     "close": 0.61,
-     "change": -1.31
-    },
-    {
-     "date": "2026-12-11",
-     "close": 0.61,
-     "change": 8.11
-    }
-   ],
-   "market_cap": 53552769.0,
-   "shares_outstanding": 105005429.0,
-   "industry": "Pharmaceutical Preparations",
-   "state_of_incorporation": "DE",
-   "hq": "PRINCETON, NJ",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company"
-   ],
-   "detected_at": "2026-12-16T22:10:58+09:00"
   }
  ]
 }
