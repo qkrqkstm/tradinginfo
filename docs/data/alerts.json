@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-29T06:09:39+09:00",
+ "updated_at": "2026-12-29T06:14:37+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001213900-26-133100",
+   "company": "Silicon Valley Acquisition Corp.",
+   "ticker": "SVAQ",
+   "cik": 2085659,
+   "form": "425",
+   "items": [],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 59,
+   "summary": "425 1 ea0316710-425_eigenq.htm FORM 425 Filed by EigenQ, Inc. Pursuant to Rule 425 under the Securities Act of 1933, as amended and deemed filed pursuant to Rule 14a-12 under the Securities Exchange Act of 1934, as amended Subject Company: EigenQ Holdings, Inc. (Commission File No. 001-43030) On the",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2085659/000121390026133100/0001213900-26-133100-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2085659/000121390026133100/ea0316710-425_eigenq.htm",
+   "filed_at": "2026-12-28T16:10:29-05:00",
+   "filed_kst": "2026-12-29 06:10",
+   "price": 6.93,
+   "change": -3.62,
+   "price_history": [
+    {
+     "date": "2026-12-28",
+     "close": 6.93,
+     "change": -3.62
+    },
+    {
+     "date": "2026-12-24",
+     "close": 7.19,
+     "change": 3.3
+    },
+    {
+     "date": "2026-12-23",
+     "close": 6.96,
+     "change": 1.02
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Services-Prepackaged Software",
+   "state_of_incorporation": "Cayman Islands",
+   "hq": "PALO ALTO, CA",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-29T06:11:11+09:00"
+  },
   {
    "id": "0001493152-26-058408",
    "company": "Foresight Autonomous Holdings Ltd.",
@@ -15485,56 +15535,6 @@
     "Smaller reporting company"
    ],
    "detected_at": "2026-12-17T21:01:35+09:00"
-  },
-  {
-   "id": "0001437749-26-040089",
-   "company": "Bullish",
-   "ticker": "BLSH",
-   "cik": 1872195,
-   "form": "6-K",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 59,
-   "summary": "In May 2026, Bullish agreed to acquire Equiniti in a $4.",
-   "deal_role": "acquirer",
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1872195/000143774926040089/0001437749-26-040089-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1872195/000143774926040089/ex_1059479.htm",
-   "filed_at": "2026-12-17T06:45:41-05:00",
-   "filed_kst": "2026-12-17 20:45",
-   "price": 22.63,
-   "change": 2.35,
-   "price_history": [
-    {
-     "date": "2026-12-16",
-     "close": 22.63,
-     "change": 2.35
-    },
-    {
-     "date": "2026-12-15",
-     "close": 22.11,
-     "change": 3.85
-    },
-    {
-     "date": "2026-12-14",
-     "close": 21.29,
-     "change": 0.66
-    }
-   ],
-   "market_cap": 3413371519.0,
-   "shares_outstanding": 150833916.0,
-   "industry": "Finance Services",
-   "state_of_incorporation": "Cayman Islands",
-   "hq": "GEORGE TOWN",
-   "entity_category": [
-    "Non-accelerated filer"
-   ],
-   "detected_at": "2026-12-17T20:46:51+09:00"
   }
  ]
 }
