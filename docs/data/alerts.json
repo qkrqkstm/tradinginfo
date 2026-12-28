@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-29T06:04:36+09:00",
+ "updated_at": "2026-12-29T06:09:39+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001493152-26-058408",
+   "company": "Foresight Autonomous Holdings Ltd.",
+   "ticker": "FRSX",
+   "cik": 1691221,
+   "form": "6-K",
+   "items": [],
+   "primary": "대형계약",
+   "primary_key": "contract",
+   "emoji": "📝",
+   "types": [
+    "대형계약"
+   ],
+   "confidence": 55,
+   "summary": "1 Foresight Signs $2.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1691221/000149315226058408/0001493152-26-058408-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1691221/000149315226058408/ex99-1.htm",
+   "filed_at": "2026-12-28T16:06:49-05:00",
+   "filed_kst": "2026-12-29 06:06",
+   "price": 3.72,
+   "change": -22.34,
+   "price_history": [
+    {
+     "date": "2026-12-28",
+     "close": 3.72,
+     "change": -22.34
+    },
+    {
+     "date": "2026-12-24",
+     "close": 4.79,
+     "change": -1.64
+    },
+    {
+     "date": "2026-12-23",
+     "close": 4.87,
+     "change": -16.03
+    }
+   ],
+   "market_cap": 523160046.0,
+   "shares_outstanding": 140634421.0,
+   "industry": "Services-Prepackaged Software",
+   "state_of_incorporation": "Israel",
+   "hq": "NESS ZIONA, L3",
+   "entity_category": [
+    "Non-accelerated filer"
+   ],
+   "detected_at": "2026-12-29T06:07:48+09:00"
+  },
   {
    "id": "0001104659-26-140991",
    "company": "MATERIALISE NV",
@@ -15485,60 +15535,6 @@
     "Non-accelerated filer"
    ],
    "detected_at": "2026-12-17T20:46:51+09:00"
-  },
-  {
-   "id": "0001467373-26-000056",
-   "company": "Accenture plc",
-   "ticker": "ACN",
-   "cik": 1467373,
-   "form": "8-K",
-   "items": [
-    "2.02",
-    "9.01"
-   ],
-   "primary": "가이던스상향",
-   "primary_key": "guidance",
-   "emoji": "⬆️",
-   "types": [
-    "가이던스상향",
-    "배당"
-   ],
-   "confidence": 57,
-   "summary": "71 per share, a 5% increase Fiscal 2027 Business Outlook Highlights • Company continues to expect full-year revenue growth to be 3% to 6% in local currency • Diluted EPS guidance is now $14.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/0001467373-26-000056-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/q1fy27earnings8-kexhibit.htm",
-   "filed_at": "2026-12-17T06:41:25-05:00",
-   "filed_kst": "2026-12-17 20:41",
-   "price": 220.9,
-   "change": 0.0,
-   "price_history": [
-    {
-     "date": "2026-12-17",
-     "close": 220.9,
-     "change": 0.0
-    },
-    {
-     "date": "2026-12-16",
-     "close": 220.9,
-     "change": -3.02
-    },
-    {
-     "date": "2026-12-15",
-     "close": 227.78,
-     "change": -2.63
-    }
-   ],
-   "market_cap": 140716865989.0,
-   "shares_outstanding": 637016143.0,
-   "industry": "Services-Business Services, NEC",
-   "state_of_incorporation": "Ireland",
-   "hq": "DUBLIN, L2",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-17T20:42:07+09:00"
   }
  ]
 }
