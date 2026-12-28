@@ -1,7 +1,60 @@
 {
- "updated_at": "2026-12-29T06:54:17+09:00",
+ "updated_at": "2026-12-29T06:59:15+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001628280-26-081325",
+   "company": "Infleqtion, Inc.",
+   "ticker": "INFQ",
+   "cik": 2007825,
+   "form": "8-K",
+   "items": [
+    "3.02",
+    "9.01"
+   ],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 67,
+   "summary": "(the “Company”) and certain of its subsidiaries entered into an Agreement and Plan of Merger (the “Merger Agreement”) pursuant to which the Company agreed to acquire 100% of the outstanding capital stock of Rydberg Technologies, Inc.",
+   "deal_role": "acquirer",
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2007825/000162828026081325/0001628280-26-081325-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2007825/000162828026081325/infq-20261219.htm",
+   "filed_at": "2026-12-28T16:56:45-05:00",
+   "filed_kst": "2026-12-29 06:56",
+   "price": 9.04,
+   "change": -3.42,
+   "price_history": [
+    {
+     "date": "2026-12-28",
+     "close": 9.04,
+     "change": -3.42
+    },
+    {
+     "date": "2026-12-24",
+     "close": 9.36,
+     "change": 2.74
+    },
+    {
+     "date": "2026-12-23",
+     "close": 9.11,
+     "change": -3.8
+    }
+   ],
+   "market_cap": 2045272383.0,
+   "shares_outstanding": 226246945.0,
+   "industry": "Services-Computer Processing & Data Preparation",
+   "state_of_incorporation": "DE",
+   "hq": "LOUISVILLE, CO",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-29T06:57:37+09:00"
+  },
   {
    "id": "0001628280-26-081321",
    "company": "TERAWULF INC.",
@@ -15458,57 +15511,6 @@
     "Smaller reporting company"
    ],
    "detected_at": "2026-12-17T22:03:39+09:00"
-  },
-  {
-   "id": "0001213900-26-130278",
-   "company": "Radiopharm Theranostics Ltd",
-   "ticker": "RADX",
-   "cik": 1949257,
-   "form": "6-K",
-   "items": [],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 60,
-   "summary": "htm DISPUTE REGARDING LICENSE AGREEMENT Exhibit 99.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1949257/000121390026130278/0001213900-26-130278-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1949257/000121390026130278/ea031584501ex99-1.htm",
-   "filed_at": "2026-12-17T08:00:16-05:00",
-   "filed_kst": "2026-12-17 22:00",
-   "price": 0.7,
-   "change": 8.46,
-   "price_history": [
-    {
-     "date": "2026-12-16",
-     "close": 0.7,
-     "change": 8.46
-    },
-    {
-     "date": "2026-12-15",
-     "close": 0.65,
-     "change": -0.31
-    },
-    {
-     "date": "2026-12-14",
-     "close": 0.65,
-     "change": -2.25
-    }
-   ],
-   "market_cap": 2480951312.0,
-   "shares_outstanding": 3544216160.0,
-   "industry": "Pharmaceutical Preparations",
-   "state_of_incorporation": "Australia",
-   "hq": "CARLTON VIC",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-17T22:00:58+09:00"
   }
  ]
 }
