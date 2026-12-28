@@ -1,7 +1,62 @@
 {
- "updated_at": "2026-12-29T06:44:19+09:00",
+ "updated_at": "2026-12-29T06:49:53+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001493152-26-058468",
+   "company": "GULF RESOURCES, INC.",
+   "ticker": "GURE",
+   "cik": 885462,
+   "form": "8-K",
+   "items": [
+    "2.01",
+    "3.02",
+    "9.01"
+   ],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 59,
+   "summary": "(the “Company”), through its wholly owned subsidiary Shouguang City Haoyuan Chemical Company Limited, completed the acquisition of certain bromine and crude salt production assets in Shouguang City, China, from the collective economic organization of Caiyangzi Village, Yangkou Town, Shouguang City (",
+   "deal_role": "acquirer",
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/885462/000149315226058468/0001493152-26-058468-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/885462/000149315226058468/form8-k.htm",
+   "filed_at": "2026-12-28T16:45:30-05:00",
+   "filed_kst": "2026-12-29 06:45",
+   "price": 3.24,
+   "change": 2.21,
+   "price_history": [
+    {
+     "date": "2026-12-28",
+     "close": 3.24,
+     "change": 2.21
+    },
+    {
+     "date": "2026-12-24",
+     "close": 3.17,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-23",
+     "close": 3.17,
+     "change": 1.28
+    }
+   ],
+   "market_cap": 5875840.0,
+   "shares_outstanding": 1813531.0,
+   "industry": "Chemicals & Allied Products",
+   "state_of_incorporation": "NV",
+   "hq": "SHOUGUANG CITY, SHANDONG, F4",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Smaller reporting company"
+   ],
+   "detected_at": "2026-12-29T06:46:23+09:00"
+  },
   {
    "id": "0001477932-26-007770",
    "company": "Piermont Valley Acquisition Corp",
@@ -15457,59 +15512,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-17T21:31:31+09:00"
-  },
-  {
-   "id": "0001193125-26-500300",
-   "company": "SAB Biotherapeutics, Inc.",
-   "ticker": "SABS",
-   "cik": 1833214,
-   "form": "8-K",
-   "items": [
-    "7.01",
-    "9.01"
-   ],
-   "primary": "탑라인결과",
-   "primary_key": "topline",
-   "emoji": "📊",
-   "types": [
-    "탑라인결과"
-   ],
-   "confidence": 60,
-   "summary": "EX-99.1 2 sabs-ex99_1.htm EX-99.1 EX-99.1 EXHIBIT 99.1 SAB BIO Completes Enrollment in Pivotal SAFEGUARD Study of SAB-142 in Newly Diagnosed Stage 3 Type 1 Diabetes Enrollment completed in SAFEGUARD as planned in 2026, with 177 participants randomized, reflecting strong interest from the T1D communi",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1833214/000119312526500300/0001193125-26-500300-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1833214/000119312526500300/sabs-ex99_1.htm",
-   "filed_at": "2026-12-17T07:25:03-05:00",
-   "filed_kst": "2026-12-17 21:25",
-   "price": 3.26,
-   "change": 1.56,
-   "price_history": [
-    {
-     "date": "2026-12-16",
-     "close": 3.26,
-     "change": 1.56
-    },
-    {
-     "date": "2026-12-15",
-     "close": 3.21,
-     "change": 3.55
-    },
-    {
-     "date": "2026-12-14",
-     "close": 3.1,
-     "change": -1.59
-    }
-   ],
-   "market_cap": 293689589.0,
-   "shares_outstanding": 90088831.0,
-   "industry": "Biological Products, (No Diagnostic Substances)",
-   "state_of_incorporation": "DE",
-   "hq": "MIAMI BEACH, FL",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-17T21:25:36+09:00"
   }
  ]
 }
