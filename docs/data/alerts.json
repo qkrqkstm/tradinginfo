@@ -1,7 +1,60 @@
 {
- "updated_at": "2026-12-29T06:59:15+09:00",
+ "updated_at": "2026-12-29T07:04:51+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001829126-26-013859",
+   "company": "Southland Holdings, Inc.",
+   "ticker": "SLND",
+   "cik": 1883814,
+   "form": "8-K",
+   "items": [
+    "1.01",
+    "9.01"
+   ],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 56,
+   "summary": "EX-10.1 2 southland_ex10-1.htm EXHIBIT 10.1 Exhibit 10.1 WSCC ZURICH LOSS SETTLEMENT AGREEMENT AND ASSIGNMENT This WSCC Zurich Loss Settlement Agreement and Assignment (the “ Agreement ”) is made effective as of December 23, 2026 (the “ Effective Date ”) by and among Zurich American Insurance Compan",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1883814/000182912626013859/0001829126-26-013859-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1883814/000182912626013859/southland_ex10-1.htm",
+   "filed_at": "2026-12-28T17:00:45-05:00",
+   "filed_kst": "2026-12-29 07:00",
+   "price": 0.43,
+   "change": 0.0,
+   "price_history": [
+    {
+     "date": "2026-12-28",
+     "close": 0.43,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-24",
+     "close": 0.43,
+     "change": -2.73
+    },
+    {
+     "date": "2026-12-23",
+     "close": 0.44,
+     "change": -2.01
+    }
+   ],
+   "market_cap": 23441513.0,
+   "shares_outstanding": 54515146.0,
+   "industry": "Heavy Construction Other Than Bldg Const - Contractors",
+   "state_of_incorporation": "DE",
+   "hq": "GRAPEVINE, TX",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-29T07:01:33+09:00"
+  },
   {
    "id": "0001628280-26-081325",
    "company": "Infleqtion, Inc.",
@@ -15454,63 +15507,6 @@
     "Smaller reporting company"
    ],
    "detected_at": "2026-12-17T22:06:04+09:00"
-  },
-  {
-   "id": "0001437749-26-040093",
-   "company": "Aqua Metals, Inc.",
-   "ticker": "AQMS",
-   "cik": 1621832,
-   "form": "8-K",
-   "items": [
-    "1.01",
-    "2.03",
-    "3.02",
-    "8.01"
-   ],
-   "primary": "FDA",
-   "primary_key": "fda",
-   "emoji": "🏛️",
-   "types": [
-    "M&A",
-    "FDA"
-   ],
-   "confidence": 70,
-   "summary": "brain metastases program through initial readout and the planned FDA pre-market approval (PMA) submission, and to advance the CRS/ICANS program into the clinic.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1621832/000143774926040093/0001437749-26-040093-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1621832/000143774926040093/aqms20261216_8k.htm",
-   "filed_at": "2026-12-17T08:03:06-05:00",
-   "filed_kst": "2026-12-17 22:03",
-   "price": 1.08,
-   "change": 5.88,
-   "price_history": [
-    {
-     "date": "2026-12-16",
-     "close": 1.08,
-     "change": 5.88
-    },
-    {
-     "date": "2026-12-15",
-     "close": 1.02,
-     "change": -0.97
-    },
-    {
-     "date": "2026-12-14",
-     "close": 1.03,
-     "change": -7.21
-    }
-   ],
-   "market_cap": 3892821.0,
-   "shares_outstanding": 3604464.0,
-   "industry": "Secondary Smelting & Refining of  Nonferrous Metals",
-   "state_of_incorporation": "DE",
-   "hq": "MCCARRAN, NV",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company"
-   ],
-   "detected_at": "2026-12-17T22:03:39+09:00"
   }
  ]
 }
