@@ -1,7 +1,62 @@
 {
- "updated_at": "2026-12-28T22:34:26+09:00",
+ "updated_at": "2026-12-28T22:39:38+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001104659-26-140812",
+   "company": "SELLAS Life Sciences Group, Inc.",
+   "ticker": "SLS",
+   "cik": 1390478,
+   "form": "8-K",
+   "items": [
+    "7.01",
+    "9.01"
+   ],
+   "primary": "임상통과",
+   "primary_key": "clinical",
+   "emoji": "🧪",
+   "types": [
+    "임상통과",
+    "탑라인결과"
+   ],
+   "confidence": 79,
+   "summary": "We achieved significant clinical milestones across our pipeline, announced positive topline results from our pivotal Phase 3 REGAL trial, advanced the tambiciclib (SLS009) clinical program, and significantly strengthened our financial position.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1390478/000110465926140812/0001104659-26-140812-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1390478/000110465926140812/tm2632741d1_ex99-1.htm",
+   "filed_at": "2026-12-28T08:39:01-05:00",
+   "filed_kst": "2026-12-28 22:39",
+   "price": 10.28,
+   "change": -0.1,
+   "price_history": [
+    {
+     "date": "2026-12-24",
+     "close": 10.28,
+     "change": -0.1
+    },
+    {
+     "date": "2026-12-23",
+     "close": 10.29,
+     "change": 1.58
+    },
+    {
+     "date": "2026-12-22",
+     "close": 10.13,
+     "change": -5.94
+    }
+   ],
+   "market_cap": 2095672072.0,
+   "shares_outstanding": 203859151.0,
+   "industry": "Pharmaceutical Preparations",
+   "state_of_incorporation": "DE",
+   "hq": "NEW YORK, NY",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Smaller reporting company"
+   ],
+   "detected_at": "2026-12-28T22:39:37+09:00"
+  },
   {
    "id": "0001493152-26-058335",
    "company": "NOMAD POWER SOLUTIONS, INC.",
@@ -15505,60 +15560,6 @@
     "Accelerated filer"
    ],
    "detected_at": "2026-12-17T20:02:24+09:00"
-  },
-  {
-   "id": "0001791942-26-000014",
-   "company": "JBS N.V.",
-   "ticker": "JBS",
-   "cik": 1791942,
-   "form": "8-K",
-   "items": [
-    "7.01",
-    "8.01",
-    "9.01"
-   ],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 56,
-   "summary": "The financing represents an important step in preparing JBS Australia’s capital structure for the previously announced strategic partnership with Danantara, supporting greater financial autonomy and access to independent sources of funding.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1791942/000179194226000014/0001791942-26-000014-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1791942/000179194226000014/jbsay-20261214.htm",
-   "filed_at": "2026-12-16T17:40:49-05:00",
-   "filed_kst": "2026-12-17 07:40",
-   "price": 13.74,
-   "change": 2.31,
-   "price_history": [
-    {
-     "date": "2026-12-16",
-     "close": 13.74,
-     "change": 2.31
-    },
-    {
-     "date": "2026-12-15",
-     "close": 13.43,
-     "change": 3.23
-    },
-    {
-     "date": "2026-12-14",
-     "close": 13.01,
-     "change": 4.08
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Meat Packing Plants",
-   "state_of_incorporation": "Netherlands",
-   "hq": "AMSTELVEEN",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-17T20:02:06+09:00"
   }
  ]
 }
