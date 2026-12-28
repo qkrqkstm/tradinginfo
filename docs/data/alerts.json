@@ -1,7 +1,116 @@
 {
- "updated_at": "2026-12-29T07:24:23+09:00",
+ "updated_at": "2026-12-29T07:29:25+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001437749-26-040778",
+   "company": "NRX Pharmaceuticals, Inc.",
+   "ticker": "NRXP",
+   "cik": 1719406,
+   "form": "8-K",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "primary": "FDA",
+   "primary_key": "fda",
+   "emoji": "🏛️",
+   "types": [
+    "FDA",
+    "대형계약"
+   ],
+   "confidence": 75,
+   "summary": "NRX-100 has been awarded Fast Track Designation for the treatment of Suicidal ideation in Depression, including Bipolar Depression.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1719406/000143774926040778/0001437749-26-040778-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1719406/000143774926040778/nrxp20261228_8k.htm",
+   "filed_at": "2026-12-28T17:27:58-05:00",
+   "filed_kst": "2026-12-29 07:27",
+   "price": 2.56,
+   "change": 2.4,
+   "price_history": [
+    {
+     "date": "2026-12-28",
+     "close": 2.56,
+     "change": 2.4
+    },
+    {
+     "date": "2026-12-24",
+     "close": 2.5,
+     "change": -0.4
+    },
+    {
+     "date": "2026-12-23",
+     "close": 2.51,
+     "change": 1.62
+    }
+   ],
+   "market_cap": 113479634.0,
+   "shares_outstanding": 44327982.0,
+   "industry": "Pharmaceutical Preparations",
+   "state_of_incorporation": "DE",
+   "hq": "WILMINGTON, DE",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Smaller reporting company"
+   ],
+   "detected_at": "2026-12-29T07:28:39+09:00"
+  },
+  {
+   "id": "0001104659-26-141046",
+   "company": "PERPETUA RESOURCES CORP.",
+   "ticker": "PPTA",
+   "cik": 1526243,
+   "form": "8-K",
+   "items": [
+    "1.01",
+    "9.01"
+   ],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 56,
+   "summary": "Nothing contained in this Agreement shall be construed as creating any agency, partnership, franchise, business opportunity, joint venture, or other form of joint enterprise, employment, or fiduciary relationship between the Parties, and neither Party shall have authority to contract for or bind the",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1526243/000110465926141046/0001104659-26-141046-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1526243/000110465926141046/tm2632787d1_ex10-1.htm",
+   "filed_at": "2026-12-28T17:26:33-05:00",
+   "filed_kst": "2026-12-29 07:26",
+   "price": 16.64,
+   "change": -0.48,
+   "price_history": [
+    {
+     "date": "2026-12-28",
+     "close": 16.64,
+     "change": -0.48
+    },
+    {
+     "date": "2026-12-24",
+     "close": 16.72,
+     "change": -1.12
+    },
+    {
+     "date": "2026-12-23",
+     "close": 16.91,
+     "change": 3.87
+    }
+   ],
+   "market_cap": 2081627442.0,
+   "shares_outstanding": 125097803.0,
+   "industry": "Gold and Silver Ores",
+   "state_of_incorporation": "British Columbia, Canada",
+   "hq": "BOISE, ID",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-29T07:27:31+09:00"
+  },
   {
    "id": "0001539497-26-003420",
    "company": "SILVER BOW MINING CORP.",
@@ -15402,109 +15511,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-17T22:31:09+09:00"
-  },
-  {
-   "id": "0001213900-26-130299",
-   "company": "Alpha Tau Medical Ltd.",
-   "ticker": "DRTS",
-   "cik": 1871321,
-   "form": "6-K",
-   "items": [],
-   "primary": "FDA",
-   "primary_key": "fda",
-   "emoji": "🏛️",
-   "types": [
-    "FDA"
-   ],
-   "confidence": 61,
-   "summary": "1 Alpha Tau Receives FDA Approval to Initiate First Alpha DaRT ® Clinical Trial for Recurrent Brain Metastases – Approval of multi-center OUTSMART pilot study marks Alpha Tau’s sixth currently active U.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390026130299/0001213900-26-130299-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1871321/000121390026130299/ea031580701ex99-1.htm",
-   "filed_at": "2026-12-17T08:30:25-05:00",
-   "filed_kst": "2026-12-17 22:30",
-   "price": 11.99,
-   "change": -0.66,
-   "price_history": [
-    {
-     "date": "2026-12-16",
-     "close": 11.99,
-     "change": -0.66
-    },
-    {
-     "date": "2026-12-15",
-     "close": 12.07,
-     "change": -3.21
-    },
-    {
-     "date": "2026-12-14",
-     "close": 12.47,
-     "change": 0.73
-    }
-   ],
-   "market_cap": 1055236747.0,
-   "shares_outstanding": 88009737.0,
-   "industry": "Surgical & Medical Instruments & Apparatus",
-   "state_of_incorporation": "Israel",
-   "hq": "JERUSALEM, L3",
-   "entity_category": [
-    "Accelerated filer",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-17T22:31:03+09:00"
-  },
-  {
-   "id": "0001193125-26-500401",
-   "company": "SYNOPSYS INC",
-   "ticker": "SNPS",
-   "cik": 883241,
-   "form": "8-K",
-   "items": [
-    "8.01"
-   ],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입"
-   ],
-   "confidence": 59,
-   "summary": "(“ Synopsys ”) announced that on December 16, 2026, its board of directors (the “ Board ”) approved the replenishment of Synopsys’ existing stock repurchase program, authorizing Synopsys to purchase up to $2.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/883241/000119312526500401/0001193125-26-500401-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/883241/000119312526500401/d14631d8k.htm",
-   "filed_at": "2026-12-17T08:30:06-05:00",
-   "filed_kst": "2026-12-17 22:30",
-   "price": 451.12,
-   "change": 0.0,
-   "price_history": [
-    {
-     "date": "2026-12-17",
-     "close": 451.12,
-     "change": 0.0
-    },
-    {
-     "date": "2026-12-16",
-     "close": 451.12,
-     "change": 0.87
-    },
-    {
-     "date": "2026-12-15",
-     "close": 447.22,
-     "change": -1.4
-    }
-   ],
-   "market_cap": 86451123744.0,
-   "shares_outstanding": 191636646.0,
-   "industry": "Services-Prepackaged Software",
-   "state_of_incorporation": "DE",
-   "hq": "SUNNYVALE, CA",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-17T22:31:02+09:00"
   }
  ]
 }
