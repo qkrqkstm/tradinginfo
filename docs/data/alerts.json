@@ -1,7 +1,58 @@
 {
- "updated_at": "2026-12-29T06:49:53+09:00",
+ "updated_at": "2026-12-29T06:54:17+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001628280-26-081321",
+   "company": "TERAWULF INC.",
+   "ticker": "WULF",
+   "cik": 1083301,
+   "form": "8-K",
+   "items": [],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A",
+    "파트너십"
+   ],
+   "confidence": 65,
+   "summary": "Notwithstanding the foregoing or any provision of Section 13d-3 of the Exchange Act, (i) a Person or group shall not be deemed to beneficially own Capital Stock (A) subject to a stock or asset purchase agreement, merger agreement, option agreement, warrant agreement or similar agreement (or voting o",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026081321/0001628280-26-081321-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026081321/ex-41xprojecttectonicxin.htm",
+   "filed_at": "2026-12-28T16:49:19-05:00",
+   "filed_kst": "2026-12-29 06:49",
+   "price": 10.82,
+   "change": 1.31,
+   "price_history": [
+    {
+     "date": "2026-12-28",
+     "close": 10.82,
+     "change": 1.31
+    },
+    {
+     "date": "2026-12-24",
+     "close": 10.68,
+     "change": 1.91
+    },
+    {
+     "date": "2026-12-23",
+     "close": 10.48,
+     "change": 5.65
+    }
+   ],
+   "market_cap": 5426463766.0,
+   "shares_outstanding": 501521605.0,
+   "industry": "Finance Services",
+   "state_of_incorporation": "DE",
+   "hq": "EASTON, MD",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-29T06:51:28+09:00"
+  },
   {
    "id": "0001493152-26-058468",
    "company": "GULF RESOURCES, INC.",
@@ -15458,60 +15509,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-17T22:00:58+09:00"
-  },
-  {
-   "id": "0001193125-26-500304",
-   "company": "Climb Bio, Inc.",
-   "ticker": "CLYM",
-   "cik": 1768446,
-   "form": "8-K",
-   "items": [
-    "1.01"
-   ],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 56,
-   "summary": "(the “Company”), and Cancer Research Technology Limited (“CRH”) entered into an amended and restated license agreement (the “Amended and Restated License Agreement”) pursuant to which the parties amended and restated the amended and restated license agreement dated January 11, 2024, by and between T",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1768446/000119312526500304/0001193125-26-500304-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1768446/000119312526500304/clym-20261214.htm",
-   "filed_at": "2026-12-17T07:30:14-05:00",
-   "filed_kst": "2026-12-17 21:30",
-   "price": 12.38,
-   "change": 0.73,
-   "price_history": [
-    {
-     "date": "2026-12-16",
-     "close": 12.38,
-     "change": 0.73
-    },
-    {
-     "date": "2026-12-15",
-     "close": 12.29,
-     "change": 3.02
-    },
-    {
-     "date": "2026-12-14",
-     "close": 11.93,
-     "change": 1.27
-    }
-   ],
-   "market_cap": 727178644.0,
-   "shares_outstanding": 58738178.0,
-   "industry": "Pharmaceutical Preparations",
-   "state_of_incorporation": "DE",
-   "hq": "WELLESLEY HILLS, MA",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-17T21:31:31+09:00"
   }
  ]
 }
