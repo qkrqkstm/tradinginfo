@@ -1,7 +1,59 @@
 {
- "updated_at": "2026-12-29T07:14:41+09:00",
+ "updated_at": "2026-12-29T07:19:55+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001539497-26-003420",
+   "company": "SILVER BOW MINING CORP.",
+   "ticker": "SBMT",
+   "cik": 2067674,
+   "form": "8-K",
+   "items": [
+    "1.01"
+   ],
+   "primary": "대형계약",
+   "primary_key": "contract",
+   "emoji": "📝",
+   "types": [
+    "대형계약"
+   ],
+   "confidence": 55,
+   "summary": "0 million and (v) a $5.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2067674/000153949726003420/0001539497-26-003420-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2067674/000153949726003420/n5138_ex10-1.htm",
+   "filed_at": "2026-12-28T17:17:31-05:00",
+   "filed_kst": "2026-12-29 07:17",
+   "price": 6.12,
+   "change": 2.17,
+   "price_history": [
+    {
+     "date": "2026-12-28",
+     "close": 6.12,
+     "change": 2.17
+    },
+    {
+     "date": "2026-12-24",
+     "close": 5.99,
+     "change": 2.22
+    },
+    {
+     "date": "2026-12-23",
+     "close": 5.86,
+     "change": 3.53
+    }
+   ],
+   "market_cap": 180848442.0,
+   "shares_outstanding": 29550399.0,
+   "industry": "Gold and Silver Ores",
+   "state_of_incorporation": "British Columbia, Canada",
+   "hq": "BUTTE, MT",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-29T07:18:04+09:00"
+  },
   {
    "id": "0001493152-26-058503",
    "company": "OFA Group",
@@ -15453,57 +15505,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-17T22:31:02+09:00"
-  },
-  {
-   "id": "0001104659-26-138106",
-   "company": "Black Spade Acquisition III Co",
-   "ticker": "BIII",
-   "cik": 2087087,
-   "form": "425",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A",
-    "대형계약"
-   ],
-   "confidence": 69,
-   "summary": "Astrum and BIII have entered into a definitive business combination agreement, and the proposed transaction is expected to close by the end of 2026, subject to regulatory and shareholder approvals, and other customary closing conditions.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2087087/000110465926138106/0001104659-26-138106-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2087087/000110465926138106/tm2632180d1_425.htm",
-   "filed_at": "2026-12-17T08:15:17-05:00",
-   "filed_kst": "2026-12-17 22:15",
-   "price": 8.58,
-   "change": -17.02,
-   "price_history": [
-    {
-     "date": "2026-12-16",
-     "close": 8.58,
-     "change": -17.02
-    },
-    {
-     "date": "2026-12-15",
-     "close": 10.34,
-     "change": 0.1
-    },
-    {
-     "date": "2026-12-14",
-     "close": 10.33,
-     "change": 0.1
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Communications Services, NEC",
-   "state_of_incorporation": "Hong Kong",
-   "hq": "CENTRAL",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-17T22:15:43+09:00"
   }
  ]
 }
