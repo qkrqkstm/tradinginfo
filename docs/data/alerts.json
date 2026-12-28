@@ -1,7 +1,60 @@
 {
- "updated_at": "2026-12-29T01:59:39+09:00",
+ "updated_at": "2026-12-29T02:04:44+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001213900-26-132917",
+   "company": "Silver Pegasus Acquisition Corp.",
+   "ticker": "SPEG",
+   "cik": 2028735,
+   "form": "425",
+   "items": [
+    "1.01",
+    "9.01"
+   ],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 59,
+   "summary": "(the “ Company ”) entered into a business combination agreement (the “ Business Combination Agreement ”) with International Battery Company, Inc.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2028735/000121390026132917/0001213900-26-132917-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2028735/000121390026132917/ea031668601ex10-1.htm",
+   "filed_at": "2026-12-28T11:59:55-05:00",
+   "filed_kst": "2026-12-29 01:59",
+   "price": 10.52,
+   "change": 0.29,
+   "price_history": [
+    {
+     "date": "2026-12-28",
+     "close": 10.52,
+     "change": 0.29
+    },
+    {
+     "date": "2026-12-24",
+     "close": 10.49,
+     "change": -0.29
+    },
+    {
+     "date": "2026-12-23",
+     "close": 10.52,
+     "change": 0.1
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Blank Checks",
+   "state_of_incorporation": null,
+   "hq": "SANTA CLARA, CA",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-29T02:00:52+09:00"
+  },
   {
    "id": "0001104659-26-140881",
    "company": "BANCO BILBAO VIZCAYA ARGENTARIA, S.A.",
@@ -15488,56 +15541,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-17T20:05:30+09:00"
-  },
-  {
-   "id": "0001213900-26-130218",
-   "company": "Silicon Valley Acquisition Corp.",
-   "ticker": "SVAQ",
-   "cik": 2085659,
-   "form": "425",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 59,
-   "summary": "425 1 ea0315812-425_eigenq.htm FORM 425 Filed by EigenQ, Inc. Pursuant to Rule 425 under the Securities Act of 1933, as amended and deemed filed pursuant to Rule 14a-12 under the Securities Exchange Act of 1934, as amended Subject Company: Silicon Valley Acquisition Corp. (Commission File No. 001-43",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2085659/000121390026130218/0001213900-26-130218-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2085659/000121390026130218/ea0315812-425_eigenq.htm",
-   "filed_at": "2026-12-16T18:58:27-05:00",
-   "filed_kst": "2026-12-17 08:58",
-   "price": 10.32,
-   "change": 0.0,
-   "price_history": [
-    {
-     "date": "2026-12-16",
-     "close": 10.32,
-     "change": 0.0
-    },
-    {
-     "date": "2026-12-15",
-     "close": 10.32,
-     "change": 0.0
-    },
-    {
-     "date": "2026-12-14",
-     "close": 10.32,
-     "change": 0.19
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Services-Prepackaged Software",
-   "state_of_incorporation": "Cayman Islands",
-   "hq": "PALO ALTO, CA",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-17T20:03:42+09:00"
   }
  ]
 }
