@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-29T07:29:25+09:00",
+ "updated_at": "2026-12-29T07:34:38+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001213900-26-133175",
+   "company": "EigenQ Holdings, Inc",
+   "ticker": "SVAQ",
+   "cik": 2085659,
+   "form": "425",
+   "items": [],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 59,
+   "summary": "425 1 ea0316788-425_eigenq.htm FORM 425 Filed by EigenQ, Inc. Pursuant to Rule 425 under the Securities Act of 1933, as amended and deemed filed pursuant to Rule 14a-12 under the Securities Exchange Act of 1934, as amended Subject Company: EigenQ Holdings, Inc. (Commission File No. 001-43030) On Dec",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2085659/000121390026133175/0001213900-26-133175-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2085659/000121390026133175/ea0316788-425_eigenq.htm",
+   "filed_at": "2026-12-28T17:29:06-05:00",
+   "filed_kst": "2026-12-29 07:29",
+   "price": 6.93,
+   "change": -3.62,
+   "price_history": [
+    {
+     "date": "2026-12-28",
+     "close": 6.93,
+     "change": -3.62
+    },
+    {
+     "date": "2026-12-24",
+     "close": 7.19,
+     "change": 3.3
+    },
+    {
+     "date": "2026-12-23",
+     "close": 6.96,
+     "change": 1.02
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Services-Prepackaged Software",
+   "state_of_incorporation": "Cayman Islands",
+   "hq": "PALO ALTO, CA",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-29T07:30:58+09:00"
+  },
   {
    "id": "0001437749-26-040778",
    "company": "NRX Pharmaceuticals, Inc.",
@@ -15461,56 +15511,6 @@
     "Non-accelerated filer"
    ],
    "detected_at": "2026-12-17T22:32:52+09:00"
-  },
-  {
-   "id": "0001493152-26-057135",
-   "company": "Zoar Ltd",
-   "ticker": "ZOAR",
-   "cik": 2078148,
-   "form": "6-K",
-   "items": [],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 56,
-   "summary": "In December, we entered into an exclusive distribution agreement with Europa Group Limited, a customer since August 2025, for selected oncology and antiviral APIs in Nigeria and other West African markets.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2078148/000149315226057135/0001493152-26-057135-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2078148/000149315226057135/ex99-1.htm",
-   "filed_at": "2026-12-17T08:30:05-05:00",
-   "filed_kst": "2026-12-17 22:30",
-   "price": 2.5,
-   "change": -0.2,
-   "price_history": [
-    {
-     "date": "2026-12-17",
-     "close": 2.5,
-     "change": -0.2
-    },
-    {
-     "date": "2026-12-16",
-     "close": 2.5,
-     "change": -3.1
-    },
-    {
-     "date": "2026-12-15",
-     "close": 2.58,
-     "change": -10.42
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Pharmaceutical Preparations",
-   "state_of_incorporation": "Cayman Islands",
-   "hq": "KOWLOON",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-17T22:31:09+09:00"
   }
  ]
 }
