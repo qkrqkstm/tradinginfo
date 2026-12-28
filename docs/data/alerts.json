@@ -1,7 +1,60 @@
 {
- "updated_at": "2026-12-28T22:14:39+09:00",
+ "updated_at": "2026-12-28T22:20:02+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001104659-26-140804",
+   "company": "Surgery Partners, Inc.",
+   "ticker": "SGRY",
+   "cik": 1638833,
+   "form": "8-K",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 67,
+   "summary": "EX-99.1 2 tm2632781d1_ex99-1.htm EXHIBIT 99.1 Exhibit 99.1 Surgery Partners’ Special Committee of the Board of Directors Determines Unsolicited Proposal from UnitedHealth Group Reasonably Likely to Result in a “Superior Proposal” BRENTWOOD, Tenn.--(BUSINESS WIRE)--Surgery Partners, Inc. (NASDAQ: SGR",
+   "deal_role": "target",
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1638833/000110465926140804/0001104659-26-140804-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1638833/000110465926140804/tm2632781d1_ex99-1.htm",
+   "filed_at": "2026-12-28T08:15:02-05:00",
+   "filed_kst": "2026-12-28 22:15",
+   "price": 27.75,
+   "change": -0.32,
+   "price_history": [
+    {
+     "date": "2026-12-24",
+     "close": 27.75,
+     "change": -0.32
+    },
+    {
+     "date": "2026-12-23",
+     "close": 27.84,
+     "change": 3.07
+    },
+    {
+     "date": "2026-12-22",
+     "close": 27.01,
+     "change": -0.84
+    }
+   ],
+   "market_cap": 3631953938.0,
+   "shares_outstanding": 130881223.0,
+   "industry": "Services-General Medical & Surgical Hospitals, NEC",
+   "state_of_incorporation": "DE",
+   "hq": "BRENTWOOD, TN",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-28T22:15:57+09:00"
+  },
   {
    "id": "0001213900-26-132814",
    "company": "CorMedix Inc.",
@@ -15502,57 +15555,6 @@
     "Smaller reporting company"
    ],
    "detected_at": "2026-12-17T20:02:04+09:00"
-  },
-  {
-   "id": "0001587523-26-000039",
-   "company": "Knowles Corp",
-   "ticker": "KN",
-   "cik": 1587523,
-   "form": "8-K",
-   "items": [],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입",
-    "파트너십"
-   ],
-   "confidence": 69,
-   "summary": "“Permitted Equity Derivative Transactions” means any forward purchase, accelerated share repurchase, call option, warrant or other derivative transaction, or combination of the foregoing, with respect to the purchase by the Company of its Equity Interests; provided that the terms, conditions and cov",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1587523/000158752326000039/0001587523-26-000039-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1587523/000158752326000039/exhibit101tokn8k121526.htm",
-   "filed_at": "2026-12-16T17:43:03-05:00",
-   "filed_kst": "2026-12-17 07:43",
-   "price": 33.41,
-   "change": 4.93,
-   "price_history": [
-    {
-     "date": "2026-12-16",
-     "close": 33.41,
-     "change": 4.93
-    },
-    {
-     "date": "2026-12-15",
-     "close": 31.84,
-     "change": 0.35
-    },
-    {
-     "date": "2026-12-14",
-     "close": 31.73,
-     "change": -3.11
-    }
-   ],
-   "market_cap": 2830528209.0,
-   "shares_outstanding": 84720988.0,
-   "industry": "Household Audio & Video Equipment",
-   "state_of_incorporation": "DE",
-   "hq": "ITASCA, IL",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-17T20:02:02+09:00"
   }
  ]
 }
