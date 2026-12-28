@@ -1,7 +1,151 @@
 {
- "updated_at": "2026-12-28T21:59:35+09:00",
+ "updated_at": "2026-12-28T22:05:02+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001493152-26-058329",
+   "company": "UTime Ltd",
+   "ticker": "FXHO",
+   "cik": 1789299,
+   "form": "6-K",
+   "items": [],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 56,
+   "summary": "The Subsidiary shall call computing resources on demand, and the cooperation does not involve any equity investment, equipment joint venture contribution, or asset co-ownership.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1789299/000149315226058329/0001493152-26-058329-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1789299/000149315226058329/ex99-1.htm",
+   "filed_at": "2026-12-28T08:00:26-05:00",
+   "filed_kst": "2026-12-28 22:00",
+   "price": 4.11,
+   "change": -9.07,
+   "price_history": [
+    {
+     "date": "2026-12-24",
+     "close": 4.11,
+     "change": -9.07
+    },
+    {
+     "date": "2026-12-23",
+     "close": 4.52,
+     "change": -9.05
+    },
+    {
+     "date": "2026-12-22",
+     "close": 4.97,
+     "change": -9.64
+    }
+   ],
+   "market_cap": 6955859.0,
+   "shares_outstanding": 1692423.0,
+   "industry": "Electronic & Other Electrical Equipment (No Computer Equip)",
+   "state_of_incorporation": "Cayman Islands",
+   "hq": "NANSHAN",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-28T22:01:22+09:00"
+  },
+  {
+   "id": "0001193125-26-509242",
+   "company": "SPACSphere Acquisition Corp.",
+   "ticker": "SSAC",
+   "cik": 2081300,
+   "form": "8-K",
+   "items": [
+    "1.01",
+    "9.01"
+   ],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 59,
+   "summary": "” Capitalized terms used but not otherwise defined in this Amendment have the respective meanings given to them in the Support Agreement (as defined below) or, if not defined therein, in the Business Combination Agreement (as defined below).",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2081300/000119312526509242/0001193125-26-509242-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2081300/000119312526509242/ck0002081300-ex10_2.htm",
+   "filed_at": "2026-12-28T08:00:16-05:00",
+   "filed_kst": "2026-12-28 22:00",
+   "price": 10.25,
+   "change": 0.1,
+   "price_history": [
+    {
+     "date": "2026-12-24",
+     "close": 10.25,
+     "change": 0.1
+    },
+    {
+     "date": "2026-12-23",
+     "close": 10.24,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-22",
+     "close": 10.24,
+     "change": 0.0
+    }
+   ],
+   "market_cap": 186558702.0,
+   "shares_outstanding": 18200849.0,
+   "industry": "Services-Prepackaged Software",
+   "state_of_incorporation": "Cayman Islands",
+   "hq": "SACRAMENTO, CA",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Smaller reporting company",
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-28T22:01:19+09:00"
+  },
+  {
+   "id": "0001493152-26-058327",
+   "company": "MIRA PHARMACEUTICALS, INC.",
+   "ticker": "MIRA",
+   "cik": 1904286,
+   "form": "8-K",
+   "items": [
+    "7.01",
+    "9.01"
+   ],
+   "primary": "임상통과",
+   "primary_key": "clinical",
+   "emoji": "🧪",
+   "types": [
+    "파트너십",
+    "임상통과"
+   ],
+   "confidence": 71,
+   "summary": "Ketamir-2 has successfully completed Phase 1 clinical testing and is advancing toward Phase 2a under an active IND.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1904286/000149315226058327/0001493152-26-058327-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1904286/000149315226058327/ex99-1.htm",
+   "filed_at": "2026-12-28T08:00:25-05:00",
+   "filed_kst": "2026-12-28 22:00",
+   "price": 0.05,
+   "change": -38.63,
+   "price_history": [],
+   "market_cap": 2101104.0,
+   "shares_outstanding": 42022087.0,
+   "industry": "Pharmaceutical Preparations",
+   "state_of_incorporation": "FL",
+   "hq": "MIAMI, FL",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-28T22:01:14+09:00"
+  },
   {
    "id": "0001628280-26-081208",
    "company": "ERICSSON LM TELEPHONE CO",
@@ -15409,165 +15553,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-17T07:08:49+09:00"
-  },
-  {
-   "id": "0001104659-26-137927",
-   "company": "Rezolute, Inc.",
-   "ticker": "RZLT",
-   "cik": 1509261,
-   "form": "8-K",
-   "items": [
-    "7.01",
-    "9.01"
-   ],
-   "primary": "임상통과",
-   "primary_key": "clinical",
-   "emoji": "🧪",
-   "types": [
-    "임상통과",
-    "탑라인결과"
-   ],
-   "confidence": 75,
-   "summary": "EX-99.2 3 tm2632058d1_ex99-2.htm EXHIBIT 99.2 Exhibit 99.2 Phase 3 upLIFT Topline Results December 16, 2026 EX-99.1 2 tm2632058d1_ex99-1.htm EXHIBIT 99.1 Exhibit 99.1 Rezolute Announces Positive Results for the Fully Analyzed Primary Efficacy Endpoint from its Completed Phase 3 upLIFT Study of Ersod",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1509261/000110465926137927/0001104659-26-137927-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1509261/000110465926137927/tm2632058d1_ex99-2.htm",
-   "filed_at": "2026-12-16T17:01:26-05:00",
-   "filed_kst": "2026-12-17 07:01",
-   "price": 4.04,
-   "change": 0.25,
-   "price_history": [
-    {
-     "date": "2026-12-16",
-     "close": 4.04,
-     "change": 0.25
-    },
-    {
-     "date": "2026-12-15",
-     "close": 4.03,
-     "change": -1.95
-    },
-    {
-     "date": "2026-12-14",
-     "close": 4.11,
-     "change": -2.14
-    }
-   ],
-   "market_cap": 390784809.0,
-   "shares_outstanding": 96728913.0,
-   "industry": "Pharmaceutical Preparations",
-   "state_of_incorporation": "NV",
-   "hq": "REDWOOD CITY, CA",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company"
-   ],
-   "detected_at": "2026-12-17T07:02:12+09:00"
-  },
-  {
-   "id": "0001213900-26-130159",
-   "company": "Turbo Energy, S.A.",
-   "ticker": "TURB",
-   "cik": 1963439,
-   "form": "6-K",
-   "items": [],
-   "primary": "주식소각",
-   "primary_key": "retirement",
-   "emoji": "🔥",
-   "types": [
-    "주식소각"
-   ],
-   "confidence": 59,
-   "summary": "Proposal 6 — One-for-Five Reverse Split: To approve the consolidation and cancellation of the shares into which the Company’s share capital is divided at the time of implementation of the resolution, in exchange for newly issued shares at a ratio of one (1) new share for every five (5) existing shar",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1963439/000121390026130159/0001213900-26-130159-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1963439/000121390026130159/ea031579401ex99-1.htm",
-   "filed_at": "2026-12-16T16:48:45-05:00",
-   "filed_kst": "2026-12-17 06:48",
-   "price": 0.74,
-   "change": -2.63,
-   "price_history": [
-    {
-     "date": "2026-12-16",
-     "close": 0.74,
-     "change": -2.63
-    },
-    {
-     "date": "2026-12-15",
-     "close": 0.76,
-     "change": 4.97
-    },
-    {
-     "date": "2026-12-14",
-     "close": 0.72,
-     "change": -2.29
-    }
-   ],
-   "market_cap": 40763418.0,
-   "shares_outstanding": 55085700.0,
-   "industry": "Miscellaneous Electrical Machinery, Equipment & Supplies",
-   "state_of_incorporation": "Spain",
-   "hq": "VALENCIA",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-17T06:49:21+09:00"
-  },
-  {
-   "id": "0001437749-26-040045",
-   "company": "Orchid Island Capital, Inc.",
-   "ticker": "ORC",
-   "cik": 1518621,
-   "form": "8-K",
-   "items": [
-    "8.01",
-    "9.01"
-   ],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입"
-   ],
-   "confidence": 59,
-   "summary": "(the “Company”) (NYSE:ORC) issued a press release announcing that it has repurchased all of the authorized shares under its stock repurchase program, including the 25 million shares added on June 22, 2026.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1518621/000143774926040045/0001437749-26-040045-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1518621/000143774926040045/orc20261215_8k.htm",
-   "filed_at": "2026-12-16T16:46:31-05:00",
-   "filed_kst": "2026-12-17 06:46",
-   "price": 4.96,
-   "change": -2.94,
-   "price_history": [
-    {
-     "date": "2026-12-16",
-     "close": 4.96,
-     "change": -2.94
-    },
-    {
-     "date": "2026-12-15",
-     "close": 5.11,
-     "change": -3.4
-    },
-    {
-     "date": "2026-12-14",
-     "close": 5.29,
-     "change": 2.92
-    }
-   ],
-   "market_cap": 957241114.0,
-   "shares_outstanding": 192992160.0,
-   "industry": "Real Estate Investment Trusts",
-   "state_of_incorporation": "MD",
-   "hq": "VERO BEACH, FL",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-17T06:47:29+09:00"
   }
  ]
 }
