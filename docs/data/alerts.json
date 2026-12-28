@@ -1,7 +1,58 @@
 {
- "updated_at": "2026-12-28T22:54:14+09:00",
+ "updated_at": "2026-12-28T22:59:10+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001178913-26-005884",
+   "company": "IM Cannabis Corp.",
+   "ticker": "IMCC",
+   "cik": 1792030,
+   "form": "6-K",
+   "items": [],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 56,
+   "summary": "The parties intend to structure the cooperation through one or more mutually agreed models, which may include a joint venture, a contractual manufacturing arrangement, or a jointly owned company.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326005884/0001178913-26-005884-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1792030/000117891326005884/exhibit_99-1.htm",
+   "filed_at": "2026-12-28T08:55:07-05:00",
+   "filed_kst": "2026-12-28 22:55",
+   "price": 0.28,
+   "change": 0.11,
+   "price_history": [
+    {
+     "date": "2026-12-28",
+     "close": 0.28,
+     "change": 0.11
+    },
+    {
+     "date": "2026-12-24",
+     "close": 0.28,
+     "change": -9.35
+    },
+    {
+     "date": "2026-12-23",
+     "close": 0.31,
+     "change": -8.82
+    }
+   ],
+   "market_cap": 1650547.0,
+   "shares_outstanding": 5894812.0,
+   "industry": "Medicinal Chemicals & Botanical Products",
+   "state_of_incorporation": "British Columbia, Canada",
+   "hq": "CENTRAL DISTRICT, L3",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-28T22:56:02+09:00"
+  },
   {
    "id": "0001493152-26-058343",
    "company": "AIAI Holdings Corp",
@@ -15488,62 +15539,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-17T20:03:16+09:00"
-  },
-  {
-   "id": "0001104659-26-137989",
-   "company": "Swarmer, Inc",
-   "ticker": "SWMR",
-   "cik": 2092574,
-   "form": "8-K",
-   "items": [
-    "1.01",
-    "8.01",
-    "9.01"
-   ],
-   "primary": "대형계약",
-   "primary_key": "contract",
-   "emoji": "📝",
-   "types": [
-    "대형계약"
-   ],
-   "confidence": 55,
-   "summary": "As a result of these agreements, the Company is no longer obligated to pay the $2.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2092574/000110465926137989/0001104659-26-137989-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2092574/000110465926137989/tm2632004d1_8k.htm",
-   "filed_at": "2026-12-16T21:16:12-05:00",
-   "filed_kst": "2026-12-17 11:16",
-   "price": 5.66,
-   "change": -8.12,
-   "price_history": [
-    {
-     "date": "2026-12-16",
-     "close": 5.66,
-     "change": -8.12
-    },
-    {
-     "date": "2026-12-15",
-     "close": 6.16,
-     "change": 0.16
-    },
-    {
-     "date": "2026-12-14",
-     "close": 6.15,
-     "change": 1.15
-    }
-   ],
-   "market_cap": 109816871.0,
-   "shares_outstanding": 19402274.0,
-   "industry": "Services-Prepackaged Software",
-   "state_of_incorporation": "DE",
-   "hq": "AUSTIN, TX",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-17T20:03:14+09:00"
   }
  ]
 }
