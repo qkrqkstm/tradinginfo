@@ -1,7 +1,58 @@
 {
- "updated_at": "2026-12-29T07:09:17+09:00",
+ "updated_at": "2026-12-29T07:14:41+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001493152-26-058503",
+   "company": "OFA Group",
+   "ticker": "OFAL",
+   "cik": 2036307,
+   "form": "8-K",
+   "items": [],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A",
+    "파트너십"
+   ],
+   "confidence": 65,
+   "summary": "The Holders hold, or have agreed to acquire, all of the Preferred Shares that are issued and outstanding or committed to be issued.",
+   "deal_role": "acquirer",
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2036307/000149315226058503/0001493152-26-058503-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2036307/000149315226058503/ex10-1.htm",
+   "filed_at": "2026-12-28T17:12:06-05:00",
+   "filed_kst": "2026-12-29 07:12",
+   "price": 1.4,
+   "change": -6.04,
+   "price_history": [
+    {
+     "date": "2026-12-28",
+     "close": 1.4,
+     "change": -6.04
+    },
+    {
+     "date": "2026-12-24",
+     "close": 1.49,
+     "change": 5.67
+    },
+    {
+     "date": "2026-12-23",
+     "close": 1.41,
+     "change": -6.0
+    }
+   ],
+   "market_cap": 36918729.0,
+   "shares_outstanding": 26370521.0,
+   "industry": "Services-Engineering Services",
+   "state_of_incorporation": "Cayman Islands",
+   "hq": "ROLLING HILLS, CA",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-29T07:13:05+09:00"
+  },
   {
    "id": "0001829126-26-013859",
    "company": "Southland Holdings, Inc.",
@@ -15453,60 +15504,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-17T22:15:43+09:00"
-  },
-  {
-   "id": "0001753926-26-002442",
-   "company": "CLEARONE INC",
-   "ticker": "CLRO",
-   "cik": 840715,
-   "form": "8-K",
-   "items": [
-    "7.01",
-    "9.01"
-   ],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 59,
-   "summary": "The parties signed the merger agreement on July 1, 2026 (the “Agreement”).",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/840715/000175392626002442/0001753926-26-002442-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/840715/000175392626002442/ex991_1.htm",
-   "filed_at": "2026-12-17T08:05:11-05:00",
-   "filed_kst": "2026-12-17 22:05",
-   "price": 3.82,
-   "change": 1.06,
-   "price_history": [
-    {
-     "date": "2026-12-16",
-     "close": 3.82,
-     "change": 1.06
-    },
-    {
-     "date": "2026-12-15",
-     "close": 3.78,
-     "change": -2.33
-    },
-    {
-     "date": "2026-12-14",
-     "close": 3.87,
-     "change": -2.03
-    }
-   ],
-   "market_cap": 10220074.0,
-   "shares_outstanding": 2675412.0,
-   "industry": "Telephone & Telegraph Apparatus",
-   "state_of_incorporation": "NV",
-   "hq": "WEST JORDAN, UT",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company"
-   ],
-   "detected_at": "2026-12-17T22:06:04+09:00"
   }
  ]
 }
