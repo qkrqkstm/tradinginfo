@@ -1,7 +1,62 @@
 {
- "updated_at": "2026-12-28T22:44:42+09:00",
+ "updated_at": "2026-12-28T22:49:14+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001493152-26-058343",
+   "company": "AIAI Holdings Corp",
+   "ticker": "AIAI",
+   "cik": 2096362,
+   "form": "8-K",
+   "items": [
+    "7.01",
+    "9.01"
+   ],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입",
+    "파트너십"
+   ],
+   "confidence": 65,
+   "summary": "As we execute on that foundation, we are advancing capital-allocation and growth initiatives, positioning the Company for a stock buyback program , a dividend program (once we achieve sustainable free cash flow), and acquiring further assets from M42 .",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2096362/000149315226058343/0001493152-26-058343-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2096362/000149315226058343/ex99-1.htm",
+   "filed_at": "2026-12-28T08:46:02-05:00",
+   "filed_kst": "2026-12-28 22:46",
+   "price": 0.41,
+   "change": 0.78,
+   "price_history": [
+    {
+     "date": "2026-12-28",
+     "close": 0.41,
+     "change": 0.78
+    },
+    {
+     "date": "2026-12-24",
+     "close": 0.41,
+     "change": -12.77
+    },
+    {
+     "date": "2026-12-23",
+     "close": 0.47,
+     "change": 4.44
+    }
+   ],
+   "market_cap": 29652856.0,
+   "shares_outstanding": 72324040.0,
+   "industry": "Services-Computer Processing & Data Preparation",
+   "state_of_incorporation": "DE",
+   "hq": "DALLAS, TX",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-28T22:46:40+09:00"
+  },
   {
    "id": "0001213900-26-132830",
    "company": "Fangdd Network Group Ltd.",
@@ -15489,59 +15544,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-17T20:03:14+09:00"
-  },
-  {
-   "id": "0001193125-26-499617",
-   "company": "Capital Bancorp Inc",
-   "ticker": "CBNK",
-   "cik": 1419536,
-   "form": "425",
-   "items": [
-    "8.01",
-    "9.01"
-   ],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 59,
-   "summary": "The Merger: Joining a Larger, More Diversified Franchise On September 29, 2026, Capital entered into an Agreement and Plan of Merger with Peoples, a Marietta, Ohio-based financial holding company with total assets of approximately $9.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1419536/000119312526499617/0001193125-26-499617-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1419536/000119312526499617/d128753dex991.htm",
-   "filed_at": "2026-12-16T17:31:28-05:00",
-   "filed_kst": "2026-12-17 07:31",
-   "price": 35.02,
-   "change": -0.57,
-   "price_history": [
-    {
-     "date": "2026-12-16",
-     "close": 35.02,
-     "change": -0.57
-    },
-    {
-     "date": "2026-12-15",
-     "close": 35.22,
-     "change": -2.41
-    },
-    {
-     "date": "2026-12-14",
-     "close": 36.09,
-     "change": -1.39
-    }
-   ],
-   "market_cap": 572478699.0,
-   "shares_outstanding": 16347193.0,
-   "industry": "National Commercial Banks",
-   "state_of_incorporation": "MD",
-   "hq": "Rockville, MD",
-   "entity_category": [
-    "Accelerated filer"
-   ],
-   "detected_at": "2026-12-17T20:02:26+09:00"
   }
  ]
 }
