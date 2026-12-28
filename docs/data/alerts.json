@@ -1,7 +1,110 @@
 {
- "updated_at": "2026-12-29T01:54:43+09:00",
+ "updated_at": "2026-12-29T01:59:39+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001104659-26-140881",
+   "company": "BANCO BILBAO VIZCAYA ARGENTARIA, S.A.",
+   "ticker": "BBVA",
+   "cik": 842180,
+   "form": "6-K",
+   "items": [],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 59,
+   "summary": "6-K 1 tm2631568d1_6k.htm FORM 6-K UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, D.C. 20549 FORM 6-K REPORT OF FOREIGN ISSUER PURSUANT TO RULE 13a-16 OR 15d-16 UNDER THE SECURITIES EXCHANGE ACT OF 1934 For the month of December, 2026 Commission file number: 1-10110 BANCO BILBAO VIZCAYA",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/842180/000110465926140881/0001104659-26-140881-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/842180/000110465926140881/tm2631568d1_6k.htm",
+   "filed_at": "2026-12-28T11:58:53-05:00",
+   "filed_kst": "2026-12-29 01:58",
+   "price": 23.25,
+   "change": -0.41,
+   "price_history": [
+    {
+     "date": "2026-12-28",
+     "close": 23.25,
+     "change": -0.41
+    },
+    {
+     "date": "2026-12-24",
+     "close": 23.35,
+     "change": 0.78
+    },
+    {
+     "date": "2026-12-23",
+     "close": 23.17,
+     "change": 0.09
+    }
+   ],
+   "market_cap": 132733522275.0,
+   "shares_outstanding": 5708968700.0,
+   "industry": "Commercial Banks, NEC",
+   "state_of_incorporation": null,
+   "hq": "MADRID, U3",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-29T01:59:38+09:00"
+  },
+  {
+   "id": "0001213900-26-132914",
+   "company": "Silver Pegasus Acquisition Corp.",
+   "ticker": "SPEG",
+   "cik": 2028735,
+   "form": "8-K",
+   "items": [
+    "1.01",
+    "9.01"
+   ],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 59,
+   "summary": "(the “ Company ”) entered into a business combination agreement (the “ Business Combination Agreement ”) with International Battery Company, Inc.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2028735/000121390026132914/0001213900-26-132914-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2028735/000121390026132914/ea031668601ex10-1.htm",
+   "filed_at": "2026-12-28T11:58:07-05:00",
+   "filed_kst": "2026-12-29 01:58",
+   "price": 10.52,
+   "change": 0.29,
+   "price_history": [
+    {
+     "date": "2026-12-28",
+     "close": 10.52,
+     "change": 0.29
+    },
+    {
+     "date": "2026-12-24",
+     "close": 10.49,
+     "change": -0.29
+    },
+    {
+     "date": "2026-12-23",
+     "close": 10.52,
+     "change": 0.1
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Blank Checks",
+   "state_of_incorporation": null,
+   "hq": "SANTA CLARA, CA",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-29T01:59:06+09:00"
+  },
   {
    "id": "0001104659-26-140824",
    "company": "Eagle Nuclear Energy Corp.",
@@ -15435,109 +15538,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-17T20:03:42+09:00"
-  },
-  {
-   "id": "0001292814-26-005570",
-   "company": "ECOPETROL S.A.",
-   "ticker": "EC",
-   "cik": 1444406,
-   "form": "6-K",
-   "items": [],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 56,
-   "summary": "Ecopetrol will mobilize resources through internally generated cash flow, efficiency initiatives, strategic partnerships, and the potential divestment of non-core assets, subject to market conditions and applicable approvals.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1444406/000129281426005570/0001292814-26-005570-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1444406/000129281426005570/ex99-1.htm",
-   "filed_at": "2026-12-16T21:24:46-05:00",
-   "filed_kst": "2026-12-17 11:24",
-   "price": 12.29,
-   "change": 0.99,
-   "price_history": [
-    {
-     "date": "2026-12-16",
-     "close": 12.29,
-     "change": 0.99
-    },
-    {
-     "date": "2026-12-15",
-     "close": 12.17,
-     "change": -1.62
-    },
-    {
-     "date": "2026-12-14",
-     "close": 12.37,
-     "change": -2.83
-    }
-   ],
-   "market_cap": 505324177740.0,
-   "shares_outstanding": 41116694690.0,
-   "industry": "Crude Petroleum & Natural Gas",
-   "state_of_incorporation": "Colombia",
-   "hq": "BOGOTA",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-17T20:03:23+09:00"
-  },
-  {
-   "id": "0001564708-26-000284",
-   "company": "NEWS CORP",
-   "ticker": "NWS",
-   "cik": 1564708,
-   "form": "8-K",
-   "items": [
-    "8.01",
-    "9.01"
-   ],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입"
-   ],
-   "confidence": 59,
-   "summary": "As previously reported, under News Corporation's (the \"Company's\") stock repurchase program (the \"Repurchase Program\"), the Company is authorized to acquire from time to time up to $1 billion in the aggregate of the Company's outstanding shares of Class A common stock and Class B common stock.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000284/0001564708-26-000284-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000284/appendix3cclassa20261216.htm",
-   "filed_at": "2026-12-16T19:32:39-05:00",
-   "filed_kst": "2026-12-17 09:32",
-   "price": 28.96,
-   "change": -0.31,
-   "price_history": [
-    {
-     "date": "2026-12-16",
-     "close": 28.96,
-     "change": -0.31
-    },
-    {
-     "date": "2026-12-15",
-     "close": 29.05,
-     "change": -0.51
-    },
-    {
-     "date": "2026-12-14",
-     "close": 29.2,
-     "change": -0.41
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Newspapers: Publishing or  Publishing & Printing",
-   "state_of_incorporation": "DE",
-   "hq": "NEW YORK, NY",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-17T20:03:20+09:00"
   }
  ]
 }
