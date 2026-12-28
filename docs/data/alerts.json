@@ -1,7 +1,59 @@
 {
- "updated_at": "2026-12-29T04:14:38+09:00",
+ "updated_at": "2026-12-29T04:19:31+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001213900-26-133017",
+   "company": "CN Healthy Food Tech Group Corp.",
+   "ticker": "UCFI",
+   "cik": 1901203,
+   "form": "8-K",
+   "items": [
+    "1.01"
+   ],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 56,
+   "summary": "8 Independent parties: this Agreement does not constitute a partnership, joint venture or agency relationship among the parties, and no party may make commitments or assume obligations in the name of another party.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1901203/000121390026133017/0001213900-26-133017-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1901203/000121390026133017/ea031637901ex10-1.htm",
+   "filed_at": "2026-12-28T14:15:35-05:00",
+   "filed_kst": "2026-12-29 04:15",
+   "price": 5.51,
+   "change": 0.02,
+   "price_history": [
+    {
+     "date": "2026-12-28",
+     "close": 5.51,
+     "change": 0.02
+    },
+    {
+     "date": "2026-12-24",
+     "close": 5.51,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-23",
+     "close": 5.51,
+     "change": 0.0
+    }
+   ],
+   "market_cap": 287814756.0,
+   "shares_outstanding": 52234983.0,
+   "industry": "Food and Kindred Products",
+   "state_of_incorporation": "DE",
+   "hq": "TOLUCA LAKE, CA",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-29T04:16:41+09:00"
+  },
   {
    "id": "0001213900-26-132917",
    "company": "Silver Pegasus Acquisition Corp.",
@@ -15488,59 +15540,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-17T20:23:46+09:00"
-  },
-  {
-   "id": "0001493152-26-057103",
-   "company": "SBC Medical Group Holdings Inc",
-   "ticker": "SBC",
-   "cik": 1930313,
-   "form": "8-K",
-   "items": [
-    "1.01",
-    "5.02"
-   ],
-   "primary": "지수편입",
-   "primary_key": "index",
-   "emoji": "📈",
-   "types": [
-    "지수편입"
-   ],
-   "confidence": 57,
-   "summary": "In September 2024, the Company was listed on Nasdaq, and in June 2025, it was selected for inclusion in the Russell 3000® Index, a broad benchmark of the U.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1930313/000149315226057103/0001493152-26-057103-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1930313/000149315226057103/ex99-1.htm",
-   "filed_at": "2026-12-17T06:04:45-05:00",
-   "filed_kst": "2026-12-17 20:04",
-   "price": 6.05,
-   "change": -4.12,
-   "price_history": [
-    {
-     "date": "2026-12-16",
-     "close": 6.05,
-     "change": -4.12
-    },
-    {
-     "date": "2026-12-15",
-     "close": 6.31,
-     "change": -3.81
-    },
-    {
-     "date": "2026-12-14",
-     "close": 6.56,
-     "change": 2.18
-    }
-   ],
-   "market_cap": 622224005.0,
-   "shares_outstanding": 102846943.0,
-   "industry": "Services-Offices & Clinics of  Doctors of  Medicine",
-   "state_of_incorporation": "DE",
-   "hq": "IRVINE, CA",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-17T20:05:30+09:00"
   }
  ]
 }
