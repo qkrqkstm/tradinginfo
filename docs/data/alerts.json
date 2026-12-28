@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-29T06:14:37+09:00",
+ "updated_at": "2026-12-29T06:19:42+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001628280-26-081280",
+   "company": "Criteo S.A.",
+   "ticker": "CRTO",
+   "cik": 1576427,
+   "form": "8-K",
+   "items": [],
+   "primary": "주식소각",
+   "primary_key": "retirement",
+   "emoji": "🔥",
+   "types": [
+    "주식소각"
+   ],
+   "confidence": 59,
+   "summary": "8 Acquisition, holding and cancellation of own shares 8.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1576427/000162828026081280/0001628280-26-081280-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1576427/000162828026081280/criteo-exhibit318xk122826.htm",
+   "filed_at": "2026-12-28T16:19:12-05:00",
+   "filed_kst": "2026-12-29 06:19",
+   "price": 26.53,
+   "change": -0.38,
+   "price_history": [
+    {
+     "date": "2026-12-28",
+     "close": 26.53,
+     "change": -0.38
+    },
+    {
+     "date": "2026-12-24",
+     "close": 26.63,
+     "change": 0.11
+    },
+    {
+     "date": "2026-12-23",
+     "close": 26.6,
+     "change": -0.3
+    }
+   ],
+   "market_cap": 1305659067.0,
+   "shares_outstanding": 49214439.0,
+   "industry": "Services-Advertising Agencies",
+   "state_of_incorporation": "Luxembourg",
+   "hq": "LUXEMBOURG",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-29T06:19:40+09:00"
+  },
   {
    "id": "0001213900-26-133100",
    "company": "Silicon Valley Acquisition Corp.",
@@ -15481,60 +15531,6 @@
     "Smaller reporting company"
    ],
    "detected_at": "2026-12-17T21:02:14+09:00"
-  },
-  {
-   "id": "0001437749-26-040091",
-   "company": "Investar Holding Corp",
-   "ticker": "ISTR",
-   "cik": 1602658,
-   "form": "8-K",
-   "items": [
-    "8.01",
-    "9.01"
-   ],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입"
-   ],
-   "confidence": 59,
-   "summary": "01 Other Events On December 17, 2026, Investar Holding Corporation (the “Company”) issued a press release announcing that its Board of Directors authorized a new share repurchase program permitting the repurchase of up to 685,000 shares of its common stock, which replaces and terminates, effective D",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1602658/000143774926040091/0001437749-26-040091-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1602658/000143774926040091/istr20261214_8k.htm",
-   "filed_at": "2026-12-17T07:00:19-05:00",
-   "filed_kst": "2026-12-17 21:00",
-   "price": 23.84,
-   "change": 0.34,
-   "price_history": [
-    {
-     "date": "2026-12-16",
-     "close": 23.84,
-     "change": 0.34
-    },
-    {
-     "date": "2026-12-15",
-     "close": 23.76,
-     "change": -1.21
-    },
-    {
-     "date": "2026-12-14",
-     "close": 24.05,
-     "change": -2.55
-    }
-   ],
-   "market_cap": 327366088.0,
-   "shares_outstanding": 13731799.0,
-   "industry": "State Commercial Banks",
-   "state_of_incorporation": "LA",
-   "hq": "BATON ROUGE, LA",
-   "entity_category": [
-    "Accelerated filer",
-    "Smaller reporting company"
-   ],
-   "detected_at": "2026-12-17T21:01:35+09:00"
   }
  ]
 }
