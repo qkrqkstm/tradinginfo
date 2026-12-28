@@ -1,7 +1,60 @@
 {
- "updated_at": "2026-12-28T23:14:31+09:00",
+ "updated_at": "2026-12-28T23:19:47+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0000810136-26-000013",
+   "company": "PHOTRONICS INC",
+   "ticker": "PLAB",
+   "cik": 810136,
+   "form": "8-K",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 63,
+   "summary": "(the “Company”) issued a press release announcing its Board of Directors authorized the repurchase of up to an additional $50 million of the Company’s common stock.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/810136/000081013626000013/0000810136-26-000013-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/810136/000081013626000013/plab-20261222.htm",
+   "filed_at": "2026-12-28T09:17:02-05:00",
+   "filed_kst": "2026-12-28 23:17",
+   "price": 19.02,
+   "change": -0.16,
+   "price_history": [
+    {
+     "date": "2026-12-24",
+     "close": 19.02,
+     "change": -0.16
+    },
+    {
+     "date": "2026-12-23",
+     "close": 19.05,
+     "change": 1.49
+    },
+    {
+     "date": "2026-12-22",
+     "close": 18.77,
+     "change": -5.15
+    }
+   ],
+   "market_cap": 1117575030.0,
+   "shares_outstanding": 58757888.0,
+   "industry": "Semiconductors & Related Devices",
+   "state_of_incorporation": "CT",
+   "hq": "BROOKFIELD, CT",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-28T23:17:44+09:00"
+  },
   {
    "id": "0001178913-26-005884",
    "company": "IM Cannabis Corp.",
@@ -15486,59 +15539,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-17T20:03:19+09:00"
-  },
-  {
-   "id": "0001069157-26-000053",
-   "company": "EAST WEST BANCORP INC",
-   "ticker": "EWBC",
-   "cik": 1069157,
-   "form": "8-K",
-   "items": [
-    "8.01",
-    "9.01"
-   ],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입"
-   ],
-   "confidence": 63,
-   "summary": "(the “Company”) announced that its Board of Directors (the “Board”) authorized the repurchase of up to $500 million of the Company’s common stock, par value $0.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1069157/000106915726000053/0001069157-26-000053-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1069157/000106915726000053/ewbc-20261216.htm",
-   "filed_at": "2026-12-16T21:14:32-05:00",
-   "filed_kst": "2026-12-17 11:14",
-   "price": 110.8,
-   "change": -0.0,
-   "price_history": [
-    {
-     "date": "2026-12-17",
-     "close": 110.8,
-     "change": -0.0
-    },
-    {
-     "date": "2026-12-16",
-     "close": 110.8,
-     "change": 2.14
-    },
-    {
-     "date": "2026-12-15",
-     "close": 108.48,
-     "change": -1.79
-    }
-   ],
-   "market_cap": 15183735167.0,
-   "shares_outstanding": 137037321.0,
-   "industry": "State Commercial Banks",
-   "state_of_incorporation": "DE",
-   "hq": "PASADENA, CA",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-17T20:03:16+09:00"
   }
  ]
 }
