@@ -1,7 +1,62 @@
 {
- "updated_at": "2026-12-30T07:19:28+09:00",
+ "updated_at": "2026-12-30T07:24:41+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001213900-26-133627",
+   "company": "McKinley Acquisition Corp",
+   "ticker": "MKLY",
+   "cik": 2067592,
+   "form": "8-K",
+   "items": [
+    "1.01",
+    "9.01"
+   ],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 59,
+   "summary": "1 DATED AS OF DECEMBER 21, 2026, TO BUSINESS COMBINATION AGREEMENT, DATED AS OF JULY 30, 2026, BY AND AMONG MCKINLEY ACQUISITION CORPORATION, MCKINLEY ACQUISITION MERGER SUB INC.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2067592/000121390026133627/0001213900-26-133627-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2067592/000121390026133627/ea031691001ex2-1.htm",
+   "filed_at": "2026-12-29T17:23:32-05:00",
+   "filed_kst": "2026-12-30 07:23",
+   "price": 10.43,
+   "change": 0.0,
+   "price_history": [
+    {
+     "date": "2026-12-29",
+     "close": 10.43,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-28",
+     "close": 10.43,
+     "change": 0.29
+    },
+    {
+     "date": "2026-12-24",
+     "close": 10.4,
+     "change": 0.0
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Services-Prepackaged Software",
+   "state_of_incorporation": "Cayman Islands",
+   "hq": "NEEDHAM, MA",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Smaller reporting company",
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-30T07:24:40+09:00"
+  },
   {
    "id": "0000950103-26-019928",
    "company": "Baldwin Insurance Group, Inc.",
@@ -15471,58 +15526,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-18T07:14:36+09:00"
-  },
-  {
-   "id": "0001193125-26-501541",
-   "company": "SPACSphere Acquisition Corp.",
-   "ticker": "SSAC",
-   "cik": 2081300,
-   "form": "425",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 59,
-   "summary": "\" As previously announced, Mobilewalla has entered into a business combination agreement with SPACSphere Acquisition Corp.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2081300/000119312526501541/0001193125-26-501541-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2081300/000119312526501541/project_superman_425_121.htm",
-   "filed_at": "2026-12-17T17:10:48-05:00",
-   "filed_kst": "2026-12-18 07:10",
-   "price": 10.23,
-   "change": 0.0,
-   "price_history": [
-    {
-     "date": "2026-12-17",
-     "close": 10.23,
-     "change": 0.0
-    },
-    {
-     "date": "2026-12-16",
-     "close": 10.23,
-     "change": 0.0
-    },
-    {
-     "date": "2026-12-15",
-     "close": 10.23,
-     "change": 0.1
-    }
-   ],
-   "market_cap": 186194685.0,
-   "shares_outstanding": 18200849.0,
-   "industry": "Services-Prepackaged Software",
-   "state_of_incorporation": "Cayman Islands",
-   "hq": "SACRAMENTO, CA",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-18T07:11:36+09:00"
   }
  ]
 }
