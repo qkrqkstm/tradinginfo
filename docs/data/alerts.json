@@ -1,7 +1,62 @@
 {
- "updated_at": "2026-12-29T22:59:29+09:00",
+ "updated_at": "2026-12-29T23:04:55+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001753926-26-002511",
+   "company": "CLEARONE INC",
+   "ticker": "CLRO",
+   "cik": 840715,
+   "form": "8-K",
+   "items": [
+    "7.01",
+    "9.01"
+   ],
+   "primary": "FDA",
+   "primary_key": "fda",
+   "emoji": "🏛️",
+   "types": [
+    "M&A",
+    "FDA"
+   ],
+   "confidence": 75,
+   "summary": "The device received FDA approval and launched commercially in the United States.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/840715/000175392626002511/0001753926-26-002511-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/840715/000175392626002511/ex991_1.htm",
+   "filed_at": "2026-12-29T09:00:17-05:00",
+   "filed_kst": "2026-12-29 23:00",
+   "price": 3.87,
+   "change": -11.44,
+   "price_history": [
+    {
+     "date": "2026-12-28",
+     "close": 3.87,
+     "change": -11.44
+    },
+    {
+     "date": "2026-12-24",
+     "close": 4.37,
+     "change": -19.67
+    },
+    {
+     "date": "2026-12-23",
+     "close": 5.44,
+     "change": 37.03
+    }
+   ],
+   "market_cap": 10353844.0,
+   "shares_outstanding": 2675412.0,
+   "industry": "Telephone & Telegraph Apparatus",
+   "state_of_incorporation": "NV",
+   "hq": "WEST JORDAN, UT",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Smaller reporting company"
+   ],
+   "detected_at": "2026-12-29T23:00:57+09:00"
+  },
   {
    "id": "0001104659-26-141168",
    "company": "Origin Agritech LTD",
@@ -15465,57 +15520,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-18T06:10:31+09:00"
-  },
-  {
-   "id": "0001193125-26-501291",
-   "company": "AMDOCS LTD",
-   "ticker": "DOX",
-   "cik": 1062579,
-   "form": "6-K",
-   "items": [],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십",
-    "배당"
-   ],
-   "confidence": 64,
-   "summary": "Hortig previously served as Group President of the Americas Business Group from May 2018 to March 30, 2026, where he led Amdocs’ largest region by deepening relationships with major customers, driving growth initiatives, and expanding strategic partnerships.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1062579/000119312526501291/0001193125-26-501291-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1062579/000119312526501291/proxy_-_agm_2027.htm",
-   "filed_at": "2026-12-17T16:05:02-05:00",
-   "filed_kst": "2026-12-18 06:05",
-   "price": 44.98,
-   "change": 2.53,
-   "price_history": [
-    {
-     "date": "2026-12-17",
-     "close": 44.98,
-     "change": 2.53
-    },
-    {
-     "date": "2026-12-16",
-     "close": 43.87,
-     "change": -0.99
-    },
-    {
-     "date": "2026-12-15",
-     "close": 44.31,
-     "change": 3.09
-    }
-   ],
-   "market_cap": 4625438460.0,
-   "shares_outstanding": 102833225.0,
-   "industry": "Services-Computer Programming Services",
-   "state_of_incorporation": "United Kingdom",
-   "hq": "ST. PETER PORT",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-18T06:06:08+09:00"
   }
  ]
 }
