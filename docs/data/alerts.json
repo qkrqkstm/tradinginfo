@@ -1,7 +1,62 @@
 {
- "updated_at": "2026-12-30T07:24:41+09:00",
+ "updated_at": "2026-12-30T07:29:12+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001213900-26-133629",
+   "company": "McKinley Acquisition Corp",
+   "ticker": "MKLY",
+   "cik": 2067592,
+   "form": "425",
+   "items": [
+    "1.01",
+    "9.01"
+   ],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 59,
+   "summary": "1 DATED AS OF DECEMBER 21, 2026, TO BUSINESS COMBINATION AGREEMENT, DATED AS OF JULY 30, 2026, BY AND AMONG MCKINLEY ACQUISITION CORPORATION, MCKINLEY ACQUISITION MERGER SUB INC.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2067592/000121390026133629/0001213900-26-133629-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2067592/000121390026133629/ea031691001ex2-1.htm",
+   "filed_at": "2026-12-29T17:24:33-05:00",
+   "filed_kst": "2026-12-30 07:24",
+   "price": 10.43,
+   "change": 0.0,
+   "price_history": [
+    {
+     "date": "2026-12-29",
+     "close": 10.43,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-28",
+     "close": 10.43,
+     "change": 0.29
+    },
+    {
+     "date": "2026-12-24",
+     "close": 10.4,
+     "change": 0.0
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Services-Prepackaged Software",
+   "state_of_incorporation": "Cayman Islands",
+   "hq": "NEEDHAM, MA",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Smaller reporting company",
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-30T07:25:40+09:00"
+  },
   {
    "id": "0001213900-26-133627",
    "company": "McKinley Acquisition Corp",
@@ -15472,60 +15527,6 @@
     "Smaller reporting company"
    ],
    "detected_at": "2026-12-18T07:27:22+09:00"
-  },
-  {
-   "id": "0001070235-26-000164",
-   "company": "BLACKBERRY Ltd",
-   "ticker": "BB",
-   "cik": 1070235,
-   "form": "8-K",
-   "items": [
-    "2.02",
-    "9.01"
-   ],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십",
-    "가이던스상향"
-   ],
-   "confidence": 64,
-   "summary": "• QNX and Valeo announced a strategic collaboration integrating QNX® OS for Safety into Valeo’s next-generation front-view smart camera platform, which has secured design wins with multiple automakers in China.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1070235/000107023526000164/0001070235-26-000164-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1070235/000107023526000164/q3fy27ex-991.htm",
-   "filed_at": "2026-12-17T17:13:48-05:00",
-   "filed_kst": "2026-12-18 07:13",
-   "price": 11.71,
-   "change": 2.36,
-   "price_history": [
-    {
-     "date": "2026-12-17",
-     "close": 11.71,
-     "change": 2.36
-    },
-    {
-     "date": "2026-12-16",
-     "close": 11.44,
-     "change": 2.51
-    },
-    {
-     "date": "2026-12-15",
-     "close": 11.16,
-     "change": 4.69
-    }
-   ],
-   "market_cap": 6874147987.0,
-   "shares_outstanding": 587032279.0,
-   "industry": "Services-Prepackaged Software",
-   "state_of_incorporation": null,
-   "hq": "WATERLOO, A6",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-18T07:14:36+09:00"
   }
  ]
 }
