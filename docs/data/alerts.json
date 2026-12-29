@@ -1,7 +1,61 @@
 {
- "updated_at": "2026-12-30T03:05:00+09:00",
+ "updated_at": "2026-12-30T03:09:14+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001213900-26-133423",
+   "company": "Quanome Technologies, Inc.",
+   "ticker": "QNME",
+   "cik": 1996192,
+   "form": "8-K",
+   "items": [
+    "7.01",
+    "9.01"
+   ],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십",
+    "대형계약"
+   ],
+   "confidence": 66,
+   "summary": "“Our business development team has done an excellent job securing our first enterprise-level client and signing a letter of intent with a second, representing over $300 million in aggregate potential contract value from multi-year service agreements.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1996192/000121390026133423/0001213900-26-133423-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1996192/000121390026133423/ea031682901ex99-1htm.htm",
+   "filed_at": "2026-12-29T13:05:43-05:00",
+   "filed_kst": "2026-12-30 03:05",
+   "price": 2.85,
+   "change": 8.37,
+   "price_history": [
+    {
+     "date": "2026-12-29",
+     "close": 2.85,
+     "change": 8.37
+    },
+    {
+     "date": "2026-12-28",
+     "close": 2.63,
+     "change": -4.71
+    },
+    {
+     "date": "2026-12-24",
+     "close": 2.76,
+     "change": -4.5
+    }
+   ],
+   "market_cap": 99662836.0,
+   "shares_outstanding": 34969416.0,
+   "industry": "Arrangement of  Transportation of  Freight & Cargo",
+   "state_of_incorporation": "NV",
+   "hq": "ITASCA, IL",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-30T03:06:20+09:00"
+  },
   {
    "id": "0001468091-26-000057",
    "company": "VEON Ltd.",
@@ -15462,61 +15516,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-18T06:26:47+09:00"
-  },
-  {
-   "id": "0001140361-26-048584",
-   "company": "Cherry Hill Mortgage Investment Corp",
-   "ticker": "CHMI",
-   "cik": 1571776,
-   "form": "8-K",
-   "items": [
-    "5.07",
-    "7.01",
-    "9.01"
-   ],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 55,
-   "summary": "The merger is expected to close on Monday, December 21, 2026, subject to the satisfaction of the remaining customary closing conditions set forth in the merger agreement and discussed in the joint proxy statement/prospectus filed with the SEC on October 8, 2026.",
-   "deal_role": "target",
-   "is_followup": true,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1571776/000114036126048584/0001140361-26-048584-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1571776/000114036126048584/ef20088101_ex99-1.htm",
-   "filed_at": "2026-12-17T16:21:42-05:00",
-   "filed_kst": "2026-12-18 06:21",
-   "price": 2.11,
-   "change": 4.98,
-   "price_history": [
-    {
-     "date": "2026-12-17",
-     "close": 2.11,
-     "change": 4.98
-    },
-    {
-     "date": "2026-12-16",
-     "close": 2.01,
-     "change": -0.5
-    },
-    {
-     "date": "2026-12-15",
-     "close": 2.02,
-     "change": -7.34
-    }
-   ],
-   "market_cap": 77959001.0,
-   "shares_outstanding": 36947394.0,
-   "industry": "Real Estate Investment Trusts",
-   "state_of_incorporation": "MD",
-   "hq": "TINTON FALLS, NJ",
-   "entity_category": [
-    "Accelerated filer",
-    "Smaller reporting company"
-   ],
-   "detected_at": "2026-12-18T06:22:35+09:00"
   }
  ]
 }
