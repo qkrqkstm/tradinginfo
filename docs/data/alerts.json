@@ -1,7 +1,60 @@
 {
- "updated_at": "2026-12-30T06:59:50+09:00",
+ "updated_at": "2026-12-30T07:04:56+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0000950103-26-019928",
+   "company": "Baldwin Insurance Group, Inc.",
+   "ticker": "BWIN",
+   "cik": 1781755,
+   "form": "8-K",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 63,
+   "summary": "EX-99.1 2 dp258977_ex9901.htm EXHIBIT 99.1 Exhibit 99.1 NOTICE OF CONDITIONAL FULL REDEMPTION TO THE HOLDERS OF 7.125% Senior Notes due 2031 of The Baldwin Insurance Group Holdings, LLC and The Baldwin Insurance Group Holdings Finance, Inc. (the “Notes”) (CUSIP Nos. 05825XAA7 and U0552RAA7) Pursuant",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1781755/000095010326019928/0000950103-26-019928-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1781755/000095010326019928/dp258977_ex9901.htm",
+   "filed_at": "2026-12-29T17:02:10-05:00",
+   "filed_kst": "2026-12-30 07:02",
+   "price": 32.35,
+   "change": 0.0,
+   "price_history": [
+    {
+     "date": "2026-12-29",
+     "close": 32.35,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-29",
+     "close": 32.35,
+     "change": 0.25
+    },
+    {
+     "date": "2026-12-28",
+     "close": 32.27,
+     "change": -0.06
+    }
+   ],
+   "market_cap": 1099517105.0,
+   "shares_outstanding": 33988164.0,
+   "industry": "Insurance Agents, Brokers & Service",
+   "state_of_incorporation": "DE",
+   "hq": "TAMPA, FL",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-30T07:02:41+09:00"
+  },
   {
    "id": "0001079973-26-001664",
    "company": "DUOS TECHNOLOGIES GROUP, INC.",
@@ -15470,58 +15523,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-18T07:11:36+09:00"
-  },
-  {
-   "id": "0001171843-26-008147",
-   "company": "FIRST MID BANCSHARES, INC.",
-   "ticker": "FMBH",
-   "cik": 700565,
-   "form": "8-K",
-   "items": [
-    "8.01"
-   ],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입"
-   ],
-   "confidence": 59,
-   "summary": "(the “Company”) authorized a new stock repurchase program which allows for the repurchase of up to 1,400,000 shares of the Company’s issued and outstanding shares of common stock, which represents approximately 5% of the Company’s issued and outstanding shares of common stock as of December 1",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/700565/000117184326008147/0001171843-26-008147-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/700565/000117184326008147/f8k_121726.htm",
-   "filed_at": "2026-12-17T17:07:22-05:00",
-   "filed_kst": "2026-12-18 07:07",
-   "price": 41.97,
-   "change": -0.0,
-   "price_history": [
-    {
-     "date": "2026-12-17",
-     "close": 41.97,
-     "change": -0.0
-    },
-    {
-     "date": "2026-12-17",
-     "close": 41.97,
-     "change": -0.83
-    },
-    {
-     "date": "2026-12-16",
-     "close": 42.32,
-     "change": 0.05
-    }
-   ],
-   "market_cap": 1116704058.0,
-   "shares_outstanding": 26607197.0,
-   "industry": "State Commercial Banks",
-   "state_of_incorporation": "DE",
-   "hq": "MATTOON, IL",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-18T07:08:00+09:00"
   }
  ]
 }
