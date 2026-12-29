@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-30T06:19:36+09:00",
+ "updated_at": "2026-12-30T06:24:37+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001628280-26-081414",
+   "company": "Brightstar Lottery PLC",
+   "ticker": "BRSL",
+   "cik": 1619762,
+   "form": "6-K",
+   "items": [],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 59,
+   "summary": "6-K 1 a6-kxrepurchasesxdecember2.htm 6-K Document UNITED STATES SECURITIES AND EXCHANGE COMMISSION WASHINGTON, D.C. 20549 FORM 6-K REPORT OF FOREIGN PRIVATE ISSUER PURSUANT TO RULE 13a-16 OR 15d-16 UNDER THE SECURITIES EXCHANGE ACT OF 1934 For the month of December 2026 Commission File Number 001-36",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1619762/000162828026081414/0001628280-26-081414-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1619762/000162828026081414/a6-kxrepurchasesxdecember2.htm",
+   "filed_at": "2026-12-29T16:21:20-05:00",
+   "filed_kst": "2026-12-30 06:21",
+   "price": 8.94,
+   "change": -1.32,
+   "price_history": [
+    {
+     "date": "2026-12-29",
+     "close": 8.94,
+     "change": -1.32
+    },
+    {
+     "date": "2026-12-28",
+     "close": 9.06,
+     "change": -0.11
+    },
+    {
+     "date": "2026-12-24",
+     "close": 9.07,
+     "change": 2.72
+    }
+   ],
+   "market_cap": 1670452955.0,
+   "shares_outstanding": 186851561.0,
+   "industry": "Services-Miscellaneous Amusement & Recreation",
+   "state_of_incorporation": "United Kingdom",
+   "hq": "LONDON",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-30T06:21:57+09:00"
+  },
   {
    "id": "0001171843-26-008293",
    "company": "Arbutus Biopharma Corp",
@@ -15471,62 +15521,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-18T07:05:46+09:00"
-  },
-  {
-   "id": "0001213900-26-130560",
-   "company": "LiveOne, Inc.",
-   "ticker": "LVO",
-   "cik": 1491419,
-   "form": "8-K",
-   "items": [
-    "2.02",
-    "7.01",
-    "9.01"
-   ],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입",
-    "파트너십"
-   ],
-   "confidence": 70,
-   "summary": "EX-99.1 2 ea031590401ex99-1.htm PRESS RELEASE, DATED DECEMBER 17, 2026 Exhibit 99.1 LiveOne (Nasdaq: LVO) Pre-Announces Preliminary Q3 Fiscal 2027 Results: Nine-Month Revenue of Approximately $55 Million and Audio Adjusted EBITDA* of $9.34 Million ● Preliminary Q3 Fiscal 2027 revenue of approximatel",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1491419/000121390026130560/0001213900-26-130560-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1491419/000121390026130560/ea031590401ex99-1.htm",
-   "filed_at": "2026-12-17T17:01:09-05:00",
-   "filed_kst": "2026-12-18 07:01",
-   "price": 1.79,
-   "change": 15.48,
-   "price_history": [
-    {
-     "date": "2026-12-17",
-     "close": 1.79,
-     "change": 15.48
-    },
-    {
-     "date": "2026-12-16",
-     "close": 1.55,
-     "change": 0.65
-    },
-    {
-     "date": "2026-12-15",
-     "close": 1.54,
-     "change": 3.36
-    }
-   ],
-   "market_cap": 24798091.0,
-   "shares_outstanding": 13853682.0,
-   "industry": "Retail-Eating  Places",
-   "state_of_incorporation": "DE",
-   "hq": "BEVERLY HILLS, CA",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company"
-   ],
-   "detected_at": "2026-12-18T07:02:26+09:00"
   }
  ]
 }
