@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-29T20:59:15+09:00",
+ "updated_at": "2026-12-29T21:04:45+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001654954-26-010854",
+   "company": "HSBC HOLDINGS PLC",
+   "ticker": "HSBC",
+   "cik": 1089113,
+   "form": "6-K",
+   "items": [],
+   "primary": "주식소각",
+   "primary_key": "retirement",
+   "emoji": "🔥",
+   "types": [
+    "주식소각"
+   ],
+   "confidence": 59,
+   "summary": "pdf *This represents the Company's issued ordinary share capital and total voting rights following the cancellation of the shares referred to above which have been repurchased today on the UK Venues.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426010854/0001654954-26-010854-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1089113/000165495426010854/a7690i.htm",
+   "filed_at": "2026-12-29T07:03:05-05:00",
+   "filed_kst": "2026-12-29 21:03",
+   "price": 78.22,
+   "change": -0.0,
+   "price_history": [
+    {
+     "date": "2026-12-29",
+     "close": 78.22,
+     "change": -0.0
+    },
+    {
+     "date": "2026-12-28",
+     "close": 78.22,
+     "change": -0.24
+    },
+    {
+     "date": "2026-12-24",
+     "close": 78.41,
+     "change": 0.37
+    }
+   ],
+   "market_cap": 1343447262006.0,
+   "shares_outstanding": 17175239862.0,
+   "industry": "Savings Institution, Federally Chartered",
+   "state_of_incorporation": null,
+   "hq": "LONDON, X0",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-29T21:04:05+09:00"
+  },
   {
    "id": "0001654954-26-010848",
    "company": "American Resources Corp",
@@ -15460,56 +15510,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-18T03:48:11+09:00"
-  },
-  {
-   "id": "0001753926-26-002444",
-   "company": "Rocket Lab Corp",
-   "ticker": "RKLB",
-   "cik": 1819994,
-   "form": "8-K",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 67,
-   "summary": "December 17, 2026 – Rocket Lab Corporation (Nasdaq: RKLB) (“Rocket Lab”), a global leader in launch and space systems, today announced it has completed the acquisition of Iridium Communications Inc.",
-   "deal_role": "acquirer",
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1819994/000175392626002444/0001753926-26-002444-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1819994/000175392626002444/g086077_ex99-1.htm",
-   "filed_at": "2026-12-17T09:24:26-05:00",
-   "filed_kst": "2026-12-17 23:24",
-   "price": 53.79,
-   "change": -5.66,
-   "price_history": [
-    {
-     "date": "2026-12-16",
-     "close": 53.79,
-     "change": -5.66
-    },
-    {
-     "date": "2026-12-15",
-     "close": 57.02,
-     "change": 0.18
-    },
-    {
-     "date": "2026-12-14",
-     "close": 56.92,
-     "change": 1.93
-    }
-   ],
-   "market_cap": 33996405018.0,
-   "shares_outstanding": 632020915.0,
-   "industry": "Guided Missiles & Space Vehicles & Parts",
-   "state_of_incorporation": null,
-   "hq": "LONG BEACH, CA",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-17T23:25:30+09:00"
   }
  ]
 }
