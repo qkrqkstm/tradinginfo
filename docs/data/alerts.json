@@ -1,7 +1,58 @@
 {
- "updated_at": "2026-12-29T21:24:31+09:00",
+ "updated_at": "2026-12-29T21:30:03+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001654954-26-010860",
+   "company": "Wise Group plc",
+   "ticker": "WSE",
+   "cik": 2099039,
+   "form": "6-K",
+   "items": [],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입",
+    "대형계약"
+   ],
+   "confidence": 69,
+   "summary": "4650 NASDAQ The repurchases form part of the Company's share buyback program announced on July 21, 2026 (the \"Buyback\").",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2099039/000165495426010860/0001654954-26-010860-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2099039/000165495426010860/a8570i.htm",
+   "filed_at": "2026-12-29T07:26:01-05:00",
+   "filed_kst": "2026-12-29 21:26",
+   "price": 12.34,
+   "change": -1.12,
+   "price_history": [
+    {
+     "date": "2026-12-28",
+     "close": 12.34,
+     "change": -1.12
+    },
+    {
+     "date": "2026-12-24",
+     "close": 12.48,
+     "change": 0.4
+    },
+    {
+     "date": "2026-12-23",
+     "close": 12.43,
+     "change": 1.55
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Services-Business Services, NEC",
+   "state_of_incorporation": "Jersey",
+   "hq": "LONDON",
+   "entity_category": [
+    "Non-accelerated filer"
+   ],
+   "detected_at": "2026-12-29T21:26:42+09:00"
+  },
   {
    "id": "0001654954-26-010856",
    "company": "HSBC HOLDINGS PLC",
@@ -15460,56 +15511,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-18T04:29:03+09:00"
-  },
-  {
-   "id": "0001648416-26-000153",
-   "company": "Ferrari N.V.",
-   "ticker": "RACE",
-   "cik": 1648416,
-   "form": "6-K",
-   "items": [],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입"
-   ],
-   "confidence": 63,
-   "summary": ": COMPLETION OF THE THIRD TRANCHE AND ANNOUNCEMENT OF THE FOURTH TRANCHE OF THE MULTI-YEAR SHARE REPURCHASE PROGRAM Maranello (Italy), December 17 2026 – Ferrari N.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1648416/000164841626000153/0001648416-26-000153-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1648416/000164841626000153/fnvbb171226prex.htm",
-   "filed_at": "2026-12-17T13:59:34-05:00",
-   "filed_kst": "2026-12-18 03:59",
-   "price": 389.9,
-   "change": 0.0,
-   "price_history": [
-    {
-     "date": "2026-12-17",
-     "close": 389.9,
-     "change": 0.0
-    },
-    {
-     "date": "2026-12-17",
-     "close": 389.9,
-     "change": 0.8
-    },
-    {
-     "date": "2026-12-16",
-     "close": 386.82,
-     "change": -1.62
-    }
-   ],
-   "market_cap": 72033202311.0,
-   "shares_outstanding": 184747890.0,
-   "industry": "Motor Vehicles & Passenger Car Bodies",
-   "state_of_incorporation": "Netherlands",
-   "hq": "MARANELLO, L6",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-18T04:01:03+09:00"
   }
  ]
 }
