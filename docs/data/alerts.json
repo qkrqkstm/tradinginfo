@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-29T22:29:32+09:00",
+ "updated_at": "2026-12-29T22:34:43+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001104659-26-141168",
+   "company": "Origin Agritech LTD",
+   "ticker": "SEED",
+   "cik": 1321851,
+   "form": "6-K",
+   "items": [],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 59,
+   "summary": "The Purchaser hereby represents and warrants to the Company, as of the date hereof and as of each Closing Date, as follows (unless as of a specific date therein, in which case they shall be accurate as of such date): (a) The Shares to be acquired by the Purchaser are being acquired or will be acquir",
+   "deal_role": "target",
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1321851/000110465926141168/0001104659-26-141168-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1321851/000110465926141168/tm2632867d1_ex99-1.htm",
+   "filed_at": "2026-12-29T08:30:14-05:00",
+   "filed_kst": "2026-12-29 22:30",
+   "price": 0.41,
+   "change": -1.02,
+   "price_history": [
+    {
+     "date": "2026-12-29",
+     "close": 0.41,
+     "change": -1.02
+    },
+    {
+     "date": "2026-12-28",
+     "close": 0.41,
+     "change": -10.87
+    },
+    {
+     "date": "2026-12-24",
+     "close": 0.46,
+     "change": -6.12
+    }
+   ],
+   "market_cap": 4888983.0,
+   "shares_outstanding": 11924349.0,
+   "industry": "Agricultural Production-Crops",
+   "state_of_incorporation": "British Indian Ocean Territory",
+   "hq": "CHANGPING DISTRICT BEIJING, F4",
+   "entity_category": [
+    "Non-accelerated filer"
+   ],
+   "detected_at": "2026-12-29T22:31:18+09:00"
+  },
   {
    "id": "0001628280-26-081359",
    "company": "Criteo S.A.",
@@ -15466,56 +15516,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-18T06:06:08+09:00"
-  },
-  {
-   "id": "0000875320-26-000319",
-   "company": "VERTEX PHARMACEUTICALS INC / MA",
-   "ticker": "VRTX",
-   "cik": 875320,
-   "form": "8-K",
-   "items": [],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 56,
-   "summary": "EX-10.2 3 exhibit102leidenemployment.htm EX-10.2 Document Exhibit 10.2 AMENDED AND RESTATED EMPLOYMENT AGREEMENT This AMENDED AND RESTATED EMPLOYMENT AGREEMENT (this “ Agreement ”) is made and entered into as of December 15, 2026 (the “ Effective Date ”) between Vertex Pharmaceuticals Incorporated (",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000319/0000875320-26-000319-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/875320/000087532026000319/exhibit102leidenemployment.htm",
-   "filed_at": "2026-12-17T16:03:35-05:00",
-   "filed_kst": "2026-12-18 06:03",
-   "price": 528.35,
-   "change": 0.0,
-   "price_history": [
-    {
-     "date": "2026-12-17",
-     "close": 528.35,
-     "change": 0.0
-    },
-    {
-     "date": "2026-12-17",
-     "close": 528.35,
-     "change": 2.21
-    },
-    {
-     "date": "2026-12-16",
-     "close": 516.94,
-     "change": -0.56
-    }
-   ],
-   "market_cap": 133956630058.0,
-   "shares_outstanding": 253537674.0,
-   "industry": "Pharmaceutical Preparations",
-   "state_of_incorporation": "MA",
-   "hq": "BOSTON, MA",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-18T06:04:35+09:00"
   }
  ]
 }
