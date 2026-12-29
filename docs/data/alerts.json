@@ -1,7 +1,116 @@
 {
- "updated_at": "2026-12-29T19:59:22+09:00",
+ "updated_at": "2026-12-29T20:05:05+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001104659-26-141098",
+   "company": "Spark I Acquisition Corp",
+   "ticker": "SPKLF",
+   "cik": 1884046,
+   "form": "8-K",
+   "items": [
+    "5.07",
+    "8.01"
+   ],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 55,
+   "summary": "As previously announced, on June 11, 2026, Spark I Acquisition Corporation, a Cayman Islands exempted company (“ Spark I ”), entered into an Agreement and Plan of Merger and Reorganization (the “ Merger Agreement ”), by and among Spark I, Spark I Acquisition Corporation Sub I Inc.",
+   "deal_role": null,
+   "is_followup": true,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1884046/000110465926141098/0001104659-26-141098-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1884046/000110465926141098/tm2632776d1_8k.htm",
+   "filed_at": "2026-12-29T06:01:31-05:00",
+   "filed_kst": "2026-12-29 20:01",
+   "price": 14.54,
+   "change": 0.28,
+   "price_history": [
+    {
+     "date": "2026-12-29",
+     "close": 14.54,
+     "change": 0.28
+    },
+    {
+     "date": "2026-12-28",
+     "close": 14.5,
+     "change": 3.57
+    },
+    {
+     "date": "2026-12-24",
+     "close": 14.0,
+     "change": 19.15
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Miscellaneous Electrical Machinery, Equipment & Supplies",
+   "state_of_incorporation": "DE",
+   "hq": "PALO ALTO, CA",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-29T20:05:01+09:00"
+  },
+  {
+   "id": "0001213900-26-133246",
+   "company": "EigenQ Holdings, Inc",
+   "ticker": "SVAQ",
+   "cik": 2085659,
+   "form": "8-K",
+   "items": [
+    "1.01",
+    "2.03",
+    "3.02",
+    "7.01"
+   ],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A",
+    "파트너십"
+   ],
+   "confidence": 70,
+   "summary": ", a Cayman Islands exempted company (“SVAQ”, and following the Business Combination Closing, “Pubco”), entered into a Business Combination Agreement (as amended by that certain Amendment No.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2085659/000121390026133246/0001213900-26-133246-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2085659/000121390026133246/ea031675701ex99-1.htm",
+   "filed_at": "2026-12-28T19:00:33-05:00",
+   "filed_kst": "2026-12-29 09:00",
+   "price": 6.93,
+   "change": -3.62,
+   "price_history": [
+    {
+     "date": "2026-12-28",
+     "close": 6.93,
+     "change": -3.62
+    },
+    {
+     "date": "2026-12-24",
+     "close": 7.19,
+     "change": 3.3
+    },
+    {
+     "date": "2026-12-23",
+     "close": 6.96,
+     "change": 1.02
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Services-Prepackaged Software",
+   "state_of_incorporation": "Cayman Islands",
+   "hq": "PALO ALTO, CA",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-29T20:02:43+09:00"
+  },
   {
    "id": "0001213900-26-133175",
    "company": "EigenQ Holdings, Inc",
@@ -15405,112 +15514,6 @@
     "Smaller reporting company"
    ],
    "detected_at": "2026-12-17T23:03:23+09:00"
-  },
-  {
-   "id": "0001175680-26-000047",
-   "company": "CytoDyn Inc.",
-   "ticker": "CYDY",
-   "cik": 1175680,
-   "form": "8-K",
-   "items": [
-    "5.02",
-    "7.01",
-    "9.01"
-   ],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 56,
-   "summary": "Fischer played a key role in business development, licensing, strategic partnerships and portfolio expansion.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1175680/000117568026000047/0001175680-26-000047-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1175680/000117568026000047/ck0001175680-ex99_1.htm",
-   "filed_at": "2026-12-17T08:33:06-05:00",
-   "filed_kst": "2026-12-17 22:33",
-   "price": 0.2,
-   "change": 0.0,
-   "price_history": [
-    {
-     "date": "2026-12-16",
-     "close": 0.2,
-     "change": 0.0
-    },
-    {
-     "date": "2026-12-15",
-     "close": 0.2,
-     "change": 0.0
-    },
-    {
-     "date": "2026-12-14",
-     "close": 0.2,
-     "change": 0.0
-    }
-   ],
-   "market_cap": 293903600.0,
-   "shares_outstanding": 1469518000.0,
-   "industry": "Pharmaceutical Preparations",
-   "state_of_incorporation": "DE",
-   "hq": "VANCOUVER, WA",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company"
-   ],
-   "detected_at": "2026-12-17T22:33:56+09:00"
-  },
-  {
-   "id": "0001178913-26-005762",
-   "company": "RedHill Biopharma Ltd.",
-   "ticker": "RDHL",
-   "cik": 1553846,
-   "form": "6-K",
-   "items": [],
-   "primary": "FDA",
-   "primary_key": "fda",
-   "emoji": "🏛️",
-   "types": [
-    "임상통과",
-    "FDA"
-   ],
-   "confidence": 88,
-   "summary": "2 Opaganib has received Orphan Drug designation from the FDA for the treatment of neuroblastoma and cholangiocarcinoma, and Rare Pediatric Disease designation for neuroblastoma.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1553846/000117891326005762/0001178913-26-005762-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1553846/000117891326005762/exhibit_99-1.htm",
-   "filed_at": "2026-12-17T08:32:05-05:00",
-   "filed_kst": "2026-12-17 22:32",
-   "price": 0.37,
-   "change": -7.5,
-   "price_history": [
-    {
-     "date": "2026-12-16",
-     "close": 0.37,
-     "change": -7.5
-    },
-    {
-     "date": "2026-12-15",
-     "close": 0.4,
-     "change": -3.61
-    },
-    {
-     "date": "2026-12-14",
-     "close": 0.41,
-     "change": -8.59
-    }
-   ],
-   "market_cap": 18841606570.0,
-   "shares_outstanding": 50923261000.0,
-   "industry": "Pharmaceutical Preparations",
-   "state_of_incorporation": "Israel",
-   "hq": "TEL AVIV, L3",
-   "entity_category": [
-    "Non-accelerated filer"
-   ],
-   "detected_at": "2026-12-17T22:32:52+09:00"
   }
  ]
 }
