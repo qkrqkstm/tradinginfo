@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-30T00:04:35+09:00",
+ "updated_at": "2026-12-30T00:09:48+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001468091-26-000057",
+   "company": "VEON Ltd.",
+   "ticker": "VEON",
+   "cik": 1468091,
+   "form": "6-K",
+   "items": [],
+   "primary": "주식소각",
+   "primary_key": "retirement",
+   "emoji": "🔥",
+   "types": [
+    "주식소각"
+   ],
+   "confidence": 59,
+   "summary": "1 sharebuybackcompletion-r VEON Returns USD 306 Million to Shareholders in 2026, Exceeding Annual Target by 53% ●​ VEON completes its latest share buyback programme with the cancellation of 3.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1468091/000146809126000057/0001468091-26-000057-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1468091/000146809126000057/form6-kdecembersharecancel.htm",
+   "filed_at": "2026-12-29T10:06:24-05:00",
+   "filed_kst": "2026-12-30 00:06",
+   "price": 73.33,
+   "change": -0.0,
+   "price_history": [
+    {
+     "date": "2026-12-29",
+     "close": 73.33,
+     "change": -0.0
+    },
+    {
+     "date": "2026-12-29",
+     "close": 73.33,
+     "change": -0.8
+    },
+    {
+     "date": "2026-12-28",
+     "close": 73.92,
+     "change": -2.76
+    }
+   ],
+   "market_cap": 135601151611.0,
+   "shares_outstanding": 1849190667.0,
+   "industry": "Radiotelephone Communications",
+   "state_of_incorporation": "Bermuda",
+   "hq": "DUBAI (DIFC)",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-30T00:07:32+09:00"
+  },
   {
    "id": "0001171843-26-008288",
    "company": "TOP SHIPS INC.",
@@ -15467,57 +15517,6 @@
     "Smaller reporting company"
    ],
    "detected_at": "2026-12-18T06:22:35+09:00"
-  },
-  {
-   "id": "0002035989-26-000097",
-   "company": "Amrize Ltd",
-   "ticker": "AMRZ",
-   "cik": 2035989,
-   "form": "8-K",
-   "items": [],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입",
-    "주식소각"
-   ],
-   "confidence": 73,
-   "summary": "01 per share, repurchased by the Company under its share repurchase program, became effective upon registration of the corresponding amendment to the Company’s Articles of Association with the Commercial Register of the Canton of Zug, Switzerland.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2035989/000203598926000097/0002035989-26-000097-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2035989/000203598926000097/ex31-form8xkxarticlesofa12.htm",
-   "filed_at": "2026-12-17T16:16:12-05:00",
-   "filed_kst": "2026-12-18 06:16",
-   "price": 42.68,
-   "change": 0.09,
-   "price_history": [
-    {
-     "date": "2026-12-17",
-     "close": 42.68,
-     "change": 0.09
-    },
-    {
-     "date": "2026-12-16",
-     "close": 42.64,
-     "change": 0.88
-    },
-    {
-     "date": "2026-12-15",
-     "close": 42.27,
-     "change": -0.56
-    }
-   ],
-   "market_cap": 22722464781.0,
-   "shares_outstanding": 532391396.0,
-   "industry": "Cement, Hydraulic",
-   "state_of_incorporation": "Switzerland",
-   "hq": "ZUG",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-18T06:17:21+09:00"
   }
  ]
 }
