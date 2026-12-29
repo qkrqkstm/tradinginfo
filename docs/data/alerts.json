@@ -1,7 +1,62 @@
 {
- "updated_at": "2026-12-30T06:29:15+09:00",
+ "updated_at": "2026-12-30T06:35:03+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001079973-26-001664",
+   "company": "DUOS TECHNOLOGIES GROUP, INC.",
+   "ticker": "DUOT",
+   "cik": 1396536,
+   "form": "8-K",
+   "items": [
+    "1.01",
+    "7.01",
+    "9.01"
+   ],
+   "primary": "대형계약",
+   "primary_key": "contract",
+   "emoji": "📝",
+   "types": [
+    "대형계약"
+   ],
+   "confidence": 55,
+   "summary": "1 Duos Technologies Signs Five-Year, $127 Million Agreement with Axe Compute for 10 MW Columbus Expansion with On-Site Fuel Cell Power Axe Compute to Pay Duos $65 Million Within 10 Business Days of Signing Project Funded by Customer with No New Equity or Debt Required Replaces Terms of the",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1396536/000107997326001664/0001079973-26-001664-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1396536/000107997326001664/ex99x1.htm",
+   "filed_at": "2026-12-29T16:30:15-05:00",
+   "filed_kst": "2026-12-30 06:30",
+   "price": 2.69,
+   "change": -3.24,
+   "price_history": [
+    {
+     "date": "2026-12-29",
+     "close": 2.69,
+     "change": -3.24
+    },
+    {
+     "date": "2026-12-28",
+     "close": 2.78,
+     "change": -1.77
+    },
+    {
+     "date": "2026-12-24",
+     "close": 2.83,
+     "change": -0.35
+    }
+   ],
+   "market_cap": 92222521.0,
+   "shares_outstanding": 34283465.0,
+   "industry": "Services-Prepackaged Software",
+   "state_of_incorporation": "FL",
+   "hq": "JACKSONVILLE, FL",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Smaller reporting company"
+   ],
+   "detected_at": "2026-12-30T06:30:58+09:00"
+  },
   {
    "id": "0001628280-26-081414",
    "company": "Brightstar Lottery PLC",
@@ -15467,60 +15522,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-18T07:08:00+09:00"
-  },
-  {
-   "id": "0001791942-26-000017",
-   "company": "JBS N.V.",
-   "ticker": "JBS",
-   "cik": 1791942,
-   "form": "8-K",
-   "items": [
-    "7.01",
-    "8.01",
-    "9.01"
-   ],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 60,
-   "summary": "(“JBS”) issued a press release announcing that the Australian Foreign Investment Review Board (“FIRB”) has approved JBS’s previously announced strategic partnership with Danantara Investment Management (“Danantara”), as further described in Item 8.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1791942/000179194226000017/0001791942-26-000017-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1791942/000179194226000017/jbsay-20261217.htm",
-   "filed_at": "2026-12-17T17:04:41-05:00",
-   "filed_kst": "2026-12-18 07:04",
-   "price": 13.06,
-   "change": -4.95,
-   "price_history": [
-    {
-     "date": "2026-12-17",
-     "close": 13.06,
-     "change": -4.95
-    },
-    {
-     "date": "2026-12-16",
-     "close": 13.74,
-     "change": 2.31
-    },
-    {
-     "date": "2026-12-15",
-     "close": 13.43,
-     "change": 3.23
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Meat Packing Plants",
-   "state_of_incorporation": "Netherlands",
-   "hq": "AMSTELVEEN",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-18T07:05:46+09:00"
   }
  ]
 }
