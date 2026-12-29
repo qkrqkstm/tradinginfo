@@ -1,7 +1,62 @@
 {
- "updated_at": "2026-12-29T23:14:25+09:00",
+ "updated_at": "2026-12-29T23:19:30+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001129928-26-000096",
+   "company": "ONCOLYTICS BIOTECH INC",
+   "ticker": "ONCY",
+   "cik": 1129928,
+   "form": "8-K",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "primary": "FDA",
+   "primary_key": "fda",
+   "emoji": "🏛️",
+   "types": [
+    "파트너십",
+    "FDA"
+   ],
+   "confidence": 72,
+   "summary": "The Company is advancing pelareorep in combination with chemotherapy and/or checkpoint inhibitors in metastatic gastrointestinal cancers, where pelareorep has received Fast Track designation from the U.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1129928/000112992826000096/0001129928-26-000096-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1129928/000112992826000096/oncy-20261229.htm",
+   "filed_at": "2026-12-29T09:15:53-05:00",
+   "filed_kst": "2026-12-29 23:15",
+   "price": 0.18,
+   "change": 1.11,
+   "price_history": [
+    {
+     "date": "2026-12-29",
+     "close": 0.18,
+     "change": 1.11
+    },
+    {
+     "date": "2026-12-28",
+     "close": 0.18,
+     "change": -21.74
+    },
+    {
+     "date": "2026-12-24",
+     "close": 0.23,
+     "change": 21.05
+    }
+   ],
+   "market_cap": 24505284.0,
+   "shares_outstanding": 136140469.0,
+   "industry": "Pharmaceutical Preparations",
+   "state_of_incorporation": "NV",
+   "hq": "SAN DIEGO, CA",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Smaller reporting company"
+   ],
+   "detected_at": "2026-12-29T23:16:11+09:00"
+  },
   {
    "id": "0001493152-26-058552",
    "company": "Nuran Wireless Inc.",
@@ -15462,59 +15517,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-18T06:11:13+09:00"
-  },
-  {
-   "id": "0001299709-26-000094",
-   "company": "Axos Financial, Inc.",
-   "ticker": "AX",
-   "cik": 1299709,
-   "form": "8-K",
-   "items": [
-    "8.01",
-    "9.01"
-   ],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입"
-   ],
-   "confidence": 67,
-   "summary": "(the “Registrant” or the “Company”) authorized an increase of $100 million to the Company’s existing common stock repurchase program.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1299709/000129970926000094/0001299709-26-000094-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1299709/000129970926000094/ax-20261217.htm",
-   "filed_at": "2026-12-17T16:09:00-05:00",
-   "filed_kst": "2026-12-18 06:09",
-   "price": 78.86,
-   "change": 0.0,
-   "price_history": [
-    {
-     "date": "2026-12-17",
-     "close": 78.86,
-     "change": 0.0
-    },
-    {
-     "date": "2026-12-17",
-     "close": 78.86,
-     "change": 3.42
-    },
-    {
-     "date": "2026-12-16",
-     "close": 76.26,
-     "change": 1.45
-    }
-   ],
-   "market_cap": 4473019164.0,
-   "shares_outstanding": 56721014.0,
-   "industry": "Savings Institution, Federally Chartered",
-   "state_of_incorporation": "DE",
-   "hq": "LAS VEGAS, NV",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-18T06:10:33+09:00"
   }
  ]
 }
