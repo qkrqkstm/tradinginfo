@@ -1,7 +1,111 @@
 {
- "updated_at": "2026-12-30T21:29:35+09:00",
+ "updated_at": "2026-12-30T21:34:35+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001654954-26-010886",
+   "company": "RENTOKIL INITIAL PLC /FI",
+   "ticker": "RTO",
+   "cik": 930157,
+   "form": "6-K",
+   "items": [],
+   "primary": "주식소각",
+   "primary_key": "retirement",
+   "emoji": "🔥",
+   "types": [
+    "주식소각"
+   ],
+   "confidence": 59,
+   "summary": "Following the cancellation of the repurchased shares, the Company has 2,506,920,204 ordinary shares in issue.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/930157/000165495426010886/0001654954-26-010886-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/930157/000165495426010886/a0069j.htm",
+   "filed_at": "2026-12-30T07:32:20-05:00",
+   "filed_kst": "2026-12-30 21:32",
+   "price": 24.62,
+   "change": -0.08,
+   "price_history": [
+    {
+     "date": "2026-12-29",
+     "close": 24.62,
+     "change": -0.08
+    },
+    {
+     "date": "2026-12-28",
+     "close": 24.64,
+     "change": 0.04
+    },
+    {
+     "date": "2026-12-24",
+     "close": 24.63,
+     "change": 0.78
+    }
+   ],
+   "market_cap": 62191101969.0,
+   "shares_outstanding": 2526039885.0,
+   "industry": "Services-Management Services",
+   "state_of_incorporation": "United Kingdom",
+   "hq": "CRAWLEY",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-30T21:33:20+09:00"
+  },
+  {
+   "id": "0001104659-26-141492",
+   "company": "NRG ENERGY, INC.",
+   "ticker": "NRG",
+   "cik": 1013871,
+   "form": "8-K",
+   "items": [
+    "7.01",
+    "8.01",
+    "9.01"
+   ],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 59,
+   "summary": "The Company continues to expect a total of $3 billion of share repurchases across 2026 and 2027, including a $1 billion accelerated share repurchase which the Company expects to commence in the coming days.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1013871/000110465926141492/0001104659-26-141492-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1013871/000110465926141492/tm2632852d1_ex99-1.htm",
+   "filed_at": "2026-12-30T07:31:30-05:00",
+   "filed_kst": "2026-12-30 21:31",
+   "price": 107.61,
+   "change": -0.1,
+   "price_history": [
+    {
+     "date": "2026-12-29",
+     "close": 107.61,
+     "change": -0.1
+    },
+    {
+     "date": "2026-12-28",
+     "close": 107.72,
+     "change": -1.58
+    },
+    {
+     "date": "2026-12-24",
+     "close": 109.45,
+     "change": 0.61
+    }
+   ],
+   "market_cap": 22600389941.0,
+   "shares_outstanding": 210021280.0,
+   "industry": "Electric Services",
+   "state_of_incorporation": "DE",
+   "hq": "HOUSTON, TX",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-30T21:32:26+09:00"
+  },
   {
    "id": "0001843586-26-000032",
    "company": "Oatly Group AB",
@@ -15419,109 +15523,6 @@
     "Smaller reporting company"
    ],
    "detected_at": "2026-12-18T20:03:59+09:00"
-  },
-  {
-   "id": "0001213900-26-130623",
-   "company": "Silicon Valley Acquisition Corp.",
-   "ticker": "SVAQ",
-   "cik": 2085659,
-   "form": "425",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 59,
-   "summary": "425 1 ea0315958-425_eigenq.htm FORM 425 Filed by EigenQ, Inc. Pursuant to Rule 425 under the Securities Act of 1933, as amended and deemed filed pursuant to Rule 14a-12 under the Securities Exchange Act of 1934, as amended Subject Company: Silicon Valley Acquisition Corp. (Commission File No. 001-43",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2085659/000121390026130623/0001213900-26-130623-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2085659/000121390026130623/ea0315958-425_eigenq.htm",
-   "filed_at": "2026-12-17T19:12:51-05:00",
-   "filed_kst": "2026-12-18 09:12",
-   "price": 10.32,
-   "change": 0.0,
-   "price_history": [
-    {
-     "date": "2026-12-17",
-     "close": 10.32,
-     "change": 0.0
-    },
-    {
-     "date": "2026-12-16",
-     "close": 10.32,
-     "change": 0.0
-    },
-    {
-     "date": "2026-12-15",
-     "close": 10.32,
-     "change": 0.0
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Services-Prepackaged Software",
-   "state_of_incorporation": "Cayman Islands",
-   "hq": "PALO ALTO, CA",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-18T20:03:10+09:00"
-  },
-  {
-   "id": "0001213900-26-130612",
-   "company": "Forefront Tech Holdings Acquisition Corp",
-   "ticker": "FTHA",
-   "cik": 2097986,
-   "form": "8-K",
-   "items": [
-    "1.02",
-    "9.01"
-   ],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 59,
-   "summary": "(“SR1 SPV”), Next Lion Sponsor Holdings LLC, the Company’s sponsor (the “Sponsor”), and Next Lion Limited, the Sponsor’s sole member (the “Sponsor Member”), pursuant to which SR1 SPV or its designated affiliates agreed to acquire all of the membership interests in the Sponsor from the Sponsor Member",
-   "deal_role": "acquirer",
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2097986/000121390026130612/0001213900-26-130612-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2097986/000121390026130612/ea031588001ex10-1.htm",
-   "filed_at": "2026-12-17T18:44:55-05:00",
-   "filed_kst": "2026-12-18 08:44",
-   "price": 10.07,
-   "change": -0.59,
-   "price_history": [
-    {
-     "date": "2026-12-18",
-     "close": 10.07,
-     "change": -0.59
-    },
-    {
-     "date": "2026-12-17",
-     "close": 10.13,
-     "change": 0.0
-    },
-    {
-     "date": "2026-12-16",
-     "close": 10.13,
-     "change": 0.3
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Blank Checks",
-   "state_of_incorporation": "Cayman Islands",
-   "hq": "TORTOLA",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-18T20:02:52+09:00"
   }
  ]
 }
