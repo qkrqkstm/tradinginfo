@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-31T01:04:47+09:00",
+ "updated_at": "2026-12-31T01:09:27+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001171843-26-008311",
+   "company": "TOP SHIPS INC.",
+   "ticker": "TOPS",
+   "cik": 1296484,
+   "form": "6-K",
+   "items": [],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 56,
+   "summary": "EX-99.1 2 exh_991.htm PRESS RELEASE EdgarFiling EXHIBIT 99.1 Top Ships Announces Additional Revenue of Approximately $5.25 Million in the Fourth Quarter of 2026 ATHENS, Greece, Dec. 30, 2026 (GLOBE NEWSWIRE) -- TOP Ships Inc. (the “Company” or “TOP Ships”) (NYSE American: TOPS), an international own",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1296484/000117184326008311/0001171843-26-008311-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1296484/000117184326008311/exh_991.htm",
+   "filed_at": "2026-12-30T11:05:44-05:00",
+   "filed_kst": "2026-12-31 01:05",
+   "price": 2.28,
+   "change": -0.0,
+   "price_history": [
+    {
+     "date": "2026-12-30",
+     "close": 2.28,
+     "change": -0.0
+    },
+    {
+     "date": "2026-12-30",
+     "close": 2.28,
+     "change": 3.17
+    },
+    {
+     "date": "2026-12-29",
+     "close": 2.21,
+     "change": -18.15
+    }
+   ],
+   "market_cap": 23472386.0,
+   "shares_outstanding": 10294906.0,
+   "industry": "Deep Sea Foreign Transportation of  Freight",
+   "state_of_incorporation": "Marshall Islands",
+   "hq": "MAROUSSI",
+   "entity_category": [
+    "Non-accelerated filer"
+   ],
+   "detected_at": "2026-12-31T01:06:46+09:00"
+  },
   {
    "id": "0001174947-26-001071",
    "company": "ENI SPA",
@@ -15486,60 +15536,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-19T02:14:06+09:00"
-  },
-  {
-   "id": "0001213900-26-130746",
-   "company": "SB FINANCIAL GROUP, INC.",
-   "ticker": "SBFG",
-   "cik": 767405,
-   "form": "8-K",
-   "items": [
-    "8.01",
-    "9.01"
-   ],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입"
-   ],
-   "confidence": 59,
-   "summary": "Announces Authorization of Share Repurchase Program of up to 300,000 Common Shares DEFIANCE, Ohio, December 18, 2026 -- SB Financial Group, Inc.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/767405/000121390026130746/0001213900-26-130746-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/767405/000121390026130746/ea031599901ex99-1.htm",
-   "filed_at": "2026-12-18T10:53:30-05:00",
-   "filed_kst": "2026-12-19 00:53",
-   "price": 26.63,
-   "change": -0.11,
-   "price_history": [
-    {
-     "date": "2026-12-18",
-     "close": 26.63,
-     "change": -0.11
-    },
-    {
-     "date": "2026-12-17",
-     "close": 26.66,
-     "change": 1.64
-    },
-    {
-     "date": "2026-12-16",
-     "close": 26.23,
-     "change": 0.31
-    }
-   ],
-   "market_cap": 166334335.0,
-   "shares_outstanding": 6246126.0,
-   "industry": "State Commercial Banks",
-   "state_of_incorporation": "OH",
-   "hq": "DEFIANCE, OH",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company"
-   ],
-   "detected_at": "2026-12-19T00:54:14+09:00"
   }
  ]
 }
