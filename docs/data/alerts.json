@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-31T00:19:21+09:00",
+ "updated_at": "2026-12-31T00:24:47+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001174947-26-001071",
+   "company": "ENI SPA",
+   "ticker": "E",
+   "cik": 1002242,
+   "form": "6-K",
+   "items": [],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 59,
+   "summary": "75 From the start on 8 May 2026 of the buyback program, Eni acquired no.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494726001071/0001174947-26-001071-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1002242/000117494726001071/form6k-36659_eni.htm",
+   "filed_at": "2026-12-30T10:23:21-05:00",
+   "filed_kst": "2026-12-31 00:23",
+   "price": 53.05,
+   "change": -0.73,
+   "price_history": [
+    {
+     "date": "2026-12-30",
+     "close": 53.05,
+     "change": -0.73
+    },
+    {
+     "date": "2026-12-29",
+     "close": 53.44,
+     "change": 1.54
+    },
+    {
+     "date": "2026-12-28",
+     "close": 52.63,
+     "change": 0.57
+    }
+   ],
+   "market_cap": 166935889298.0,
+   "shares_outstanding": 3146765114.0,
+   "industry": "Crude Petroleum & Natural Gas",
+   "state_of_incorporation": "Italy",
+   "hq": "ROME ITALY",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-31T00:24:08+09:00"
+  },
   {
    "id": "0001493152-26-058734",
    "company": "AMERICAN REBEL HOLDINGS INC",
@@ -15490,59 +15540,6 @@
     "Smaller reporting company"
    ],
    "detected_at": "2026-12-19T00:54:14+09:00"
-  },
-  {
-   "id": "0000080661-26-000396",
-   "company": "PROGRESSIVE CORP/OH/",
-   "ticker": "PGR",
-   "cik": 80661,
-   "form": "8-K",
-   "items": [
-    "7.01",
-    "9.01"
-   ],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 59,
-   "summary": "On December 18, 2026, The Progressive Corporation (“Progressive”) issued a press release announcing it had entered into a definitive agreement pursuant to which Progressive has agreed to acquire Fetch Pet Insurance.",
-   "deal_role": "acquirer",
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/80661/000008066126000396/0000080661-26-000396-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/80661/000008066126000396/pgr-20261218.htm",
-   "filed_at": "2026-12-18T10:12:10-05:00",
-   "filed_kst": "2026-12-19 00:12",
-   "price": 227.89,
-   "change": 0.92,
-   "price_history": [
-    {
-     "date": "2026-12-18",
-     "close": 227.89,
-     "change": 0.92
-    },
-    {
-     "date": "2026-12-17",
-     "close": 225.81,
-     "change": 1.18
-    },
-    {
-     "date": "2026-12-16",
-     "close": 223.17,
-     "change": 1.29
-    }
-   ],
-   "market_cap": 132030846061.0,
-   "shares_outstanding": 579362175.0,
-   "industry": "Fire, Marine & Casualty Insurance",
-   "state_of_incorporation": "OH",
-   "hq": "MAYFIELD VILLAGE, OH",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-19T00:13:07+09:00"
   }
  ]
 }
