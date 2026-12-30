@@ -1,7 +1,60 @@
 {
- "updated_at": "2026-12-30T22:54:33+09:00",
+ "updated_at": "2026-12-30T22:59:27+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001493152-26-058715",
+   "company": "Biofrontera Inc.",
+   "ticker": "BFRI",
+   "cik": 1858685,
+   "form": "8-K",
+   "items": [
+    "7.01",
+    "9.01"
+   ],
+   "primary": "FDA",
+   "primary_key": "fda",
+   "emoji": "🏛️",
+   "types": [
+    "FDA"
+   ],
+   "confidence": 65,
+   "summary": "Upcoming Milestones ● Launch of new indication: In September 2026, the FDA approved Ameluz ® with RhodoLED ® red light to treat superficial basal cell carcinoma (sBCC) in adults, the first and only PDT approved in the United States for a skin cancer.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1858685/000149315226058715/0001493152-26-058715-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1858685/000149315226058715/ex99-1.htm",
+   "filed_at": "2026-12-30T08:55:14-05:00",
+   "filed_kst": "2026-12-30 22:55",
+   "price": 0.69,
+   "change": 1.47,
+   "price_history": [
+    {
+     "date": "2026-12-29",
+     "close": 0.69,
+     "change": 1.47
+    },
+    {
+     "date": "2026-12-28",
+     "close": 0.68,
+     "change": -6.34
+    },
+    {
+     "date": "2026-12-24",
+     "close": 0.73,
+     "change": -0.55
+    }
+   ],
+   "market_cap": 12384810.0,
+   "shares_outstanding": 17949000.0,
+   "industry": "Pharmaceutical Preparations",
+   "state_of_incorporation": "DE",
+   "hq": "WOBURN, MA",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-30T22:56:03+09:00"
+  },
   {
    "id": "0001213900-26-133866",
    "company": "Fermi Inc.",
@@ -15485,58 +15538,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-18T22:00:51+09:00"
-  },
-  {
-   "id": "0001104659-26-138849",
-   "company": "SmartKem, Inc.",
-   "ticker": "SMTK",
-   "cik": 1817760,
-   "form": "425",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A",
-    "파트너십"
-   ],
-   "confidence": 70,
-   "summary": "About the proposed transaction As previously announced on August 3, 2026, Smartkem and Ferrox have entered into a Business Combination Agreement under which, if consummated, Ferrox will become a wholly owned subsidiary of Smartkem.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1817760/000110465926138849/0001104659-26-138849-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1817760/000110465926138849/tm2632143d2_425.htm",
-   "filed_at": "2026-12-18T07:00:11-05:00",
-   "filed_kst": "2026-12-18 21:00",
-   "price": 1.04,
-   "change": 8.56,
-   "price_history": [
-    {
-     "date": "2026-12-17",
-     "close": 1.04,
-     "change": 8.56
-    },
-    {
-     "date": "2026-12-16",
-     "close": 0.96,
-     "change": 3.01
-    },
-    {
-     "date": "2026-12-15",
-     "close": 0.93,
-     "change": -7.92
-    }
-   ],
-   "market_cap": 5053744.0,
-   "shares_outstanding": 4859369.0,
-   "industry": "Semiconductors & Related Devices",
-   "state_of_incorporation": "DE",
-   "hq": "DELAWARE, DE",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company"
-   ],
-   "detected_at": "2026-12-18T21:00:59+09:00"
   }
  ]
 }
