@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-30T22:44:38+09:00",
+ "updated_at": "2026-12-30T22:49:14+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001213900-26-133866",
+   "company": "Fermi Inc.",
+   "ticker": "FRMI",
+   "cik": 2071778,
+   "form": "8-K",
+   "items": [],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 60,
+   "summary": "Thereafter, Landlord, Tenant, and Fermi entered into that certain Collaboration Agreement (defined below).",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2071778/000121390026133866/0001213900-26-133866-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2071778/000121390026133866/ea031676501ex10-1.htm",
+   "filed_at": "2026-12-30T08:46:53-05:00",
+   "filed_kst": "2026-12-30 22:46",
+   "price": 2.08,
+   "change": -8.77,
+   "price_history": [
+    {
+     "date": "2026-12-29",
+     "close": 2.08,
+     "change": -8.77
+    },
+    {
+     "date": "2026-12-28",
+     "close": 2.28,
+     "change": 1.33
+    },
+    {
+     "date": "2026-12-24",
+     "close": 2.25,
+     "change": 0.45
+    }
+   ],
+   "market_cap": 1345663155.0,
+   "shares_outstanding": 646953440.0,
+   "industry": "Real Estate Investment Trusts",
+   "state_of_incorporation": "TX",
+   "hq": "DALLAS, TX",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-30T22:48:00+09:00"
+  },
   {
    "id": "0001213900-26-133853",
    "company": "WORK Medical Technology Group LTD",
@@ -15487,57 +15537,6 @@
     "Smaller reporting company"
    ],
    "detected_at": "2026-12-18T21:00:59+09:00"
-  },
-  {
-   "id": "0001213900-26-130678",
-   "company": "Jinxin Technology Holding Co",
-   "ticker": "NAMI",
-   "cik": 1967631,
-   "form": "6-K",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 59,
-   "summary": ", a limited liability company established in the People’s Republic of China and wholly-owned by the Seller (the “Target Company”), pursuant to which the Company agreed to acquire the economic interests in relation to 40% of the total equity interests of the Target Company (the “Existing Economic Int",
-   "deal_role": "acquirer",
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1967631/000121390026130678/0001213900-26-130678-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1967631/000121390026130678/ea031597701ex10-1.htm",
-   "filed_at": "2026-12-18T07:00:04-05:00",
-   "filed_kst": "2026-12-18 21:00",
-   "price": 0.81,
-   "change": -0.05,
-   "price_history": [
-    {
-     "date": "2026-12-18",
-     "close": 0.81,
-     "change": -0.05
-    },
-    {
-     "date": "2026-12-17",
-     "close": 0.81,
-     "change": -5.94
-    },
-    {
-     "date": "2026-12-16",
-     "close": 0.86,
-     "change": -2.17
-    }
-   ],
-   "market_cap": 1152861171.0,
-   "shares_outstanding": 1423285396.0,
-   "industry": "Services-Educational Services",
-   "state_of_incorporation": "Cayman Islands",
-   "hq": "PUDONG DISTRICT, SHANGHAI",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-18T21:00:57+09:00"
   }
  ]
 }
