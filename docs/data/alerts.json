@@ -1,7 +1,45 @@
 {
- "updated_at": "2026-12-31T06:44:19+09:00",
+ "updated_at": "2026-12-31T06:49:33+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001193125-26-515392",
+   "company": "EagleRock Land, LLC",
+   "ticker": "EROK",
+   "cik": 2104882,
+   "form": "425",
+   "items": [
+    "7.01",
+    "8.01",
+    "9.01"
+   ],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 63,
+   "summary": "425 1 d54540d425.htm 425 425 UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 8-K CURRENT REPORT Pursuant to Section 13 OR 15(d) of the Securities Exchange Act of 1934 Date of report (Date of earliest event reported): December 30, 2026 EagleRock Land, LLC (Exact name of r",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2104882/000119312526515392/0001193125-26-515392-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2104882/000119312526515392/d54540d425.htm",
+   "filed_at": "2026-12-30T16:48:03-05:00",
+   "filed_kst": "2026-12-31 06:48",
+   "price": null,
+   "change": null,
+   "price_history": [],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Oil Royalty Traders",
+   "state_of_incorporation": "TX",
+   "hq": "MIDLAND, TX",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-31T06:49:02+09:00"
+  },
   {
    "id": "0001213900-26-134099",
    "company": "FG Imperii Acquisition Corp.",
@@ -15452,59 +15490,6 @@
     "Smaller reporting company"
    ],
    "detected_at": "2026-12-19T07:16:01+09:00"
-  },
-  {
-   "id": "0001493152-26-057490",
-   "company": "Tonix Pharmaceuticals Holding Corp.",
-   "ticker": "TNXP",
-   "cik": 1430306,
-   "form": "8-K",
-   "items": [
-    "8.01"
-   ],
-   "primary": "FDA",
-   "primary_key": "fda",
-   "emoji": "🏛️",
-   "types": [
-    "FDA"
-   ],
-   "confidence": 61,
-   "summary": "The Complaint alleges that by filing the ANDA, DRL has infringed the Patents, and seeks an order that the effective date of FDA approval of the ANDA shall be a date no earlier than the expiration of the last to expire of the Patents.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1430306/000149315226057490/0001493152-26-057490-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1430306/000149315226057490/form8-k.htm",
-   "filed_at": "2026-12-18T17:15:16-05:00",
-   "filed_kst": "2026-12-19 07:15",
-   "price": 2.63,
-   "change": 2.73,
-   "price_history": [
-    {
-     "date": "2026-12-18",
-     "close": 2.63,
-     "change": 2.73
-    },
-    {
-     "date": "2026-12-17",
-     "close": 2.56,
-     "change": 5.35
-    },
-    {
-     "date": "2026-12-16",
-     "close": 2.43,
-     "change": -4.33
-    }
-   ],
-   "market_cap": 51104887.0,
-   "shares_outstanding": 19431516.0,
-   "industry": "Pharmaceutical Preparations",
-   "state_of_incorporation": "NV",
-   "hq": "BERKELEY HEIGHTS, NJ",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company"
-   ],
-   "detected_at": "2026-12-19T07:15:57+09:00"
   }
  ]
 }
