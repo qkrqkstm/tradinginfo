@@ -1,7 +1,116 @@
 {
- "updated_at": "2026-12-30T21:34:35+09:00",
+ "updated_at": "2026-12-30T21:39:28+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001104659-26-141493",
+   "company": "UNITED STATES ANTIMONY CORP",
+   "ticker": "UAMY",
+   "cik": 101538,
+   "form": "8-K",
+   "items": [
+    "7.01",
+    "9.01"
+   ],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입",
+    "파트너십",
+    "대형계약"
+   ],
+   "confidence": 80,
+   "summary": "3 Million (antimony only) · Hired a new highly qualified Chief Financial Officer, Shawn Winkler, a former banker with BMO · Implemented Share Repurchase Program of up to $100 Million.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/101538/000110465926141493/0001104659-26-141493-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/101538/000110465926141493/tm2632927d1_ex99-1.htm",
+   "filed_at": "2026-12-30T07:36:22-05:00",
+   "filed_kst": "2026-12-30 21:36",
+   "price": 3.06,
+   "change": -1.92,
+   "price_history": [
+    {
+     "date": "2026-12-29",
+     "close": 3.06,
+     "change": -1.92
+    },
+    {
+     "date": "2026-12-28",
+     "close": 3.12,
+     "change": 13.87
+    },
+    {
+     "date": "2026-12-24",
+     "close": 2.74,
+     "change": 1.48
+    }
+   ],
+   "market_cap": 456948068.0,
+   "shares_outstanding": 149329434.0,
+   "industry": "Primary Smelting & Refining of  Nonferrous Metals",
+   "state_of_incorporation": "MT",
+   "hq": "DALLAS, TX",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Smaller reporting company"
+   ],
+   "detected_at": "2026-12-30T21:37:21+09:00"
+  },
+  {
+   "id": "0001493152-26-058705",
+   "company": "SharonAI Holdings Inc.",
+   "ticker": "SHAZ",
+   "cik": 2068385,
+   "form": "8-K",
+   "items": [
+    "7.01",
+    "9.01"
+   ],
+   "primary": "대형계약",
+   "primary_key": "contract",
+   "emoji": "📝",
+   "types": [
+    "대형계약"
+   ],
+   "confidence": 55,
+   "summary": "1 Sharon AI Signs US$920 Million GPU Contract for 10.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226058705/0001493152-26-058705-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2068385/000149315226058705/ex99-1.htm",
+   "filed_at": "2026-12-30T07:36:05-05:00",
+   "filed_kst": "2026-12-30 21:36",
+   "price": 30.51,
+   "change": -3.36,
+   "price_history": [
+    {
+     "date": "2026-12-29",
+     "close": 30.51,
+     "change": -3.36
+    },
+    {
+     "date": "2026-12-28",
+     "close": 31.57,
+     "change": -0.5
+    },
+    {
+     "date": "2026-12-24",
+     "close": 31.73,
+     "change": 2.06
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Services-Computer Processing & Data Preparation",
+   "state_of_incorporation": null,
+   "hq": "AUSTIN, TX",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-30T21:36:35+09:00"
+  },
   {
    "id": "0001654954-26-010886",
    "company": "RENTOKIL INITIAL PLC /FI",
@@ -15416,113 +15525,6 @@
     "Accelerated filer"
    ],
    "detected_at": "2026-12-18T20:04:05+09:00"
-  },
-  {
-   "id": "0001564708-26-000285",
-   "company": "NEWS CORP",
-   "ticker": "NWS",
-   "cik": 1564708,
-   "form": "8-K",
-   "items": [
-    "8.01",
-    "9.01"
-   ],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입"
-   ],
-   "confidence": 59,
-   "summary": "As previously reported, under News Corporation's (the \"Company's\") stock repurchase program (the \"Repurchase Program\"), the Company is authorized to acquire from time to time up to $1 billion in the aggregate of the Company's outstanding shares of Class A common stock and Class B common stock.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000285/0001564708-26-000285-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000285/appendix3cclassa20261217.htm",
-   "filed_at": "2026-12-17T20:20:22-05:00",
-   "filed_kst": "2026-12-18 10:20",
-   "price": 29.1,
-   "change": 0.48,
-   "price_history": [
-    {
-     "date": "2026-12-17",
-     "close": 29.1,
-     "change": 0.48
-    },
-    {
-     "date": "2026-12-16",
-     "close": 28.96,
-     "change": -0.31
-    },
-    {
-     "date": "2026-12-15",
-     "close": 29.05,
-     "change": -0.51
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Newspapers: Publishing or  Publishing & Printing",
-   "state_of_incorporation": "DE",
-   "hq": "NEW YORK, NY",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-18T20:04:02+09:00"
-  },
-  {
-   "id": "0001193125-26-501862",
-   "company": "Eledon Pharmaceuticals, Inc.",
-   "ticker": "ELDN",
-   "cik": 1404281,
-   "form": "8-K",
-   "items": [
-    "1.01"
-   ],
-   "primary": "FDA",
-   "primary_key": "fda",
-   "emoji": "🏛️",
-   "types": [
-    "FDA",
-    "대형계약"
-   ],
-   "confidence": 71,
-   "summary": "0 million that is only due upon an FDA approval milestone and the achievement of specified annual net sales thresholds.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1404281/000119312526501862/0001193125-26-501862-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1404281/000119312526501862/d190299d8k.htm",
-   "filed_at": "2026-12-17T21:58:20-05:00",
-   "filed_kst": "2026-12-18 11:58",
-   "price": 1.66,
-   "change": 2.47,
-   "price_history": [
-    {
-     "date": "2026-12-17",
-     "close": 1.66,
-     "change": 2.47
-    },
-    {
-     "date": "2026-12-16",
-     "close": 1.62,
-     "change": -6.9
-    },
-    {
-     "date": "2026-12-15",
-     "close": 1.74,
-     "change": -2.25
-    }
-   ],
-   "market_cap": 140203124.0,
-   "shares_outstanding": 84459713.0,
-   "industry": "Pharmaceutical Preparations",
-   "state_of_incorporation": "DE",
-   "hq": "IRVINE, CA",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company"
-   ],
-   "detected_at": "2026-12-18T20:03:59+09:00"
   }
  ]
 }
