@@ -1,7 +1,62 @@
 {
- "updated_at": "2026-12-30T21:49:17+09:00",
+ "updated_at": "2026-12-30T21:54:50+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001493152-26-058708",
+   "company": "Stark Focus Group, Inc.",
+   "ticker": "SKFG",
+   "cik": 1794942,
+   "form": "8-K",
+   "items": [
+    "7.01",
+    "9.01"
+   ],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A",
+    "대형계약"
+   ],
+   "confidence": 69,
+   "summary": "Albury property and use of proceeds The Company has agreed to acquire the 302-hectare (746-acre) freehold former paper mill site near Albury from a subsidiary of Sharon AI Holdings Inc.",
+   "deal_role": "acquirer",
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1794942/000149315226058708/0001493152-26-058708-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1794942/000149315226058708/ex99-1.htm",
+   "filed_at": "2026-12-30T07:49:50-05:00",
+   "filed_kst": "2026-12-30 21:49",
+   "price": 0.56,
+   "change": 16.03,
+   "price_history": [
+    {
+     "date": "2026-12-29",
+     "close": 0.56,
+     "change": 16.03
+    },
+    {
+     "date": "2026-12-28",
+     "close": 0.48,
+     "change": 5.89
+    },
+    {
+     "date": "2026-12-24",
+     "close": 0.46,
+     "change": -1.09
+    }
+   ],
+   "market_cap": 10275065.0,
+   "shares_outstanding": 18348330.0,
+   "industry": "Wholesale-Apparel, Piece Goods & Notions",
+   "state_of_incorporation": "NV",
+   "hq": "CALGARY, A0",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Smaller reporting company"
+   ],
+   "detected_at": "2026-12-30T21:50:34+09:00"
+  },
   {
    "id": "0001104659-26-141493",
    "company": "UNITED STATES ANTIMONY CORP",
@@ -15475,56 +15530,6 @@
     "Non-accelerated filer"
    ],
    "detected_at": "2026-12-18T20:04:39+09:00"
-  },
-  {
-   "id": "0001683168-26-009627",
-   "company": "Caledonia Mining Corp Plc",
-   "ticker": "CMCL",
-   "cik": 766011,
-   "form": "6-K",
-   "items": [],
-   "primary": "대형계약",
-   "primary_key": "contract",
-   "emoji": "📝",
-   "types": [
-    "대형계약"
-   ],
-   "confidence": 55,
-   "summary": "1 Caledonia Mining Corporation Plc Caledonia Group Signs US$150 Million Interim Financing Facilities Agreement to Support Construction of the Bilboes Gold Project (NYSE AMERICAN, AIM and VFEX: CMCL) St Helier, November 5, 2026 – Caledonia Mining Corporation Plc (“Caledonia” or the “Company” and toge",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/766011/000168316826009627/0001683168-26-009627-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/766011/000168316826009627/caledonia_ex9901.htm",
-   "filed_at": "2026-12-18T06:00:07-05:00",
-   "filed_kst": "2026-12-18 20:00",
-   "price": 18.29,
-   "change": 4.39,
-   "price_history": [
-    {
-     "date": "2026-12-17",
-     "close": 18.29,
-     "change": 4.39
-    },
-    {
-     "date": "2026-12-16",
-     "close": 17.52,
-     "change": -1.57
-    },
-    {
-     "date": "2026-12-15",
-     "close": 17.8,
-     "change": -1.93
-    }
-   ],
-   "market_cap": 353084499.0,
-   "shares_outstanding": 19304784.0,
-   "industry": "Gold and Silver Ores",
-   "state_of_incorporation": null,
-   "hq": "ST HELIER",
-   "entity_category": [
-    "Accelerated filer"
-   ],
-   "detected_at": "2026-12-18T20:04:05+09:00"
   }
  ]
 }
