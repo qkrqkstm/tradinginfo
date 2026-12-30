@@ -1,7 +1,58 @@
 {
- "updated_at": "2026-12-31T06:39:38+09:00",
+ "updated_at": "2026-12-31T06:44:19+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001213900-26-134099",
+   "company": "FG Imperii Acquisition Corp.",
+   "ticker": "FGII",
+   "cik": 2090452,
+   "form": "425",
+   "items": [],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A",
+    "파트너십"
+   ],
+   "confidence": 74,
+   "summary": "In November, we announced that tZERO had entered into a definitive business combination agreement with FG Imperii Acquisition Corp.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2090452/000121390026134099/0001213900-26-134099-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2090452/000121390026134099/ea0317042-425_tzero.htm",
+   "filed_at": "2026-12-30T16:39:33-05:00",
+   "filed_kst": "2026-12-31 06:39",
+   "price": 10.18,
+   "change": 0.0,
+   "price_history": [
+    {
+     "date": "2026-12-30",
+     "close": 10.18,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-29",
+     "close": 10.18,
+     "change": 0.2
+    },
+    {
+     "date": "2026-12-28",
+     "close": 10.16,
+     "change": 0.0
+    }
+   ],
+   "market_cap": 294609200.0,
+   "shares_outstanding": 28940000.0,
+   "industry": "Security & Commodity Brokers, Dealers, Exchanges & Services",
+   "state_of_incorporation": "Cayman Islands",
+   "hq": "ITASCA, IL",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-31T06:40:37+09:00"
+  },
   {
    "id": "0001213900-26-134086",
    "company": "Crown PropTech Acquisitions",
@@ -15454,59 +15505,6 @@
     "Smaller reporting company"
    ],
    "detected_at": "2026-12-19T07:15:57+09:00"
-  },
-  {
-   "id": "0001628280-26-080477",
-   "company": "Prenetics Global Ltd",
-   "ticker": "PRE",
-   "cik": 1876431,
-   "form": "6-K/A",
-   "items": [],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입",
-    "M&A",
-    "가이던스상향"
-   ],
-   "confidence": 77,
-   "summary": "And along the way we completed our $40 million share repurchase program, with $26.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1876431/000162828026080477/0001628280-26-080477-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1876431/000162828026080477/ex992shareholderletter2026.htm",
-   "filed_at": "2026-12-18T17:04:37-05:00",
-   "filed_kst": "2026-12-19 07:04",
-   "price": 8.3,
-   "change": -4.6,
-   "price_history": [
-    {
-     "date": "2026-12-18",
-     "close": 8.3,
-     "change": -4.6
-    },
-    {
-     "date": "2026-12-17",
-     "close": 8.7,
-     "change": 5.58
-    },
-    {
-     "date": "2026-12-16",
-     "close": 8.24,
-     "change": -0.12
-    }
-   ],
-   "market_cap": 140054939.0,
-   "shares_outstanding": 16874089.0,
-   "industry": "Pharmaceutical Preparations",
-   "state_of_incorporation": "Cayman Islands",
-   "hq": "QUARRY BAY, K3",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-19T07:10:41+09:00"
   }
  ]
 }
