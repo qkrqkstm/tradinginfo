@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-31T07:14:21+09:00",
+ "updated_at": "2026-12-31T07:19:29+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001279569-26-001176",
+   "company": "Cardiol Therapeutics Inc.",
+   "ticker": "CRDL",
+   "cik": 1702123,
+   "form": "6-K",
+   "items": [],
+   "primary": "FDA",
+   "primary_key": "fda",
+   "emoji": "🏛️",
+   "types": [
+    "FDA"
+   ],
+   "confidence": 61,
+   "summary": "FDA has granted Orphan Drug Designation to CardiolRx™ for the treatment of pericarditis, including recurrent pericarditis.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1702123/000127956926001176/0001279569-26-001176-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1702123/000127956926001176/ex991.htm",
+   "filed_at": "2026-12-30T17:17:33-05:00",
+   "filed_kst": "2026-12-31 07:17",
+   "price": 0.74,
+   "change": -0.01,
+   "price_history": [
+    {
+     "date": "2026-12-30",
+     "close": 0.74,
+     "change": -0.01
+    },
+    {
+     "date": "2026-12-30",
+     "close": 0.74,
+     "change": -1.72
+    },
+    {
+     "date": "2026-12-29",
+     "close": 0.75,
+     "change": -1.32
+    }
+   ],
+   "market_cap": 74190187.0,
+   "shares_outstanding": 100257009.0,
+   "industry": "Biological Products, (No Diagnostic Substances)",
+   "state_of_incorporation": "Ontario, Canada",
+   "hq": "OAKVILLE, A6",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-31T07:18:19+09:00"
+  },
   {
    "id": "0001185185-26-006308",
    "company": "First Digital Acquisition Corp Ltd.",
@@ -15412,56 +15462,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-21T20:04:35+09:00"
-  },
-  {
-   "id": "0001213900-26-131053",
-   "company": "Silicon Valley Acquisition Corp.",
-   "ticker": "SVAQ",
-   "cik": 2085659,
-   "form": "425",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 59,
-   "summary": "425 1 ea0316068-425_eigenq.htm FORM 425 Filed by EigenQ, Inc. Pursuant to Rule 425 under the Securities Act of 1933, as amended and deemed filed pursuant to Rule 14a-12 under the Securities Exchange Act of 1934, as amended Subject Company: Silicon Valley Acquisition Corp. (Commission File No. 001-43",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2085659/000121390026131053/0001213900-26-131053-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2085659/000121390026131053/ea0316068-425_eigenq.htm",
-   "filed_at": "2026-12-18T18:05:25-05:00",
-   "filed_kst": "2026-12-19 08:05",
-   "price": 10.35,
-   "change": 0.29,
-   "price_history": [
-    {
-     "date": "2026-12-18",
-     "close": 10.35,
-     "change": 0.29
-    },
-    {
-     "date": "2026-12-17",
-     "close": 10.32,
-     "change": 0.0
-    },
-    {
-     "date": "2026-12-16",
-     "close": 10.32,
-     "change": 0.0
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Services-Prepackaged Software",
-   "state_of_incorporation": "Cayman Islands",
-   "hq": "PALO ALTO, CA",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-21T20:02:22+09:00"
   }
  ]
 }
