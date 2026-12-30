@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-30T20:04:46+09:00",
+ "updated_at": "2026-12-30T20:09:20+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001843586-26-000032",
+   "company": "Oatly Group AB",
+   "ticker": "OTLY",
+   "cik": 1843586,
+   "form": "6-K",
+   "items": [],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 56,
+   "summary": "At completion, the Purchaser will also enter into certain ancillary agreements, including an intellectual property license agreement with the Company’s wholly owned subsidiary Oatly AB, under which the Purchaser will receive an exclusive, perpetual license, subject to its terms, to use certain Oatly",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1843586/000184358626000032/0001843586-26-000032-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1843586/000184358626000032/otly-ex99_1.htm",
+   "filed_at": "2026-12-30T06:07:58-05:00",
+   "filed_kst": "2026-12-30 20:07",
+   "price": 10.61,
+   "change": -7.01,
+   "price_history": [
+    {
+     "date": "2026-12-29",
+     "close": 10.61,
+     "change": -7.01
+    },
+    {
+     "date": "2026-12-28",
+     "close": 11.41,
+     "change": -1.43
+    },
+    {
+     "date": "2026-12-24",
+     "close": 11.57,
+     "change": 2.71
+    }
+   ],
+   "market_cap": 6625945011.0,
+   "shares_outstanding": 624500001.0,
+   "industry": "Food and Kindred Products",
+   "state_of_incorporation": "Sweden",
+   "hq": "MALMO",
+   "entity_category": [
+    "Accelerated filer"
+   ],
+   "detected_at": "2026-12-30T20:08:43+09:00"
+  },
   {
    "id": "0001213900-26-133790",
    "company": "Inflection Point Mach X Bleichroeder Corp.",
@@ -15472,60 +15522,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-18T20:02:52+09:00"
-  },
-  {
-   "id": "0001708599-26-000075",
-   "company": "Serina Therapeutics, Inc.",
-   "ticker": "SER",
-   "cik": 1708599,
-   "form": "8-K",
-   "items": [
-    "8.01",
-    "9.01"
-   ],
-   "primary": "탑라인결과",
-   "primary_key": "topline",
-   "emoji": "📊",
-   "types": [
-    "탑라인결과"
-   ],
-   "confidence": 60,
-   "summary": "To accommodate the planned higher-dose cohorts, the Company expects topline data from the SAD portion of the study in the fourth quarter of 2027.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1708599/000170859926000075/0001708599-26-000075-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1708599/000170859926000075/ser-252cohort12pressreleas.htm",
-   "filed_at": "2026-12-17T18:27:23-05:00",
-   "filed_kst": "2026-12-18 08:27",
-   "price": 1.57,
-   "change": 6.08,
-   "price_history": [
-    {
-     "date": "2026-12-17",
-     "close": 1.57,
-     "change": 6.08
-    },
-    {
-     "date": "2026-12-16",
-     "close": 1.48,
-     "change": 6.47
-    },
-    {
-     "date": "2026-12-15",
-     "close": 1.39,
-     "change": -4.79
-    }
-   ],
-   "market_cap": 41714049.0,
-   "shares_outstanding": 26569458.0,
-   "industry": "Pharmaceutical Preparations",
-   "state_of_incorporation": "AL",
-   "hq": "HUNTSVILLE, AL",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company"
-   ],
-   "detected_at": "2026-12-18T20:02:11+09:00"
   }
  ]
 }
