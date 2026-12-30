@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-31T07:05:08+09:00",
+ "updated_at": "2026-12-31T07:09:19+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001185185-26-006308",
+   "company": "First Digital Acquisition Corp Ltd.",
+   "ticker": "FDGX",
+   "cik": 2068454,
+   "form": "425",
+   "items": [],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 59,
+   "summary": "The submission of the Registration Statement is a step toward the completion of the previously announced business combination under the definitive business combination agreement signed on October 6, 2026 (the “BCA”).",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2068454/000118518526006308/0001185185-26-006308-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2068454/000118518526006308/fdgx425123026.htm",
+   "filed_at": "2026-12-30T17:07:09-05:00",
+   "filed_kst": "2026-12-31 07:07",
+   "price": 10.37,
+   "change": 0.0,
+   "price_history": [
+    {
+     "date": "2026-12-30",
+     "close": 10.37,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-29",
+     "close": 10.37,
+     "change": 0.05
+    },
+    {
+     "date": "2026-12-28",
+     "close": 10.36,
+     "change": 0.14
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Blank Checks",
+   "state_of_incorporation": "Cayman Islands",
+   "hq": "GRAND CAYMAN",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-31T07:08:04+09:00"
+  },
   {
    "id": "0001292814-26-005678",
    "company": "PETROBRAS - PETROLEO BRASILEIRO SA",
@@ -15412,56 +15462,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-21T20:02:22+09:00"
-  },
-  {
-   "id": "0001829126-26-013623",
-   "company": "ELLSWORTH GROWTH & INCOME FUND LTD",
-   "ticker": "ECF",
-   "cik": 793040,
-   "form": "8-K",
-   "items": [
-    "8.01"
-   ],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입"
-   ],
-   "confidence": 59,
-   "summary": "001 per share (the “Common Shares”) in the open market from time to time pursuant to the fund’s existing Common Share repurchase program when the Common Shares are trading at a discount of 5% or more from the net asset value (“NAV”) per Common Share.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/793040/000182912626013623/0001829126-26-013623-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/793040/000182912626013623/ecf_8k.htm",
-   "filed_at": "2026-12-18T17:55:15-05:00",
-   "filed_kst": "2026-12-19 07:55",
-   "price": 10.56,
-   "change": 2.23,
-   "price_history": [
-    {
-     "date": "2026-12-18",
-     "close": 10.56,
-     "change": 2.23
-    },
-    {
-     "date": "2026-12-17",
-     "close": 10.33,
-     "change": 2.08
-    },
-    {
-     "date": "2026-12-16",
-     "close": 10.12,
-     "change": -0.59
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": null,
-   "state_of_incorporation": "DE",
-   "hq": "MORRISTOWN, NJ",
-   "entity_category": null,
-   "detected_at": "2026-12-21T20:02:19+09:00"
   }
  ]
 }
