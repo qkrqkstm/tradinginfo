@@ -1,7 +1,40 @@
 {
- "updated_at": "2026-12-31T02:04:42+09:00",
+ "updated_at": "2026-12-31T02:09:48+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001493152-26-058791",
+   "company": "Nuran Wireless Inc.",
+   "ticker": "NUR",
+   "cik": 1680637,
+   "form": "6-K",
+   "items": [],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입",
+    "주식소각"
+   ],
+   "confidence": 80,
+   "summary": "1 PRESS RELEASE For immediate release NURAN WIRELESS AUTHORIZES SHARE BUYBACK PROGRAM AND ENGAGES E.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1680637/000149315226058791/0001493152-26-058791-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1680637/000149315226058791/ex99-1.htm",
+   "filed_at": "2026-12-30T12:09:11-05:00",
+   "filed_kst": "2026-12-31 02:09",
+   "price": null,
+   "change": null,
+   "price_history": [],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Computer Communications Equipment",
+   "state_of_incorporation": "British Columbia, Canada",
+   "hq": "QUEBEC",
+   "entity_category": null,
+   "detected_at": "2026-12-31T02:09:47+09:00"
+  },
   {
    "id": "0001171843-26-008314",
    "company": "FIRST MID BANCSHARES, INC.",
@@ -15485,59 +15518,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-19T03:53:17+09:00"
-  },
-  {
-   "id": "0001628280-26-080313",
-   "company": "PROVIDENT FINANCIAL SERVICES INC",
-   "ticker": "PFS",
-   "cik": 1178970,
-   "form": "8-K",
-   "items": [
-    "8.01",
-    "9.01"
-   ],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입"
-   ],
-   "confidence": 59,
-   "summary": "The Company’s Board of Directors authorized the Company’s eleventh stock repurchase program.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1178970/000162828026080313/0001628280-26-080313-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1178970/000162828026080313/pfs-20261218.htm",
-   "filed_at": "2026-12-18T13:47:50-05:00",
-   "filed_kst": "2026-12-19 03:47",
-   "price": 19.11,
-   "change": 1.14,
-   "price_history": [
-    {
-     "date": "2026-12-18",
-     "close": 19.11,
-     "change": 1.14
-    },
-    {
-     "date": "2026-12-17",
-     "close": 18.9,
-     "change": 0.96
-    },
-    {
-     "date": "2026-12-16",
-     "close": 18.72,
-     "change": 0.7
-    }
-   ],
-   "market_cap": 2492311294.0,
-   "shares_outstanding": 130419220.0,
-   "industry": "Savings Institution, Federally Chartered",
-   "state_of_incorporation": "DE",
-   "hq": "JERSEY CITY, NJ",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-19T03:48:54+09:00"
   }
  ]
 }
