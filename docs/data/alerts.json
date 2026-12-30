@@ -1,7 +1,59 @@
 {
- "updated_at": "2026-12-30T23:09:28+09:00",
+ "updated_at": "2026-12-30T23:14:39+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001213900-26-133872",
+   "company": "McKinley Acquisition Corp",
+   "ticker": "MKLY",
+   "cik": 2067592,
+   "form": "425",
+   "items": [
+    "7.01"
+   ],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 59,
+   "summary": ", a Delaware corporation (“ Space-Eyes ,” and together with McKinley and Merger Sub, the “ Parties ”, and each, a “ Party ”) entered into a business combination agreement (as amended on December 21, 2026 and as it may be further amended and/or restated from time to time, the “ Business Combination A",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2067592/000121390026133872/0001213900-26-133872-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2067592/000121390026133872/ea031694401ex99-1.htm",
+   "filed_at": "2026-12-30T09:10:27-05:00",
+   "filed_kst": "2026-12-30 23:10",
+   "price": 10.43,
+   "change": 0.0,
+   "price_history": [
+    {
+     "date": "2026-12-29",
+     "close": 10.43,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-28",
+     "close": 10.43,
+     "change": 0.29
+    },
+    {
+     "date": "2026-12-24",
+     "close": 10.4,
+     "change": 0.0
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Services-Prepackaged Software",
+   "state_of_incorporation": "Cayman Islands",
+   "hq": "NEEDHAM, MA",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-30T23:11:09+09:00"
+  },
   {
    "id": "0001213900-26-133870",
    "company": "McKinley Acquisition Corp",
@@ -15484,59 +15536,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-18T23:07:47+09:00"
-  },
-  {
-   "id": "0001712184-26-000178",
-   "company": "Liberty Latin America Ltd.",
-   "ticker": "LILA",
-   "cik": 1712184,
-   "form": "8-K",
-   "items": [
-    "7.01",
-    "9.01"
-   ],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입"
-   ],
-   "confidence": 63,
-   "summary": "1 PRESS RELEASE 2026 SHARE BUYBACK ANNOUNCEMENT pressreleasedateddecembe JUNE 18, 2019 LIBERTY LATIN AMERICA ANNOUNCES NEW $100 MILLION SHARE BUYBACK PROGRAM AMID ACTIVE REPURCHASES Denver, Colorado – December 18, 2026: Liberty Latin America Ltd.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1712184/000171218426000178/0001712184-26-000178-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1712184/000171218426000178/lila-20261218.htm",
-   "filed_at": "2026-12-18T09:02:45-05:00",
-   "filed_kst": "2026-12-18 23:02",
-   "price": 10.1,
-   "change": 4.12,
-   "price_history": [
-    {
-     "date": "2026-12-17",
-     "close": 10.1,
-     "change": 4.12
-    },
-    {
-     "date": "2026-12-16",
-     "close": 9.7,
-     "change": 0.31
-    },
-    {
-     "date": "2026-12-15",
-     "close": 9.67,
-     "change": -1.53
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Cable & Other Pay Television Services",
-   "state_of_incorporation": "Bermuda",
-   "hq": "DENVER, CO",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-18T23:03:19+09:00"
   }
  ]
 }
