@@ -1,7 +1,60 @@
 {
- "updated_at": "2026-12-31T20:09:24+09:00",
+ "updated_at": "2026-12-31T20:14:14+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001213900-26-134224",
+   "company": "Siddhi Acquisition Corp (Cayman Islands)",
+   "ticker": "SDHI",
+   "cik": 2034037,
+   "form": "8-K",
+   "items": [],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A",
+    "파트너십"
+   ],
+   "confidence": 65,
+   "summary": "htm BUSINESS COMBINATION AGREEMENT, DATED AS OF DECEMBER 30, 2026, BY AND AMONG SIDDHI ACQUISITION CORP.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2034037/000121390026134224/0001213900-26-134224-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2034037/000121390026134224/ea031692401ex2-1.htm",
+   "filed_at": "2026-12-31T06:13:35-05:00",
+   "filed_kst": "2026-12-31 20:13",
+   "price": 11.0,
+   "change": 2.71,
+   "price_history": [
+    {
+     "date": "2026-12-30",
+     "close": 11.0,
+     "change": 2.71
+    },
+    {
+     "date": "2026-12-29",
+     "close": 10.71,
+     "change": 0.19
+    },
+    {
+     "date": "2026-12-28",
+     "close": 10.69,
+     "change": 0.0
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Blank Checks",
+   "state_of_incorporation": "Cayman Islands",
+   "hq": "NEW YORK, NY",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Smaller reporting company",
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-31T20:14:13+09:00"
+  },
   {
    "id": "0001605484-26-000114",
    "company": "Stellantis N.V.",
@@ -15435,38 +15488,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-21T20:10:51+09:00"
-  },
-  {
-   "id": "0001193125-26-503755",
-   "company": "Prologium Holding Inc.",
-   "ticker": "PRLG",
-   "cik": 2137754,
-   "form": "425",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 59,
-   "summary": "Proposed Deal Terms and Financing The parties are pursuing amendments to the business combination agreement, including a possible reduction in ProLogium’s valuation from $3.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2137754/000119312526503755/0001193125-26-503755-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2137754/000119312526503755/d115895d425.htm",
-   "filed_at": "2026-12-21T06:05:17-05:00",
-   "filed_kst": "2026-12-21 20:05",
-   "price": null,
-   "change": null,
-   "price_history": [],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Miscellaneous Electrical Machinery, Equipment & Supplies",
-   "state_of_incorporation": "Cayman Islands",
-   "hq": "TAOYUAN CITY",
-   "entity_category": null,
-   "detected_at": "2026-12-21T20:10:49+09:00"
   }
  ]
 }
