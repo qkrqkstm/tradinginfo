@@ -1,7 +1,59 @@
 {
- "updated_at": "2026-12-31T23:59:19+09:00",
+ "updated_at": "2027-01-01T00:04:57+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001213900-26-134295",
+   "company": "Concorde International Group Ltd.",
+   "ticker": "CIGL",
+   "cik": 2001794,
+   "form": "6-K",
+   "items": [],
+   "primary": "주식소각",
+   "primary_key": "retirement",
+   "emoji": "🔥",
+   "types": [
+    "주식소각",
+    "M&A"
+   ],
+   "confidence": 68,
+   "summary": "The Company does not expect the return and cancellation of the shares to give rise to any gain or loss in profit or loss.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2001794/000121390026134295/0001213900-26-134295-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2001794/000121390026134295/ea0316975-6k_concorde.htm",
+   "filed_at": "2026-12-31T10:00:16-05:00",
+   "filed_kst": "2027-01-01 00:00",
+   "price": 6.69,
+   "change": 0.0,
+   "price_history": [
+    {
+     "date": "2026-12-31",
+     "close": 6.69,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-31",
+     "close": 6.69,
+     "change": 10.03
+    },
+    {
+     "date": "2026-12-30",
+     "close": 6.08,
+     "change": 2.01
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Services-Detective, Guard & Armored Car Services",
+   "state_of_incorporation": "Virgin Islands, British",
+   "hq": "LINK@AMK, U0",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Emerging growth company"
+   ],
+   "detected_at": "2027-01-01T00:00:51+09:00"
+  },
   {
    "id": "0001001807-26-000088",
    "company": "PERUSAHAAN PERSEROAN PERSERO PT TELEKOMUNIKASI INDONESIA TBK",
@@ -15429,58 +15481,6 @@
     "Non-accelerated filer"
    ],
    "detected_at": "2026-12-21T21:05:45+09:00"
-  },
-  {
-   "id": "0001839341-26-000037",
-   "company": "Core Scientific, Inc./tx",
-   "ticker": "CORZ",
-   "cik": 1839341,
-   "form": "8-K",
-   "items": [
-    "2.03"
-   ],
-   "primary": "대형계약",
-   "primary_key": "contract",
-   "emoji": "📝",
-   "types": [
-    "대형계약"
-   ],
-   "confidence": 55,
-   "summary": "On December 18, 2026, the Borrowers borrowed $200.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000037/0001839341-26-000037-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1839341/000183934126000037/core-20261218.htm",
-   "filed_at": "2026-12-21T07:03:12-05:00",
-   "filed_kst": "2026-12-21 21:03",
-   "price": 11.96,
-   "change": 8.24,
-   "price_history": [
-    {
-     "date": "2026-12-18",
-     "close": 11.96,
-     "change": 8.24
-    },
-    {
-     "date": "2026-12-17",
-     "close": 11.05,
-     "change": 3.17
-    },
-    {
-     "date": "2026-12-16",
-     "close": 10.71,
-     "change": 2.88
-    }
-   ],
-   "market_cap": 3853944952.0,
-   "shares_outstanding": 322236200.0,
-   "industry": "Finance Services",
-   "state_of_incorporation": "DE",
-   "hq": "DOVER, DE",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-21T21:03:55+09:00"
   }
  ]
 }
