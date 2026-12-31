@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-31T20:29:19+09:00",
+ "updated_at": "2026-12-31T20:34:42+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001104659-26-141815",
+   "company": "MINISO Group Holding Ltd",
+   "ticker": "MNSO",
+   "cik": 1815846,
+   "form": "6-K",
+   "items": [],
+   "primary": "주식소각",
+   "primary_key": "retirement",
+   "emoji": "🔥",
+   "types": [
+    "주식소각"
+   ],
+   "confidence": 59,
+   "summary": "EX-99.2 3 tm2632950d1_ex99-2.htm EXHIBIT 99.2 Exhibit 99.2 Share Capital Movement MINISO Group Holding Limited 名創優品集團控股有限公司 Stock code: 09896 Incorporated in Cayman Islands with limited liability Submission date: 30 December 2026 09896 | Ordinary shares Class of shares Type of shares Ordinary shares",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1815846/000110465926141815/0001104659-26-141815-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1815846/000110465926141815/tm2632950d1_ex99-2.htm",
+   "filed_at": "2026-12-31T06:29:51-05:00",
+   "filed_kst": "2026-12-31 20:29",
+   "price": 9.08,
+   "change": 0.11,
+   "price_history": [
+    {
+     "date": "2026-12-30",
+     "close": 9.08,
+     "change": 0.11
+    },
+    {
+     "date": "2026-12-29",
+     "close": 9.07,
+     "change": -1.63
+    },
+    {
+     "date": "2026-12-28",
+     "close": 9.22,
+     "change": -4.16
+    }
+   ],
+   "market_cap": 11237082727.0,
+   "shares_outstanding": 1237564177.0,
+   "industry": "Retail-Variety Stores",
+   "state_of_incorporation": "Cayman Islands",
+   "hq": "GUANGDONG PROVINCE",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-31T20:30:54+09:00"
+  },
   {
    "id": "0001213900-26-134229",
    "company": "Siddhi Acquisition Corp (Cayman Islands)",
@@ -15432,59 +15482,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-21T20:13:35+09:00"
-  },
-  {
-   "id": "0001213900-26-131100",
-   "company": "Constellation Acquisition Corp I",
-   "ticker": "CSTAF",
-   "cik": 1834032,
-   "form": "425",
-   "items": [
-    "1.01",
-    "9.01"
-   ],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 59,
-   "summary": ", a Nevada corporation (“ HiTech ”), entered into a business combination agreement (the “ Business Combination Agreement ” and the transactions contemplated thereby, the “ Business Combination ”).",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1834032/000121390026131100/0001213900-26-131100-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1834032/000121390026131100/ea0316104-8k425_constell1.htm",
-   "filed_at": "2026-12-21T06:11:00-05:00",
-   "filed_kst": "2026-12-21 20:11",
-   "price": 13.05,
-   "change": 0.0,
-   "price_history": [
-    {
-     "date": "2026-12-18",
-     "close": 13.05,
-     "change": 0.0
-    },
-    {
-     "date": "2026-12-17",
-     "close": 13.05,
-     "change": 0.0
-    },
-    {
-     "date": "2026-12-16",
-     "close": 13.05,
-     "change": 0.0
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Blank Checks",
-   "state_of_incorporation": "Cayman Islands",
-   "hq": "NEW YORK, NY",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-21T20:12:01+09:00"
   }
  ]
 }
