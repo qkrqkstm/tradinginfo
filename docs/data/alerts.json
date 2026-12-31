@@ -1,7 +1,62 @@
 {
- "updated_at": "2026-12-31T22:59:31+09:00",
+ "updated_at": "2026-12-31T23:05:07+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001753926-26-002554",
+   "company": "CLEARONE INC",
+   "ticker": "CLRO",
+   "cik": 840715,
+   "form": "8-K",
+   "items": [
+    "7.01",
+    "8.01",
+    "9.01"
+   ],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 63,
+   "summary": "” Completion of the merger remains subject to the satisfaction or waiver of customary closing conditions set forth in the merger agreement.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/840715/000175392626002554/0001753926-26-002554-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/840715/000175392626002554/ex991_1.htm",
+   "filed_at": "2026-12-31T09:00:21-05:00",
+   "filed_kst": "2026-12-31 23:00",
+   "price": 4.16,
+   "change": -5.02,
+   "price_history": [
+    {
+     "date": "2026-12-30",
+     "close": 4.16,
+     "change": -5.02
+    },
+    {
+     "date": "2026-12-29",
+     "close": 4.38,
+     "change": 13.18
+    },
+    {
+     "date": "2026-12-28",
+     "close": 3.87,
+     "change": -11.44
+    }
+   ],
+   "market_cap": 11129714.0,
+   "shares_outstanding": 2675412.0,
+   "industry": "Telephone & Telegraph Apparatus",
+   "state_of_incorporation": "NV",
+   "hq": "WEST JORDAN, UT",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Smaller reporting company"
+   ],
+   "detected_at": "2026-12-31T23:01:28+09:00"
+  },
   {
    "id": "0001493152-26-058971",
    "company": "INTELLIGENT BIO SOLUTIONS INC.",
@@ -15430,57 +15485,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-21T21:01:45+09:00"
-  },
-  {
-   "id": "0001493152-26-057564",
-   "company": "TryHard Holdings Ltd",
-   "ticker": "THH",
-   "cik": 2044241,
-   "form": "6-K",
-   "items": [],
-   "primary": "대형계약",
-   "primary_key": "contract",
-   "emoji": "📝",
-   "types": [
-    "대형계약"
-   ],
-   "confidence": 55,
-   "summary": "05 per Unit, for aggregate gross proceeds of approximately US$5.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2044241/000149315226057564/0001493152-26-057564-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2044241/000149315226057564/ex99-1.htm",
-   "filed_at": "2026-12-21T07:00:14-05:00",
-   "filed_kst": "2026-12-21 21:00",
-   "price": 1.72,
-   "change": 11.54,
-   "price_history": [
-    {
-     "date": "2026-12-18",
-     "close": 1.72,
-     "change": 11.54
-    },
-    {
-     "date": "2026-12-17",
-     "close": 1.54,
-     "change": -13.85
-    },
-    {
-     "date": "2026-12-16",
-     "close": 1.79,
-     "change": -2.19
-    }
-   ],
-   "market_cap": 8608017.0,
-   "shares_outstanding": 5004661.0,
-   "industry": "Services-Miscellaneous Amusement & Recreation",
-   "state_of_incorporation": "Cayman Islands",
-   "hq": "CHUO-KU",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-21T21:01:01+09:00"
   }
  ]
 }
