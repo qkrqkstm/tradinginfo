@@ -1,7 +1,112 @@
 {
- "updated_at": "2026-12-31T19:59:41+09:00",
+ "updated_at": "2026-12-31T20:04:49+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001213900-26-134207",
+   "company": "Reitar Logtech Holdings Ltd",
+   "ticker": "RITR",
+   "cik": 1951229,
+   "form": "6-K",
+   "items": [],
+   "primary": "주식소각",
+   "primary_key": "retirement",
+   "emoji": "🔥",
+   "types": [
+    "주식소각",
+    "파트너십"
+   ],
+   "confidence": 74,
+   "summary": "Set-off, rescission, retransfer and cancellation of issued shares are not automatic and require lawful authority and applicable approvals.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1951229/000121390026134207/0001213900-26-134207-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1951229/000121390026134207/ea031667301ex99-2.htm",
+   "filed_at": "2026-12-30T21:51:20-05:00",
+   "filed_kst": "2026-12-31 11:51",
+   "price": 3.79,
+   "change": -0.13,
+   "price_history": [
+    {
+     "date": "2026-12-31",
+     "close": 3.79,
+     "change": -0.13
+    },
+    {
+     "date": "2026-12-30",
+     "close": 3.79,
+     "change": 2.43
+    },
+    {
+     "date": "2026-12-29",
+     "close": 3.7,
+     "change": -7.27
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Real Estate Operators (No Developers) & Lessors",
+   "state_of_incorporation": "Cayman Islands",
+   "hq": "HONG KONG, K3",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-31T20:04:08+09:00"
+  },
+  {
+   "id": "0001564708-26-000292",
+   "company": "NEWS CORP",
+   "ticker": "NWS",
+   "cik": 1564708,
+   "form": "8-K",
+   "items": [
+    "8.01",
+    "9.01"
+   ],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 59,
+   "summary": "As previously reported, under News Corporation's (the \"Company's\") stock repurchase program (the \"Repurchase Program\"), the Company is authorized to acquire from time to time up to $1 billion in the aggregate of the Company's outstanding shares of Class A common stock and Class B common stock.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000292/0001564708-26-000292-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1564708/000156470826000292/appendix3cclassa20261230.htm",
+   "filed_at": "2026-12-30T20:34:22-05:00",
+   "filed_kst": "2026-12-31 10:34",
+   "price": 30.01,
+   "change": -0.33,
+   "price_history": [
+    {
+     "date": "2026-12-30",
+     "close": 30.01,
+     "change": -0.33
+    },
+    {
+     "date": "2026-12-29",
+     "close": 30.11,
+     "change": -0.79
+    },
+    {
+     "date": "2026-12-28",
+     "close": 30.35,
+     "change": -0.23
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Newspapers: Publishing or  Publishing & Printing",
+   "state_of_incorporation": "DE",
+   "hq": "NEW YORK, NY",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-31T20:03:21+09:00"
+  },
   {
    "id": "0001279569-26-001176",
    "company": "Cardiol Therapeutics Inc.",
@@ -15359,109 +15464,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-21T20:10:40+09:00"
-  },
-  {
-   "id": "0001178913-26-005789",
-   "company": "Perion Network Ltd.",
-   "ticker": "PERI",
-   "cik": 1338940,
-   "form": "6-K",
-   "items": [],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 63,
-   "summary": "As previously announced on December 13, 2026, Perion received a non-binding Competing Proposal (as defined in the Agreement and Plan of Merger, dated November 1, 2026 (the \"Merger Agreement\"), by and among Perion, Affle 3IL Ltd.",
-   "deal_role": "target",
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1338940/000117891326005789/0001178913-26-005789-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1338940/000117891326005789/exhibit_99-1.htm",
-   "filed_at": "2026-12-21T06:01:53-05:00",
-   "filed_kst": "2026-12-21 20:01",
-   "price": 11.64,
-   "change": 0.26,
-   "price_history": [
-    {
-     "date": "2026-12-18",
-     "close": 11.64,
-     "change": 0.26
-    },
-    {
-     "date": "2026-12-17",
-     "close": 11.61,
-     "change": 0.0
-    },
-    {
-     "date": "2026-12-16",
-     "close": 11.61,
-     "change": -0.51
-    }
-   ],
-   "market_cap": 454250581.0,
-   "shares_outstanding": 39024964.0,
-   "industry": "Services-Computer Programming Services",
-   "state_of_incorporation": "Israel",
-   "hq": "TEL AVIV, L3",
-   "entity_category": [
-    "Accelerated filer"
-   ],
-   "detected_at": "2026-12-21T20:05:13+09:00"
-  },
-  {
-   "id": "0001140361-26-048913",
-   "company": "Vistra Corp.",
-   "ticker": "VST",
-   "cik": 1692819,
-   "form": "8-K",
-   "items": [
-    "7.01",
-    "9.01"
-   ],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 56,
-   "summary": "Our expanded partnership with Amazon is the latest example of that commitment,” said Jim Burke, president and CEO of Vistra .",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/0001140361-26-048913-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_ex99-1.htm",
-   "filed_at": "2026-12-21T06:01:38-05:00",
-   "filed_kst": "2026-12-21 20:01",
-   "price": 139.86,
-   "change": 3.22,
-   "price_history": [
-    {
-     "date": "2026-12-18",
-     "close": 139.86,
-     "change": 3.22
-    },
-    {
-     "date": "2026-12-17",
-     "close": 135.5,
-     "change": 4.01
-    },
-    {
-     "date": "2026-12-16",
-     "close": 130.27,
-     "change": 0.66
-    }
-   ],
-   "market_cap": 47467740364.0,
-   "shares_outstanding": 339394683.0,
-   "industry": "Electric Services",
-   "state_of_incorporation": "DE",
-   "hq": "IRVING, TX",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-21T20:04:35+09:00"
   }
  ]
 }
