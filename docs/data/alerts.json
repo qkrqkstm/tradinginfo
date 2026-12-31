@@ -1,7 +1,58 @@
 {
- "updated_at": "2027-01-01T07:09:31+09:00",
+ "updated_at": "2027-01-01T07:14:32+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001193125-26-516451",
+   "company": "KAZIA THERAPEUTICS LTD",
+   "ticker": "KZIA",
+   "cik": 1075880,
+   "form": "6-K",
+   "items": [],
+   "primary": "주식소각",
+   "primary_key": "retirement",
+   "emoji": "🔥",
+   "types": [
+    "주식소각",
+    "배당"
+   ],
+   "confidence": 67,
+   "summary": "Variation or Cancellation of Rights Variation or cancellation of rights of class of Shares 11.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1075880/000119312526516451/0001193125-26-516451-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1075880/000119312526516451/d39906dex992.htm",
+   "filed_at": "2026-12-31T17:13:17-05:00",
+   "filed_kst": "2027-01-01 07:13",
+   "price": 4.55,
+   "change": -0.22,
+   "price_history": [
+    {
+     "date": "2026-12-31",
+     "close": 4.55,
+     "change": -0.22
+    },
+    {
+     "date": "2026-12-30",
+     "close": 4.56,
+     "change": -5.0
+    },
+    {
+     "date": "2026-12-29",
+     "close": 4.8,
+     "change": 5.26
+    }
+   ],
+   "market_cap": 28876612465.0,
+   "shares_outstanding": 6346508234.0,
+   "industry": "Pharmaceutical Preparations",
+   "state_of_incorporation": "Australia",
+   "hq": "SYDNEY NSW",
+   "entity_category": [
+    "Accelerated filer"
+   ],
+   "detected_at": "2027-01-01T07:14:00+09:00"
+  },
   {
    "id": "0001570562-26-000089",
    "company": "Evolus, Inc.",
@@ -15425,59 +15476,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-21T23:01:37+09:00"
-  },
-  {
-   "id": "0001185185-26-006164",
-   "company": "Exascale Labs Holdings Inc.",
-   "ticker": "XLAB",
-   "cik": 2109869,
-   "form": "8-K",
-   "items": [
-    "7.01",
-    "9.01"
-   ],
-   "primary": "대형계약",
-   "primary_key": "contract",
-   "emoji": "📝",
-   "types": [
-    "대형계약"
-   ],
-   "confidence": 55,
-   "summary": "1 Exascale and SUNON Establish Partner-Owned Model With $8.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2109869/000118518526006164/0001185185-26-006164-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2109869/000118518526006164/exascaleex99-1.htm",
-   "filed_at": "2026-12-21T09:00:53-05:00",
-   "filed_kst": "2026-12-21 23:00",
-   "price": 2.33,
-   "change": -6.8,
-   "price_history": [
-    {
-     "date": "2026-12-18",
-     "close": 2.33,
-     "change": -6.8
-    },
-    {
-     "date": "2026-12-17",
-     "close": 2.5,
-     "change": 19.62
-    },
-    {
-     "date": "2026-12-16",
-     "close": 2.09,
-     "change": -4.57
-    }
-   ],
-   "market_cap": null,
-   "shares_outstanding": null,
-   "industry": "Services-Prepackaged Software",
-   "state_of_incorporation": "DE",
-   "hq": "HOUSTON, TX",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-21T23:01:35+09:00"
   }
  ]
 }
