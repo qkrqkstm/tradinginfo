@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-31T23:14:44+09:00",
+ "updated_at": "2026-12-31T23:19:31+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001001807-26-000088",
+   "company": "PERUSAHAAN PERSEROAN PERSERO PT TELEKOMUNIKASI INDONESIA TBK",
+   "ticker": "TLK",
+   "cik": 1001807,
+   "form": "6-K",
+   "items": [],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 59,
+   "summary": "2-4 Jakarta 10710 ​ ​ ​ Re : Signing of the Merger Agreement Between PT Telkom Akses (“Telkom Akses”) and PT Infrastruktur Telekomunikasi Indonesia (“Telkominfra”) ​ Dear Sir/Madam, ​ In compliance with the Indonesian Financial Service Authority’s (Otoritas Jasa Keuangan/” OJK ”) Regulation No.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1001807/000100180726000088/0001001807-26-000088-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1001807/000100180726000088/tmb-20261231x6k.htm",
+   "filed_at": "2026-12-31T09:16:11-05:00",
+   "filed_kst": "2026-12-31 23:16",
+   "price": 11.41,
+   "change": -0.95,
+   "price_history": [
+    {
+     "date": "2026-12-30",
+     "close": 11.41,
+     "change": -0.95
+    },
+    {
+     "date": "2026-12-29",
+     "close": 11.52,
+     "change": 0.88
+    },
+    {
+     "date": "2026-12-28",
+     "close": 11.42,
+     "change": -1.55
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Telephone Communications (No Radiotelephone)",
+   "state_of_incorporation": null,
+   "hq": "BANDUNG, K8",
+   "entity_category": [
+    "Large accelerated filer"
+   ],
+   "detected_at": "2026-12-31T23:17:01+09:00"
+  },
   {
    "id": "0001753926-26-002556",
    "company": "Vivani Medical, Inc.",
@@ -15431,60 +15481,6 @@
     "Large accelerated filer"
    ],
    "detected_at": "2026-12-21T21:03:55+09:00"
-  },
-  {
-   "id": "0001193125-26-503982",
-   "company": "Definitive Healthcare Corp.",
-   "ticker": "DH",
-   "cik": 1861795,
-   "form": "8-K",
-   "items": [
-    "8.01",
-    "9.01"
-   ],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 71,
-   "summary": "1 Definitive Healthcare Agrees to Be Acquired by Advent Definitive stockholders to receive $1.",
-   "deal_role": "target",
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1861795/000119312526503982/0001193125-26-503982-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1861795/000119312526503982/d145756dex991.htm",
-   "filed_at": "2026-12-21T07:01:43-05:00",
-   "filed_kst": "2026-12-21 21:01",
-   "price": 1.42,
-   "change": 5.19,
-   "price_history": [
-    {
-     "date": "2026-12-18",
-     "close": 1.42,
-     "change": 5.19
-    },
-    {
-     "date": "2026-12-17",
-     "close": 1.35,
-     "change": -2.88
-    },
-    {
-     "date": "2026-12-16",
-     "close": 1.39,
-     "change": -8.55
-    }
-   ],
-   "market_cap": 152171819.0,
-   "shares_outstanding": 107163253.0,
-   "industry": "Services-Prepackaged Software",
-   "state_of_incorporation": "DE",
-   "hq": "FRAMINGHAM, MA",
-   "entity_category": [
-    "Accelerated filer",
-    "Smaller reporting company"
-   ],
-   "detected_at": "2026-12-21T21:02:17+09:00"
   }
  ]
 }
