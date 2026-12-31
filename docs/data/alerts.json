@@ -1,7 +1,57 @@
 {
- "updated_at": "2027-01-01T01:09:38+09:00",
+ "updated_at": "2027-01-01T01:14:34+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001178913-26-005956",
+   "company": "Perion Network Ltd.",
+   "ticker": "PERI",
+   "cik": 1338940,
+   "form": "6-K",
+   "items": [],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 63,
+   "summary": "1 to 3, for which the board of directors recommended a vote “for,” including the approval of the Agreement and Plan of Merger, dated as of November 1, 2026, by and among Affle 3IL Ltd.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1338940/000117891326005956/0001178913-26-005956-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1338940/000117891326005956/zk2636746.htm",
+   "filed_at": "2026-12-31T11:10:15-05:00",
+   "filed_kst": "2027-01-01 01:10",
+   "price": 11.07,
+   "change": -0.23,
+   "price_history": [
+    {
+     "date": "2026-12-31",
+     "close": 11.07,
+     "change": -0.23
+    },
+    {
+     "date": "2026-12-30",
+     "close": 11.1,
+     "change": 0.27
+    },
+    {
+     "date": "2026-12-29",
+     "close": 11.07,
+     "change": -0.09
+    }
+   ],
+   "market_cap": 432006351.0,
+   "shares_outstanding": 39024964.0,
+   "industry": "Services-Computer Programming Services",
+   "state_of_incorporation": "Israel",
+   "hq": "TEL AVIV, L3",
+   "entity_category": [
+    "Accelerated filer"
+   ],
+   "detected_at": "2027-01-01T01:11:02+09:00"
+  },
   {
    "id": "0001654954-26-010912",
    "company": "HSBC HOLDINGS PLC",
@@ -15428,57 +15478,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-21T21:07:01+09:00"
-  },
-  {
-   "id": "0001171843-26-008189",
-   "company": "Evaxion A/S",
-   "ticker": "EVAX",
-   "cik": 1828253,
-   "form": "6-K",
-   "items": [],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 60,
-   "summary": "1 Evaxion enters new research collaboration with MSD to leverage AI-Immunology™ platform for novel bacterial vaccine antigen designs Second collaboration between Evaxion and MSD following the licensing agreement for the EVX-B3 program in 2025 COPENHAGEN, Denmark, December 21, 2026 - Evaxion A/S (NAS",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1828253/000117184326008189/0001171843-26-008189-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1828253/000117184326008189/f6k_122126.htm",
-   "filed_at": "2026-12-21T07:05:06-05:00",
-   "filed_kst": "2026-12-21 21:05",
-   "price": 1.97,
-   "change": -3.43,
-   "price_history": [
-    {
-     "date": "2026-12-18",
-     "close": 1.97,
-     "change": -3.43
-    },
-    {
-     "date": "2026-12-17",
-     "close": 2.04,
-     "change": 3.55
-    },
-    {
-     "date": "2026-12-16",
-     "close": 1.97,
-     "change": -7.29
-    }
-   ],
-   "market_cap": 821511189.0,
-   "shares_outstanding": 417010756.0,
-   "industry": "Biological Products, (No Diagnostic Substances)",
-   "state_of_incorporation": "Denmark",
-   "hq": "HOERSHOLM",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-21T21:05:46+09:00"
   }
  ]
 }
