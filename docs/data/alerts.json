@@ -1,7 +1,57 @@
 {
- "updated_at": "2027-01-01T06:59:50+09:00",
+ "updated_at": "2027-01-01T07:05:03+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001570562-26-000089",
+   "company": "Evolus, Inc.",
+   "ticker": "EOLS",
+   "cik": 1570562,
+   "form": "8-K",
+   "items": [],
+   "primary": "FDA",
+   "primary_key": "fda",
+   "emoji": "🏛️",
+   "types": [
+    "FDA"
+   ],
+   "confidence": 61,
+   "summary": "1 Document Evolus Announces FDA Approval of Evolysse ® Sculpt Injectable Hyaluronic Acid Gel Product Evolysse ® Sculpt Receives FDA Approval for Cheek Augmentation, Backed by a 24-Month Comparative U.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1570562/000157056226000089/0001570562-26-000089-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1570562/000157056226000089/a8k1226ex991.htm",
+   "filed_at": "2026-12-31T17:00:23-05:00",
+   "filed_kst": "2027-01-01 07:00",
+   "price": 6.67,
+   "change": -6.71,
+   "price_history": [
+    {
+     "date": "2026-12-31",
+     "close": 6.67,
+     "change": -6.71
+    },
+    {
+     "date": "2026-12-30",
+     "close": 7.15,
+     "change": -4.79
+    },
+    {
+     "date": "2026-12-29",
+     "close": 7.51,
+     "change": 1.9
+    }
+   ],
+   "market_cap": 441476401.0,
+   "shares_outstanding": 66188366.0,
+   "industry": "Pharmaceutical Preparations",
+   "state_of_incorporation": "DE",
+   "hq": "NEWPORT BEACH, CA",
+   "entity_category": [
+    "Accelerated filer"
+   ],
+   "detected_at": "2027-01-01T07:00:57+09:00"
+  },
   {
    "id": "0001628280-26-081611",
    "company": "GoPro, Inc.",
@@ -15428,56 +15478,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-21T23:01:35+09:00"
-  },
-  {
-   "id": "0001185185-26-006163",
-   "company": "Decent Holding Inc.",
-   "ticker": "DXST",
-   "cik": 1958133,
-   "form": "6-K",
-   "items": [],
-   "primary": "대형계약",
-   "primary_key": "contract",
-   "emoji": "📝",
-   "types": [
-    "대형계약"
-   ],
-   "confidence": 55,
-   "summary": "Considering the initial deployment of 4,400 AI-powered health management devices across 22 centers, representing approximately US$3.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1958133/000118518526006163/0001185185-26-006163-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1958133/000118518526006163/dxstex99-3.htm",
-   "filed_at": "2026-12-21T09:00:21-05:00",
-   "filed_kst": "2026-12-21 23:00",
-   "price": 1.01,
-   "change": 19.67,
-   "price_history": [
-    {
-     "date": "2026-12-18",
-     "close": 1.01,
-     "change": 19.67
-    },
-    {
-     "date": "2026-12-17",
-     "close": 0.84,
-     "change": 25.97
-    },
-    {
-     "date": "2026-12-16",
-     "close": 0.67,
-     "change": -0.74
-    }
-   ],
-   "market_cap": 15150000.0,
-   "shares_outstanding": 15000000.0,
-   "industry": "Sanitary Services",
-   "state_of_incorporation": null,
-   "hq": "SHANDONG PROVINCE, F4",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-21T23:00:59+09:00"
   }
  ]
 }
