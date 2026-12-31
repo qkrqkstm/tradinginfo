@@ -1,7 +1,57 @@
 {
- "updated_at": "2026-12-31T20:59:50+09:00",
+ "updated_at": "2026-12-31T21:04:51+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001654954-26-010901",
+   "company": "EURO TECH HOLDINGS CO LTD",
+   "ticker": "CLWT",
+   "cik": 1026662,
+   "form": "6-K",
+   "items": [],
+   "primary": "파트너십",
+   "primary_key": "partnership",
+   "emoji": "🔗",
+   "types": [
+    "파트너십"
+   ],
+   "confidence": 56,
+   "summary": "In addition, we have formed CleanPACT Environmental and Marine Engineering AS, a 50/50 Norwegian joint venture with Sea Clean AS (www.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1026662/000165495426010901/0001654954-26-010901-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1026662/000165495426010901/clwt_ex991.htm",
+   "filed_at": "2026-12-31T07:00:04-05:00",
+   "filed_kst": "2026-12-31 21:00",
+   "price": 1.01,
+   "change": -3.81,
+   "price_history": [
+    {
+     "date": "2026-12-30",
+     "close": 1.01,
+     "change": -3.81
+    },
+    {
+     "date": "2026-12-29",
+     "close": 1.05,
+     "change": -0.94
+    },
+    {
+     "date": "2026-12-28",
+     "close": 1.06,
+     "change": -4.5
+    }
+   ],
+   "market_cap": 7521482.0,
+   "shares_outstanding": 7447012.0,
+   "industry": "Wholesale-Professional & Commercial Equipment & Supplies",
+   "state_of_incorporation": "Virgin Islands, British",
+   "hq": "HONG KONG",
+   "entity_category": [
+    "Non-accelerated filer"
+   ],
+   "detected_at": "2026-12-31T21:01:11+09:00"
+  },
   {
    "id": "0001104659-26-141815",
    "company": "MINISO Group Holding Ltd",
@@ -15428,60 +15478,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-21T20:15:39+09:00"
-  },
-  {
-   "id": "0001193125-26-503767",
-   "company": "Targa Resources Corp.",
-   "ticker": "TRGP",
-   "cik": 1389170,
-   "form": "425",
-   "items": [
-    "1.01",
-    "2.03",
-    "9.01"
-   ],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 63,
-   "summary": "(“Kinetik”) and Kinetik Holdings LP (“Kinetik Opco”) pursuant to the Agreement and Plan of Merger, dated as of November 29, 2026 (the “Merger Agreement”), among Targa, Takeout Merger Sub I Inc.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1389170/000119312526503767/0001193125-26-503767-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1389170/000119312526503767/d160598d425.htm",
-   "filed_at": "2026-12-21T06:13:03-05:00",
-   "filed_kst": "2026-12-21 20:13",
-   "price": 305.66,
-   "change": -0.0,
-   "price_history": [
-    {
-     "date": "2026-12-21",
-     "close": 305.66,
-     "change": -0.0
-    },
-    {
-     "date": "2026-12-18",
-     "close": 305.66,
-     "change": 2.25
-    },
-    {
-     "date": "2026-12-17",
-     "close": 298.92,
-     "change": 2.9
-    }
-   ],
-   "market_cap": 65580579002.0,
-   "shares_outstanding": 214554011.0,
-   "industry": "Natural Gas Transmission",
-   "state_of_incorporation": null,
-   "hq": "HOUSTON, TX",
-   "entity_category": [
-    "Large accelerated filer"
-   ],
-   "detected_at": "2026-12-21T20:13:35+09:00"
   }
  ]
 }
