@@ -1,7 +1,163 @@
 {
- "updated_at": "2027-01-01T06:19:46+09:00",
+ "updated_at": "2027-01-01T06:24:36+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001213900-26-134622",
+   "company": "Digi Power X Inc.",
+   "ticker": "DGXX",
+   "cik": 1854368,
+   "form": "8-K",
+   "items": [
+    "7.01",
+    "8.01",
+    "9.01"
+   ],
+   "primary": "임상통과",
+   "primary_key": "clinical",
+   "emoji": "🧪",
+   "types": [
+    "임상통과",
+    "대형계약"
+   ],
+   "confidence": 60,
+   "summary": "Phase 1 is expected to establish a recurring positive operating cash contribution to the Company.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1854368/000121390026134622/0001213900-26-134622-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1854368/000121390026134622/ea031707001ex99-1.htm",
+   "filed_at": "2026-12-31T16:21:17-05:00",
+   "filed_kst": "2027-01-01 06:21",
+   "price": 1.79,
+   "change": 1.7,
+   "price_history": [
+    {
+     "date": "2026-12-31",
+     "close": 1.79,
+     "change": 1.7
+    },
+    {
+     "date": "2026-12-30",
+     "close": 1.76,
+     "change": -5.38
+    },
+    {
+     "date": "2026-12-29",
+     "close": 1.86,
+     "change": -13.08
+    }
+   ],
+   "market_cap": 181500073.0,
+   "shares_outstanding": 101396689.0,
+   "industry": "Finance Services",
+   "state_of_incorporation": "British Columbia, Canada",
+   "hq": "TORONTO, A6",
+   "entity_category": [
+    "Emerging growth company"
+   ],
+   "detected_at": "2027-01-01T06:21:48+09:00"
+  },
+  {
+   "id": "0001140361-26-050057",
+   "company": "Seanergy Maritime Holdings Corp.",
+   "ticker": "SHIP",
+   "cik": 1448397,
+   "form": "6-K",
+   "items": [],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 59,
+   "summary": "Form 20-F ☒ Form 40-F ☐ INFORMATION CONTAINED IN THIS REPORT ON FORM 6-K Extension of Share Repurchase Program Seanergy Maritime Holdings Corp.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1448397/000114036126050057/0001140361-26-050057-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1448397/000114036126050057/ef20089022_6k.htm",
+   "filed_at": "2026-12-31T16:20:24-05:00",
+   "filed_kst": "2027-01-01 06:20",
+   "price": 17.54,
+   "change": 0.46,
+   "price_history": [
+    {
+     "date": "2026-12-31",
+     "close": 17.54,
+     "change": 0.46
+    },
+    {
+     "date": "2026-12-30",
+     "close": 17.46,
+     "change": 0.17
+    },
+    {
+     "date": "2026-12-29",
+     "close": 17.43,
+     "change": 5.19
+    }
+   ],
+   "market_cap": 1198244837.0,
+   "shares_outstanding": 68314985.0,
+   "industry": "Deep Sea Foreign Transportation of  Freight",
+   "state_of_incorporation": "Marshall Islands",
+   "hq": "ATHENS",
+   "entity_category": [
+    "Accelerated filer"
+   ],
+   "detected_at": "2027-01-01T06:21:13+09:00"
+  },
+  {
+   "id": "0001140361-26-050056",
+   "company": "United Maritime Corp",
+   "ticker": "USEA",
+   "cik": 1912847,
+   "form": "6-K",
+   "items": [],
+   "primary": "자사주매입",
+   "primary_key": "buyback",
+   "emoji": "💰",
+   "types": [
+    "자사주매입"
+   ],
+   "confidence": 59,
+   "summary": "Form 20-F ☒ Form 40-F ☐ Information Contained in this Form 6-K Report Extension of Share Repurchase Program United Maritime Corporation (the “Company”) announced today that its Share Repurchase Program (the “Program”), previously set to expire on December 31, 2026, has been extended for a further 12",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1912847/000114036126050056/0001140361-26-050056-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1912847/000114036126050056/ef20089023_6k.htm",
+   "filed_at": "2026-12-31T16:20:24-05:00",
+   "filed_kst": "2027-01-01 06:20",
+   "price": 3.46,
+   "change": -3.08,
+   "price_history": [
+    {
+     "date": "2026-12-31",
+     "close": 3.46,
+     "change": -3.08
+    },
+    {
+     "date": "2026-12-30",
+     "close": 3.57,
+     "change": 4.69
+    },
+    {
+     "date": "2026-12-29",
+     "close": 3.41,
+     "change": 2.71
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Water Transportation",
+   "state_of_incorporation": "Marshall Islands",
+   "hq": "GLYFADA",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Emerging growth company"
+   ],
+   "detected_at": "2027-01-01T06:21:12+09:00"
+  },
   {
    "id": "0001829126-26-014041",
    "company": "OceanLight Acquisition Corp",
@@ -15306,168 +15462,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-21T22:31:23+09:00"
-  },
-  {
-   "id": "0001104659-26-139405",
-   "company": "COLONY BANKCORP INC",
-   "ticker": "CBAN",
-   "cik": 711669,
-   "form": "8-K",
-   "items": [
-    "8.01",
-    "9.01"
-   ],
-   "primary": "자사주매입",
-   "primary_key": "buyback",
-   "emoji": "💰",
-   "types": [
-    "자사주매입"
-   ],
-   "confidence": 67,
-   "summary": "5 MILLION SHARE STOCK REPURCHASE PLAN ​ FITZGERALD, GA.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/711669/000110465926139405/0001104659-26-139405-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/711669/000110465926139405/cban-ex99d1.htm",
-   "filed_at": "2026-12-21T08:30:34-05:00",
-   "filed_kst": "2026-12-21 22:30",
-   "price": 16.87,
-   "change": -0.53,
-   "price_history": [
-    {
-     "date": "2026-12-18",
-     "close": 16.87,
-     "change": -0.53
-    },
-    {
-     "date": "2026-12-17",
-     "close": 16.96,
-     "change": 0.71
-    },
-    {
-     "date": "2026-12-16",
-     "close": 16.84,
-     "change": 0.9
-    }
-   ],
-   "market_cap": 460492630.0,
-   "shares_outstanding": 27296540.0,
-   "industry": "State Commercial Banks",
-   "state_of_incorporation": "GA",
-   "hq": "FITZGERALD, GA",
-   "entity_category": [
-    "Accelerated filer"
-   ],
-   "detected_at": "2026-12-21T22:31:18+09:00"
-  },
-  {
-   "id": "0001104659-26-139404",
-   "company": "Adagene Inc.",
-   "ticker": "ADAG",
-   "cik": 1818838,
-   "form": "6-K",
-   "items": [],
-   "primary": "FDA",
-   "primary_key": "fda",
-   "emoji": "🏛️",
-   "types": [
-    "파트너십",
-    "임상통과",
-    "FDA"
-   ],
-   "confidence": 82,
-   "summary": "Adagene’s internally developed pipeline includes muzastotug (ADG126), a masked anti-CTLA-4 SAFEbody with FDA Fast Track designation.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1818838/000110465926139404/0001104659-26-139404-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1818838/000110465926139404/tm2632418d1_ex99-1.htm",
-   "filed_at": "2026-12-21T08:30:10-05:00",
-   "filed_kst": "2026-12-21 22:30",
-   "price": 1.29,
-   "change": -3.01,
-   "price_history": [
-    {
-     "date": "2026-12-18",
-     "close": 1.29,
-     "change": -3.01
-    },
-    {
-     "date": "2026-12-17",
-     "close": 1.33,
-     "change": 1.53
-    },
-    {
-     "date": "2026-12-16",
-     "close": 1.31,
-     "change": 8.26
-    }
-   ],
-   "market_cap": 76409271.0,
-   "shares_outstanding": 59231993.0,
-   "industry": "Pharmaceutical Preparations",
-   "state_of_incorporation": "Cayman Islands",
-   "hq": "JIANGSU, F4",
-   "entity_category": [
-    "Accelerated filer",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-21T22:30:44+09:00"
-  },
-  {
-   "id": "0001538716-26-000139",
-   "company": "Oportun Financial Corp",
-   "ticker": "OPRT",
-   "cik": 1538716,
-   "form": "8-K",
-   "items": [
-    "1.01",
-    "2.03",
-    "7.01",
-    "9.01"
-   ],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 56,
-   "summary": "“We’re excited to expand our strong multi-year partnership with Peter Sterling and the Neuberger team.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1538716/000153871626000139/0001538716-26-000139-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1538716/000153871626000139/oprt-20261218.htm",
-   "filed_at": "2026-12-21T08:10:26-05:00",
-   "filed_kst": "2026-12-21 22:10",
-   "price": 10.71,
-   "change": 1.42,
-   "price_history": [
-    {
-     "date": "2026-12-18",
-     "close": 10.71,
-     "change": 1.42
-    },
-    {
-     "date": "2026-12-17",
-     "close": 10.56,
-     "change": 5.92
-    },
-    {
-     "date": "2026-12-16",
-     "close": 9.97,
-     "change": 1.94
-    }
-   ],
-   "market_cap": 493514861.0,
-   "shares_outstanding": 46079819.0,
-   "industry": "Finance Services",
-   "state_of_incorporation": "DE",
-   "hq": "SAN MATEO, CA",
-   "entity_category": [
-    "Accelerated filer",
-    "Smaller reporting company"
-   ],
-   "detected_at": "2026-12-21T22:11:18+09:00"
   }
  ]
 }
