@@ -1,7 +1,58 @@
 {
- "updated_at": "2026-12-31T21:59:37+09:00",
+ "updated_at": "2026-12-31T22:04:29+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001493152-26-058962",
+   "company": "Gamehaus Holdings Inc.",
+   "ticker": "GMHS",
+   "cik": 2000530,
+   "form": "6-K",
+   "items": [],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 59,
+   "summary": "In November 2026, Gamehaus completed the acquisition of a majority stake in Anamana, an AI-native micro-serial platform.",
+   "deal_role": "acquirer",
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/2000530/000149315226058962/0001493152-26-058962-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/2000530/000149315226058962/ex99-1.htm",
+   "filed_at": "2026-12-31T08:00:04-05:00",
+   "filed_kst": "2026-12-31 22:00",
+   "price": 5.34,
+   "change": -2.46,
+   "price_history": [
+    {
+     "date": "2026-12-30",
+     "close": 5.34,
+     "change": -2.46
+    },
+    {
+     "date": "2026-12-29",
+     "close": 5.48,
+     "change": -0.81
+    },
+    {
+     "date": "2026-12-28",
+     "close": 5.53,
+     "change": 2.13
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Services-Computer Processing & Data Preparation",
+   "state_of_incorporation": "Cayman Islands",
+   "hq": "SHANGHAI, F4",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Emerging growth company"
+   ],
+   "detected_at": "2026-12-31T22:00:59+09:00"
+  },
   {
    "id": "0001654954-26-010901",
    "company": "EURO TECH HOLDINGS CO LTD",
@@ -15427,57 +15478,6 @@
     "Accelerated filer"
    ],
    "detected_at": "2026-12-21T20:41:54+09:00"
-  },
-  {
-   "id": "0001213900-26-131104",
-   "company": "Hotel101 Global Holdings Corp.",
-   "ticker": "HBNB",
-   "cik": 2054507,
-   "form": "6-K",
-   "items": [],
-   "primary": "파트너십",
-   "primary_key": "partnership",
-   "emoji": "🔗",
-   "types": [
-    "파트너십"
-   ],
-   "confidence": 60,
-   "summary": "The expansion of Hotel101 toward its long-term goal to operate in 100 countries globally is expected to be driven mainly by joint ventures and, in the future, license agreements with local developers in various countries worldwide.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/2054507/000121390026131104/0001213900-26-131104-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/2054507/000121390026131104/ea031611401ex99-1.htm",
-   "filed_at": "2026-12-21T06:14:56-05:00",
-   "filed_kst": "2026-12-21 20:14",
-   "price": 4.95,
-   "change": -0.02,
-   "price_history": [
-    {
-     "date": "2026-12-21",
-     "close": 4.95,
-     "change": -0.02
-    },
-    {
-     "date": "2026-12-18",
-     "close": 4.95,
-     "change": 2.76
-    },
-    {
-     "date": "2026-12-17",
-     "close": 4.82,
-     "change": -0.21
-    }
-   ],
-   "market_cap": 1158460311.0,
-   "shares_outstanding": 234032386.0,
-   "industry": "Hotels & Motels",
-   "state_of_incorporation": "Cayman Islands",
-   "hq": "SINGAPORE",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-21T20:15:39+09:00"
   }
  ]
 }
