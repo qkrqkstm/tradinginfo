@@ -1,7 +1,61 @@
 {
- "updated_at": "2026-12-31T23:05:07+09:00",
+ "updated_at": "2026-12-31T23:09:15+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001753926-26-002556",
+   "company": "Vivani Medical, Inc.",
+   "ticker": "VANI",
+   "cik": 1266806,
+   "form": "8-K",
+   "items": [
+    "7.01",
+    "9.01"
+   ],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A"
+   ],
+   "confidence": 63,
+   "summary": "” Completion of the merger remains subject to the satisfaction or waiver of customary closing conditions set forth in the merger agreement.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1266806/000175392626002556/0001753926-26-002556-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1266806/000175392626002556/ex991_1.htm",
+   "filed_at": "2026-12-31T09:05:21-05:00",
+   "filed_kst": "2026-12-31 23:05",
+   "price": 1.47,
+   "change": 0.0,
+   "price_history": [
+    {
+     "date": "2026-12-30",
+     "close": 1.47,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-29",
+     "close": 1.47,
+     "change": 0.0
+    },
+    {
+     "date": "2026-12-28",
+     "close": 1.47,
+     "change": 2.8
+    }
+   ],
+   "market_cap": 132598933.0,
+   "shares_outstanding": 90203356.0,
+   "industry": "Electromedical & Electrotherapeutic Apparatus",
+   "state_of_incorporation": "DE",
+   "hq": "ALAMEDA, CA",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Smaller reporting company"
+   ],
+   "detected_at": "2026-12-31T23:06:14+09:00"
+  },
   {
    "id": "0001753926-26-002554",
    "company": "CLEARONE INC",
@@ -15431,60 +15485,6 @@
     "Smaller reporting company"
    ],
    "detected_at": "2026-12-21T21:02:17+09:00"
-  },
-  {
-   "id": "0001193125-26-503979",
-   "company": "Climb Bio, Inc.",
-   "ticker": "CLYM",
-   "cik": 1768446,
-   "form": "8-K",
-   "items": [
-    "5.02",
-    "7.01",
-    "9.01"
-   ],
-   "primary": "FDA",
-   "primary_key": "fda",
-   "emoji": "🏛️",
-   "types": [
-    "FDA"
-   ],
-   "confidence": 60,
-   "summary": "Budoprutug has been granted Orphan Drug Designation and Fast Track Designation by the FDA for the treatment of pMN.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1768446/000119312526503979/0001193125-26-503979-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1768446/000119312526503979/clym-ex99_1.htm",
-   "filed_at": "2026-12-21T07:00:55-05:00",
-   "filed_kst": "2026-12-21 21:00",
-   "price": 12.1,
-   "change": -7.63,
-   "price_history": [
-    {
-     "date": "2026-12-18",
-     "close": 12.1,
-     "change": -7.63
-    },
-    {
-     "date": "2026-12-17",
-     "close": 13.1,
-     "change": 5.82
-    },
-    {
-     "date": "2026-12-16",
-     "close": 12.38,
-     "change": 0.73
-    }
-   ],
-   "market_cap": 710731954.0,
-   "shares_outstanding": 58738178.0,
-   "industry": "Pharmaceutical Preparations",
-   "state_of_incorporation": "DE",
-   "hq": "WELLESLEY HILLS, MA",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-21T21:01:45+09:00"
   }
  ]
 }
