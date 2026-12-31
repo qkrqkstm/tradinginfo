@@ -1,7 +1,64 @@
 {
- "updated_at": "2027-01-01T06:49:51+09:00",
+ "updated_at": "2027-01-01T06:54:07+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001628280-26-081611",
+   "company": "GoPro, Inc.",
+   "ticker": "GPRO",
+   "cik": 1500435,
+   "form": "8-K",
+   "items": [
+    "1.01",
+    "2.03",
+    "8.01",
+    "9.01"
+   ],
+   "primary": "M&A",
+   "primary_key": "ma",
+   "emoji": "🤝",
+   "types": [
+    "M&A",
+    "대형계약"
+   ],
+   "confidence": 73,
+   "summary": ", a subsidiary of Action Acquisitions LLC (“Parent”), pursuant to the Agreement and Plan of Merger, dated September 1, 2026, by and among the Company, Parent and Starman Optical, Inc.",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/1500435/000162828026081611/0001628280-26-081611-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/1500435/000162828026081611/gpro-20261231.htm",
+   "filed_at": "2026-12-31T16:49:48-05:00",
+   "filed_kst": "2027-01-01 06:49",
+   "price": 0.69,
+   "change": -7.7,
+   "price_history": [
+    {
+     "date": "2026-12-31",
+     "close": 0.69,
+     "change": -7.7
+    },
+    {
+     "date": "2026-12-30",
+     "close": 0.75,
+     "change": -3.34
+    },
+    {
+     "date": "2026-12-29",
+     "close": 0.78,
+     "change": -13.06
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": null,
+   "industry": "Photographic Equipment & Supplies",
+   "state_of_incorporation": "DE",
+   "hq": "SAN MATEO, CA",
+   "entity_category": [
+    "Accelerated filer",
+    "Smaller reporting company"
+   ],
+   "detected_at": "2027-01-01T06:50:35+09:00"
+  },
   {
    "id": "0001104659-26-141998",
    "company": "Graf Global Corp.",
@@ -15421,58 +15478,6 @@
     "Emerging growth company"
    ],
    "detected_at": "2026-12-21T23:00:59+09:00"
-  },
-  {
-   "id": "0001193125-26-504460",
-   "company": "Werewolf Therapeutics, Inc.",
-   "ticker": "HOWL",
-   "cik": 1785530,
-   "form": "8-K",
-   "items": [
-    "8.01"
-   ],
-   "primary": "M&A",
-   "primary_key": "ma",
-   "emoji": "🤝",
-   "types": [
-    "M&A"
-   ],
-   "confidence": 63,
-   "summary": ", a Delaware corporation (“Ambros”), entered into an Agreement and Plan of Merger (the “Merger Agreement”), pursuant to which, upon the terms and subject to the conditions set forth therein, Merger Sub will merge with and into Ambros (the “Merger”), with Ambros continuing as the surviving corporatio",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526504460/0001193125-26-504460-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1785530/000119312526504460/d188052d8k.htm",
-   "filed_at": "2026-12-21T09:00:19-05:00",
-   "filed_kst": "2026-12-21 23:00",
-   "price": 1.0,
-   "change": -1.96,
-   "price_history": [
-    {
-     "date": "2026-12-18",
-     "close": 1.0,
-     "change": -1.96
-    },
-    {
-     "date": "2026-12-17",
-     "close": 1.02,
-     "change": 3.13
-    },
-    {
-     "date": "2026-12-16",
-     "close": 0.99,
-     "change": -1.0
-    }
-   ],
-   "market_cap": 48599066.0,
-   "shares_outstanding": 48599066.0,
-   "industry": "Pharmaceutical Preparations",
-   "state_of_incorporation": "DE",
-   "hq": "WALTHAM, MA",
-   "entity_category": [
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-21T23:00:55+09:00"
   }
  ]
 }
