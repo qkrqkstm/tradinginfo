@@ -1,7 +1,63 @@
 {
- "updated_at": "2027-01-01T04:29:20+09:00",
+ "updated_at": "2027-01-01T04:34:25+09:00",
  "count": 300,
  "alerts": [
+  {
+   "id": "0001683168-26-009845",
+   "company": "Cardiff Lexington Corp",
+   "ticker": "CDIX",
+   "cik": 811222,
+   "form": "8-K",
+   "items": [
+    "1.01",
+    "1.02",
+    "2.03",
+    "9.01"
+   ],
+   "primary": "주식소각",
+   "primary_key": "retirement",
+   "emoji": "🔥",
+   "types": [
+    "주식소각"
+   ],
+   "confidence": 63,
+   "summary": "Surrender and Cancellation of Shares .",
+   "deal_role": null,
+   "is_followup": false,
+   "index_url": "https://www.sec.gov/Archives/edgar/data/811222/000168316826009845/0001683168-26-009845-index.htm",
+   "doc_url": "https://www.sec.gov/Archives/edgar/data/811222/000168316826009845/cardiff_ex1002.htm",
+   "filed_at": "2026-12-31T14:31:06-05:00",
+   "filed_kst": "2027-01-01 04:31",
+   "price": 0.0,
+   "change": 130.0,
+   "price_history": [
+    {
+     "date": "2026-12-31",
+     "close": 0.0,
+     "change": 130.0
+    },
+    {
+     "date": "2026-12-30",
+     "close": 0.0,
+     "change": -50.5
+    },
+    {
+     "date": "2026-12-29",
+     "close": 0.0,
+     "change": 26.25
+    }
+   ],
+   "market_cap": null,
+   "shares_outstanding": 22047238.0,
+   "industry": "Services-Offices & Clinics of  Doctors of  Medicine",
+   "state_of_incorporation": "NV",
+   "hq": "LEXINGTON, KY",
+   "entity_category": [
+    "Non-accelerated filer",
+    "Smaller reporting company"
+   ],
+   "detected_at": "2027-01-01T04:31:38+09:00"
+  },
   {
    "id": "0001178913-26-005956",
    "company": "Perion Network Ltd.",
@@ -15420,64 +15476,6 @@
    "hq": "75002 PARIS",
    "entity_category": null,
    "detected_at": "2026-12-21T21:20:39+09:00"
-  },
-  {
-   "id": "0001933414-26-000146",
-   "company": "Mineralys Therapeutics, Inc.",
-   "ticker": "MLYS",
-   "cik": 1933414,
-   "form": "8-K",
-   "items": [
-    "5.05",
-    "7.01",
-    "8.01",
-    "9.01"
-   ],
-   "primary": "FDA",
-   "primary_key": "fda",
-   "emoji": "🏛️",
-   "types": [
-    "임상통과",
-    "FDA"
-   ],
-   "confidence": 80,
-   "summary": "1 FDA Approves Mineralys Therapeutics’ Lohypto™ (lorundrostat) for Adults with Hypertension Not Adequately Controlled on Other Antihypertensive Medications – Lohypto ™ 50 mg demonstrated absolute reductions from baseline in systolic blood pressure of 16.",
-   "deal_role": null,
-   "is_followup": false,
-   "index_url": "https://www.sec.gov/Archives/edgar/data/1933414/000193341426000146/0001933414-26-000146-index.htm",
-   "doc_url": "https://www.sec.gov/Archives/edgar/data/1933414/000193341426000146/mlys202612178kex991.htm",
-   "filed_at": "2026-12-21T07:06:23-05:00",
-   "filed_kst": "2026-12-21 21:06",
-   "price": 12.64,
-   "change": -5.88,
-   "price_history": [
-    {
-     "date": "2026-12-18",
-     "close": 12.64,
-     "change": -5.88
-    },
-    {
-     "date": "2026-12-17",
-     "close": 13.43,
-     "change": 4.11
-    },
-    {
-     "date": "2026-12-16",
-     "close": 12.9,
-     "change": -2.57
-    }
-   ],
-   "market_cap": 1119361706.0,
-   "shares_outstanding": 88557097.0,
-   "industry": "Pharmaceutical Preparations",
-   "state_of_incorporation": null,
-   "hq": "RADNOR, PA",
-   "entity_category": [
-    "Non-accelerated filer",
-    "Smaller reporting company",
-    "Emerging growth company"
-   ],
-   "detected_at": "2026-12-21T21:07:01+09:00"
   }
  ]
 }
